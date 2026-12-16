@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:41:33+00:00",
+ "generated_at": "2026-12-16T18:41:44+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -94,7 +94,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.99,
+   "score": 23.98,
    "sources": [
     {
      "id": "0e130c9e6fc8",
@@ -277,7 +277,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 41.98,
+   "score": 41.97,
    "sources": [
     {
      "id": "0a4558c3bb04",
@@ -513,7 +513,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 36.99,
+   "score": 36.98,
    "sources": [
     {
      "id": "024fccce8a1a",
@@ -721,7 +721,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.99,
+   "score": 24.98,
    "sources": [
     {
      "id": "2a4c372a0a41",
@@ -848,6 +848,152 @@
      "url": "https://www.leprogres.fr/elections/2026/12/12/pas-de-divisions-edouard-philippe-affiche-l-unite-de-ses-soutiens-et-appelle-david-lisnard-au-debat",
      "published_at": "2026-12-12T17:45:00+00:00",
      "snippet": "En Mayenne, Édouard Philippe s'est affiché en compagnie de Christelle Morançais, présidente de la Région Pays de la Loire. C'était la première fois depuis que celle-ci a appelé à se rassembler dès « début janvier » derrière le candidat « le mieux placé », en contradiction avec la volonté du maire du Havre."
+    }
+   ]
+  },
+  {
+   "headline": "Bardella pris à partie en Guadeloupe : ce qui s'est passé et les versions qui s'opposent",
+   "chapo": "Le convoi du président du RN a été bloqué par une cinquantaine de manifestants à Pointe-à-Pitre. Le RN parle de « guet-apens », d'autres contestent sa version.",
+   "points": [
+    {
+     "text": "Les faits : jeudi 3 décembre au soir, Jordan Bardella se rendait à la chaîne Guadeloupe La 1ère pour une interview. Une cinquantaine de manifestants, du parti autonomiste local ANG et de LFI, ont encerclé ses voitures, selon CNews.",
+     "sources": [
+      "0c75a219f831"
+     ]
+    },
+    {
+     "text": "Pendant combien de temps ? Environ 40 minutes avant que les gendarmes dégagent la voie avec des gaz lacrymogènes, selon franceinfo. BFMTV évoquait une heure, rapporte L'Indépendant.",
+     "sources": [
+      "9c6bc89a34a5",
+      "56accbf184af"
+     ]
+    },
+    {
+     "text": "Pourquoi ils manifestaient : « M. Bardella n'est pas le bienvenu ici », a dit une porte-parole de l'ANG, opposée à ce que ses « idées dangereuses » trouvent « un quelconque écho » sur l'île, selon CNews.",
+     "sources": [
+      "0c75a219f831"
+     ]
+    },
+    {
+     "text": "La version du RN : Jordan Bardella parle d'un « guet-apens » et de militants qui ont tenté de « briser les vitres » et de « crever les pneus ». Le député RN Yoann Gillet a été visé par des jets d'eau et des projectiles, selon CNews. Une plainte pour violences est envisagée, rapporte L'Indépendant.",
+     "sources": [
+      "0c75a219f831",
+      "56accbf184af"
+     ]
+    },
+    {
+     "text": "Une vidéo qui fait débat : ICI (France Bleu) montre Yoann Gillet écarter violemment une manifestante avant qu'elle lui jette sa bouteille d'eau. Lui dit qu'elle l'avait saisi par le bras. Le député LFI Paul Vannier y voit la preuve que « c'est le député RN qui agresse ».",
+     "sources": [
+      "2c4d3686c1a5"
+     ]
+    },
+    {
+     "text": "Une autre version : selon Le Canard enchaîné, les manifestants étaient surtout des profs, artistes et musiciens qui chantaient avec des casseroles, dont « pas plus d'une dizaine » de LFI.",
+     "sources": [
+      "3dc302bd2c9d"
+     ]
+    },
+    {
+     "text": "Les accusations : Jordan Bardella dénonce des « manquements de la préfecture et de la part de l'État » et met en cause LFI : sans apaisement, « il y aura un drame et ce sera de la responsabilité directe de Jean-Luc Mélenchon », selon Le JDD. Marine Le Pen accuse LFI d'une « stratégie de la tension », rapporte franceinfo.",
+     "sources": [
+      "f3ad27acfb43",
+      "9c6bc89a34a5"
+     ]
+    },
+    {
+     "text": "La phrase de Barrot : le ministre des Affaires étrangères a condamné des comportements « inacceptables », mais demandé si Bardella devait « s'étonner » de « réactions de répulsion », en citant les accusations d'antisémitisme qu'il conteste. Le RN a dénoncé des propos « indignes », selon Le JDD.",
+     "sources": [
+      "2e4f601322c2"
+     ]
+    },
+    {
+     "text": "Pas une première : en 2022, Marine Le Pen avait déjà été chahutée en Guadeloupe, et l'avion de Jean-Marie Le Pen n'avait pas pu se poser en Martinique à la fin des années 1980, rappelle franceinfo.",
+     "sources": [
+      "9c6bc89a34a5"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://www.franceinfo.fr/pictures/woGPpZMbf8fatF2Uft0cqQpI4zU/0x93:7728x4440/432x243/filters:format(jpg)/2026/12/04/6b12518524d93463858471.jpg",
+    "source": "franceinfo",
+    "article_url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bpolitique%5D",
+    "article_id": "9c6bc89a34a5"
+   },
+   "id": 368,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-16T18:41:44+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "0c75a219f831",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Guadeloupe : Jordan Bardella et son équipe agressés par des militants d'ultragauche et des indépendantistes, le RN dénonce un «guet-apens violent»",
+     "url": "https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
+     "published_at": "2026-12-04T05:55:40+00:00",
+     "snippet": "La venue de Jordan Bardella en Guadeloupe a provoqué de vives tensions jeudi soir à Pointe-à-Pitre. Une cinquantaine de militants d'ultragauche et des indépendantistes ont pris à partie le président du Rassemblement national pour l'empêcher d'accéder aux locaux de Guadeloupe la 1ère, où il devait être interviewé. Jets de projectiles, gaz lacrymogènes... La venue de Jordan Bardella en Guadeloupe a viré à l'affrontement jeudi soir à Pointe-à-Pitre. Vers 18h, une cinquantaine de personnes, des militants du mouvement autonomiste Alyans Nasyonal Gwadloup (ANG) et de La France insoumise (LFI), se so"
+    },
+    {
+     "id": "2c4d3686c1a5",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Le député du Gard Yoann Gillet (RN) au cœur d'une polémique après une bousculade en Guadeloupe",
+     "url": "https://www.ici.fr/occitanie/gard-30/nimes/le-depute-du-gard-yoann-gillet-rn-au-coeur-d-une-polemique-apres-une-bousculade-en-guadeloupe-5647750?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-05T08:04:04+00:00",
+     "snippet": "Il accompagne Jordan Bardella lors d'un déplacement en Guadeloupe, en campagne présidentielle. Le député du Gard Yoann Gillet dénonce depuis jeudi soir une agression \"de militants d'ultra-gauche\", mais il est aussi filmé repoussant fortement une manifestante."
+    },
+    {
+     "id": "2e4f601322c2",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Bardella pris à partie en Guadeloupe : Jean-Noël Barrot condamne les violences… mais met en cause le RN",
+     "url": "https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422",
+     "published_at": "2026-12-04T11:16:49+00:00",
+     "snippet": "Interrogé sur les violences ayant entouré le déplacement de Jordan Bardella en Guadeloupe, Jean-Noël Barrot a condamné des comportements « inacceptables », tout en imputant au RN une responsabilité dans ces « réactions de répulsion ». Des propos vivement contestés par les élus du parti."
+    },
+    {
+     "id": "3dc302bd2c9d",
+     "name": "Le Canard enchaîné",
+     "kind": "media",
+     "title": "Bardella en Guadeloupe Comment le RN accorde ses violents",
+     "url": "https://www.lecanardenchaine.fr/politique/55554-comment-le-rn-accorde-ses-violents",
+     "published_at": "2026-12-04T17:52:00+00:00",
+     "snippet": "Le président du Rassemblement national a-t-il échappé à un « guet-apens » de militants d'extrême gauche, comme l'affirme son parti dans des communiqués ? Selon des témoignages et vidéos recueillis par « Le Canard », ce n’était pas vraiment le cas."
+    },
+    {
+     "id": "56accbf184af",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Présidentielle 2027 : ils auraient tenté de \"briser les vitres et de crever les pneus\"... Le convoi de Jordan Bardella bloqué pendant 40 minutes au milieu de 50 opposants en Guadeloupe",
+     "url": "https://www.lindependant.fr/2026/12/04/presidentielle-2027-ils-auraient-tente-de-briser-les-vitres-et-de-crever-les-pneus-le-convoi-de-jordan-bardella-bloque-pendant-40-minutes-au-milieu-de-13685823.php",
+     "published_at": "2026-12-04T06:55:24+00:00",
+     "snippet": "Jordan Bardella, président du Rassemblement national, a été pris à partie jeudi soir en Guadeloupe par une cinquantaine de manifestants, dont des militants de l'Alyans Nasyonal Gwadloup et de La France insoumise. Son..."
+    },
+    {
+     "id": "9c6bc89a34a5",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un \"guet-apens\" et dit envisager une plainte \"pour des violences\"",
+     "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-04T05:53:48+00:00",
+     "snippet": "Le patron du Rassemblement national (RN) s'apprêtait jeudi à donner une interview à la chaîne Guadeloupe la Première, à Pointe-à-Pitre, quand une soixantaine de manifestants s'en sont pris à son convoi."
+    },
+    {
+     "id": "f3ad27acfb43",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Pris à partie en Guadeloupe, Jordan Bardella dénonce les défaillances de l’État et interpelle Mélenchon",
+     "url": "https://www.lejdd.fr/politique/pris-a-partie-en-guadeloupe-jordan-bardella-denonce-les-defaillances-de-letat-et-interpelle-melenchon-190473",
+     "published_at": "2026-12-05T09:16:33+00:00",
+     "snippet": "Au lendemain des violences ayant émaillé son déplacement en Guadeloupe, Jordan Bardella dénonce les « manquements » de l’État et de la préfecture. Le président du RN met également en cause La France insoumise et appelle Jean-Luc Mélenchon à condamner les violences."
     }
    ]
   },
