@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:41:06+00:00",
+ "generated_at": "2026-12-16T18:41:15+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -513,7 +513,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 37.0,
+   "score": 36.99,
    "sources": [
     {
      "id": "024fccce8a1a",
@@ -721,7 +721,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.0,
+   "score": 24.99,
    "sources": [
     {
      "id": "2a4c372a0a41",
@@ -1147,6 +1147,140 @@
      "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
      "published_at": "2026-12-11T11:25:58+00:00",
      "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 09:33 Alors que le marathon budgétaire entre dans sa phase décisive, le Premier ministre estime nécessaire de réaliser un effort supplémentaire de quatre milliards d'euros d'économies. Sébastien Lecornu souhaite en parallèle faciliter les dons familiaux et étendre l'accès aux prêts à taux zéro. C'est le moment des derniers ajustements budgétaires. Sébastien Lecornu a réuni son gouvernement en séminaire, ce vendredi 11 décembre au matin, avant une journée décisive à l'Assemblée nationale . L'objectif ? \"Écarter durablement toute perspective d"
+    }
+   ]
+  },
+  {
+   "headline": "Budget de la Sécu : les deux motions de censure rejetées, Lecornu dégaine un nouveau 49.3",
+   "chapo": "L'Assemblée nationale a rejeté vendredi 11 décembre les deux motions de censure de la gauche. Le gouvernement de Sébastien Lecornu reste en place, mais le budget de l'État pourrait le menacer.",
+   "points": [
+    {
+     "text": "Le mécanisme : mardi, Sébastien Lecornu a utilisé l'article 49.3 pour faire passer, sans vote, le premier volet du budget de la Sécurité sociale. Il a ainsi engagé la responsabilité du gouvernement, explique CNews. Les oppositions peuvent alors répondre par une motion de censure.",
+     "sources": [
+      "83810cc48487"
+     ]
+    },
+    {
+     "text": "Le seuil : pour renverser le gouvernement, une motion devait réunir 288 voix, soit la majorité absolue des sièges actuellement pourvus, précise LCP.",
+     "sources": [
+      "de0a49b6f1b4"
+     ]
+    },
+    {
+     "text": "Les résultats : la motion de LFI, des Écologistes et des communistes a obtenu 125 voix, celle des socialistes 172. Cinq députés socialistes sur 67 ont aussi voté la première, détaille Le Progrès.",
+     "sources": [
+      "1c5c4e89b0d6"
+     ]
+    },
+    {
+     "text": "Pourquoi deux motions : à quelques mois de la présidentielle, les socialistes ont déposé leur propre texte, tandis que les autres groupes de gauche ont fait front commun, explique LCP. Les deux textes n'avancent pas les mêmes arguments.",
+     "sources": [
+      "791c839fc553"
+     ]
+    },
+    {
+     "text": "Le choix du RN : il n'a pas voté la censure après avoir obtenu la réindexation complète des pensions sur l'inflation. « Nous avons obtenu l'indexation des retraites, c'était notre ligne rouge », a dit le député RN Jean-Philippe Tanguy, selon CNews.",
+     "sources": [
+      "3dbf19a811bf"
+     ]
+    },
+    {
+     "text": "La gauche : « Vous devez votre survie à la complicité du Rassemblement national », a lancé Mathilde Panot (LFI) au gouvernement, selon Le HuffPost. Sandrine Rousseau (Écologistes) a dénoncé un « naufrage » en « fin de règne ».",
+     "sources": [
+      "a61a8c83f5a2"
+     ]
+    },
+    {
+     "text": "Le gouvernement : Sébastien Lecornu a démenti un budget « austéritaire ». « La crise est à cette heure écartée. (...) Mais le chemin de crête est fragile », a-t-il prévenu, selon LCP.",
+     "sources": [
+      "de0a49b6f1b4"
+     ]
+    },
+    {
+     "text": "Et maintenant : le Premier ministre a aussitôt annoncé un nouveau 49.3 sur la partie « recettes », nécessaire pour que le budget de la Sécu poursuive son chemin, rapporte LCP.",
+     "sources": [
+      "de0a49b6f1b4"
+     ]
+    },
+    {
+     "text": "La prochaine menace : le budget de l'État. Le RN conteste l'abaissement à 1 000 euros, contre 4 439 euros aujourd'hui, du plafond de l'abattement fiscal de 10 % des retraités. « Elle ne préjuge en rien de notre position sur le budget de l'État », a prévenu Sébastien Chenu (RN), selon Le HuffPost.",
+     "sources": [
+      "a61a8c83f5a2"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "coverage": {
+    "articles": 6,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-08t161853z_798781500_rc2r3pac8o70_rtrmadp_3_france-budget-taille1200_6b1b862f62e95.jpg?h=1483d620&itok=OGUdZojz",
+    "source": "CNews",
+    "article_url": "https://www.cnews.fr/france/2026-12-11/budget-de-la-secu-sebastien-lecornu-face-aux-motions-de-censure-de-la-gauche-ce",
+    "article_id": "83810cc48487"
+   },
+   "id": 373,
+   "section": "institutions",
+   "reviewed_at": "2026-12-16T18:41:15+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 14.0,
+   "sources": [
+    {
+     "id": "1c5c4e89b0d6",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Politique. Les deux motions de censure rejetées par l'Assemblée nationale, Sébastien Lecornu déclenche un nouveau 49.3",
+     "url": "https://www.leprogres.fr/politique/2026/12/11/budget-de-la-secu-apres-le-49-3-sebastien-lecornu-face-aux-motions-de-censure",
+     "published_at": "2026-12-11T10:40:00+00:00",
+     "snippet": "Après avoir enclenché l'article 49.3 de la Constitution, le Premier ministre a échappé ce vendredi à la censure puisque les deux motions de censure déposées par la gauche ont été rejetées. Suivez notre direct."
+    },
+    {
+     "id": "3dbf19a811bf",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Le RN écarte une censure vendredi sur le budget de la Sécu mais met la pression sur le budget de l'Etat",
+     "url": "https://www.cnews.fr/france/2026-12-10/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-mais-met-la-pression",
+     "published_at": "2026-12-10T05:24:46+00:00",
+     "snippet": "Le RN a accordé un sursis au gouvernement mercredi 9 décembre en faisant savoir qu'il ne voterait pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale, tout en maintenant le suspense concernant le budget de l’État. Une bonne nouvelle pour le gouvernement. Le Rassemblement national ne votera pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale, ce vendredi 11 décembre. Rien n'est moins sur cependant concernant le budget de l’État. «Nous avons obtenu l'indexation des retraites, c'était notre ligne rouge. Si la mesure est effecti"
+    },
+    {
+     "id": "791c839fc553",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Pourquoi la gauche a-t-elle déposé deux motions de censure plutôt qu'une seule?",
+     "url": "https://lcp.fr/actualites/pourquoi-la-gauche-a-t-elle-depose-deux-motions-de-censure-plutot-qu-une-seule-446656",
+     "published_at": "2026-12-11T11:25:58+00:00",
+     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 11:01 L'Assemblée nationale examine ce vendredi 11 décembre deux motions de censure, déposées par les groupes de gauche en réponse à l'utilisation du 49.3 sur le budget de la Sécu. L'une est portée par le seul groupe des Socialistes, l'autre par le restant des élus de gauche. C'est une gauche divisée qui tente de faire tomber le gouvernement ce vendredi. Deux motions de censure distinctes ont en effet été déposées par les groupes de gauche du Palais-Bourbon, en réponse à l'engagement de la responsabilité du gouvernement sur la première parti"
+    },
+    {
+     "id": "83810cc48487",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Budget de la Sécu : Sébastien Lecornu face aux motions de censure de la gauche ce vendredi",
+     "url": "https://www.cnews.fr/france/2026-12-11/budget-de-la-secu-sebastien-lecornu-face-aux-motions-de-censure-de-la-gauche-ce",
+     "published_at": "2026-12-11T05:08:31+00:00",
+     "snippet": "L’Assemblée nationale examine ce vendredi les deux motions de censure déposées par la gauche. S’il devrait être épargné, par l’abstention du Rassemblement national, le Premier ministre n’exclut pas d’avoir recours plusieurs fois à l’article 49.3 pour parvenir à l’adoption du budget de l’État. Un Premier ministre soumis au vote des parlementaires. Ce vendredi, l’Assemblée nationale examinera à partir de 9h les deux motions de censure déposées par la gauche après l’utilisation de l’article 49.3 de Sébastien Lecornu pour faire passer, sans vote, le premier volet du projet de loi de financement de"
+    },
+    {
+     "id": "a61a8c83f5a2",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Sébastien Lecornu échappe à cette motion de censure mais son avenir à Matignon reste incertain",
+     "url": "https://www.huffingtonpost.fr/politique/article/sebastien-lecornu-echappe-a-cette-motion-de-censure-mais-son-avenir-a-matignon-reste-incertain_372508.html",
+     "published_at": "2026-12-11T11:15:43+00:00",
+     "snippet": "Le Premier ministre pourrait chuter la semaine prochaine, sur le budget de l’État, dont les tensions se cristallisent autour de la fiscalité des retraités."
+    },
+    {
+     "id": "de0a49b6f1b4",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget de la Sécurité sociale: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
+     "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee",
+     "published_at": "2026-12-11T11:25:58+00:00",
+     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 11:36 Les deux motions de censure déposées par les députés insoumis, écologistes et communistes d'une part, et les députés socialistes d'autre part, en réponse au premier 49.3 déclenché mardi par Sébastien Lecornu sur le projet de loi de financement de la Sécurité sociale, ont été rejetées ce vendredi 11 décembre par l'Assemblée nationale. Le Premier ministre a immédiatement annoncé un nouveau 49.3, nécessaire pour que le budget de la Sécu poursuive son cheminement législatif. Premier sursis pour le gouvernement. L'Assemblée nationale a reje"
     }
    ]
   }
