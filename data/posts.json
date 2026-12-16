@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:40:52+00:00",
+ "generated_at": "2026-12-16T18:40:56+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -277,7 +277,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 42.0,
+   "score": 41.99,
    "sources": [
     {
      "id": "0a4558c3bb04",
@@ -639,6 +639,167 @@
      "url": "https://www.leprogres.fr/elections/2026/12/12/pas-de-divisions-edouard-philippe-affiche-l-unite-de-ses-soutiens-et-appelle-david-lisnard-au-debat",
      "published_at": "2026-12-12T17:45:00+00:00",
      "snippet": "En Mayenne, Édouard Philippe s'est affiché en compagnie de Christelle Morançais, présidente de la Région Pays de la Loire. C'était la première fois depuis que celle-ci a appelé à se rassembler dès « début janvier » derrière le candidat « le mieux placé », en contradiction avec la volonté du maire du Havre."
+    }
+   ]
+  },
+  {
+   "headline": "Budget 2027 : 4 800 postes supprimés dans l'État pour trouver 4 milliards de plus",
+   "chapo": "Pour tenir un déficit public à 5 % du PIB en 2027, Sébastien Lecornu a annoncé jeudi 4 milliards d'euros d'économies supplémentaires. Samedi, le ministre de l'Économie Roland Lescure a précisé dans Le Parisien qui paiera : « plus de la moitié » reposera sur l'État et ses agences, avec 4 800 suppressions de postes. Les sénateurs de droite et du centre dénoncent un « matraquage fiscal ».",
+   "points": [
+    {
+     "text": "Pourquoi 4 milliards de plus : le gouvernement a revu sa prévision de croissance à 0,5 % en 2027, contre 1 % auparavant, explique LCP. Avec moins de croissance, il y a moins de recettes. Pour garder le cap d'un déficit à 5 % du PIB, l'effort total passe de 54 à 58 milliards d'euros. Les concessions faites à l'automne, notamment pour la jeunesse, ont aussi rendu la copie initiale caduque, selon Le Dauphiné libéré.",
+     "sources": [
+      "fd8406e1471c",
+      "9ed889dff1b9"
+     ]
+    },
+    {
+     "text": "Qui paie : « Plus de la moitié de l'effort de 4 milliards reposera sur l'État et ses opérateurs », a déclaré Roland Lescure au Parisien. Les opérateurs sont les agences et établissements publics financés par l'État. Au total, l'effort sur les dépenses de l'État atteindrait « 11 milliards d'euros ».",
+     "sources": [
+      "bc39ca863257",
+      "e7f354047077",
+      "7895430d7543"
+     ]
+    },
+    {
+     "text": "Les postes supprimés : 1 800 dans les administrations centrales des ministères et 3 000 chez les opérateurs, contre respectivement 800 et 1 200 dans le projet d'octobre. Tous les ministères sont concernés, sauf ceux qui ont connu des « crises structurelles » cette année, comme l'Éducation nationale, l'Enseignement supérieur et l'Agriculture.",
+     "sources": [
+      "95618c31c593",
+      "e7f354047077"
+     ]
+    },
+    {
+     "text": "Les recettes en plus : la surtaxe sur les bénéfices des grandes entreprises rapporterait 700 millions d'euros de plus que prévu, soit 5,7 milliards au lieu de 5. C'est moins qu'en 2026, où elle rapportait environ 7 milliards, précisent Le Républicain lorrain et Europe 1. Roland Lescure n'exclut pas non plus de prélever 3,3 milliards sur les avoirs en déshérence gérés par la Caisse des dépôts, une idée du Sénat.",
+     "sources": [
+      "1d1aac24d352",
+      "4f38dfbbd7a2",
+      "1f85fe32f6b5"
+     ]
+    },
+    {
+     "text": "Ce qui change pour les familles : Sébastien Lecornu a annoncé jeudi que les dons familiaux exonérés d'impôt pourront monter à 70 000 euros, contre 31 865 euros aujourd'hui, et que la limite d'âge de 80 ans pour donner sera supprimée. Le prêt à taux zéro sera ouvert aux moins de 35 ans qui achètent dans l'ancien, y compris en zone tendue, selon LCP.",
+     "sources": [
+      "fd8406e1471c"
+     ]
+    },
+    {
+     "text": "La critique du Sénat : Mathieu Darnaud (LR) et Hervé Marseille (Union centriste), qui dirigent la majorité sénatoriale, dénoncent un budget marqué par « un manque d'ambition, un pilotage à vue et un matraquage fiscal ». Ils visent la contribution de « 5,4 milliards » demandée aux collectivités et la hausse de la surtaxe. Ils accusent le gouvernement d'avoir « délibérément sacrifié » le travail du Sénat, rapporte Europe 1.",
+     "sources": [
+      "4f38dfbbd7a2"
+     ]
+    },
+    {
+     "text": "Ce que le gouvernement a repris du Sénat : la hausse de la CSG sur les allocations chômage, chiffrée à 300 millions d'euros, et une réduction d'impôt pour les frais de scolarité des enfants au collège, au lycée ou dans le supérieur, selon Europe 1.",
+     "sources": [
+      "4f38dfbbd7a2"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : le détail des économies sur les dépenses doit être dévoilé d'ici lundi. Le même jour, de nouvelles motions de censure seront examinées. Si elles échouent, Sébastien Lecornu devrait utiliser deux nouveaux 49.3 pour une adoption définitive espérée le 18 décembre, selon Europe 1 et Le Dauphiné libéré.",
+     "sources": [
+      "4f38dfbbd7a2",
+      "9ed889dff1b9"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 5
+   },
+   "image": {
+    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-08/AFP__20260722__HL_CSCHMITT_3240100__v1__HighRes__FrancePoliticsGovernmentMinistersEl.jpg?h=f184258e&itok=p6K0xWX9",
+    "source": "LCP",
+    "article_url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
+    "article_id": "fd8406e1471c"
+   },
+   "id": 377,
+   "section": "institutions",
+   "reviewed_at": "2026-12-16T18:40:56+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 16.0,
+   "sources": [
+    {
+     "id": "1d1aac24d352",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
+     "url": "https://www.republicain-lorrain.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
+     "published_at": "2026-12-12T19:47:00+00:00",
+     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
+    },
+    {
+     "id": "1f85fe32f6b5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Budget 2027 : le gouvernement vise 700 millions d’euros supplémentaires de surtaxe sur les grandes entreprises pour tenir le déficit",
+     "url": "https://www.leparisien.fr/politique/budget-2027-le-gouvernement-vise-700-millions-deuros-supplementaires-de-surtaxe-sur-les-grandes-entreprises-pour-tenir-le-deficit-11-12-2026-IPFD7TXA25GNDOLS4XDYJ6E454.php",
+     "published_at": "2026-12-11T21:10:16+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4f38dfbbd7a2",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu",
+     "url": "https://www.europe1.fr/politique/budget-les-chefs-de-la-majorite-senatoriale-fustigent-les-premiers-arbitrages-de-lecornu-1256762?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-12T13:49:00+00:00",
+     "snippet": "Les chefs de la majorité sénatoriale dénoncent un « matraquage fiscal » dans les premiers arbitrages du budget 2027. Mathieu Darnaud et Hervé Marseille accusent le gouvernement de sacrifier le travail du Sénat et espèrent encore peser sur les dernières décisions concernant les dépenses de l'État. Les chefs de la majorité sénatoriale ont sévèrement critiqué les premiers arbitrages budgétaires du gouvernement, - un « matraquage fiscal sur les ménages, les entreprises et les collectivités » -, espérant peser dans les dernières décisions à venir dans les prochains jours sur les réductions de dépen"
+    },
+    {
+     "id": "7895430d7543",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Déficit à 5 %, fiscalité des retraités, pouvoir d’achat… Roland Lescure défend les compromis du budget 2027",
+     "url": "https://www.leparisien.fr/economie/roland-lescure-un-nouveau-gouvernement-pourra-revenir-sur-ce-budget-12-12-2026-D532BUWA3FBRTN46QEM4PSXB3A.php",
+     "published_at": "2026-12-12T19:55:53+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "95618c31c593",
+     "name": "L'Est républicain",
+     "kind": "media",
+     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
+     "url": "https://www.estrepublicain.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
+     "published_at": "2026-12-12T19:47:00+00:00",
+     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
+    },
+    {
+     "id": "9ed889dff1b9",
+     "name": "Le Dauphiné libéré",
+     "kind": "media",
+     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
+     "url": "https://www.ledauphine.com/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
+     "published_at": "2026-12-12T19:47:00+00:00",
+     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
+    },
+    {
+     "id": "bc39ca863257",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
+     "url": "https://www.leprogres.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
+     "published_at": "2026-12-12T19:47:00+00:00",
+     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
+    },
+    {
+     "id": "e7f354047077",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
+     "published_at": "2026-12-12T20:05:45+00:00",
+     "snippet": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture."
+    },
+    {
+     "id": "fd8406e1471c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget 2027: Sébastien Lecornu prévoit un effort supplémentaire de quatre milliards d'euros d'économies",
+     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
+     "published_at": "2026-12-11T11:25:58+00:00",
+     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 09:33 Alors que le marathon budgétaire entre dans sa phase décisive, le Premier ministre estime nécessaire de réaliser un effort supplémentaire de quatre milliards d'euros d'économies. Sébastien Lecornu souhaite en parallèle faciliter les dons familiaux et étendre l'accès aux prêts à taux zéro. C'est le moment des derniers ajustements budgétaires. Sébastien Lecornu a réuni son gouvernement en séminaire, ce vendredi 11 décembre au matin, avant une journée décisive à l'Assemblée nationale . L'objectif ? \"Écarter durablement toute perspective d"
     }
    ]
   }
