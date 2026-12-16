@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:41:44+00:00",
+ "generated_at": "2026-12-16T18:41:55+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -852,6 +852,151 @@
    ]
   },
   {
+   "headline": "Karim Bouamrane abandonne la présidentielle et rejoint Raphaël Glucksmann",
+   "chapo": "Faute de décoller dans les sondages, le maire PS de Saint-Ouen retire sa candidature. Il appelle Hollande, Cazeneuve ou Taubira à suivre le candidat du PS et de Place publique.",
+   "points": [
+    {
+     "text": "L'annonce : le 3 décembre sur BFMTV, Karim Bouamrane a retiré sa candidature. « Force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est Raphaël Glucksmann », a-t-il dit, selon LCP.",
+     "sources": [
+      "b65db8b52d7b"
+     ]
+    },
+    {
+     "text": "Qui est-il ? Maire socialiste de Saint-Ouen (Seine-Saint-Denis), 53 ans, il s'était déclaré début juin comme le candidat « qui fédère » la gauche qui ne veut pas de Jean-Luc Mélenchon, rappelle franceinfo.",
+     "sources": [
+      "a6258e8aa11d"
+     ]
+    },
+    {
+     "text": "Pourquoi il arrête : « J'avais un critère, un baromètre : les sondages », explique-t-il. Il était crédité de moins de 1 % au premier tour dans le dernier sondage OpinionWay pour CNews, contre 10 % pour Raphaël Glucksmann.",
+     "sources": [
+      "1673fa237cb0"
+     ]
+    },
+    {
+     "text": "Un changement rapide : la veille, dans Marianne, il maintenait sa candidature et disait que « le compte n'y est pas à 100 % » avec Raphaël Glucksmann, relève Libération. Il avait refusé de participer à la primaire du PS, gagnée par ce dernier.",
+     "sources": [
+      "147ce8e9b234"
+     ]
+    },
+    {
+     "text": "Rien en échange ? « Je n'ai rien négocié du tout », assure-t-il, sa décision n'ayant « rien à voir avec une négociation ou une contrepartie », selon Public Sénat. Il dit se retrouver « à 90 % » dans le projet de Raphaël Glucksmann, rapporte franceinfo.",
+     "sources": [
+      "aa10a1f09cb9",
+      "a6258e8aa11d"
+     ]
+    },
+    {
+     "text": "Son appel : il invite François Hollande, Bernard Cazeneuve, Christiane Taubira et Laurent Berger à rejoindre Raphaël Glucksmann. Il sera à son meeting le 6 décembre à Paris, selon Midi Libre.",
+     "sources": [
+      "dfbc60b90fd0"
+     ]
+    },
+    {
+     "text": "Ce qu'il croit possible : « Ça fait quatre fois que Jean-Luc Mélenchon est candidat, il est à 20 % (...) Raphaël Glucksmann est entre 12 et 14, c'est jouable », a-t-il dit, cité par Midi Libre.",
+     "sources": [
+      "dfbc60b90fd0"
+     ]
+    },
+    {
+     "text": "Ce que disent les sondages : selon l'agrégateur du Monde cité par Libération, Raphaël Glucksmann est à 10-12 %, derrière David Lisnard (11-14 %), Jean-Luc Mélenchon (16-20 %) et Marine Le Pen (31-35 %).",
+     "sources": [
+      "147ce8e9b234"
+     ]
+    },
+    {
+     "text": "La réponse de Glucksmann : « Merci cher Karim Bouamrane pour ton soutien, ton engagement, ta clarté ! Le rassemblement avance », a-t-il écrit sur X. François Hollande doit, lui, décider fin janvier ou début février s'il se présente, selon BFMTV.",
+     "sources": [
+      "a6258e8aa11d",
+      "9d58c4054608"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-12/Bouamrane%203%20dec%202026.jpg?h=5e35f452&itok=YK3booLx",
+    "source": "LCP",
+    "article_url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+    "article_id": "b65db8b52d7b"
+   },
+   "id": 366,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-16T18:41:55+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "147ce8e9b234",
+     "name": "Libération",
+     "kind": "media",
+     "title": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
+     "url": "https://www.liberation.fr/politique/elections/nayant-pas-reussi-a-convaincre-karim-bouamrane-retire-sa-candidature-a-lelection-presidentielle-et-se-rallie-a-raphael-glucksmann-20261203_LZ2MQOFVEJGVFED375C7IJ4VCM/",
+     "published_at": "2026-12-03T10:09:39+00:00",
+     "snippet": "Le maire socialiste de Saint-Ouen a annoncé ce jeudi 3 décembre sur BFM TV se retirer de la course à la présidentielle. Avec des intentions de vote à 0 % dans les sondages, il se rallie à Raphaël Glucksmann."
+    },
+    {
+     "id": "1673fa237cb0",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : le socialiste Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
+     "url": "https://www.cnews.fr/france/2026-12-03/presidentielle-2027-le-socialiste-karim-bouamrane-retire-sa-candidature-et",
+     "published_at": "2026-12-03T07:41:52+00:00",
+     "snippet": "Le maire de Saint-Ouen, Karim Bouamrane, a annoncé ce jeudi 3 décembre qu’il renonçait à se présenter à l’élection présidentielle, indiquant qu’il soutenait la candidature du vainqueur de la primaire Raphaël Glucksmann. Un candidat de moins dans la course à l’Élysée. Le socialiste Karim Bouamrane a annoncé ce jeudi 3 décembre sur RMC, qu’il renonçait à se présenter à l’ élection présidentielle. 💬 \"Je soutiens Raphaël Glucksmann\" ➡️ Karim Bouamrane, maire PS de Saint-Ouen, annonce retirer sa candidature à la présidentielle https://t.co/gmHSEX7Pkd — RMC (@RMCInfo) December 3, 2026 Le maire de Sa"
+    },
+    {
+     "id": "9d58c4054608",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Présidentielle 2027: Raphaël Glucksmann promet que \"nous allons gagner ensemble\" après le ralliement de Karim Bouamrane",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-raphael-glucksmann-promet-que-nous-allons-gagner-ensemble-apres-le-ralliement-de-karim-bouamrane_AN-202612030468.html",
+     "published_at": "2026-12-03T11:42:01+00:00",
+     "snippet": "Le fondateur de Place publique a remercié Karim Bouamrane après l'annonce du retrait de sa candidature et son appui en vue de l'élection présidentielle de 2027, dans un message partagé sur le réseau social X, ce jeudi 3 décembre."
+    },
+    {
+     "id": "a6258e8aa11d",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
+     "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-03T10:43:56+00:00",
+     "snippet": "L'édile socialiste sera présent au meeting du candidat du PS et de Place publique dimanche à La Villette, dans le 19e arrondissement de Paris."
+    },
+    {
+     "id": "aa10a1f09cb9",
+     "name": "Public Sénat",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann",
+     "published_at": "2026-12-03T09:18:43+00:00",
+     "snippet": "Le maire socialiste de Saint-Ouen, qui s'était lancé en juin comme le candidat « qui fédère » la gauche non mélenchoniste, estime que Raphaël Glucksmann est « le meilleur candidat pour incarner la social-démocratie ». Il appelle les figures de ce courant à lui emboîter le pas."
+    },
+    {
+     "id": "b65db8b52d7b",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
+     "published_at": "2026-12-03T11:51:36+00:00",
+     "snippet": "Par Maxence Kagni , le Jeudi 3 décembre 2026 à 09:34 Le maire de Saint-Ouen, Karim Bouamrane (Parti socialiste), qui avait annoncé en juin dernier sa candidature à l'élection présidentielle, a annoncé ce jeudi 3 décembre sur BFMTV qu'il se retirait de la course à l'Elysée au profit de Raphäel Glucksmann, le candidat PS-Place publique. Un candidat de moins dans la longue liste des prétendants à l'Elysée. Le maire socialiste de Saint-Ouen, Karim Bouamrane, a annoncé ce jeudi 3 décembre sur BFMTV qu'il renonçait à sa candidature à l'élection présidentielle au profit de celle de Raphaël Glucksmann"
+    },
+    {
+     "id": "dfbc60b90fd0",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Ce n’est pas une histoire d’ego\"… Karim Bouamrane retire sa candidature et annonce soutenir le socialiste Raphaël Glucksmann",
+     "url": "https://www.midilibre.fr/2026/12/03/presidentielle-2027-ce-nest-pas-une-histoire-dego-karim-bouamrane-retire-sa-candidature-et-annonce-soutenir-le-socialiste-raphael-glucksmann-13684076.php",
+     "published_at": "2026-12-03T09:02:29+00:00",
+     "snippet": "Ce jeudi 3 décembre 2026, Karim Bouamrane a annoncé, sur le plateau de BFMTV, retirer sa candidature. L’élu soutient désormais le candidat socialiste Raphaël Glucksmann pour l’élection présidentielle de 2027."
+    }
+   ]
+  },
+  {
    "headline": "Bardella pris à partie en Guadeloupe : ce qui s'est passé et les versions qui s'opposent",
    "chapo": "Le convoi du président du RN a été bloqué par une cinquantaine de manifestants à Pointe-à-Pitre. Le RN parle de « guet-apens », d'autres contestent sa version.",
    "points": [
@@ -1209,7 +1354,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.0,
+   "score": 17.99,
    "sources": [
     {
      "id": "3429ea7bd079",
@@ -1642,7 +1787,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.0,
+   "score": 13.99,
    "sources": [
     {
      "id": "1c5c4e89b0d6",
