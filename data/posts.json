@@ -1,4 +1,192 @@
 {
- "generated_at": "2026-12-16T17:00:03+00:00",
- "posts": []
+ "generated_at": "2026-12-16T18:40:40+00:00",
+ "posts": [
+  {
+   "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
+   "chapo": "Les députés ont rejeté mercredi 16 décembre quatre motions de censure de la gauche contre le gouvernement de Sébastien Lecornu. Les budgets de l'État et de la Sécurité sociale passent donc une étape de plus sans vote direct. Le dernier mot est attendu vendredi 18 décembre.",
+   "points": [
+    {
+     "text": "Aucune des quatre motions n'a approché les 288 voix nécessaires pour renverser le gouvernement. Contre le budget de la Sécurité sociale, celles des socialistes et du reste de la gauche ont obtenu 169 et 145 voix. Contre le budget de l'État, 167 et 134.",
+     "sources": [
+      "bcde714ab79c",
+      "1b1fcc684968"
+     ]
+    },
+    {
+     "text": "Sébastien Lecornu avait utilisé l'article 49.3 de la Constitution : il permet de faire adopter un texte sans vote, sauf si les députés renversent le gouvernement. La gauche a déposé ces motions en réponse.",
+     "sources": [
+      "7f537fc6ce98",
+      "96b7a7219204",
+      "1b1fcc684968"
+     ]
+    },
+    {
+     "text": "Les voix du Rassemblement national auraient été nécessaires, et le parti ne les a pas données. Son député Christophe Bentz préfère un budget « provisoire et modifiable » à une absence de budget, à quelques mois de la présidentielle. L'Humanité y voit un « blanc-seing » du RN au gouvernement.",
+     "sources": [
+      "7f537fc6ce98",
+      "bcde714ab79c",
+      "30b9ba084c15"
+     ]
+    },
+    {
+     "text": "Toutes les retraites de base augmenteront de 1,8 % au 1er janvier 2027 si le texte est adopté. Le gouvernement voulait d'abord limiter cette hausse aux pensions de moins de 1 260 euros, puis y a renoncé. Pour 1 000 euros de pension de base par mois, cela fait 18 euros de plus.",
+     "sources": [
+      "6781055d19e5",
+      "7f537fc6ce98"
+     ]
+    },
+    {
+     "text": "Une partie des retraités paiera en revanche plus d'impôts. Ils peuvent aujourd'hui retirer 10 % de leurs pensions du revenu imposable, dans la limite de 4 439 euros par foyer. Cette limite tomberait à 1 000 euros. Selon une estimation du Cercle de l'Épargne citée par L'Indépendant, 6 à 7 millions de foyers verraient leur impôt augmenter.",
+     "sources": [
+      "5c3b8486b7fa"
+     ]
+    },
+    {
+     "text": "L'Indépendant a fait le calcul pour une personne seule de plus de 65 ans sans autre revenu. Avec 1 900 euros de pension par mois, elle gagne plus qu'elle ne perd : 352 euros de pension en plus par an, 204 euros d'impôt en plus. Avec 2 500 euros, elle perd 81 euros. Les foyers non imposables en 2025 sont protégés.",
+     "sources": [
+      "5c3b8486b7fa"
+     ]
+    },
+    {
+     "text": "Le budget de la Sécurité sociale prévoit aussi une taxe sur les produits sucrés et une amende possible pour un rendez-vous manqué chez le médecin. Son déficit passerait de 22,3 milliards d'euros en 2026 à 13,7 milliards en 2027. Le budget de l'État prévoit, lui, un déficit à 5 % du PIB, la richesse produite en un an.",
+     "sources": [
+      "7f537fc6ce98",
+      "96b7a7219204"
+     ]
+    },
+    {
+     "text": "La socialiste Christine Pirès Beaune reproche au gouvernement d'avoir refusé le compromis. Elle dénonce aussi « l'introduction d'une forme de préférence nationale » : les étrangers devraient attendre un an avant de toucher les prestations familiales.",
+     "sources": [
+      "7f537fc6ce98",
+      "bcde714ab79c"
+     ]
+    },
+    {
+     "text": "Au Sénat, des élus centristes et LR ont quitté la salle mercredi. Son président, Gérard Larcher, parle d'« une rupture de confiance ». Les sénateurs contestent notamment les efforts demandés aux collectivités locales, estimés à environ 5,4 milliards d'euros par le gouvernement.",
+     "sources": [
+      "1b1fcc684968",
+      "c991326ce6d0"
+     ]
+    },
+    {
+     "text": "Un dernier 49.3 est prévu mercredi soir sur chaque budget, puis les dernières motions de censure vendredi. Si elles sont rejetées, les deux textes seront définitivement adoptés. Le Conseil constitutionnel doit encore les examiner avant leur entrée en vigueur, prévue d'ici au 31 décembre.",
+     "sources": [
+      "1b1fcc684968",
+      "bcde714ab79c",
+      "a8541fc40adc",
+      "0e130c9e6fc8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-12/Pires%20beaune%2016%2012%2026.jpg?h=c673cd1c&itok=1FRq9Vyt",
+    "source": "LCP",
+    "article_url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
+    "article_id": "bcde714ab79c"
+   },
+   "id": 380,
+   "section": "institutions",
+   "reviewed_at": "2026-12-16T18:40:40+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "0e130c9e6fc8",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Budget 2027 : comment Sébastien Lecornu a manœuvré pour faire passer les textes",
+     "url": "https://www.la-croix.com/politique/budget-2027-comment-sebastien-lecornu-a-manouvre-pour-faire-passer-les-textes-20261214",
+     "published_at": "2026-12-15T05:20:13+00:00",
+     "snippet": "Le premier ministre a échappé à quatre motions de censure et a de nouveau engagé le 49.3, lundi 14 décembre, pour faire passer les textes du budget 2027, comptant sur l’indulgence du Rassemblement national."
+    },
+    {
+     "id": "1b1fcc684968",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Le budgets de l'État et de la Sécu adoptés en nouvelle lecture à l'Assemblée, après le rejet des motions de censure",
+     "url": "https://www.ici.fr/infos/politique/budgets-2027-une-premiere-motion-de-censure-lfi-rejetee-par-les-deputes-vote-en-cours-sur-la-motion-socialiste-3927090?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-16T14:45:03+00:00",
+     "snippet": "Les budgets de l'État et de la Sécurité sociale ont été adoptés en nouvelle lecture mercredi, après l'échec des quatre motions de censure déposées par la gauche sur la partie dépenses des textes. Ces motions répondent aux 49.3 déclenchés lundi par le Premier ministre."
+    },
+    {
+     "id": "30b9ba084c15",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Budgets 2027 : Lecornu échappe à quatre nouvelles motions de censure grâce à l’abstention du RN",
+     "url": "https://www.humanite.fr/politique/motion-de-censure/budgets-2027-lecornu-echappe-aux-deux-premieres-motions-de-censure-de-la-journee-grace-a-labstention-du-rn",
+     "published_at": "2026-12-16T12:24:55+00:00",
+     "snippet": "Sébastien Lecornu était visé, ce mercredi 16 décembre, par quatre nouvelles motions de censure déposées par la gauche. Elles font suite à l’usage de deux nouveaux 49.3 pour faire passer le PLF et le PLFSS. Aucune de ces motions n'a été votée, le RN ayant donné son blanc-seing. Le premier ministre devrait activer de nouveau le 49.3 pour faire passer l’ensemble des textes d’ici la fin de la journée, après un passage express dans l’après-midi au Sénat… pour permettre à la représentation nationale de partir en vacances."
+    },
+    {
+     "id": "5c3b8486b7fa",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Retraites : abattement de 10 %, indexation des pensions sur l'inflation... après le rejet des motions de censure à l'Assemblée, qui sera gagnant et qui sera perdant en 2027 ?",
+     "url": "https://www.lindependant.fr/2026/12/15/retraites-abattement-de-10-indexation-des-pensions-sur-linflation-apres-le-rejet-des-motions-de-censure-a-lassemblee-qui-sera-gagnant-et-qui-sera-13703032.php",
+     "published_at": "2026-12-15T12:59:28+00:00",
+     "snippet": "Le 14 décembre 2026, les députés n'ont pas censuré le gouvernement : la partie recettes du budget de l'État, qui plafonne à 1 000 euros l'abattement fiscal de 10 % des retraités, et le budget de la Sécurité sociale,..."
+    },
+    {
+     "id": "6781055d19e5",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Retraites 2027 : Après le rejet des motions de censure à l'Assemblée, la revalorisation des pensions est actée, quand pourrez-vous en bénéficier ?",
+     "url": "https://www.lindependant.fr/2026/12/16/retraites-2027-apres-le-rejet-des-motions-de-censure-a-lassemblee-la-revalorisation-des-pensions-est-actee-quand-pourrez-vous-en-beneficier-13704504.php",
+     "published_at": "2026-12-16T05:02:02+00:00",
+     "snippet": "Si vous êtes retraité du régime général ou de la MSA, votre pension de base augmentera de 1,8 %. L'Assemblée a rejeté quatre motions de censure le 14 décembre, mais le vote final du budget de la Sécurité sociale reste..."
+    },
+    {
+     "id": "7f537fc6ce98",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Budget de la Sécu : le texte adopté par les députés après l'échec des motions de censure",
+     "url": "https://www.cnews.fr/france/2026-12-16/budget-de-la-secu-le-texte-adopte-par-les-deputes-apres-lechec-des-motions-de",
+     "published_at": "2026-12-16T12:09:08+00:00",
+     "snippet": "A la suite de l’échec de nouvelles motions de censure, déposées par les Écologistes-LFI-Communistes et par le PS, la partie dépenses du budget de la Sécurité sociale a été adoptée. Une victoire pour le gouvernement. Le Premier ministre Sébastien Lecornu a surmonté ce mercredi 16 décembre deux nouvelles motions de censure de la gauche sur le budget de la Sécurité sociale pour 2027, qui est désormais considéré comme adopté par l'Assemblée en nouvelle lecture, et doit être transmis dans la foulée au Sénat. Ces motions de censure, qui répondaient à l'utilisation par Sébastien Lecornu de l'article "
+    },
+    {
+     "id": "96b7a7219204",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Le budget de la Sécurité sociale adopté en nouvelle lecture à l'Assemblée après l'échec de nouvelles motions de censure",
+     "url": "https://www.bfmtv.com/politique/parlement/le-budget-de-la-securite-sociale-adopte-en-nouvelle-lecture-a-l-assemblee-apres-l-echec-de-nouvelles-motions-de-censure_AV-202612160451.html",
+     "published_at": "2026-12-16T12:27:04+00:00",
+     "snippet": "Ces motions de censure répondaient à l'utilisation par Sébastien Lecornu de l'article 49.3 de la Constitution sur la dernière partie du budget de la Sécurité sociale pour 2027. Le texte doit être transmis au Sénat."
+    },
+    {
+     "id": "a8541fc40adc",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Budget 2027: le projet de loi de finances adopté en nouvelle lecture à l'Assemblée nationale après le rejet de nouvelles motions de censure",
+     "url": "https://www.bfmtv.com/politique/parlement/budget-2027-le-projet-de-loi-de-finances-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-nouvelles-motions-de-censure_AD-202612160579.html",
+     "published_at": "2026-12-16T15:30:35+00:00",
+     "snippet": "Les deux motions de censure déposées ce merdredi d'un côté par les Insoumis, écologistes et communistes et de l'autre par le Parti socialiste ont échoué à plus d'une centaine de voix de la majorité absolue nécessaire."
+    },
+    {
+     "id": "bcde714ab79c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget 2027: quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir à l'Assemblée",
+     "url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
+     "published_at": "2026-12-16T15:31:33+00:00",
+     "snippet": "Par Maxence Kagni , le Mercredi 16 décembre 2026 à 12:32 L'Assemblée nationale a rejeté, ce mercredi 16 décembre, les quatre motions de censure défendues par la gauche, deux contre le budget de la Sécurité sociale, et deux contre le budget de l'Etat. Les deux textes sont désormais considérés comme adoptés en nouvelle lecture, avant le déclenchement de nouveaux 49.3 dans la soirée en vue de leur adoption définitive prévue vendredi. Quatre motions de censure rejetées et un marathon budgétaire qui s'approche de son dénouement. Le rejet des motions de censure de la gauche contre le budget de l'Eta"
+    },
+    {
+     "id": "c991326ce6d0",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
+     "url": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
+     "published_at": "2026-12-16T14:57:32+00:00",
+     "snippet": "Ce mercredi 16 décembre 2026 après-midi, en pleine séance des questions d'actualité au gouvernement au Sénat, les sénateurs du groupe Les Républicains, emmenés par leur président Mathieu Darnaud, ont quitté les travées de la Chambre haute, emboîtant le pas aux élus du groupe Union centriste d'Hervé Marseille partis quelques instants plus tôt."
+    }
+   ]
+  }
+ ]
 }
