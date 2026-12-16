@@ -1,200 +1,123 @@
 "use strict";
 
-const POSITION_LABEL = {
-  favorable: "Soutient",
-  critique: "Critique",
-  neutre: "Nuance",
-  officiel: "Position officielle",
+const POSITION = { favorable: "Soutient", critique: "Critique", neutre: "Nuance", officiel: "Position officielle" };
+const VIDE = {
+  institutions: ["Pas de nouveau sujet", "Les récaps restent en ligne cinq jours. Les prochains arrivent après relecture."],
+  presidentielle: ["Pas de nouveau sujet sur la campagne", "Les récaps restent en ligne cinq jours. Les prochains arrivent après relecture."],
 };
-const KIND_LABEL = { institution: "Source officielle", media: "Média", parti: "Parti" };
-const EMPTY = {
-  institutions: {
-    title: "Rien à afficher pour l'instant",
-    text: "Aucun sujet n'a encore été relu et approuvé.",
-  },
-  presidentielle: {
-    title: "La section présidentielle arrive",
-    text: "Elle réunira l'actualité des médias et les communiqués des partis eux-mêmes. Tant que nous n'avons pas de sources vérifiées, nous n'affichons rien.",
-  },
+const ENTETE = {
+  institutions: ["La politique, pour tous.", "Les derniers récaps de l'actualité politique."],
+  presidentielle: ["La présidentielle, pour tous.", "Premier tour le 18\u00a0avril\u00a02027, second\u00a0tour le\u00a02\u00a0mai."],
 };
+const $ = (id) => document.getElementById(id);
+const feed = $("feed");
+const ouverts = new Set();
+const DUREE = 120 * 36e5; // un sujet disparaît 5 jours après sa publication
+const recent = (p) => p.reviewed_at && Date.now() - new Date(p.reviewed_at) < DUREE;
+let posts = null;
+let rubrique = "institutions";
 
-const feed = document.getElementById("feed");
-const meta = document.getElementById("meta");
-let posts = [];
-let current = "institutions";
-
-function el(tag, props, ...children) {
-  const node = document.createElement(tag);
+function el(tag, props, ...enfants) {
+  const n = document.createElement(tag);
   for (const [k, v] of Object.entries(props || {})) {
-    if (k === "class") node.className = v;
-    else if (k === "text") node.textContent = v;
-    else node.setAttribute(k, v);
+    if (k === "class") n.className = v;
+    else if (k === "text") n.textContent = v;
+    else n.setAttribute(k, v);
   }
-  for (const c of children) if (c) node.append(c);
-  return node;
+  n.append(...enfants.filter(Boolean));
+  return n;
 }
-
-function formatDate(iso) {
-  return new Date(iso).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+function lien(url, texte, aide) {
+  let href = "#";
+  try { const u = new URL(url); if (/^https?:$/.test(u.protocol)) href = u.href; } catch { /* adresse invalide : lien neutralisé */ }
+  return el("a", { href, target: "_blank", rel: "noopener noreferrer", text: texte, ...(aide ? { "aria-label": aide } : {}) });
 }
+/* Espaces insécables : un guillemet ou un « ? » ne passe jamais seul à la ligne. */
+const propre = (t) => t.replace(/« /g, "«\u00a0").replace(/ ([»?!:;%€])/g, "\u00a0$1").replace(/(\d) (\d{3})/g, "$1\u00a0$2");
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
 
-function safeUrl(u) {
-  try {
-    const url = new URL(u);
-    return url.protocol === "https:" || url.protocol === "http:" ? url.href : "#";
-  } catch { return "#"; }
-}
-
-function cursorIcon() {
-  const NS = "http://www.w3.org/2000/svg";
-  const svg = document.createElementNS(NS, "svg");
-  svg.setAttribute("viewBox", "0 0 24 24");
-  svg.setAttribute("class", "chip-icon");
-  svg.setAttribute("aria-hidden", "true");
-  const path = document.createElementNS(NS, "path");
-  path.setAttribute("d", "M7.904 17.563a1.2 1.2 0 0 0 2.228 .308l2.09 -3.093l4.907 4.907a1.067 1.067 0 0 0 1.509 0l1.047 -1.047a1.067 1.067 0 0 0 0 -1.509l-4.907 -4.907l3.113 -2.09a1.2 1.2 0 0 0 -.309 -2.228l-13.582 -3.904l3.904 13.563z");
-  svg.append(path);
-  return svg;
-}
-
-function sourceChip(id, byId) {
-  const s = byId[id];
-  if (!s) return null;
-  const a = el("a", { class: "chip", href: safeUrl(s.url), target: "_blank", rel: "noopener noreferrer", title: "Lire l'article : " + s.title, "aria-label": `Lire l'article de ${s.name} (nouvel onglet)` });
-  a.append(document.createTextNode(s.name + " "), cursorIcon());
-  return a;
-}
-
-const SECTION_LABEL = { institutions: "Actualités", presidentielle: "Présidentielle" };
-const TINTS = 6;
-
-// Image de l'article source (fournie par le média), cadrée sur le point choisi à la relecture.
-function imageFigure(image) {
-  const img = el("img", { src: image.url, alt: "", loading: "lazy", referrerpolicy: "no-referrer" });
-  img.style.objectPosition = `${(image.focus_x ?? 0.5) * 100}% ${(image.focus_y ?? 0.3) * 100}%`;
-  return el("figure", { class: "card-photo" },
-    img,
-    el("figcaption", {},
-      "Image : ",
-      el("a", { href: safeUrl(image.article_url), target: "_blank", rel: "noopener noreferrer", text: image.source + ", voir l'article" }),
-    ),
-  );
-}
-
-const EXPIRE_MS = 120 * 3600 * 1000;   // un sujet disparaît 5 jours après sa publication
-const isFresh = (p) => !p.reviewed_at || Date.now() - new Date(p.reviewed_at).getTime() < EXPIRE_MS;
-
-function renderPost(post, index) {
-  const byId = Object.fromEntries((post.sources || []).map((s) => [s.id, s]));
-  const card = el("article", { class: "card tint-" + (index % TINTS) + (post.image ? " has-photo" : "") });
-
-  if (post.image) card.append(imageFigure(post.image));
-  const topic = el("span", { class: "topic", text: SECTION_LABEL[post.section] || "Actualité" });
-  card.append(topic);
-  if (index === 0) card.append(el("span", { class: "topic une", text: "À la une" }));
-  card.append(el("h2", { text: post.headline }));
-  card.append(el("p", { class: "chapo", text: post.chapo }));
-
-  const more = el("div", { class: "more", id: "more-" + post.id, hidden: "" });
-  if (post.points?.length) {
-    more.append(el("h3", { text: "L'essentiel" }));
-    more.append(el("p", { class: "hint", text: "Touche le nom d'un média (pastille avec un curseur) pour lire l'article d'origine." }));
-    const ul = el("ul", { class: "points" });
-    for (const p of post.points) {
-      const li = el("li", { text: p.text });
-      for (const id of p.sources || []) li.append(sourceChip(id, byId));
-      ul.append(li);
-    }
-    more.append(ul);
+/* Noms des médias à la suite du texte, séparés par des virgules. */
+function liens(ids, parId) {
+  const vus = new Set();
+  const ligne = el("span", { class: "liens" });
+  for (const id of ids) {
+    const s = parId[id];
+    if (!s || vus.has(s.name)) continue;
+    ligne.append(vus.size ? ", " : "Lire : ", lien(s.url, s.name, `Lire l'article de ${s.name}, nouvel onglet`));
+    vus.add(s.name);
   }
-
-  if (post.perspectives?.length) {
-    more.append(el("h3", { text: "Les points de vue" }));
-    const wrap = el("div", { class: "persp" });
-    for (const p of post.perspectives) {
-      const item = el("div", { class: "persp-item" },
-        el("span", { class: "who", text: POSITION_LABEL[p.position] || "Point de vue" }),
-        el("span", { text: p.text }),
-      );
-      item.append(sourceChip(p.source, byId));
-      wrap.append(item);
-    }
-    more.append(wrap);
-  }
-
-  if (post.sources?.length) {
-    const details = el("details", { class: "srcs" }, el("summary", { text: `Lire les ${post.sources.length} sources (liens vers les articles) ⧉` }));
-    const ul = el("ul");
-    for (const s of post.sources) {
-      const li = el("li");
-      li.append(
-        el("a", { class: "src-link", href: safeUrl(s.url), target: "_blank", rel: "noopener noreferrer", text: s.title + " ⧉" }),
-        el("div", { class: "src-kind", text: `${s.name} · ${KIND_LABEL[s.kind] || ""}` }),
-        s.snippet ? el("blockquote", { class: "src-snip", text: s.snippet }) : null,
-      );
-      ul.append(li);
-    }
-    details.append(ul);
-    more.append(details);
-  }
-  more.append(el("p", { class: "disclosure", text: `Rédigé avec l'aide de l'IA, relu par un humain le ${formatDate(post.reviewed_at)}.` }));
-  card.append(el("p", { class: "meta-line", text: `${(post.sources || []).length} sources · ${post.coverage?.outlets || new Set((post.sources || []).map((s) => s.name)).size} médias` }));
-  const toggle = el("button", { class: "more-btn", type: "button", "aria-expanded": "false", "aria-controls": "more-" + post.id, text: "Voir plus" });
-  toggle.addEventListener("click", () => {
-    const open = more.hidden;
-    more.hidden = !open;
-    toggle.setAttribute("aria-expanded", String(open));
-    toggle.textContent = open ? "Voir moins" : "Voir plus";
-  });
-  card.append(toggle, more);
-  return card;
+  return vus.size ? ligne : null;
 }
 
-let programmes = null;
-
-function compareCard() {
-  const ready = programmes && programmes.ready;
-  const text = ready
-    ? "Compare les propositions des candidats, thème par thème, à partir de leurs documents officiels."
-    : "En préparation : il ouvrira quand les programmes officiels d'au moins " +
-      `${programmes ? programmes.min_candidates : 4} candidats seront publiés et relus.`;
-  return el("a", { class: "compare-card", href: "comparateur.html" },
-    el("div", {}, el("strong", { text: "Comparateur de programmes" }), el("span", { text })),
-    el("span", { class: "arrow", "aria-hidden": "true", text: "→" }),
-  );
-}
-
-function render() {
-  const list = posts.filter((p) => p.section === current);
-  feed.replaceChildren();
-  if (current === "presidentielle" && window.FEATURES?.comparateur) feed.append(compareCard());
-  if (!list.length) {
-    const e = EMPTY[current];
-    feed.append(el("div", { class: "empty" }, el("strong", { text: e.title }), el("span", { text: e.text })));
-    meta.textContent = "";
-    return;
+function detail(p) {
+  const parId = Object.fromEntries(p.sources.map((s) => [s.id, s]));
+  const bloc = el("div", { class: "more", id: "more-" + p.id });
+  bloc.append(el("h4", { text: "L'essentiel" }), el("ul", { class: "points" }, ...p.points.map((x) => el("li", {}, x.text, liens(x.sources || [], parId)))));
+  if (p.perspectives?.length) {
+    bloc.append(el("h4", { text: "Les points de vue" }), el("ul", { class: "avis" }, ...p.perspectives.map((x) =>
+      el("li", {}, el("b", { text: POSITION[x.position] || "Point de vue" }), x.text, liens([x.source], parId)))));
   }
-  meta.textContent = "Tous les sujets sont relus";
-  // Les récaps sont regroupés par jour (le plus récent en haut), sans changer l'ordre d'importance à l'intérieur d'un jour.
-  const paris = (iso) => new Date(iso || Date.now()).toLocaleDateString("fr-CA", { timeZone: "Europe/Paris" });
-  const dayKeys = list.map((p) => paris(p.reviewed_at));
-  const order = list.map((p, i) => i).sort((a, b) => (dayKeys[a] < dayKeys[b] ? 1 : dayKeys[a] > dayKeys[b] ? -1 : a - b));
-  const today = paris(), yesterday = paris(Date.now() - 86400000);
-  let lastDay = null;
-  order.forEach((idx, rank) => {
-    const day = dayKeys[idx];
-    if (day !== lastDay) {
-      const date = new Date(day + "T12:00:00");
-      const text = date.toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
-      const prefix = day === today ? "Aujourd'hui · " : day === yesterday ? "Hier · " : "";
-      feed.append(el("div", { class: "day-sep", role: "heading", "aria-level": "2", text: prefix + text }));
-      lastDay = day;
-    }
-    feed.append(renderPost(list[idx], rank));
-  });
+  bloc.append(el("details", { class: "srcs" },
+    el("summary", {}, el("span", { text: `Les ${p.sources.length} articles lus` })),
+    el("ul", {}, ...p.sources.map((s) => el("li", {}, lien(s.url, s.title), el("span", { text: s.name }))))));
+  bloc.append(el("p", { class: "mention", text: `Rédigé avec l'aide de l'IA, relu par un humain le ${new Date(p.reviewed_at).toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric", timeZone: "Europe/Paris" })}.` }));
+  return bloc;
 }
 
-// En-tête propre à chaque onglet. Dates du scrutin : 18 avril et 2 mai 2027 (source : France 24).
+function carte(p, une) {
+  const c = el("article", { class: une ? "card une" : "card" });
+  if (p.image?.url) {
+    const img = el("img", { src: p.image.url, alt: "", width: "1000", height: "562", referrerpolicy: "no-referrer", ...(une ? {} : { loading: "lazy" }) });
+    img.style.objectPosition = `${(p.image.focus_x ?? .5) * 100}% ${(p.image.focus_y ?? .3) * 100}%`;
+    img.addEventListener("error", () => img.closest("figure").remove());
+    c.append(el("figure", {}, img, el("figcaption", {}, "Photo : ", lien(p.image.article_url, p.image.source))));
+  }
+  const medias = p.coverage?.outlets || new Set(p.sources.map((s) => s.name)).size;
+  const bouton = el("button", { class: "bouton", type: "button", "aria-controls": "more-" + p.id });
+  c.append(el("h3", { text: p.headline }), el("p", { class: "chapo", text: p.chapo }),
+    el("p", { class: "infos", text: `${pluriel(medias, "média")} et ${pluriel(p.sources.length, "article")} lus` }), bouton);
+  const fermer = el("button", { class: "bouton clair", type: "button", text: "Fermer le récap" });
+  let bloc = null;
+  function afficher(ouvert) {
+    bouton.setAttribute("aria-expanded", String(ouvert));
+    bouton.textContent = ouvert ? "Voir moins" : "Voir plus";
+    if (ouvert) { bloc = bloc || detail(p); c.append(bloc, fermer); ouverts.add(p.id); }
+    else { bloc?.remove(); fermer.remove(); ouverts.delete(p.id); }
+  }
+  bouton.addEventListener("click", () => afficher(!ouverts.has(p.id)));
+  fermer.addEventListener("click", () => { afficher(false); c.scrollIntoView(); bouton.focus({ preventScroll: true }); });
+  afficher(ouverts.has(p.id));
+  return c;
+}
+
+const jourParis = (d) => new Date(d).toLocaleDateString("fr-CA", { timeZone: "Europe/Paris" });
+function nomJour(cle) {
+  const texte = new Date(cle + "T12:00:00").toLocaleDateString("fr-FR", { weekday: "long", day: "numeric", month: "long" });
+  if (cle === jourParis(Date.now())) return `Aujourd'hui, ${texte}`;
+  if (cle === jourParis(Date.now() - 864e5)) return `Hier, ${texte}`;
+  return texte[0].toUpperCase() + texte.slice(1);
+}
+
+function etat(titre, texte, bouton) { feed.replaceChildren(el("div", { class: "etat" }, el("strong", { text: titre }), el("p", { text: texte }), bouton)); }
+
+function afficherListe() {
+  if (!posts) return;
+  const liste = posts.filter((p) => p.section === rubrique);
+  const comparateur = rubrique === "presidentielle" && window.FEATURES?.comparateur
+    ? el("a", { class: "bouton clair", href: "comparateur.html", text: "Comparer les programmes" }) : null;
+  if (!liste.length) return etat(...VIDE[rubrique], comparateur);
+  const jours = new Map();
+  for (const p of liste) { const j = jourParis(p.reviewed_at); jours.set(j, [...(jours.get(j) || []), p]); }
+  const noeuds = comparateur ? [comparateur] : [];
+  let une = true;
+  for (const j of [...jours.keys()].sort().reverse()) {
+    noeuds.push(el("h2", { class: "jour", text: nomJour(j) }));
+    for (const p of jours.get(j)) { noeuds.push(carte(p, une)); une = false; }
+  }
+  feed.replaceChildren(...noeuds);
+}
+
+// Dates du scrutin : 18 avril et 2 mai 2027.
 const ELECTION_START = new Date("2027-04-17T22:00:00Z"); // 18 avril 2027, 00h00 à Paris (UTC+2)
 let countdownTimer = null;
 
@@ -216,59 +139,43 @@ function tickCountdown() {
   box.setAttribute("aria-label", `Plus que ${days} jours, ${hours} heures et ${minutes} minutes avant le 18 avril 2027`);
 }
 
-function setCountdown(on) {
+function setCountdown(actif) {
   clearInterval(countdownTimer);
-  document.getElementById("countdown").hidden = !on;
-  document.getElementById("countdown-cap").hidden = !on;
-  if (on) {
-    tickCountdown();
-    countdownTimer = setInterval(tickCountdown, 1000);
-  }
+  $("countdown").hidden = !actif;
+  if (actif) { tickCountdown(); countdownTimer = setInterval(tickCountdown, 1000); }
 }
 
-const HERO = {
-  institutions: () => ({
-    lead: "La politique, ",
-    mark: "pour tous.",
-    text: "Les derniers récaps de l'actualité politique.",
-  }),
-  presidentielle: () => ({
-    lead: "La présidentielle, ",
-    mark: "pour tous.",
-    text: "La campagne vue par plusieurs médias, avec les sources à un clic. Le scrutin aura lieu les 18 avril et 2 mai 2027.",
-  }),
-};
-
-function renderHero() {
-  const hero = HERO[current]();
-  const title = document.getElementById("hero-title");
-  title.replaceChildren(hero.lead, el("span", { class: "mark", text: hero.mark }));
-  document.getElementById("hero-text").textContent = hero.text;
-  document.getElementById("hero").classList.toggle("bare", current === "institutions");
-  setCountdown(current === "presidentielle");
+const onglets = [...document.querySelectorAll(".tab")];
+function choisir(b, focus) {
+  rubrique = b.dataset.section;
+  for (const t of onglets) { t.setAttribute("aria-selected", String(t === b)); t.tabIndex = t === b ? 0 : -1; }
+  if (focus) b.focus();
+  feed.setAttribute("aria-labelledby", b.id);
+  [$("hero-title").textContent, $("hero-text").textContent] = ENTETE[rubrique];
+  setCountdown(rubrique === "presidentielle" && ELECTION_START > Date.now());
+  afficherListe();
+  scrollTo(0, 0);
 }
-
-document.querySelectorAll(".tab").forEach((btn) => {
-  btn.addEventListener("click", () => {
-    current = btn.dataset.section;
-    document.querySelectorAll(".tab").forEach((b) => b.setAttribute("aria-selected", String(b === btn)));
-    renderHero();
-    render();
-  });
+onglets.forEach((b, i) => {
+  b.addEventListener("click", () => choisir(b));
+  b.addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") choisir(onglets[(i + 1) % onglets.length], true); });
 });
 
-fetch("data/posts.json", { cache: "no-store" })
-  .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then((data) => { posts = (data.posts || []).filter(isFresh); render(); })
-  .catch(() => {
-    feed.replaceChildren(el("div", { class: "empty" },
-      el("strong", { text: "Impossible de charger l'actualité" }),
-      el("span", { text: "Réessaie dans un instant." })));
-  });
-
-if (window.FEATURES?.comparateur) {
-  fetch("data/programmes.json", { cache: "no-store" })
-    .then((r) => (r.ok ? r.json() : null))
-    .then((data) => { programmes = data; render(); })
-    .catch(() => {});
+async function charger() {
+  feed.setAttribute("aria-busy", "true");
+  feed.replaceChildren(el("div", { class: "jour", text: "Chargement des récaps" }), el("div", { class: "attente" }), el("div", { class: "attente" }));
+  try {
+    const r = await fetch("data/posts.json", { cache: "no-store" });
+    if (!r.ok) throw new Error(r.status);
+    posts = ((await r.json()).posts || []).filter(recent);
+    for (const p of posts) { p.headline = propre(p.headline); p.chapo = propre(p.chapo); for (const x of [...p.points, ...(p.perspectives || [])]) x.text = propre(x.text); }
+    afficherListe();
+  } catch {
+    const b = el("button", { class: "bouton", type: "button", text: "Réessayer" });
+    b.addEventListener("click", charger);
+    etat("Les récaps ne se chargent pas", "Vérifie ta connexion, puis réessaie.", b);
+  }
+  feed.setAttribute("aria-busy", "false");
 }
+
+charger();
