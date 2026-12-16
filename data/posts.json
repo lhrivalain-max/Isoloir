@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:40:42+00:00",
+ "generated_at": "2026-12-16T18:40:46+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -185,6 +185,243 @@
      "url": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
      "published_at": "2026-12-16T14:57:32+00:00",
      "snippet": "Ce mercredi 16 décembre 2026 après-midi, en pleine séance des questions d'actualité au gouvernement au Sénat, les sénateurs du groupe Les Républicains, emmenés par leur président Mathieu Darnaud, ont quitté les travées de la Chambre haute, emboîtant le pas aux élus du groupe Union centriste d'Hervé Marseille partis quelques instants plus tôt."
+    }
+   ]
+  },
+  {
+   "headline": "Hommage à Ginette Kolinka : le RN sera aux Invalides jeudi, malgré le refus de la famille",
+   "chapo": "L'hommage national à Ginette Kolinka, l'une des dernières rescapées d'Auschwitz, a lieu jeudi 17 décembre. Ses proches ne voulaient pas du Rassemblement national (RN), qui a confirmé mercredi sa venue. L'Élysée a annoncé le même jour que la famille y assistera quand même.",
+   "points": [
+    {
+     "text": "Le RN et la famille de Ginette Kolinka seront tous les deux présents jeudi matin aux Invalides, à Paris, pour la cérémonie présidée par Emmanuel Macron. Les proches avaient envisagé de ne pas venir. L'Élysée a annoncé mercredi 16 décembre leur présence.",
+     "sources": [
+      "bd5de36ce33c",
+      "0fdc414c2c17",
+      "1d39a50f0728"
+     ]
+    },
+    {
+     "text": "Ginette Kolinka est morte le 9 décembre, à 101 ans. Déportée à 19 ans parce que juive, elle a ensuite raconté les camps nazis dans les écoles et dans des émissions.",
+     "sources": [
+      "730c6639edea",
+      "1a5d8892204b"
+     ]
+    },
+    {
+     "text": "Sa belle-fille, Hélène Kolinka, parle sur franceinfo d'« un outrage qu'on fait à sa mémoire ». Les proches expliquent que Ginette Kolinka ne voulait pas entendre parler de l'extrême droite.",
+     "sources": [
+      "ed031ede7197",
+      "cb57787c27a3"
+     ]
+    },
+    {
+     "text": "En novembre, Ginette Kolinka avait dit sur RTL qu'elle ne voterait jamais pour Marine Le Pen, à cause de ses idées. Elle lui reprochait aussi sa condamnation pour détournement de fonds publics. Marine Le Pen a fait un recours contre cette condamnation.",
+     "sources": [
+      "327c399e7daa",
+      "99576ce88200"
+     ]
+    },
+    {
+     "text": "Marine Le Pen répond qu'un hommage national ne peut pas se faire « en excluant une partie de la nation ». Il est d'usage que l'Élysée invite les présidents des groupes parlementaires, et le RN compte 117 députés et 15 sénateurs, apparentés compris. La candidate ajoute que la famille pouvait refuser l'hommage national.",
+     "sources": [
+      "cb57787c27a3",
+      "730c6639edea",
+      "1a5d8892204b"
+     ]
+    },
+    {
+     "text": "Le RN n'était pas allé à l'hommage à Robert Badinter en février 2024, ni à l'entrée au Panthéon de Marc Bloch en juin, pour respecter le souhait des familles. « Je crois qu'en réalité, nous avons eu tort », dit aujourd'hui Marine Le Pen. Elle annonce que son parti ira désormais à tous les hommages nationaux.",
+     "sources": [
+      "1a5d8892204b",
+      "cb57787c27a3",
+      "621ef7ff499b"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron a jugé mardi « normal » que le RN soit invité, mais l'a appelé à la décence et à tenir compte du souhait de la famille. Marine Le Pen lui a répondu mercredi, depuis La Réunion, qu'il ne comprend rien « ni à ce qu'est la Nation, ni à ce qu'est la République ».",
+     "sources": [
+      "1962a8d284ec",
+      "9493ac70f75f",
+      "933738616f80"
+     ]
+    },
+    {
+     "text": "Le fondateur du Front national, Jean-Marie Le Pen, a été condamné plusieurs fois pour des propos négationnistes ; sa fille l'a exclu du parti en 2015. Depuis septembre, Mediapart puis Le Monde attribuent des écrits antisémites à Jordan Bardella, le président du RN. Il dénonce des « faux grossiers ».",
+     "sources": [
+      "1a5d8892204b",
+      "cb57787c27a3",
+      "41d7f575df69"
+     ]
+    },
+    {
+     "text": "Les médias n'ont pas le même avis. Dans un éditorial, Libération parle de « l'indécence du RN ». Boulevard Voltaire estime que la famille pouvait refuser l'hommage, mais pas choisir les élus présents, et que les parlementaires du RN doivent y avoir leur place.",
+     "sources": [
+      "0a4558c3bb04",
+      "e76c262af61b"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 16,
+    "outlets": 13
+   },
+   "image": {
+    "url": "https://s.france24.com/media/display/1c40d1de-f93d-11f1-a9a0-b345180e84f4/w:1024/p:16x9/AFP-20261215-HL-XBOUZAS-3422218-v1-HighRes-FrancePoliticsHolocaustRemembranceGi.jpg",
+    "source": "France 24",
+    "article_url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+    "article_id": "bd5de36ce33c"
+   },
+   "id": 379,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-16T18:40:46+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 42.0,
+   "sources": [
+    {
+     "id": "0a4558c3bb04",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Hommage à Ginette Kolinka : l’indécence du RN",
+     "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM/",
+     "published_at": "2026-12-15T19:13:24+00:00",
+     "snippet": "Contre l’avis de la famille, le parti d’extrême droite maintient sa présence à la cérémonie tenue en l’honneur de la rescapée d’Auschwitz-Birkenau, jeudi 17 décembre aux Invalides. Au mépris de tout respect pour son travail de mémoire."
+    },
+    {
+     "id": "0fdc414c2c17",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "La famille de Ginette Kolinka participera bien à l'hommage national malgré la présence du RN",
+     "url": "https://www.bfmtv.com/politique/front-national/la-famille-de-ginette-kolinka-participera-bien-a-l-hommage-national-malgre-la-presence-du-rn_AD-202612160578.html",
+     "published_at": "2026-12-16T15:30:24+00:00",
+     "snippet": "Après s'être opposée à la venue du Rassemblement national (RN) à l'hommage prévu jeudi 17 décembre, la famille de Ginette Kolinka a confirmé sa présence aux Invalides, ce mercredi."
+    },
+    {
+     "id": "1962a8d284ec",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-16T15:05:24+00:00",
+     "snippet": "La famille de Ginette Kolinka a fait savoir qu'elle ne souhaitait pas que le Rassemblement national participe à l'hommage national prévu jeudi 17 décembre. Pourtant, le parti d'extrême droite assure qu'il sera présent."
+    },
+    {
+     "id": "1a5d8892204b",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Hommage national à Ginette Kolinka : Le RN justifie sa présence et répond à la famille qui ne veut pas le voir",
+     "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-15T15:07:36+00:00",
+     "snippet": "Marine Le Pen a affirmé que le Rassemblement national serait présent lors de l’hommage national pour Ginette Kolinka, rescapée du camp d’extermination d’Auschwitz-BIrkenau. Sa famille a pourtant refusé d’y voir l’extrême droite"
+    },
+    {
+     "id": "1d39a50f0728",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Hommage à Ginette Kolinka : \"Macron ne comprend rien à la République\", le RN maintient sa présence jeudi aux Invalides malgré l'appel à la \"décence\" lancé par le président",
+     "url": "https://www.ladepeche.fr/2026/12/16/hommage-a-ginette-kolinka-le-rn-maintient-sa-presence-jeudi-aux-invalides-emmanuel-macron-appelle-a-la-decence-plusieurs-partis-politiques-denoncent-13706195.php",
+     "published_at": "2026-12-16T15:06:14+00:00",
+     "snippet": "Le Rassemblement national confirme, ce mercredi, qu'il se rendra à l'hommage national à Ginette Kolinka, jeudi 17 décembre aux Invalides à Paris, malgré le refus de la famille. Les opposants politiques au RN..."
+    },
+    {
+     "id": "327c399e7daa",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Hommage national à Ginette Kolinka: malgré l’opposition de la famille, le RN annonce qu’il sera présent",
+     "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
+     "published_at": "2026-12-16T00:35:54+00:00",
+     "snippet": "Par Raphaël Marchal , le Mardi 15 décembre 2026 à 10:27 Alors que la famille de la rescapée de la Shoah, morte la semaine dernière à 101 ans, s'oppose à la présence de représentants du RN à l'hommage national prévu jeudi, Marine Le Pen a estimé qu'il était \"normal\" qu'une partie de ses troupes y assistent. L'hommage ne peut pas se faire en \"excluant une partie de la nation\", a-t-elle soutenu ce mardi en marge d'un déplacement à La Réunion. Le Rassemblement national compte bien se faire représenter à l'hommage national rendu à Ginette Kolinka, malgré l'opposition de la famille de la rescapée du"
+    },
+    {
+     "id": "41d7f575df69",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Hommage à Ginette Kolinka : pourquoi le RN refuse-t-il de se retirer de la cérémonie aux Invalides malgré l'opposition de sa famille ?",
+     "url": "https://www.ladepeche.fr/2026/12/15/hommage-a-ginette-kolinka-pourquoi-le-rn-refuse-t-il-de-se-retirer-de-la-ceremonie-aux-invalides-malgre-lopposition-de-sa-famille-13704297.php",
+     "published_at": "2026-12-15T16:09:02+00:00",
+     "snippet": "Un hommage national sera rendu, jeudi 17 décembre, aux Invalides à Ginette Kolinka, rescapée d'Auschwitz, décédée à 101 ans. La famille s'oppose à la présence du Rassemblement national, mais le parti maintient sa..."
+    },
+    {
+     "id": "621ef7ff499b",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "En s’entêtant à venir à l’hommage national pour Ginette Kolinka, le RN révèle malgré lui son calcul électoral",
+     "url": "https://www.huffingtonpost.fr/politique/article/en-s-entetant-a-venir-a-l-hommage-national-pour-ginette-kolinka-le-rn-revele-malgre-lui-son-calcul-electoral_375057.html",
+     "published_at": "2026-12-16T13:58:51+00:00",
+     "snippet": "Confronté en pleine campagne présidentielle à des accusations d’antisémitisme, le RN tente d’utiliser l’hommage national à la rescapée de la Shoah pour se rattraper. Une stratégie intéressée mais contreproductive."
+    },
+    {
+     "id": "730c6639edea",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
+     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
+     "published_at": "2026-12-15T20:06:39+00:00",
+     "snippet": "Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans."
+    },
+    {
+     "id": "933738616f80",
+     "name": "L'Obs",
+     "kind": "media",
+     "title": "Ginette Kolinka : Le RN appelé à la « décence » et mis sous pression pour ne pas se rendre à l’hommage",
+     "url": "https://www.nouvelobs.com/politique/20261216.OBS242635/le-rn-appele-a-la-decence-et-mis-sous-pression-pour-ne-pas-se-rendre-a-l-hommage-a-ginette-kolinka.html",
+     "published_at": "2026-12-16T13:56:15+00:00",
+     "snippet": "Le Rassemblement national a encore refusé ce mercredi de se tenir à l’écart de l’hommage national à Ginette Kolinka, malgré la volonté de sa famille et en dépit de l’appel de plusieurs personnalités, dont Emmanuel Macron et le grand rabbin de France."
+    },
+    {
+     "id": "9493ac70f75f",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
+     "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
+     "published_at": "2026-12-16T15:08:24+00:00",
+     "snippet": "La candidate du RN à l’élection présidentielle assure qu’elle sera dans la course à l’Élysée jusqu’au bout, même si son pourvoi en cassation devait être rejeté. Elle défend également la présence de son parti à l’hommage national à Ginette Kolinka. Suivez l’actualité de la campagne du mercredi 16 décembre."
+    },
+    {
+     "id": "99576ce88200",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen prête à faire \"campagne avec un boulet au pied\" pour \"sauver\" la France",
+     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-pour-sauver-la-france-13706708.php",
+     "published_at": "2026-12-16T15:21:34+00:00",
+     "snippet": "Marine Le Pen a déclaré sur BFMTV, mercredi 16 décembre 2027, qu'elle est prête à faire campagne pour la présidentielle avec un bracelet électronique si son pourvoi en cassation est rejeté. Condamnée en appel pour..."
+    },
+    {
+     "id": "bd5de36ce33c",
+     "name": "France 24",
+     "kind": "media",
+     "title": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
+     "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
+     "published_at": "2026-12-16T11:20:27+00:00",
+     "snippet": "La famille assistera jeudi à l'hommage national à Ginette Kolinka, malgré la présence du Rassemblement national, a annoncé l'Elysée mercredi. Le parti d'extrême droite a confirmé plus tôt dans la journée qu'il serait bien représenté lors de la cérémonie, ses proches ayant pourtant formulé leur opposition à leur venue, respectant ainsi la position de l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau."
+    },
+    {
+     "id": "cb57787c27a3",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Marine Le Pen estime que l'hommage à Ginette Kolinka ne peut pas se faire en «excluant» le RN",
+     "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
+     "published_at": "2026-12-15T08:42:44+00:00",
+     "snippet": "Marine Le Pen a estimé que l'hommage national à Ginette Kolinka, l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau, ne pouvait pas se faire en «excluant une partie de la nation» et jugé «normal» que des représentants du RN y assistent. Marine Le Pen refuse que le RN soit écarté. Alors que la famille de Ginette Kolinka a dit s'opposer à la présence du RN car «l'extrême droite, elle ne voulait pas en entendre parler», Marine Le Pen trouve quant à elle «normal» que des représentants du parti assistent à son hommage. «Un hommage national ne peut pas se faire en excluant un"
+    },
+    {
+     "id": "e76c262af61b",
+     "name": "Boulevard Voltaire",
+     "kind": "media",
+     "title": "Hommage national à Ginette Kolinka : l’hypocrisie de Macron confine au sublime",
+     "url": "https://www.bvoltaire.fr/hommage-national-a-ginette-kolinka-lhypocrisie-de-macron-confine-au-sublime/",
+     "published_at": "2026-12-16T14:56:52+00:00",
+     "snippet": "Subjectivisme et bon-sentimentalisme pavent l’enfer que devient la cour d’honneur des Invalides."
+    },
+    {
+     "id": "ed031ede7197",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Ginette Kolinka : un hommage au cœur de la polémique",
+     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ginette-kolinka-un-hommage-au-c-ur-de-la-polemique_8330325.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-15T16:15:05+00:00",
+     "snippet": "Le RN assure qu'il sera présent aux Invalides, jeudi 17 décembre, pour l'hommage national rendu à Ginette Kolinka. La rescapée d'Auschwitz s'est pourtant toujours opposée au parti d'extrême droite et sa famille a fait savoir qu'elle refusait la présence de ses membres à la cérémonie."
     }
    ]
   }
