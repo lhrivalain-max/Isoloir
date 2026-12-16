@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:41:02+00:00",
+ "generated_at": "2026-12-16T18:41:06+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
@@ -848,6 +848,144 @@
      "url": "https://www.leprogres.fr/elections/2026/12/12/pas-de-divisions-edouard-philippe-affiche-l-unite-de-ses-soutiens-et-appelle-david-lisnard-au-debat",
      "published_at": "2026-12-12T17:45:00+00:00",
      "snippet": "En Mayenne, Édouard Philippe s'est affiché en compagnie de Christelle Morançais, présidente de la Région Pays de la Loire. C'était la première fois depuis que celle-ci a appelé à se rassembler dès « début janvier » derrière le candidat « le mieux placé », en contradiction avec la volonté du maire du Havre."
+    }
+   ]
+  },
+  {
+   "headline": "Le Pen saura-t-elle avant le premier tour si sa condamnation est définitive ?",
+   "chapo": "Jusqu'ici, on ignorait si la justice trancherait l'affaire des assistants parlementaires du FN avant ou après la présidentielle. Jeudi 10 décembre, la Cour de cassation a donné une date : la décision pourrait tomber début avril, deux semaines avant le premier tour. Les électeurs sauraient alors, avant de voter, si la condamnation de la candidate du RN devient définitive.",
+   "points": [
+    {
+     "text": "Ce qui change : l'entourage de Marine Le Pen misait sur la complexité du dossier pour une décision après le scrutin. Le calendrier annoncé jeudi rend désormais possible une décision avant la présidentielle, explique Le JDD. La Cour s'était engagée à trancher avant, pour que l'affaire soit « définitivement jugée ou renvoyée » devant une cour d'appel au moment où les électeurs voteront, rappelle La Dépêche.",
+     "sources": [
+      "351d873511cf",
+      "86fe8b47bebb"
+     ]
+    },
+    {
+     "text": "L'affaire : la justice reproche au parti d'avoir utilisé des fonds du Parlement européen pour rémunérer des assistants parlementaires qui travaillaient en réalité pour le Front national, devenu Rassemblement national, rappelle La Dépêche.",
+     "sources": [
+      "86fe8b47bebb"
+     ]
+    },
+    {
+     "text": "La condamnation : en appel, le 7 juillet, Marine Le Pen a été condamnée à trois ans de prison, dont un an ferme sous bracelet électronique, à 100 000 euros d'amende et à 45 mois d'inéligibilité, dont 30 avec sursis, rappelle Le JDD.",
+     "sources": [
+      "351d873511cf"
+     ]
+    },
+    {
+     "text": "Pourquoi elle peut être candidate : son inéligibilité, réduite en appel, sera déjà purgée au moment de l'élection, précise franceinfo. Et sa peine est suspendue par son pourvoi en cassation, ce qui lui permet de faire campagne librement, ajoute Le HuffPost.",
+     "sources": [
+      "910536847ed2",
+      "b73acb304ee9"
+     ]
+    },
+    {
+     "text": "Le rôle de la Cour de cassation : la plus haute juridiction de l'ordre judiciaire décidera si la décision de la cour d'appel doit être cassée ou si les pourvois doivent être rejetés, explique LCP. En cas de cassation, l'affaire peut être renvoyée devant une cour d'appel, précise La Dépêche.",
+     "sources": [
+      "4da67ab5347c",
+      "86fe8b47bebb"
+     ]
+    },
+    {
+     "text": "Le calendrier : après l'audience du 4 mars, la décision serait rendue environ quatre semaines plus tard, soit début avril, avant le premier tour prévu le 18 avril, selon LCP.",
+     "sources": [
+      "4da67ab5347c"
+     ]
+    },
+    {
+     "text": "Le grain de sable, les QPC : ces questions prioritaires de constitutionnalité, déposées par la défense, demandent si une loi appliquée est conforme à la Constitution. Le 16 décembre, les juges diront si elles sont « nouvelle ou sérieuse ». Si l'une est transmise au Conseil constitutionnel, il aura trois mois pour trancher et l'audience glisserait au « début du mois de juin 2027 », après la présidentielle, selon Le HuffPost.",
+     "sources": [
+      "b73acb304ee9"
+     ]
+    },
+    {
+     "text": "L'avis du parquet : le parquet général de la Cour de cassation a préconisé de ne pas transmettre les QPC au Conseil constitutionnel, rapporte franceinfo. La Cour n'est pas tenue de suivre cet avis, note L'Humanité.",
+     "sources": [
+      "910536847ed2",
+      "2b333d1855b1"
+     ]
+    },
+    {
+     "text": "Les options de Marine Le Pen : elle pourrait retirer son pourvoi avant la décision. Selon une analyse publiée dans Le Monde, une cassation pourrait faire renaître l'inéligibilité avec exécution provisoire prononcée en première instance, une interprétation contestée par son camp, rapporte Le JDD.",
+     "sources": [
+      "351d873511cf"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "image": {
+    "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/11/10/sipa_sipahub60258380_000050.jpg?VersionId=8bBcluXuHD5xmFfa22JQ1qcCGqbcGJIu",
+    "source": "Le JDD",
+    "article_url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-pourrait-etre-fixee-sur-son-sort-judiciaire-debut-avril-191073",
+    "article_id": "351d873511cf"
+   },
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "id": 374,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-16T18:41:06+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.0,
+   "sources": [
+    {
+     "id": "2b333d1855b1",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
+     "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
+     "published_at": "2026-12-10T19:58:01+00:00",
+     "snippet": "L’examen des pourvois en cassation de Marine Le Pen et ses coprévenus dans l’affaire des assistants parlementaires du Front national « devrait se tenir » le 4 mars 2027 avec une décision rendue avant la présidentielle, si aucune suite n’est donnée la semaine prochaine aux QPC déposées, a annoncé jeudi la Cour de cassation."
+    },
+    {
+     "id": "351d873511cf",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen pourrait être fixée sur son sort judiciaire début avril",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-pourrait-etre-fixee-sur-son-sort-judiciaire-debut-avril-191073",
+     "published_at": "2026-12-11T09:51:45+00:00",
+     "snippet": "La Cour de cassation envisage d’examiner le pourvoi de Marine Le Pen le 4 mars 2027, avec une décision attendue au plus tard début avril. Mais l’examen de questions prioritaires de constitutionnalité, mercredi 16 décembre, pourrait repousser cette échéance après la présidentielle."
+    },
+    {
+     "id": "4da67ab5347c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
+     "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
+     "published_at": "2026-12-11T11:25:58+00:00",
+     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 08:52 Dans un communiqué publié ce jeudi 10 décembre, la Cour de cassation indique que l'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national pourrait se tenir le 4 mars 2027. Dans cette hypothèse, la candidate du Rassemblement national à l'élection présidentielle serait ensuite fixée sur son sort environ un mois plus tard, début avril, à quelques encablures du premier tour. C'est un agenda judiciaire à tiroirs que la Cour de cassation a dévoilé ce jeudi soir, dépendant encore de plusieurs scénari"
+    },
+    {
+     "id": "86fe8b47bebb",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
+     "url": "https://www.ladepeche.fr/2026/12/10/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-lelection-presidentielle-13696635.php",
+     "published_at": "2026-12-10T21:45:49+00:00",
+     "snippet": "Selon la Cour de cassation, l'examen des pourvois de Marine Le Pen et de ses coprévenus dans l'affaire des assistants parlementaires du Front national pourrait se tenir le 4 mars 2027, peu avant l'élection..."
+    },
+    {
+     "id": "910536847ed2",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
+     "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-10T19:29:00+00:00",
+     "snippet": "Cette date sera retenue si aucune question prioritaire de constitutionnalité n'est transmise au Conseil constitutionnel la semaine prochaine à l'issue de l'audience dédiée."
+    },
+    {
+     "id": "b73acb304ee9",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Marine Le Pen connaît la date de l’examen de son pourvoi en cassation, à un détail près",
+     "url": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-connait-la-date-de-l-examen-de-son-pourvoi-en-cassation-a-un-detail-pres_372275.html",
+     "published_at": "2026-12-10T19:48:42+00:00",
+     "snippet": "L’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027. Mais seulement si aucune suite n’est donnée la semaine prochaine aux QPC déposées."
     }
    ]
   },
