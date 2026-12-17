@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:29:17+00:00",
+ "generated_at": "2026-12-17T16:29:21+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : Lecornu lance les deux derniers 49.3, voici ce qui changerait l'an prochain",
@@ -426,6 +426,224 @@
    ]
   },
   {
+   "headline": "Marine Le Pen : la Cour de cassation rejette ses demandes, son recours sera examiné le 4 mars",
+   "chapo": "La Cour de cassation a refusé mercredi 16 décembre de transmettre au Conseil constitutionnel les questions soulevées par Marine Le Pen et d'autres condamnés. Un oui aurait repoussé l'examen de son recours après la présidentielle. La décision finale est donc attendue début avril, juste avant le premier tour.",
+   "points": [
+    {
+     "text": "Onze questions avaient été déposées dans le dossier des assistants parlementaires européens du Front national. Ces « questions prioritaires de constitutionnalité » servent à vérifier qu'une loi respecte la Constitution. La Cour de cassation les a jugées irrecevables ou pas sérieuses. Cette décision ne peut pas être contestée.",
+     "sources": [
+      "1b52d8e103f0",
+      "c08fcb18a810",
+      "af763aa4adda"
+     ]
+    },
+    {
+     "text": "Marine Le Pen a été condamnée en appel le 7 juillet pour détournement de fonds publics. La justice lui reproche d'avoir fait payer par le Parlement européen des assistants qui travaillaient en réalité pour son parti. Sa peine : trois ans de prison, dont un an ferme sous bracelet électronique, 100 000 euros d'amende et 45 mois d'inéligibilité, dont 15 mois ferme déjà écoulés. Son recours suspend la peine.",
+     "sources": [
+      "c8283f992f9a",
+      "9f0c20c46041"
+     ]
+    },
+    {
+     "text": "Ses avocats soutenaient que la loi sur le détournement de fonds publics ne mentionne pas les députés européens et qu'elle est trop floue. Les avocats généraux, qui donnent un avis aux juges, n'y voient « aucune ambiguïté ». La Cour a suivi leur avis.",
+     "sources": [
+      "d8883427892a",
+      "af763aa4adda"
+     ]
+    },
+    {
+     "text": "L'audience reste fixée au 4 mars 2027, avec une décision environ quatre semaines plus tard. Le premier tour est prévu le 18 avril. Si une question avait été transmise au Conseil constitutionnel, l'audience aurait été repoussée à juin, après l'élection.",
+     "sources": [
+      "98b6773b3943",
+      "08bfee597557"
+     ]
+    },
+    {
+     "text": "Si la Cour rejette le recours, la condamnation devient définitive. Marine Le Pen pourrait quand même se présenter. Elle ne porterait sans doute pas de bracelet avant le vote : le juge chargé d'appliquer la peine dispose de quatre mois.",
+     "sources": [
+      "d8883427892a",
+      "6f132ac69fda"
+     ]
+    },
+    {
+     "text": "Si la Cour lui donne raison, un nouveau procès est ordonné. Mais le premier jugement, qui prévoyait cinq ans d'inéligibilité immédiate, pourrait alors s'appliquer à nouveau et l'empêcher d'être candidate. Les juristes sont divisés. Pour l'un de ses avocats, cette lecture est « totalement surréaliste ». Si elle est élue, la procédure est suspendue pendant son mandat.",
+     "sources": [
+      "706d17c19b2d",
+      "1b52d8e103f0",
+      "9f0c20c46041"
+     ]
+    },
+    {
+     "text": "Elle peut retirer son recours jusqu'au 4 mars. Elle éviterait ce risque, mais accepterait sa condamnation. Sur BFMTV, mercredi, elle s'est dite « prête à tous les sacrifices pour les Français », y compris celui-là.",
+     "sources": [
+      "706d17c19b2d",
+      "d8883427892a"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon, candidat de La France insoumise, critique ce calendrier. Il refuse que l'élection soit « prise en charge par la justice ». Selon lui, si la décision est défavorable, Marine Le Pen n'aurait pas le temps de trouver une autre candidature pour son camp.",
+     "sources": [
+      "b97aa1c85b03",
+      "98434a9c244c",
+      "1d0918feaa7c"
+     ]
+    },
+    {
+     "text": "Le maire de Béziers, Robert Ménard, estime sur Europe 1 que l'élection est « prise en otage ». L'Humanité parle d'une candidate en sursis. Marine Le Pen n'a pas dit si elle retirera son recours. Elle demande à la Cour de préciser ce qui se passerait si elle gagnait.",
+     "sources": [
+      "b37d9526c3d4",
+      "08bfee597557",
+      "706d17c19b2d"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 14,
+    "outlets": 13
+   },
+   "image": {
+    "url": "https://www.franceinfo.fr/pictures/fSpjEXE2WM4TorThC9JwDWo5nvo/0x122:6506x3781/432x243/filters:format(jpg)/2026/12/15/6b214f817ac06329716591.jpg",
+    "source": "franceinfo",
+    "article_url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-%5Bpolitique%5D",
+    "article_id": "1b52d8e103f0"
+   },
+   "id": 382,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-17T16:29:21+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 40.0,
+   "sources": [
+    {
+     "id": "08bfee597557",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "La Cour de cassation rejette les QPC du RN, Marine Le Pen reste candidate en sursis",
+     "url": "https://www.humanite.fr/politique/election-presidentielle/la-cour-de-cassation-rejette-les-qpc-du-rn-marine-le-pen-reste-candidate-en-sursis",
+     "published_at": "2026-12-16T17:30:00+00:00",
+     "snippet": "La Cour de cassation a confirmé les interprétations du tribunal puis de la cour d’appel qui avaient rejeté les QPC dans l’affaire des assistants des eurodéputés RN ayant valu la condamnation des responsables du parti pour détournement de fonds publics. Pour la candidate à la présidentielle, son éligibilité se jouera fin mars, à quelques jours du premier tour, prévu le 18 avril 2027."
+    },
+    {
+     "id": "1b52d8e103f0",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Affaire des assistants d'eurodéputés du FN : le pourvoi de Marine Le Pen sera examiné le 4 mars, la Cour de cassation ayant décidé de ne pas transmettre de QPC au Conseil constitutionnel",
+     "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/tout-comprendre-au-proces-des-assistants-parlementaires-fn/affaire-des-assistants-d-eurodeputes-du-fn-le-pourvoi-de-marine-le-pen-sera-examine-le-4-mars-la-cour-de-cassation-ayant-decide-de-ne-pas-transmettre-de-qpc-au-conseil-constitutionnel_8330304.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-16T20:37:53+00:00",
+     "snippet": "La plus haute juridiction française a examiné, mercredi, les questions prioritaires de constitutionnalité déposées dans le cadre du recours en cassation de Marine Le Pen, après sa condamnation en appel pour détournement de fonds publics européens prononcée en juillet."
+    },
+    {
+     "id": "1d0918feaa7c",
+     "name": "CNews",
+     "kind": "media",
+     "title": "«Je n'accepte pas que l'élection soit prise en charge par la justice», affirme Jean-Luc Mélenchon après la décision de la Cour de cassation sur Marine Le Pen",
+     "url": "https://www.cnews.fr/france/2026-12-17/je-naccepte-pas-que-lelection-soit-prise-en-charge-par-la-justice-affirme-jean",
+     "published_at": "2026-12-17T05:48:13+00:00",
+     "snippet": "En déplacement de campagne en Guadeloupe, Jean-Luc Mélenchon a réagi à la décision de la Cour de cassation de rejeter les questions prioritaires de constitutionnalité (QPC) déposées par Marine Le Pen dans l’affaire des assistants parlementaires du RN. Le candidat de la France insoumise à la présidentielle s’est dit très surpris. La première réaction d’un candidat à la présidentielle. Jean-Luc Mélenchon a réagi dans la nuit de mercredi à jeudi à la décision de la Cour de cassation de rejeter les questions prioritaires de constitutionnalité (QPC) déposées par Marine Le Pen. «Je suis très surpris"
+    },
+    {
+     "id": "6f132ac69fda",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Marine Le Pen : la Cour de cassation refuse de transmettre sa QPC, son pourvoi examiné le 4 mars 2027",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/marine-le-pen-la-cour-de-cassation-refuse-de-transmettre-sa-qpc-son-pourvoi-examine-le-4-mars-7258090?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-16T20:37:44+00:00",
+     "snippet": "La Cour de cassation a refusé ce mercredi de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen, un revers pour la candidate d'extrême droite qui ne remet toutefois pas en cause son pourvoi principal, examiné le 4 mars."
+    },
+    {
+     "id": "706d17c19b2d",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Cette dernière option qui reste à Marine Le Pen pour lever le doute sur sa capacité à se présenter en 2027",
+     "url": "https://www.huffingtonpost.fr/politique/article/cette-derniere-option-qui-reste-a-marine-le-pen-pour-lever-le-doute-sur-sa-capacite-a-se-presenter-en-2027_375349.html",
+     "published_at": "2026-12-17T13:25:19+00:00",
+     "snippet": "Marine Le Pen n’a pas obtenu le délai qu’elle espérait dans l’affaire des assistants parlementaires. Pour être sûre d’être éligible en avril 2027, il ne lui reste qu’une solution très inconfortable."
+    },
+    {
+     "id": "98434a9c244c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: Jean-Luc Mélenchon prend la défense de Marine Le Pen face au calendrier judiciaire",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-jean-luc-melenchon-prend-la-defense-de-marine-le-pen-face-au",
+     "published_at": "2026-12-17T15:34:51+00:00",
+     "snippet": "Par Maxence Kagni , le Jeudi 17 décembre 2026 à 12:51 Jean-Luc Mélenchon s'est dit mercredi \"très surpris\" par la décision de la Cour de cassation de ne pas transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité déposée par Marine Le Pen. Cette dernière sera fixée sur son sort judiciaire quelques semaines avant le premier tour de la présidentielle, un calendrier qui \"risque de peser d'une manière qui n'est pas juste sur le vote\" selon le candidat de La France insoumise. Il s'agit, selon Jean-Luc Mélenchon, d'une décision qui \"risque de peser d'une manière qui n'e"
+    },
+    {
+     "id": "98b6773b3943",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen face à une décision cruciale qui pourrait repousser son audience après le scrutin",
+     "url": "https://www.midilibre.fr/2026/12/16/presidentielle-2027-marine-le-pen-face-a-une-decision-cruciale-qui-pourrait-repousser-son-audience-apres-le-scrutin-13705941.php",
+     "published_at": "2026-12-16T08:33:10+00:00",
+     "snippet": "La Cour de cassation examine mercredi à Paris une question prioritaire de constitutionnalité (QPC) déposée par Marine Le Pen dans l’affaire des assistants parlementaires du Front national. Selon l’AFP, cette audience..."
+    },
+    {
+     "id": "9f0c20c46041",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Procès du RN : pourquoi une QPC pourrait-elle repousser le rendez-vous de Marine Le Pen avec la justice jusqu’en 2032 ?",
+     "url": "https://www.cnews.fr/france/2026-12-16/proces-du-rn-pourquoi-une-qpc-pourrait-elle-repousser-le-rendez-vous-de-marine-le",
+     "published_at": "2026-12-16T06:31:42+00:00",
+     "snippet": "La Cour de cassation examine ce mercredi plusieurs questions prioritaires de constitutionnalité (QPC) déposées dans l’affaire des assistants parlementaires du RN. Si l’une d’elles est jugée recevable, le calendrier judiciaire de Marine Le Pen pourrait être bouleversé. Une procédure déterminante. Reconnue coupable en appel dans l’affaire des assistants parlementaires du Rassemblement national, Marine Le Pen a fait déposer par ses avocats plusieurs questions prioritaires de constitutionnalité (QPC), qui pourraient repousser l'examen de son pourvoi en cassation après la présidentielle de 2027. L'"
+    },
+    {
+     "id": "af763aa4adda",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Procès RN : la Cour de cassation rejette la QPC soulevée par Marine Le Pen, son pourvoi examiné le 4 mars 2027",
+     "url": "https://www.tf1info.fr/justice-faits-divers/proces-rn-la-cour-de-cassation-rejette-la-qpc-deposee-par-marine-le-pen-son-pourvoi-examine-le-4-mars-2027-2483085.html",
+     "published_at": "2026-12-16T20:44:01+00:00",
+     "snippet": "La Cour de cassation a refusé, mercredi 16 décembre, de transmettre au Conseil constitutionnel une question prioritaire de constitutionnalité (QPC) que lui avait soumise Marine Le Pen. Le pourvoi de la candidate du RN sera examiné le 4 mars prochain avec une décision rendue environ \"quatre semaines plus tard\", avant la tenue du premier tour de l'élection présidentielle."
+    },
+    {
+     "id": "b37d9526c3d4",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Rejet des QPC de Marine Le Pen : «L'élection est prise en otage», dénonce Robert Ménard",
+     "url": "https://www.europe1.fr/politique/rejet-des-qpc-de-marine-le-pen-lelection-est-prise-en-otage-denonce-robert-menard-1259966?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-17T07:24:00+00:00",
+     "snippet": "Le maire divers droite de Béziers Robert Ménard était l'invité de La Grande interview Europe 1-CNews ce jeudi matin. Au micro de Laurence Ferrari, il estime que \"l'élection présidentielle est prise en otage\" après le rejet des questions de constitutionnalité déposées par les avocats de Marine le Pen dans le cadre de l'affaire des assistants parlementaires du Front national. Marine le Pen sera donc fixée sur son sort début avril. La cour de cassation a rejeté ce mercredi les questions prioritaires de Constitutionnalité déposées par les avocats de Marine Le Pen et de plusieurs autres prévenus. L"
+    },
+    {
+     "id": "b97aa1c85b03",
+     "name": "Causeur",
+     "kind": "media",
+     "title": "Procès Le Pen : pourquoi le rejet de la QPC surprend jusqu’à Mélenchon",
+     "url": "https://www.causeur.fr/proces-le-pen-rejet-qpc-surprend-melenchon-339366",
+     "published_at": "2026-12-17T13:16:24+00:00",
+     "snippet": "En rejetant mercredi 16 décembre la question prioritaire de constitutionnalité (QPC) déposée par Marine Le Pen, la Cour de cassation a fixé l’examen de son pourvoi au 4 mars 2027 — à six semaines du premier tour de la présidentielle. Un calendrier judiciaire que Jean-Luc Mélenchon juge risqué pour la sincérité du scrutin... L’article Procès Le Pen : pourquoi le rejet de la QPC surprend jusqu’à Mélenchon est apparu en premier sur Causeur ."
+    },
+    {
+     "id": "c08fcb18a810",
+     "name": "Le Club des juristes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen",
+     "url": "https://www.leclubdesjuristes.com/en-bref/presidentielle-2027-la-cour-de-cassation-rejette-les-onze-qpc-de-marine-le-pen-19121/",
+     "published_at": "2026-12-17T09:16:31+00:00",
+     "snippet": "Ce mercredi 16 décembre, la Cour de cassation a refusé de transmettre au Conseil constitutionnel les onze questions prioritaires de constitutionnalité (QPC) déposées par la défense de Marine Le Pen dans l’affaire des assistants parlementaires du Front national (aujourd’hui Rassemblement national (RN)). Par conséquent, l’audience de Marine Le Pen devrait se tenir le 4 mars […] The post Présidentielle 2027 : la Cour de cassation rejette les onze QPC de Marine Le Pen appeared first on Le Club des Juristes ."
+    },
+    {
+     "id": "c8283f992f9a",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Affaire des assistants du RN : la Cour de cassation rejette les questions prioritaires de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars",
+     "url": "https://www.lindependant.fr/2026/12/16/affaire-des-assistants-du-rn-la-cour-de-cassation-rejette-les-questions-prioritaires-de-constitutionnalite-de-marine-le-pen-son-pourvoi-examine-le-4-13706503.php",
+     "published_at": "2026-12-16T21:25:10+00:00",
+     "snippet": "La Cour de cassation a rejeté les questions prioritaires de constitutionnalité déposées par Marine Le Pen dans l'affaire des \"assistants parlementaires européens du FN\". Cette décision maintient le calendrier..."
+    },
+    {
+     "id": "d8883427892a",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Procès RN : la Cour de cassation rejette la QPC de Marine Le Pen",
+     "url": "https://www.la-croix.com/premiere-audience-mercredi-pour-marine-le-pen-devant-la-cour-de-cassation-20261215",
+     "published_at": "2026-12-17T05:26:05+00:00",
+     "snippet": "La Cour de cassation a refusé, mercredi 16 décembre, de transmettre au Conseil constitutionnel la QPC déposée par Marine Le Pen. Son pourvoi en cassation sera donc examiné le 4 mars 2027, à quelques semaines du premier tour de la présidentielle."
+    }
+   ]
+  },
+  {
    "headline": "Marine Tondelier fait campagne pour Mélenchon : ce que prévoit l'accord, et pourquoi il divise les Écologistes",
    "chapo": "La cheffe des Écologistes a tenu mardi 15 décembre à Lille son premier meeting avec La France insoumise (LFI). Deux jours plus tôt, 67 % des votants de son parti avaient approuvé l'alliance avec Jean-Luc Mélenchon. Environ 70 élus et militants annoncent leur départ.",
    "points": [
@@ -514,7 +732,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 40.0,
+   "score": 39.99,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -927,7 +1145,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.0,
+   "score": 24.99,
    "sources": [
     {
      "id": "0a380502fd1a",
