@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:29:30+00:00",
+ "generated_at": "2026-12-17T16:30:08+00:00",
  "posts": [
   {
    "headline": "Hommage à Ginette Kolinka : Macron vise les mots de Jean-Marie Le Pen, devant des élus du RN",
@@ -90,7 +90,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 40.0,
+   "score": 39.98,
    "sources": [
     {
      "id": "0180efc18713",
@@ -563,7 +563,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 40.0,
+   "score": 39.98,
    "sources": [
     {
      "id": "08bfee597557",
@@ -782,7 +782,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 39.99,
+   "score": 39.97,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -998,7 +998,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 33.99,
+   "score": 33.98,
    "sources": [
     {
      "id": "1307dc62de27",
@@ -1194,7 +1194,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 31.0,
+   "score": 30.98,
    "sources": [
     {
      "id": "05bc847586f7",
@@ -1382,7 +1382,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.99,
+   "score": 24.98,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -1468,6 +1468,150 @@
    ]
   },
   {
+   "headline": "Marine Le Pen veut revenir sur la reconnaissance de l'État de Palestine",
+   "chapo": "Si elle est élue en 2027, la candidate du RN dit qu'elle annulera la reconnaissance décidée par Emmanuel Macron en 2025. La gauche dénonce une atteinte au droit international.",
+   "points": [
+    {
+     "text": "L'annonce : « Oui, je dénoncerai la reconnaissance », a dit Marine Le Pen le 3 décembre devant l'Association de la presse diplomatique, selon LCP. « Dénoncer » veut dire ici annuler la décision de la France.",
+     "sources": [
+      "f1c52351e223"
+     ]
+    },
+    {
+     "text": "Sa condition : elle se dit favorable à « deux États » et promet de reconnaître la Palestine « lorsque cet État ne sera plus un État terroriste à la main du Hamas », rapporte Le JDD.",
+     "sources": [
+      "4e945ee7f474"
+     ]
+    },
+    {
+     "text": "Son argument : selon elle, reconnaître la Palestine au moment où Emmanuel Macron l'a fait, c'était « renforcer le Hamas », « la pire chose qui peut exister et pour la Palestine et pour Israël », cite BFMTV.",
+     "sources": [
+      "0ee713f44764"
+     ]
+    },
+    {
+     "text": "Le rappel : Emmanuel Macron a reconnu l'État de Palestine le 22 septembre 2025 à l'ONU. Avec onze autres pays ce jour-là, 157 États la reconnaissent, soit plus de 80 % des membres de l'ONU, précise Midi Libre.",
+     "sources": [
+      "86c2f3f2937d"
+     ]
+    },
+    {
+     "text": "Le contexte : le Hamas, auteur des attaques du 7 octobre 2023 en Israël, est classé organisation terroriste par l'Union européenne. Il n'administre plus officiellement Gaza depuis juillet mais y garde « une influence et des capacités armées importantes », selon LCP.",
+     "sources": [
+      "f1c52351e223"
+     ]
+    },
+    {
+     "text": "Une nuance : Causeur rappelle que le Hamas et l'Autorité palestinienne « ne se confondent ni institutionnellement ni politiquement ». La formule de Marine Le Pen « ne constitue pas une description juridique » de l'État reconnu par la France.",
+     "sources": [
+      "ea87e08e420a"
+     ]
+    },
+    {
+     "text": "Les réactions à gauche : « Le Pen, toujours contre le droit international », écrit Manuel Bompard (LFI). Le député LFI Thomas Portes accuse l'extrême droite d'être « du côté des génocidaires », rapporte Le JDD. L'Humanité parle d'une « idéologie raciste et islamophobe » partagée avec le pouvoir israélien.",
+     "sources": [
+      "4e945ee7f474",
+      "1a922ac55a7a"
+     ]
+    },
+    {
+     "text": "Le débat de fond : pour les partisans de la reconnaissance, attendre rend la solution à deux États « toujours plus improbable » ; pour ses opposants, reconnaître d'abord prive la diplomatie d'un moyen de pression, résume Causeur.",
+     "sources": [
+      "ea87e08e420a"
+     ]
+    },
+    {
+     "text": "Le même jour : Marine Le Pen a aussi affirmé que « le couple franco-allemand, ça n'existe pas » et que l'Union européenne est « sous influence allemande », tout en voulant « travailler avec l'Allemagne », selon BFMTV.",
+     "sources": [
+      "24582dd1bb3c"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2024-06/Marine%20Le%20Pen.jpg?h=e0e902b8&itok=YgIsh8d6",
+    "source": "LCP",
+    "article_url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+    "article_id": "f1c52351e223"
+   },
+   "id": 365,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-17T16:30:08+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "0ee713f44764",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Un État terroriste\": Marine Le Pen assure qu’elle dénoncera la reconnaissance d’un État de Palestine si elle est élue présidente en 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/un-etat-terroriste-marine-le-pen-assure-qu-elle-denoncera-la-reconnaissance-d-un-etat-de-palestine-si-elle-est-elue-presidente-en-2027_AD-202612030421.html",
+     "published_at": "2026-12-03T10:39:57+00:00",
+     "snippet": "En cas d'élection à la tête de la France, la candidate RN Marine Le Pen annonce qu'elle dénoncera la reconnaissance d'un État de Palestine, officialisé en 2025 par Emmanuel Macron. Elle juge que, pour l'heure, il s'agit d'un \"État du Hamas\"."
+    },
+    {
+     "id": "1a922ac55a7a",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Un État terroriste à la main du Hamas » : Marine Le Pen annonce qu’elle dénoncera la reconnaissance de la Palestine si elle est élue présidente",
+     "url": "https://www.humanite.fr/politique/etat-palestinien/un-etat-terroriste-a-la-main-du-hamas-marine-le-pen-annonce-quelle-denoncera-la-reconnaissance-de-la-palestine-si-elle-est-elue-presidente",
+     "published_at": "2026-12-03T11:01:55+00:00",
+     "snippet": "Marine Le Pen a annoncé, jeudi 2 décembre, lors d’une rencontre avec l’Association de la presse diplomatique, qu’elle dénoncera la reconnaissance de l’État de Palestine par la France si elle est élue présidente en mai 2027. Fidèle à la rhétorique génocidaire d’Israël, la candidate dénonce un prétendu « État terroriste à la main du Hamas »."
+    },
+    {
+     "id": "24582dd1bb3c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"L'Allemagne défend ses intérêts\": Marine Le Pen affirme que le couple franco-allemand \"n'existe pas\"",
+     "url": "https://www.bfmtv.com/politique/front-national/l-allemagne-defend-ses-interets-marine-le-pen-affirme-que-le-couple-franco-allemand-n-existe-pas_AD-202612030496.html",
+     "published_at": "2026-12-03T12:33:27+00:00",
+     "snippet": "Ce jeudi 3 décembre, lors d'un échange avec l'association de la presse diplomatique, la candidate RN à la présidentielle a dénoncé \"l'érotomanie\" de la France à l'égard de son voisin allemand, qui selon elle, défend \"ses intérêts\"."
+    },
+    {
+     "id": "4e945ee7f474",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle : Marine Le Pen dénoncera la reconnaissance de l’État palestinien en cas de victoire",
+     "url": "https://www.lejdd.fr/politique/presidentielle-marine-le-pen-denoncera-la-reconnaissance-de-letat-palestinien-en-cas-de-victoire-190371",
+     "published_at": "2026-12-03T15:18:55+00:00",
+     "snippet": "La candidate du Rassemblement national dénoncera la reconnaissance de l’État de Palestine officialisée par Emmanuel Macron en septembre 2025 si elle remporte l'élection présidentielle."
+    },
+    {
+     "id": "86c2f3f2937d",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Un État terroriste\"… Marine Le Pen annonce annuler la reconnaissance d’un État de Palestine par la France si elle est élue",
+     "url": "https://www.midilibre.fr/2026/12/03/presidentielle-2027-un-etat-terroriste-marine-le-pen-annonce-annuler-la-reconnaissance-dun-etat-de-palestine-par-la-france-si-elle-est-elue-13684905.php",
+     "published_at": "2026-12-03T16:25:01+00:00",
+     "snippet": "Marine Le Pen a annoncé jeudi 3 décembre qu’elle dénoncerait la reconnaissance de l’Etat de Palestine si elle devenait présidente en 2027. Cette reconnaissance a été officialisée par Emmanuel Macron le 22 septembre 2025."
+    },
+    {
+     "id": "ea87e08e420a",
+     "name": "Causeur",
+     "kind": "media",
+     "title": "Marine Le Pen veut revenir sur la reconnaissance de la Palestine : la rupture avec Macron est consommée",
+     "url": "https://www.causeur.fr/marine-le-pen-reconnaissance-palestine-rupture-macron-338565",
+     "published_at": "2026-12-03T16:48:33+00:00",
+     "snippet": "La candidate du RN promet de dénoncer la reconnaissance française de l’État palestinien si elle accède à l’Élysée. Une annonce qui place la diplomatie au cœur de la campagne présidentielle. La politique étrangère française pourrait connaître un changement spectaculaire en 2027. Ce jeudi 3 décembre, Marine Le Pen a annoncé qu’elle remettrait en cause la […] L’article Marine Le Pen veut revenir sur la reconnaissance de la Palestine : la rupture avec Macron est consommée est apparu en premier sur Causeur ."
+    },
+    {
+     "id": "f1c52351e223",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Si elle est élue, Marine Le Pen promet de revenir sur la reconnaissance par la France d'un Etat de Palestine",
+     "url": "https://lcp.fr/actualites/si-elle-est-elue-marine-le-pen-promet-de-revenir-sur-la-reconnaissance-par-la-france-d",
+     "published_at": "2026-12-03T11:51:36+00:00",
+     "snippet": "Par Anne-Charlotte Dusseaulx , le Jeudi 3 décembre 2026 à 12:03 La candidate du parti d'extrême droite français Rassemblement national, Marine Le Pen, a annoncé jeudi que si elle devenait présidente en 2027, elle dénoncerait la reconnaissance d'un État de Palestine, officialisée par Emmanuel Macron l'an dernier. Lors d'un échange ce jeudi 3 décembre avec des journalistes de l'Association de la presse diplomatique (APDF), Marine Le Pen a indiqué que, si elle arrivait à l'Elysée en 2027, elle dénoncerait la reconnaissance par la France d'un État de Palestine. \"Oui, je dénoncerai la reconnaissanc"
+    }
+   ]
+  },
+  {
    "headline": "Présidentielle : Retailleau demande au Conseil constitutionnel d'avancer les dates du vote",
    "chapo": "Le candidat LR veut que l'élection ait lieu les 11 et 25 avril 2027, au lieu des 18 avril et 2 mai. En cause : le second tour fixé au lendemain du 1er-Mai.",
    "points": [
@@ -1543,7 +1687,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.0,
+   "score": 14.99,
    "sources": [
     {
      "id": "33a7f1dfb526",
@@ -1680,7 +1824,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.39,
+   "score": 19.38,
    "sources": [
     {
      "id": "024fccce8a1a",
@@ -1888,7 +2032,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.1,
+   "score": 13.09,
    "sources": [
     {
      "id": "2a4c372a0a41",
@@ -2283,7 +2427,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.01,
+   "score": 11.0,
    "sources": [
     {
      "id": "147ce8e9b234",
@@ -2429,7 +2573,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.01,
+   "score": 11.0,
    "sources": [
     {
      "id": "0c75a219f831",
@@ -3141,7 +3285,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.34,
+   "score": 7.33,
    "sources": [
     {
      "id": "1c5c4e89b0d6",
