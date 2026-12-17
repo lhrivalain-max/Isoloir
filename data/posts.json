@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:29:02+00:00",
+ "generated_at": "2026-12-17T16:29:07+00:00",
  "posts": [
   {
    "headline": "Fin du « devoir conjugal » : la loi précisera que le mariage n'oblige pas à avoir des relations sexuelles",
@@ -405,6 +405,225 @@
      "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ginette-kolinka-un-hommage-au-c-ur-de-la-polemique_8330325.html#xtor=RSS-3-%5Bpolitique%5D",
      "published_at": "2026-12-15T16:15:05+00:00",
      "snippet": "Le RN assure qu'il sera présent aux Invalides, jeudi 17 décembre, pour l'hommage national rendu à Ginette Kolinka. La rescapée d'Auschwitz s'est pourtant toujours opposée au parti d'extrême droite et sa famille a fait savoir qu'elle refusait la présence de ses membres à la cérémonie."
+    }
+   ]
+  },
+  {
+   "headline": "Marine Tondelier fait campagne pour Mélenchon : ce que prévoit l'accord, et pourquoi il divise les Écologistes",
+   "chapo": "La cheffe des Écologistes a tenu mardi 15 décembre à Lille son premier meeting avec La France insoumise (LFI). Deux jours plus tôt, 67 % des votants de son parti avaient approuvé l'alliance avec Jean-Luc Mélenchon. Environ 70 élus et militants annoncent leur départ.",
+   "points": [
+    {
+     "text": "Environ 1 200 personnes sont venues à Lille, dont une partie est restée dehors, faute de place. Marine Tondelier a parlé une dizaine de minutes, aux côtés de la députée insoumise Clémence Guetté. Jean-Luc Mélenchon n'était pas là.",
+     "sources": [
+      "bf38c8ecb797",
+      "720e7fb43bcd",
+      "f9c947405223"
+     ]
+    },
+    {
+     "text": "Les Écologistes ont voté pendant quatre jours, jusqu'au dimanche 13 décembre. 75 % des adhérents ont participé. Marine Tondelier a donc retiré sa candidature. C'est la deuxième fois que le parti n'a pas de candidat à une présidentielle, et la première fois qu'il soutient Jean-Luc Mélenchon.",
+     "sources": [
+      "948f986b98fe",
+      "cd2ac0200e8e"
+     ]
+    },
+    {
+     "text": "En échange, 95 circonscriptions seraient réservées aux Écologistes si des législatives anticipées ont lieu. Ils auraient aussi des ministres en cas de victoire. Pendant la campagne, ils auront leur propre budget, dont le montant n'est pas fixé, et leurs propres tracts.",
+     "sources": [
+      "cd2ac0200e8e",
+      "ad158f76da46",
+      "720e7fb43bcd"
+     ]
+    },
+    {
+     "text": "Marine Tondelier justifie ce choix par le risque d'une victoire de l'extrême droite. « Pour la première fois depuis quinze ans, la gauche peut et va être au deuxième tour d'une élection présidentielle », affirme-t-elle. Elle assure ne pas renoncer à ses convictions écologistes.",
+     "sources": [
+      "720e7fb43bcd",
+      "c93fc23ff81a"
+     ]
+    },
+    {
+     "text": "L'accord fait partir une partie du mouvement. Environ 70 élus et militants rejoignent le parti créé par Yannick Jadot, qui soutient Raphaël Glucksmann. Pierre Hurmic, ancien maire de Bordeaux, est parti lui aussi. La députée Léa Balage El Mariky, porte-parole de Marine Tondelier, a voté contre l'accord.",
+     "sources": [
+      "8c7ee37945e8",
+      "a1722c90f3c8",
+      "cd2ac0200e8e"
+     ]
+    },
+    {
+     "text": "Stéphane Baly, premier adjoint écologiste à la mairie de Lille, se met en retrait du parti. « Je ne ferai pas la campagne de LFI », dit-il. Il cite la sortie de l'Otan, l'Ukraine et le débat sur l'antisémitisme.",
+     "sources": [
+      "215c577b70ea"
+     ]
+    },
+    {
+     "text": "Le 9 décembre, Mediapart a révélé que six messages antisémites ou complotistes avaient été partagés sur des comptes Facebook de Jean-Luc Mélenchon entre juin et septembre. Son équipe parle d'erreurs. L'enquête ne prouve pas qu'il les ait partagés lui-même.",
+     "sources": [
+      "5f27bc0e4d05",
+      "a73fbb0fd856",
+      "8b7609ced734"
+     ]
+    },
+    {
+     "text": "Marine Tondelier lui demande des mots « forts, justes et sincères » et pense qu'il s'excusera pendant la campagne. Il a répondu que l'erreur est humaine. Clémence Guetté, elle, refuse toute « injonction » et rappelle que LFI veut créer un organisme contre l'antisémitisme en ligne.",
+     "sources": [
+      "5f27bc0e4d05",
+      "a73fbb0fd856"
+     ]
+    },
+    {
+     "text": "L'Opinion parle d'un « mariage de raison ». Valeurs actuelles présente Marine Tondelier comme une « prise de guerre » des Insoumis. Selon Mediapart, des responsables locaux peinent à mobiliser leurs militants. Marine Tondelier, elle, promet d'autres meetings communs.",
+     "sources": [
+      "ad158f76da46",
+      "f9c947405223",
+      "e6d730b4d0b3",
+      "5f27bc0e4d05"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 14,
+    "outlets": 13
+   },
+   "image": {
+    "url": "https://images.ladepeche.fr/api/v1/images/view/6b223fa5869e569c13012e0c/standard/image.jpg?v=1",
+    "source": "La Dépêche du Midi",
+    "article_url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-premier-meeting-commun-entre-lfi-et-les-ecologistes-on-peut-avoir-un-candidat-de-gauche-au-deuxieme-tour-se-rejouit-marine-13705920.php",
+    "article_id": "bf38c8ecb797"
+   },
+   "id": 385,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-17T16:29:07+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 40.0,
+   "sources": [
+    {
+     "id": "215c577b70ea",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Je ne ferai pas la campagne de LFI\" : pourquoi Stéphane Baly prend ses distances avec les Écologistes",
+     "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/je-ne-ferai-pas-la-campagne-de-lfi-pourquoi-stephane-baly-prend-ses-distances-avec-les-ecologistes-3467153.html",
+     "published_at": "2026-12-16T15:03:38+00:00",
+     "snippet": "Le meeting de La France insoumise à Lille, ce 15 décembre 2026, en présence de Marine Tondelier, deux jours après la validation d'un accord de coalition, a rassemblé plus de 1 200 personnes. Il manquait pourtant un élu de premier plan : Stéphane Baly, premier adjoint écologiste à la mairie de Lille, en désaccord avec cette union. Interview."
+    },
+    {
+     "id": "5f27bc0e4d05",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Il n'y a plus le droit à l'erreur\" : Marine Tondelier met en garde LFI sur l'antisémitisme, l'alliance déjà mise à l'épreuve",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/il-n-y-a-plus-le-droit-a-l-erreur-marine-tondelier-met-en-garde-lfi-sur-l-antisemitisme-l-alliance-deja-mise-a-l-epreuve-2483040.html",
+     "published_at": "2026-12-16T18:19:20+00:00",
+     "snippet": "Après l'approbation de l'accord avec les Insoumis dimanche, la patronne des Écologistes Marine Tondelier a pris part à un meeting commun mardi à Lille. Pour autant, la \"coalition\" a déjà connu des remous : Mediapart a reproché à Jean-Luc Mélenchon des publications antisémites en ligne, des \"erreurs\" selon son équipe. Marine Tondelier a exhorté son nouvel allié à \"un moment de réparation\", tandis que LFI a rejeté toute \"injonction\"."
+    },
+    {
+     "id": "720e7fb43bcd",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Face au risque de l'extrême droite, on ne transige pas\" : les Écologistes entrent en campagne aux côtés de LFI",
+     "url": "https://france3-regions.franceinfo.fr/hauts-de-france/nord-0/lille/face-au-risque-de-l-extreme-droite-on-ne-transige-pas-les-ecologistes-entrent-en-campagne-aux-cotes-de-lfi-3467366.html",
+     "published_at": "2026-12-16T15:44:53+00:00",
+     "snippet": "Plus de 1 200 personnes étaient rassemblées mardi 15 décembre 2026 à Lille, pour le premier meeting commun de La France insoumise et des Écologistes. Deux jours après la validation de leur accord de coalition en vue de la présidentielle de 2027, Marine Tondelier est venue afficher cette union aux côtés des Insoumis."
+    },
+    {
+     "id": "8b7609ced734",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Marine Tondelier met en garde Jean-Luc Mélenchon sur la lutte contre l’antisémitisme",
+     "url": "https://www.huffingtonpost.fr/politique/article/marine-tondelier-met-en-garde-jean-luc-melenchon-dans-la-lutte-contre-l-antisemitisme_374244.html",
+     "published_at": "2026-12-14T16:32:20+00:00",
+     "snippet": "La patronne des Écologistes, qui s’est retirée de la course à la présidentielle, appelle le candidat LFI à avoir des « mots forts, justes et sincères » sur le sujet."
+    },
+    {
+     "id": "8c7ee37945e8",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Accord avec Mélenchon : 70 élus et militants écologistes annoncent leur départ du parti",
+     "url": "https://www.lejdd.fr/politique/accord-avec-melenchon-70-elus-et-militants-ecologistes-annoncent-leur-depart-du-parti-191422",
+     "published_at": "2026-12-15T14:58:10+00:00",
+     "snippet": "Approuvé dimanche par 67 % des adhérents écologistes ayant participé au vote, le ralliement à Jean-Luc Mélenchon provoque une vague de départs au sein du parti de Marine Tondelier. Quelque 70 élus et militants annoncent rejoindre la formation politique créée par Yannick Jadot."
+    },
+    {
+     "id": "948f986b98fe",
+     "name": "Reporterre",
+     "kind": "media",
+     "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
+     "url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon",
+     "published_at": "2026-12-16T15:46:37+00:00",
+     "snippet": "Les Écologistes ont approuvé à 67 %, le 13 décembre, l'accord de coalition avec La France insoumise, entérinant le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Elle a toutefois insisté sur le fait que la « coalition n'est pas une fusion ». Pour la deuxième fois de leur histoire, Les Écologistes ne présenteront pas de candidat à l'élection présidentielle. Après quatre jours de vote, les adhérents du parti au tournesol ont validé, dimanche 13 (…) Lire la suite - Entretien / Politique , Présidentielle"
+    },
+    {
+     "id": "a1722c90f3c8",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+     "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-14T11:36:58+00:00",
+     "snippet": "L’ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, quitte les Écologistes après le ralliement du parti à Jean-Luc Mélenchon pour la présidentielle 2027"
+    },
+    {
+     "id": "a73fbb0fd856",
+     "name": "CNews",
+     "kind": "media",
+     "title": "«L'erreur est humaine» : Jean-Luc Mélenchon répond à Marine Tondelier qui estime qu'il n'a «plus le droit à l'erreur» sur la question de l'antisémitisme",
+     "url": "https://www.cnews.fr/france/2026-12-14/lerreur-est-humaine-jean-luc-melenchon-repond-marine-tondelier-qui-estime-quil-na",
+     "published_at": "2026-12-14T22:21:50+00:00",
+     "snippet": "Jean-Luc Mélenchon a brièvement répondu aux propos de Marine Tondelier lui indiquant ne «plus avoir le droit à l'erreur» sur l'antisémitisme après la révélation de publications antisémites relayées sur ses réseaux sociaux. Jean-Luc Mélenchon n'a-t-il «plus le droit à l'erreur» sur la question de l'antisémitisme, après la révélation de ses republications de messages problématiques sur les réseaux sociaux ? Le leader LFI n'est pas vraiment de cet avis. Le candidat à la présidentielle 2027 a répondu à Marine Tondelier qui lui a conseillé d'être irréprochable sur le sujet. «L'erreur est humaine. \""
+    },
+    {
+     "id": "ad158f76da46",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Marine Tondelier, la directrice de conscience dont Jean-Luc Mélenchon se serait bien passé",
+     "url": "https://www.lopinion.fr/politique/marine-tondelier-la-directrice-de-conscience-dont-jean-luc-melenchon-se-serait-bien-passe",
+     "published_at": "2026-12-15T16:15:00+00:00",
+     "snippet": "A peine ralliée, la cheffe des écologistes demande à son candidat de présenter des excuses aux Français de confession juive qu’il a blessés à maintes reprises. « Nous ne sommes pas là pour faire acte de contrition », réagit-on dans les rangs insoumis."
+    },
+    {
+     "id": "bf38c8ecb797",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : premier meeting commun entre LFI et les écologistes, \"on peut avoir un candidat de gauche au deuxième tour\" se réjouit Marine Tondelier",
+     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-premier-meeting-commun-entre-lfi-et-les-ecologistes-on-peut-avoir-un-candidat-de-gauche-au-deuxieme-tour-se-rejouit-marine-13705920.php",
+     "published_at": "2026-12-16T07:42:55+00:00",
+     "snippet": "La secrétaire nationale des écologistes Marine Tondelier et la députée LFI Clémence Guetté ont tenu un premier meeting commun à Lille, mardi soir, dans le cadre de la campagne de la présidentielle."
+    },
+    {
+     "id": "c93fc23ff81a",
+     "name": "RMC",
+     "kind": "media",
+     "title": "\"On partage plein de valeurs\": militants insoumis et écologistes convaincus par l'union lors du premier meeting commun, à Lille",
+     "url": "https://rmc.bfmtv.com/actualites/politique/on-partage-plein-de-valeurs-militants-insoumis-et-ecologistes-convaincus-par-l-union-lors-du-premier-meeting-commun-a-lille_AV-202612160376.html",
+     "published_at": "2026-12-16T10:30:54+00:00",
+     "snippet": "La cheffe des Écologistes Marine Tondelier a participé à un meeting commun avec LFI, mardi soir, à Lille, deux jours après le ralliement officiel de son parti à la candidature de Jean-Luc Mélenchon. Dans la salle, militants insoumis et écologistes se disent convaincus des bienfaits d'une telle alliance."
+    },
+    {
+     "id": "cd2ac0200e8e",
+     "name": "Le Média",
+     "kind": "media",
+     "title": "Union Écologistes-Mélenchon : les vérités de la porte-parole de Tondelier",
+     "url": "https://www.lemediatv.fr/emissions/2026/union-ecologistes-melenchon-les-verites-de-la-porte-parole-de-tondelier-MnmsZRoxQFy6UuUV-IF6SA",
+     "published_at": "2026-12-16T07:51:00+00:00",
+     "snippet": "« Une responsabilité envers notre génération » : c’est ainsi que Rania Kissi voit l’union avec les Insoumis."
+    },
+    {
+     "id": "e6d730b4d0b3",
+     "name": "Mediapart",
+     "kind": "media",
+     "title": "Après l’accord avec LFI, Les Écologistes veulent surmonter leur «gueule de bois»",
+     "url": "https://www.mediapart.fr/journal/politique/171226/apres-l-accord-avec-lfi-les-ecologistes-veulent-surmonter-leur-gueule-de-bois",
+     "published_at": "2026-12-17T13:51:41+00:00",
+     "snippet": "Désormais engagé derrière Jean-Luc Mélenchon, le parti écologiste doit composer avec les doutes, les débats internes et les rares défections. Marine Tondelier tente d’embarquer les siens et exhorte à n’avoir pas «l’accord honteux»."
+    },
+    {
+     "id": "f9c947405223",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : à Lille, Marine Tondelier en prise de guerre de Jean-Luc Mélenchon",
+     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/reunion-publique-lfi",
+     "published_at": "2026-12-17T12:00:00+00:00",
+     "snippet": "Elle n’était pas la star de la soirée. Plutôt une prise de guerre fièrement exhibée par les Insoumis. Ce 15 décembre, à Lille, la secrétaire nationale des Écologistes, Marine Tondelier,... L’article Présidentielle 2027 : à Lille, Marine Tondelier en prise de guerre de Jean-Luc Mélenchon est apparu en premier sur Valeurs actuelles ."
     }
    ]
   },
