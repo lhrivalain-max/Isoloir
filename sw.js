@@ -1,6 +1,6 @@
 // Hors ligne : le site reste lisible grâce au cache, mais le réseau est toujours interrogé en premier pour avoir la dernière version.
-const CACHE = "isoloir-v31";
-const SHELL = ["./", "index.html", "style.css?v=31", "app.js?v=25", "features.js?v=7", "logo.svg?v=1", "icons/icon-192.png?v=3"];
+const CACHE = "isoloir-v32";
+const SHELL = ["./", "index.html", "style.css?v=32", "app.js?v=25", "features.js?v=7", "logo.svg?v=1", "icons/icon-192.png?v=3"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL)).then(() => self.skipWaiting()));
