@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-17T16:29:26+00:00",
+ "generated_at": "2026-12-17T16:29:30+00:00",
  "posts": [
   {
    "headline": "Hommage à Ginette Kolinka : Macron vise les mots de Jean-Marie Le Pen, devant des élus du RN",
@@ -1464,6 +1464,131 @@
      "url": "https://www.liberation.fr/politique/violences-sexuelles-le-parlement-met-fin-au-devoir-conjugal-20261217_NOZYDHMQ55EUJGYHJOXS5GSHNE/",
      "published_at": "2026-12-17T15:28:54+00:00",
      "snippet": "Saisie par une Française, la CEDH avait condamné la France en janvier 2025, estimant que cette vision du mariage contrevenait à la liberté sexuelle et au droit de disposer de son corps."
+    }
+   ]
+  },
+  {
+   "headline": "Présidentielle : Retailleau demande au Conseil constitutionnel d'avancer les dates du vote",
+   "chapo": "Le candidat LR veut que l'élection ait lieu les 11 et 25 avril 2027, au lieu des 18 avril et 2 mai. En cause : le second tour fixé au lendemain du 1er-Mai.",
+   "points": [
+    {
+     "text": "Les dates prévues : le gouvernement a fixé le premier tour au 18 avril 2027 et le second au 2 mai, le lendemain du 1er-Mai, jour traditionnel de manifestations, rappelle franceinfo.",
+     "sources": [
+      "dabc2effb6f5"
+     ]
+    },
+    {
+     "text": "Ce que demande Retailleau : dans un recours daté du 4 décembre et adressé au président du Conseil constitutionnel Richard Ferrand, il réclame les dimanches 11 et 25 avril 2027, une semaine plus tôt, selon CNews.",
+     "sources": [
+      "edf787e44187"
+     ]
+    },
+    {
+     "text": "Son argument : la veille d'un scrutin, la loi impose une « période de silence électoral » (plus de campagne). Selon lui, les cortèges du 1er-Mai empêcheraient de la respecter et risqueraient de « porter une atteinte grave à la sincérité du scrutin », rapporte BFMTV.",
+     "sources": [
+      "a86ad9c71a29"
+     ]
+    },
+    {
+     "text": "Le fond de sa crainte : « L'expression de la démocratie mérite du calme, mérite de la sérénité », dit-il, inquiet d'« exactions ». Il refuse d'y voir un « hasard » et accuse Emmanuel Macron de vouloir avantager la gauche, selon Le HuffPost.",
+     "sources": [
+      "6c4b7a0292e4"
+     ]
+    },
+    {
+     "text": "Il n'est pas seul : le président du Sénat Gérard Larcher, le RN et Raphaël Glucksmann ont aussi demandé de changer la date, rappelle Le Progrès.",
+     "sources": [
+      "33a7f1dfb526"
+     ]
+    },
+    {
+     "text": "Les syndicats aussi : la CGT et la CFDT critiquent le 2 mai. Marylise Léon (CFDT) parle du « pire scénario possible », avec un « risque de vives tensions », rapporte Le HuffPost.",
+     "sources": [
+      "6c4b7a0292e4"
+     ]
+    },
+    {
+     "text": "Pourquoi c'est compliqué : la Constitution impose de voter entre 20 et 35 jours avant la fin du mandat d'Emmanuel Macron, commencé le 14 mai 2022. Et les vacances de printemps s'étalent du 3 avril au 2 mai selon les zones, souligne BFMTV.",
+     "sources": [
+      "a86ad9c71a29"
+     ]
+    },
+    {
+     "text": "Le contexte : Bruno Retailleau conteste ces dates depuis leur annonce, le 1er juillet. Il est « à la peine dans les sondages », note franceinfo.",
+     "sources": [
+      "dabc2effb6f5"
+     ]
+    },
+    {
+     "text": "Et maintenant ? Le Conseil constitutionnel doit répondre au recours. Bruno Retailleau, lui, n'a cessé de dénoncer une « date de bordélisation » depuis les violences des manifestations du 17 octobre, rappelle CNews.",
+     "sources": [
+      "edf787e44187"
+     ]
+    }
+   ],
+   "perspectives": [],
+   "coverage": {
+    "articles": 5,
+    "outlets": 5
+   },
+   "image": {
+    "url": "https://www.franceinfo.fr/pictures/XKbF1TFFhc5CbgrOe5cdKMdWf48/0x0:4462x2509/432x243/filters:format(jpg)/2026/12/05/6b13c74337726319651485.jpg",
+    "source": "franceinfo",
+    "article_url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D",
+    "article_id": "dabc2effb6f5"
+   },
+   "id": 367,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-17T16:29:30+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.0,
+   "sources": [
+    {
+     "id": "33a7f1dfb526",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Présidentielle 2027. Dates de vote : Bruno Retailleau saisit le Conseil constitutionnel pour les modifier",
+     "url": "https://www.leprogres.fr/elections/2026/12/05/dates-de-vote-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-les-modifier",
+     "published_at": "2026-12-05T08:28:00+00:00",
+     "snippet": "Plusieurs partis demandent à ce que les dates prévues de la présidentielle – 18 avril et 2 mai 2027 – soient modifiées, afin de les éloigner du 1er mai."
+    },
+    {
+     "id": "6c4b7a0292e4",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Bruno Retailleau conteste les dates du scrutin devant le Conseil constitutionnel",
+     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-bruno-retailleau-conteste-les-dates-du-scrutin-devant-le-conseil-constitutionnel_369800.html",
+     "published_at": "2026-12-05T14:25:53+00:00",
+     "snippet": "Le candidat LR à l’Élysée, à la traîne dans les sondages, critique le choix du gouvernement de fixer le 2nd tour au 2 mai, le lendemain de la Fête du Travail."
+    },
+    {
+     "id": "a86ad9c71a29",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "“L’expression de la démocratie mérite du calme”: Bruno Retailleau saisit le Conseil constitutionnel pour avancer les dates de la présidentielle 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/l-expression-de-la-democratie-merite-du-calme-bruno-retailleau-saisit-le-conseil-constitutionnel-pour-avancer-les-dates-de-la-presidentielle-2027_AD-202612050188.html",
+     "published_at": "2026-12-05T08:30:03+00:00",
+     "snippet": "Les deux tours de l'élection présidentielle doivent avoir lieu les 18 avril et 2 mai 2027. Bruno Retailleau plaide pour qu'ils se tiennent chacun une semaine plus tôt, afin que le second tour se tienne avant les manifestations du 1er-Mai."
+    },
+    {
+     "id": "dabc2effb6f5",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Bruno Retailleau saisit le Conseil constitutionnel sur les dates de la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/bruno-retailleau-saisit-le-conseil-constitutionnel-sur-les-dates-de-la-presidentielle_8315901.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-05T08:12:53+00:00",
+     "snippet": "Le candidat des Républicains conteste les dates retenues par le gouvernement avec un second tour fixé au lendemain des manifestations du 1er mai."
+    },
+    {
+     "id": "edf787e44187",
+     "name": "CNews",
+     "kind": "media",
+     "title": "«Ce n'est pas réaliste» : Bruno Retailleau saisit le Conseil Constitutionnel pour changer les dates de la présidentielle",
+     "url": "https://www.cnews.fr/france/2026-12-05/ce-nest-pas-realiste-bruno-retailleau-saisit-le-conseil-constitutionnel-pour",
+     "published_at": "2026-12-05T09:33:52+00:00",
+     "snippet": "Alors que le premier et le deuxième tour de la présidentielle ont été fixés les 18 avril et 2 mai 2027 par le gouvernement, Bruno Retailleau a demandé au Conseil constitutionnel d’avancer le scrutin pour l’éloigner des manifestations du 1er mai. «J’ai l’honneur de contester devant le Conseil constitutionnel la décision par laquelle le Gouvernement, réuni en Conseil des ministres sous la présidence du Président de la République, a décidé de retenir, pour l’élection présidentielle de 2027» le 18 avril pour le premier tour et le 2 mai 2027 pour le deuxième tour, a écrit Bruno Retailleau dans un c"
     }
    ]
   },
