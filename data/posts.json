@@ -1,6 +1,519 @@
 {
- "generated_at": "2026-12-18T11:44:11+00:00",
+ "generated_at": "2026-12-18T17:12:25+00:00",
  "posts": [
+  {
+   "headline": "Manifestations du 19 décembre : 70 000 policiers et gendarmes, cortèges interdits dans les centres-villes, conseil de défense à l'Élysée",
+   "chapo": "Le ministre de l'Intérieur Laurent Nuñez a annoncé jeudi 17 décembre qu'aucune manifestation ne serait tolérée dans les centres-villes ce samedi, dernier week-end avant Noël. 70 000 policiers et gendarmes seront déployés. Emmanuel Macron a réuni vendredi matin un conseil de défense : l'exécutif craint une répétition des violences du 17 octobre.",
+   "points": [
+    {
+     "text": "Lors d'un point presse jeudi, Laurent Nuñez a annoncé que les préfets ne toléreraient « aucune manifestation dans les centres-villes » samedi 19 décembre, ni à proximité des centres commerciaux. 70 000 policiers et gendarmes seront mobilisés dans tout le pays, avec le GIGN, le RAID et la BRI. Le dispositif sera maintenu dimanche, car d'autres rassemblements sont annoncés ce jour-là.",
+     "sources": [
+      "1816adc2a555",
+      "4f59066c3950",
+      "2bc54f9a0106",
+      "1fc87a334e6e",
+      "5a604e860a21"
+     ]
+    },
+    {
+     "text": "Le ministre justifie ce choix par le calendrier : c'est le premier jour des vacances scolaires et un samedi « extrêmement commerçant ». Protéger les commerces des centres-villes et des zones commerciales est son « objectif prioritaire ».",
+     "sources": [
+      "1816adc2a555",
+      "2bc54f9a0106"
+     ]
+    },
+    {
+     "text": "Laurent Nuñez évoque des « appels inquiétants » à « tonalité insurrectionnelle » sur les réseaux sociaux, face auxquels les forces de l'ordre seront « intraitables ». Selon lui, ces appels viennent de l'extrême gauche et de l'ultragauche. Ils parlent de barricades, de blocages de gares et de s'en prendre aux bâtiments publics. Selon le ministre, cité par RFI, « à peu près 70 villes » sont concernées par des appels à la mobilisation.",
+     "sources": [
+      "4f59066c3950",
+      "1816adc2a555",
+      "2bc54f9a0106",
+      "4a4201b4d2cb"
+     ]
+    },
+    {
+     "text": "La mobilisation est appelée par la coordination des gilets jaunes, des organisations de jeunesse, Solidaires et la CGT Paris, contre « la vie chère ». Les gilets jaunes veulent en faire un « acte X » sous le mot d'ordre « Le Noël du peuple ! ». La CFDT, FO et la FSU ne s'y joignent pas.",
+     "sources": [
+      "7efa40745e1e",
+      "af30356aa163",
+      "27781291432f"
+     ]
+    },
+    {
+     "text": "Le pouvoir veut éviter un nouveau 17 octobre. Ce jour-là, entre 565 000 et 800 000 personnes avaient manifesté en France. Les violences en marge des cortèges auraient causé 207 millions d'euros de dommages, selon une estimation de France Assureurs. CNews ajoute que plus de 150 policiers avaient été blessés. Selon L'Opinion, Laurent Nuñez avait alors reconnu un « manque d'anticipation » et proposé sa démission.",
+     "sources": [
+      "73579718fe97",
+      "7efa40745e1e",
+      "c233854901f5",
+      "af30356aa163"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron a présidé vendredi à 10 heures un conseil de défense et de sécurité nationale à l'Élysée. Il en avait déjà réuni un le 23 octobre. La journée de manifestations suivante s'était révélée plus calme qu'attendu, malgré quelques heurts et pillages.",
+     "sources": [
+      "27781291432f",
+      "1fc87a334e6e",
+      "44f4fd8bff78",
+      "af30356aa163"
+     ]
+    },
+    {
+     "text": "À Paris, la préfecture de police a interdit le parcours République-Nation et proposé un rassemblement statique cours de Vincennes, en lisière de la capitale. Les organisateurs ont déposé un recours devant le tribunal administratif, examiné vendredi midi. Pour Alice de Brito, vice-présidente du syndicat étudiant Unef, interdire les manifestations en centre-ville est « une mesure liberticide ».",
+     "sources": [
+      "4a4201b4d2cb",
+      "1fc87a334e6e",
+      "73579718fe97",
+      "c233854901f5"
+     ]
+    },
+    {
+     "text": "Selon un télégramme du ministère de l'Intérieur aux préfets, les mobilisations des dernières semaines « ont connu un essoufflement en intensité comme en nombre de participants ». Ce qu'on ne sait pas encore : la décision du tribunal administratif sur le parcours parisien, et l'ampleur de la mobilisation samedi.",
+     "sources": [
+      "73579718fe97",
+      "1fc87a334e6e",
+      "af30356aa163"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://s.rfi.fr/media/display/1ab38858-fa68-11f1-b342-93f4f5b28d02/w:1024/p:16x9/2026-11-21T165903Z-1503171652-RC2GSOAUSHHV-RTRMADP-3-FRANCE-PROTEST.jpg",
+    "source": "RFI",
+    "article_url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
+    "article_id": "4f59066c3950"
+   },
+   "id": 388,
+   "section": "institutions",
+   "reviewed_at": "2026-12-18T11:42:05+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.4,
+   "sources": [
+    {
+     "id": "1816adc2a555",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif",
+     "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217",
+     "published_at": "2026-12-17T15:14:04+00:00",
+     "snippet": "Le ministre de l’Intérieur a dévoilé jeudi un dispositif de sécurité massif sur l’ensemble du territoire pour ce samedi «extrêmement commerçant». Le gouvernement craint une journée similaire à celle du 17 octobre."
+    },
+    {
+     "id": "1fc87a334e6e",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un Conseil de défense ce vendredi à 10h",
+     "url": "https://www.ici.fr/infos/societe/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10h-5359775?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-18T06:44:18+00:00",
+     "snippet": "Emmanuel Macron préside ce vendredi à 10h un Conseil de défense à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. Le gouvernement redoute une réitération du 17 octobre en raison de nombreux appels à la violence relayés par les réseaux sociaux."
+    },
+    {
+     "id": "27781291432f",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Manifestations du 19 décembre : Macron convoque un conseil de défense",
+     "url": "https://www.la-croix.com/societe/manifestations-du-19-decembre-macron-convoque-un-conseil-de-defense-a-10-h-00-20261218",
+     "published_at": "2026-12-18T06:16:12+00:00",
+     "snippet": "À la veille d’une journée classée à « haut risque » par les autorités, Emmanuel Macron préside vendredi 18 décembre un conseil de défense à l’Élysée, en prévision des mobilisations annoncées ce samedi."
+    },
+    {
+     "id": "2bc54f9a0106",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : \"Il n'y aura aucune manifestation dans les centres-villes\", annonce Laurent Nuñez",
+     "url": "https://www.tf1info.fr/politique/mobilisation-du-19-decembre-il-n-y-aura-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-2483272.html",
+     "published_at": "2026-12-17T16:50:46+00:00",
+     "snippet": "De nouvelles manifestations sont prévues ce samedi 19 décembre dans toute la France. Sur les réseaux, des appels aux pillages et aux violences se sont multipliés à cette occasion. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé, jeudi 17 décembre, que tous les rassemblements en centre-ville seront interdits."
+    },
+    {
+     "id": "44f4fd8bff78",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Emmanuel Macron convoque un conseil de défense en amont de la mobilisation de samedi",
+     "url": "https://www.europe1.fr/politique/emmanuel-macron-convoque-un-conseil-de-defense-en-amont-de-la-mobilisation-de-samedi-1260767?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-18T06:15:00+00:00",
+     "snippet": "Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\". Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, a indiqué à l'AFP la présidence, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges. Le ministre de l'Intérieur Laurent Nuñez a fait état jeudi d'\"appels inquiétants\" à \"tonalit"
+    },
+    {
+     "id": "4a4201b4d2cb",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
+     "published_at": "2026-12-17T14:10:02+00:00",
+     "snippet": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a prévenu que les forces de l’ordre seraient « intraitables »."
+    },
+    {
+     "id": "4f59066c3950",
+     "name": "RFI",
+     "kind": "media",
+     "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
+     "url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
+     "published_at": "2026-12-17T23:18:01+00:00",
+     "snippet": "À la veille de la journée de mobilisation de samedi 19 décembre, la dernière avant Noël, le gouvernement serre la vis. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé le déploiement de 70 000 policiers et gendarmes et l'interdiction de toute manifestation dans les centres-villes. Les autorités craignent une répétition des violences du 17 octobre. Les organisateurs dénoncent une atteinte au droit de manifester."
+    },
+    {
+     "id": "5a604e860a21",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Mobilisations du 19 décembre: Laurent Nuñez annonce l'interdiction des manifestations en centre-ville",
+     "url": "https://www.bfmtv.com/politique/video-mobilisations-du-19-decembre-laurent-nunez-annonce-l-interdiction-des-manifestations-en-centre-ville_VN-202612170642.html",
+     "published_at": "2026-12-17T15:41:56+00:00",
+     "snippet": "Lors de sa conférence de presse, Laurent Nuñez annonce qu'\"aucune manifestation dans les centres-villes\" ne sera autorisée. Celles qui sont déclarées se verront proposer un autre point de ralliement, pour une mobilisation statique."
+    },
+    {
+     "id": "73579718fe97",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Crise sociale. Mobilisation de samedi 19 : Emmanuel Macron convoque un conseil de défense ce vendredi matin",
+     "url": "https://www.republicain-lorrain.fr/social/2026/12/18/mobilisation-de-samedi-19-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-matin",
+     "published_at": "2026-12-18T06:15:00+00:00",
+     "snippet": "Le gouvernement craint une mobilisation importante ce samedi, lors de la nouvelle mobilisation notamment des Gilets jaunes. Emmanuel Macron convoque un conseil de défense à 10h ce vendredi."
+    },
+    {
+     "id": "7efa40745e1e",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un conseil de défense ce vendredi",
+     "url": "https://www.cnews.fr/france/2026-12-18/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce",
+     "published_at": "2026-12-18T06:08:29+00:00",
+     "snippet": "A la veille d'une journée de manifestations classée à «haut risque» par les autorités, Emmanuel Macron présidera ce vendredi à 10 h un conseil de défense et de sécurité nationale à l'Élysée. L'exécutif redoute une réédition du 17 octobre. La crainte d'un nouveau déferlement de violences. A la veille d'une nouvelle journée de mobilisation contre la vie chère que les autorités juge à «haut risque», Emmanuel Macron préside ce vendredi matin à 10h un conseil de défense et de sécurité nationale à l'Élysée, a annoncé la présidence à l'AFP. Pour l'exécutif, l'objectif est clair : éviter un nouveau 17"
+    },
+    {
+     "id": "af30356aa163",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : manifestations classées à \"haut risque\"... Emmanuel Macron convoque un conseil de défense",
+     "url": "https://www.lindependant.fr/2026/12/18/mobilisation-du-19-decembre-manifestations-classees-a-haut-risque-emmanuel-macron-convoque-un-conseil-de-defense-13709736.php",
+     "published_at": "2026-12-18T07:13:18+00:00",
+     "snippet": "Emmanuel Macron présidera ce vendredi un conseil de défense à l'Élysée, en amont d'une journée de manifestations à \"haut risque\" samedi. Face à des appels insurrectionnels sur les réseaux sociaux, 70 000 policiers et..."
+    },
+    {
+     "id": "c233854901f5",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "19 décembre : l'Elysée convoque un conseil de défense à la veille d'une journée à « haut risque »",
+     "url": "https://www.lopinion.fr/politique/19-decembre-lelysee-convoque-un-conseil-de-defense-a-la-veille-dune-journee-a-haut-risque",
+     "published_at": "2026-12-18T08:00:48+00:00",
+     "snippet": "L'exécutif redoute que les cortèges de samedi, premier jour des vacances de Noël, virent au chaos comme ceux du 17 octobre, qui ouvraient les congés de la Toussaint. Le cadre a été posé dès jeudi par Laurent Nuñez"
+    }
+   ]
+  },
+  {
+   "headline": "Sondages présidentielle : Le Pen en tête, Mélenchon et Lisnard à égalité pour la 2e place, trois enquêtes en désaccord sur le second tour",
+   "chapo": "Trois sondages publiés du 15 au 17 décembre placent Marine Le Pen loin devant au premier tour, entre 31 % et 35,5 %. Derrière, Jean-Luc Mélenchon et David Lisnard se disputent la qualification. Au second tour face à Le Pen, Lisnard gagne dans un sondage et perd dans les deux autres.",
+   "points": [
+    {
+     "text": "Le sondage YouGov pour Le HuffPost, publié jeudi 17 décembre, donne Marine Le Pen à 31 % au premier tour. Jean-Luc Mélenchon et David Lisnard sont à égalité, à 15 % chacun. Raphaël Glucksmann suit avec 12 %. Lisnard gagne 6 points par rapport à la vague du 17 novembre, Mélenchon en perd 4.",
+     "sources": [
+      "21c4180d290b",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Le sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié mercredi 16 décembre, teste plusieurs listes de candidats. Marine Le Pen y obtient entre 31,5 % et 35,5 %, Jean-Luc Mélenchon entre 19 % et 21,5 %. David Lisnard ne passe devant Mélenchon que s'il est le seul candidat de la droite et du centre : 23 % contre 21,5 %.",
+     "sources": [
+      "facc2bb0069c",
+      "cad89506560f"
+     ]
+    },
+    {
+     "text": "Les médias lisent ce sondage Ifop différemment. Pour Valeurs actuelles et BFMTV, David Lisnard « marque le pas » ou « cale » après plusieurs semaines de hausse : il recule pour la première fois, à 18,5 % dans un des scénarios. Le HuffPost, à partir de son sondage YouGov, estime au contraire qu'il « continue de creuser l'écart » avec ses concurrents de droite.",
+     "sources": [
+      "facc2bb0069c",
+      "bb9c35b83887",
+      "21c4180d290b"
+     ]
+    },
+    {
+     "text": "Un troisième sondage, OpinionWay pour CNews publié le 15 décembre, place Jean-Luc Mélenchon à 19 % et David Lisnard à 18 %, selon Toute l'Europe. D'après l'agrégateur de ce site, qui fait la moyenne des enquêtes, Marine Le Pen est à 32,5 %, Mélenchon à 18,5 %, Lisnard à 15,8 %, Glucksmann à 11,9 % et Édouard Philippe à 9,1 %.",
+     "sources": [
+      "cad89506560f"
+     ]
+    },
+    {
+     "text": "Au second tour, les trois sondages ne disent pas la même chose pour un duel entre Le Pen et Lisnard. Ifop donne Marine Le Pen gagnante à 51 % contre 49 %, alors que les deux étaient à égalité une semaine plus tôt. YouGov la donne gagnante à 53 % contre 47 %. OpinionWay donne Lisnard gagnant à 51 % contre 49 %, un écart inférieur à la marge d'erreur.",
+     "sources": [
+      "cad89506560f",
+      "facc2bb0069c",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Face à Jean-Luc Mélenchon, Marine Le Pen l'emporterait largement : 66 % contre 34 % selon Ifop, 67 % contre 33 % selon YouGov. Face à Édouard Philippe, elle obtiendrait 57 % (Ifop) ou 58 % (YouGov).",
+     "sources": [
+      "facc2bb0069c",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Plus bas, Édouard Philippe recule dans les deux enquêtes : il est à 5 % chez YouGov quand tous les candidats de droite et du centre se présentent. Gabriel Attal et Bruno Retailleau sont sous les 5 %. Pour l'éditorialiste de LCI Christophe Barbier, Raphaël Glucksmann peut encore progresser s'il gagne des voix dans les catégories populaires, où il est entre 5 et 7 %.",
+     "sources": [
+      "21c4180d290b",
+      "aae11d19a8ea"
+     ]
+    },
+    {
+     "text": "Un sondage est une photographie du moment, pas une prévision. La marge d'erreur va de 1,4 à 2,5 points pour l'Ifop (1 605 inscrits interrogés en ligne du 14 au 16 décembre). Dans OpinionWay, 36 % des personnes interrogées ne donnent pas de choix pour le duel Lisnard-Le Pen. Ce qu'on ne sait pas encore : si Marine Le Pen pourra se présenter, son éligibilité dépendant encore de la justice. Le premier tour est prévu le 18 avril 2027.",
+     "sources": [
+      "a5ef2ce9f449",
+      "cad89506560f"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://images.lindependant.fr/api/v1/images/view/6b23c8011e2c1172c20dc893/standard/image.jpg?v=1",
+    "source": "L'Indépendant",
+    "article_url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
+    "article_id": "4a2fa43bf085"
+   },
+   "id": 389,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-18T11:42:11+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.46,
+   "sources": [
+    {
+     "id": "21c4180d290b",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Dans notre sondage pour la présidentielle, le match est toujours aussi serré pour la deuxième place",
+     "url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "published_at": "2026-12-17T09:48:07+00:00",
+     "snippet": "Avec la forte poussée de David Lisnard et le léger tassement de Jean-Luc Mélenchon, le jeu est très ouvert pour la qualification au second tour."
+    },
+    {
+     "id": "4a2fa43bf085",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "SONDAGE. Présidentielle 2027 : Lisnard recolle à Mélenchon, Glucksmann en embuscade",
+     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
+     "published_at": "2026-12-17T11:35:11+00:00",
+     "snippet": "Selon le dernier sondage YouGov du 15 décembre , Marine Le Pen fait toujours la cours een tête. Mais derrière, ça se reserre."
+    },
+    {
+     "id": "a5ef2ce9f449",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "SONDAGE. Présidentielle 2027 : Marine Le Pen toujours en tête avec une large victoire prévue face à Jean-Luc Mélenchon au second tour",
+     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-marine-le-pen-en-tete-toujours-en-tete-avec-une-large-victoire-prevue-face-a-jean-luc-melenchon-au-second-tour-13707826.php",
+     "published_at": "2026-12-17T08:47:53+00:00",
+     "snippet": "Marine Le Pen, candidate du RN, dominerait la course présidentielle avec 31,5 % à 35,5 % des intentions de vote, selon un sondage Ifop publié mercredi 16 décembre. Jean-Luc Mélenchon et David Lisnard se disputeraient,..."
+    },
+    {
+     "id": "aae11d19a8ea",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Rien n'est impossible\" : après le phénomène Lisnard, le phénomène Glucksmann ? L'analyse de Christophe Barbier",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-rien-n-est-impossible-apres-le-phenomene-lisnard-le-phenomene-glucksmann-l-analyse-de-christophe-barbier-2483153.html",
+     "published_at": "2026-12-17T10:21:40+00:00",
+     "snippet": "Marine Le Pen, Jean-Luc Mélenchon et David Lisnard restent les mieux placés dans la course à l'Élysée, selon le dernier sondage Ifop-Fiducial pour LCI, \"Le Figaro\" et Sud Radio. Mais Raphaël Glucksmann n'a pas dit son dernier mot. Christophe Barbier, éditorialiste politique LCI, analyse la trajectoire du candidat socio-démocrate."
+    },
+    {
+     "id": "bb9c35b83887",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "L'ÉDITO POLITIQUE - Présidentielle: David Lisnard cale dans un nouveau sondage, tandis que la gauche retrouve des couleurs",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-david-lisnard-cale-dans-un-nouveau-sondage-tandis-que-la-gauche-retrouve-des-couleurs_VN-202612170339.html",
+     "published_at": "2026-12-17T09:11:38+00:00",
+     "snippet": "David Lisnard cale dans un nouveau sondage Ifop pour LCI, Le Figaro et Sud Radio, en étant crédité de 17% d'intention de vote au premier tour. Dans le même temps, Marine Le Pen (31,5%) progresse d'un demi point, Jean-Luc Mélenchon d'un point (19%), tandis que Raphaël Glucksmann (11,5%) progresse d'un point et demi."
+    },
+    {
+     "id": "cad89506560f",
+     "name": "Toute l'Europe",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
+     "published_at": "2026-12-18T09:26:32+00:00",
+     "snippet": "Les écarts dans les intentions de vote se resserrent. Alors que le premier tour de l'élection présidentielle devrait avoir lieu le dimanche 18 avril 2027 si la date est maintenue, Jean-Luc Mélenchon et David Lisnard apparaissent désormais au coude-à-coude dans plusieurs enquêtes. Marine Le Pen, dont l'éligibilité dépend encore de la décision de la Cour […] L’article Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon est apparu en premier sur Touteleurope.eu ."
+    },
+    {
+     "id": "facc2bb0069c",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage",
+     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-marque-le-pas-et-sinclinerait-face-a-marine-le-pen-au-second-tour-selon-un-sondage",
+     "published_at": "2026-12-17T08:30:48+00:00",
+     "snippet": "Après plusieurs semaines de progression, David Lisnard connaît son premier coup d’arrêt dans les intentions de vote pour la présidentielle de 2027, selon un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. L’article Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage est apparu en premier sur Valeurs actuelles ."
+    }
+   ]
+  },
+  {
+   "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
+   "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
+   "points": [
+    {
+     "text": "Jeudi 17 décembre, l'entourage d'Emmanuel Macron a confirmé à l'AFP que l'Élysée avait contacté Hamza, un collégien de 14 ans surnommé « la Douane », pour « évoquer sa situation ». L'information avait d'abord été publiée par Le Figaro. Le soir même, sur BFMTV, l'adolescent a affirmé avoir obtenu un rendez-vous au palais mardi, en vue d'un stage de trois semaines dans les cuisines.",
+     "sources": [
+      "5189de696729",
+      "3f527d0f42ad",
+      "46e37c0cf727",
+      "6bac1ec6e433"
+     ]
+    },
+    {
+     "text": "Selon son récit, il a croisé le couple présidentiel sur les Champs-Élysées, près du marché de Noël. D'abord arrêté par un garde du corps, il dit avoir présenté ses condoléances à Brigitte Macron, dont le frère est mort fin novembre. Elle lui aurait demandé ce qu'il voulait faire plus tard : un CAP cuisine. Emmanuel Macron lui aurait ensuite fait remettre la carte d'une collaboratrice de l'Élysée.",
+     "sources": [
+      "3f527d0f42ad",
+      "46e37c0cf727",
+      "6bac1ec6e433"
+     ]
+    },
+    {
+     "text": "Vendredi, l'Élysée a nuancé ce récit auprès de TF1-LCI. Le président l'a « croisé par hasard » et, comme pour toute demande de ce type, a saisi ses équipes. La demande « est instruite techniquement et administrativement comme à chaque fois », mais rien n'a encore abouti : l'Élysée ne confirme ni rendez-vous d'embauche ni stage.",
+     "sources": [
+      "d1bc076d04be",
+      "b681d1f1d7e2"
+     ]
+    },
+    {
+     "text": "L'adolescent s'est fait connaître pendant les canicules de l'été avec des vidéos tournées au canal Saint-Martin, à Paris, vues des millions de fois. Il y menaçait d'arroser au pistolet à eau les passants qui ne payaient pas un « péage ». Selon Le Figaro, repris par l'AFP, il était connu de la police pour une dizaine de faits mineurs, dont des outrages à agents. Franceinfo précise qu'il n'a fait l'objet d'aucune condamnation. Sur BFMTV, il a nié avoir réclamé de l'argent.",
+     "sources": [
+      "3f527d0f42ad",
+      "a677f0e6c41d",
+      "3e99d657d06b"
+     ]
+    },
+    {
+     "text": "Plusieurs candidats et responsables de droite et du RN ont critiqué l'Élysée. Jordan Bardella, président du RN, a écrit sur X : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Eric Ciotti a accusé la présidence de « promouvoir la délinquance ». David Lisnard, candidat de Nouvelle Énergie, a dénoncé une « prime à l'irrespect des règles ».",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "Marion Maréchal a jugé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Élysée ». La critique vient aussi de la gauche : le maire socialiste de Montpellier, Michaël Delafosse, a trouvé « absolument lamentable » qu'il soit en stage après s'être fait connaître par des incivilités.",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "François Bayrou, ancien Premier ministre, a pris la défense de l'adolescent. Il a déclaré qu'il aurait « pris Hamza en stage », en ajoutant que tous ses exploits n'étaient pas recommandables mais qu'il trouvait qu'il avait « quelque chose ».",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le rendez-vous de mardi aura lieu et débouchera sur un stage. Pour l'Élysée, ce « type d'échange se présente régulièrement » lors des déplacements du président.",
+     "sources": [
+      "d1bc076d04be",
+      "3f527d0f42ad"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1453x817_crop/2026/12/17/084f8a4bda75d4be9d8baf9ddea17b396dadb92557cd22e5a0b220eb417a4d5b.jpg",
+    "source": "Le Figaro",
+    "article_url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
+    "article_id": "5189de696729"
+   },
+   "id": 387,
+   "section": "institutions",
+   "reviewed_at": "2026-12-18T11:41:58+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 23.59,
+   "sources": [
+    {
+     "id": "3e99d657d06b",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "En promenade avec Brigitte Macron, le président sollicité par Hamza \"la Douane\", l'agitateur du canal Saint-Martin, pour lui trouver un stage",
+     "url": "https://www.ladepeche.fr/2026/12/17/en-promenade-avec-brigitte-macron-le-president-sollicite-par-hamza-la-douane-lagitateur-du-canal-saint-martin-pour-lui-trouver-un-stage-13708696.php",
+     "published_at": "2026-12-17T15:47:07+00:00",
+     "snippet": "Lors d'une promenade sur les Champs-Élysées, Emmanuel Macron a été abordé par Hamza F., un adolescent de 14 ans connu sur les réseaux sociaux. Le jeune, surnommé \"Hamza la Douane\", a demandé au président de l'aider à..."
+    },
+    {
+     "id": "3f527d0f42ad",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
+     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
+     "published_at": "2026-12-18T06:34:56+00:00",
+     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
+    },
+    {
+     "id": "46e37c0cf727",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "VIDÉO Il a abordé le couple Macron et demandé un stage : à 14 ans, Hamza \"la douane\" contacté par l’Elysée pour intégrer ses cuisines",
+     "url": "https://www.midilibre.fr/2026/12/18/video-il-a-aborde-le-couple-macron-et-demande-un-stage-a-14-ans-hamza-la-douane-contacte-par-lelysee-pour-integrer-ses-cuisines-13709902.php",
+     "published_at": "2026-12-18T09:53:23+00:00",
+     "snippet": "Hamza, 14 ans, affirme avoir rendez-vous mardi à l’Elysée en vue d’un stage en cuisine après avoir abordé le couple Macron. L’entourage du président confirme l’avoir contacté pour \"évoquer sa situation\". Ses vidéos de..."
+    },
+    {
+     "id": "4ff22cdef090",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
+     "published_at": "2026-12-18T08:43:07+00:00",
+     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
+    },
+    {
+     "id": "5189de696729",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "D’une rencontre sur les Champs-Élysées à une demande de stage, l’incroyable histoire d’Emmanuel Macron et « Hamza la Douane »",
+     "url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
+     "published_at": "2026-12-17T14:26:02+00:00",
+     "snippet": "INFO LE FIGARO - Défavorablement connu des services de police, le collégien qui a défrayé la chronique estivale avec ses vidéos aux abords du canal Saint-Martin a croisé le chef de l’État dans Paris et a sollicité son aide pour du travail."
+    },
+    {
+     "id": "6bac1ec6e433",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Paris : Hamza « la douane » a eu une réponse de l’Élysée en vue d’un stage après avoir abordé les Macron",
+     "url": "https://www.20minutes.fr/politique/4270821-20261217-paris-hamza-douane-contacte-elysee-vue-stage-cuisine-apres-avoir-aborde-macron?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-17T19:49:17+00:00",
+     "snippet": "L’adolescent, qui s’est fait remarquer cet été pendant la canicule, a abordé le couple Macron aux abords du marché de Noël et a obtenu un rendez-vous avec une collaboratrice du palais présidentiel"
+    },
+    {
+     "id": "a677f0e6c41d",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-18T08:39:24+00:00",
+     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
+    },
+    {
+     "id": "b681d1f1d7e2",
+     "name": "Planet",
+     "kind": "media",
+     "title": "Le célèbre \"Hamza la Douane\" convié à faire un stage à l'Elysée par le couple Macron !",
+     "url": "https://www.planet.fr/le-celebre-hamza-la-douane-convie-a-faire-un-stage-a-lelysee-par-le-couple-macron.3000950.817021.html",
+     "published_at": "2026-12-18T08:13:03+00:00",
+     "snippet": "L'invitation d'un adolescent multirécidiviste pour un entretien en vue d'un stage aux cuisines de l'Élysée déclenche une vive tempête politique."
+    },
+    {
+     "id": "d1bc076d04be",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
+     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
+     "published_at": "2026-12-18T10:27:18+00:00",
+     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
+    }
+   ]
+  },
   {
    "headline": "Hommage à Ginette Kolinka : Macron vise les mots de Jean-Marie Le Pen, devant des élus du RN",
    "chapo": "Emmanuel Macron a rendu hommage jeudi 17 décembre à Ginette Kolinka, rescapée d'Auschwitz-Birkenau. Dans son discours, il a dénoncé une phrase du fondateur du Front national sur les chambres à gaz. Deux élus du Rassemblement national (RN) étaient présents, contre le souhait de la famille.",
@@ -90,7 +603,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.2,
+   "score": 19.71,
    "sources": [
     {
      "id": "0180efc18713",
@@ -239,374 +752,6 @@
    ]
   },
   {
-   "headline": "Manifestations du 19 décembre : 70 000 policiers et gendarmes, cortèges interdits dans les centres-villes, conseil de défense à l'Élysée",
-   "chapo": "Le ministre de l'Intérieur Laurent Nuñez a annoncé jeudi 17 décembre qu'aucune manifestation ne serait tolérée dans les centres-villes ce samedi, dernier week-end avant Noël. 70 000 policiers et gendarmes seront déployés. Emmanuel Macron a réuni vendredi matin un conseil de défense : l'exécutif craint une répétition des violences du 17 octobre.",
-   "points": [
-    {
-     "text": "Lors d'un point presse jeudi, Laurent Nuñez a annoncé que les préfets ne toléreraient « aucune manifestation dans les centres-villes » samedi 19 décembre, ni à proximité des centres commerciaux. 70 000 policiers et gendarmes seront mobilisés dans tout le pays, avec le GIGN, le RAID et la BRI. Le dispositif sera maintenu dimanche, car d'autres rassemblements sont annoncés ce jour-là.",
-     "sources": [
-      "1816adc2a555",
-      "4f59066c3950",
-      "2bc54f9a0106",
-      "1fc87a334e6e",
-      "5a604e860a21"
-     ]
-    },
-    {
-     "text": "Le ministre justifie ce choix par le calendrier : c'est le premier jour des vacances scolaires et un samedi « extrêmement commerçant ». Protéger les commerces des centres-villes et des zones commerciales est son « objectif prioritaire ».",
-     "sources": [
-      "1816adc2a555",
-      "2bc54f9a0106"
-     ]
-    },
-    {
-     "text": "Laurent Nuñez évoque des « appels inquiétants » à « tonalité insurrectionnelle » sur les réseaux sociaux, face auxquels les forces de l'ordre seront « intraitables ». Selon lui, ces appels viennent de l'extrême gauche et de l'ultragauche. Ils parlent de barricades, de blocages de gares et de s'en prendre aux bâtiments publics. Selon le ministre, cité par RFI, « à peu près 70 villes » sont concernées par des appels à la mobilisation.",
-     "sources": [
-      "4f59066c3950",
-      "1816adc2a555",
-      "2bc54f9a0106",
-      "4a4201b4d2cb"
-     ]
-    },
-    {
-     "text": "La mobilisation est appelée par la coordination des gilets jaunes, des organisations de jeunesse, Solidaires et la CGT Paris, contre « la vie chère ». Les gilets jaunes veulent en faire un « acte X » sous le mot d'ordre « Le Noël du peuple ! ». La CFDT, FO et la FSU ne s'y joignent pas.",
-     "sources": [
-      "7efa40745e1e",
-      "af30356aa163",
-      "27781291432f"
-     ]
-    },
-    {
-     "text": "Le pouvoir veut éviter un nouveau 17 octobre. Ce jour-là, entre 565 000 et 800 000 personnes avaient manifesté en France. Les violences en marge des cortèges auraient causé 207 millions d'euros de dommages, selon une estimation de France Assureurs. CNews ajoute que plus de 150 policiers avaient été blessés. Selon L'Opinion, Laurent Nuñez avait alors reconnu un « manque d'anticipation » et proposé sa démission.",
-     "sources": [
-      "73579718fe97",
-      "7efa40745e1e",
-      "c233854901f5",
-      "af30356aa163"
-     ]
-    },
-    {
-     "text": "Emmanuel Macron a présidé vendredi à 10 heures un conseil de défense et de sécurité nationale à l'Élysée. Il en avait déjà réuni un le 23 octobre. La journée de manifestations suivante s'était révélée plus calme qu'attendu, malgré quelques heurts et pillages.",
-     "sources": [
-      "27781291432f",
-      "1fc87a334e6e",
-      "44f4fd8bff78",
-      "af30356aa163"
-     ]
-    },
-    {
-     "text": "À Paris, la préfecture de police a interdit le parcours République-Nation et proposé un rassemblement statique cours de Vincennes, en lisière de la capitale. Les organisateurs ont déposé un recours devant le tribunal administratif, examiné vendredi midi. Pour Alice de Brito, vice-présidente du syndicat étudiant Unef, interdire les manifestations en centre-ville est « une mesure liberticide ».",
-     "sources": [
-      "4a4201b4d2cb",
-      "1fc87a334e6e",
-      "73579718fe97",
-      "c233854901f5"
-     ]
-    },
-    {
-     "text": "Selon un télégramme du ministère de l'Intérieur aux préfets, les mobilisations des dernières semaines « ont connu un essoufflement en intensité comme en nombre de participants ». Ce qu'on ne sait pas encore : la décision du tribunal administratif sur le parcours parisien, et l'ampleur de la mobilisation samedi.",
-     "sources": [
-      "73579718fe97",
-      "1fc87a334e6e",
-      "af30356aa163"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 10
-   },
-   "image": {
-    "url": "https://s.rfi.fr/media/display/1ab38858-fa68-11f1-b342-93f4f5b28d02/w:1024/p:16x9/2026-11-21T165903Z-1503171652-RC2GSOAUSHHV-RTRMADP-3-FRANCE-PROTEST.jpg",
-    "source": "RFI",
-    "article_url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
-    "article_id": "4f59066c3950"
-   },
-   "id": 388,
-   "section": "institutions",
-   "reviewed_at": "2026-12-18T11:42:05+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 29.96,
-   "sources": [
-    {
-     "id": "1816adc2a555",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif",
-     "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217",
-     "published_at": "2026-12-17T15:14:04+00:00",
-     "snippet": "Le ministre de l’Intérieur a dévoilé jeudi un dispositif de sécurité massif sur l’ensemble du territoire pour ce samedi «extrêmement commerçant». Le gouvernement craint une journée similaire à celle du 17 octobre."
-    },
-    {
-     "id": "1fc87a334e6e",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un Conseil de défense ce vendredi à 10h",
-     "url": "https://www.ici.fr/infos/societe/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10h-5359775?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-18T06:44:18+00:00",
-     "snippet": "Emmanuel Macron préside ce vendredi à 10h un Conseil de défense à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. Le gouvernement redoute une réitération du 17 octobre en raison de nombreux appels à la violence relayés par les réseaux sociaux."
-    },
-    {
-     "id": "27781291432f",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Manifestations du 19 décembre : Macron convoque un conseil de défense",
-     "url": "https://www.la-croix.com/societe/manifestations-du-19-decembre-macron-convoque-un-conseil-de-defense-a-10-h-00-20261218",
-     "published_at": "2026-12-18T06:16:12+00:00",
-     "snippet": "À la veille d’une journée classée à « haut risque » par les autorités, Emmanuel Macron préside vendredi 18 décembre un conseil de défense à l’Élysée, en prévision des mobilisations annoncées ce samedi."
-    },
-    {
-     "id": "2bc54f9a0106",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : \"Il n'y aura aucune manifestation dans les centres-villes\", annonce Laurent Nuñez",
-     "url": "https://www.tf1info.fr/politique/mobilisation-du-19-decembre-il-n-y-aura-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-2483272.html",
-     "published_at": "2026-12-17T16:50:46+00:00",
-     "snippet": "De nouvelles manifestations sont prévues ce samedi 19 décembre dans toute la France. Sur les réseaux, des appels aux pillages et aux violences se sont multipliés à cette occasion. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé, jeudi 17 décembre, que tous les rassemblements en centre-ville seront interdits."
-    },
-    {
-     "id": "44f4fd8bff78",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Emmanuel Macron convoque un conseil de défense en amont de la mobilisation de samedi",
-     "url": "https://www.europe1.fr/politique/emmanuel-macron-convoque-un-conseil-de-defense-en-amont-de-la-mobilisation-de-samedi-1260767?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-18T06:15:00+00:00",
-     "snippet": "Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\". Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, a indiqué à l'AFP la présidence, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges. Le ministre de l'Intérieur Laurent Nuñez a fait état jeudi d'\"appels inquiétants\" à \"tonalit"
-    },
-    {
-     "id": "4a4201b4d2cb",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
-     "published_at": "2026-12-17T14:10:02+00:00",
-     "snippet": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a prévenu que les forces de l’ordre seraient « intraitables »."
-    },
-    {
-     "id": "4f59066c3950",
-     "name": "RFI",
-     "kind": "media",
-     "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
-     "url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
-     "published_at": "2026-12-17T23:18:01+00:00",
-     "snippet": "À la veille de la journée de mobilisation de samedi 19 décembre, la dernière avant Noël, le gouvernement serre la vis. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé le déploiement de 70 000 policiers et gendarmes et l'interdiction de toute manifestation dans les centres-villes. Les autorités craignent une répétition des violences du 17 octobre. Les organisateurs dénoncent une atteinte au droit de manifester."
-    },
-    {
-     "id": "5a604e860a21",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Mobilisations du 19 décembre: Laurent Nuñez annonce l'interdiction des manifestations en centre-ville",
-     "url": "https://www.bfmtv.com/politique/video-mobilisations-du-19-decembre-laurent-nunez-annonce-l-interdiction-des-manifestations-en-centre-ville_VN-202612170642.html",
-     "published_at": "2026-12-17T15:41:56+00:00",
-     "snippet": "Lors de sa conférence de presse, Laurent Nuñez annonce qu'\"aucune manifestation dans les centres-villes\" ne sera autorisée. Celles qui sont déclarées se verront proposer un autre point de ralliement, pour une mobilisation statique."
-    },
-    {
-     "id": "73579718fe97",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Crise sociale. Mobilisation de samedi 19 : Emmanuel Macron convoque un conseil de défense ce vendredi matin",
-     "url": "https://www.republicain-lorrain.fr/social/2026/12/18/mobilisation-de-samedi-19-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-matin",
-     "published_at": "2026-12-18T06:15:00+00:00",
-     "snippet": "Le gouvernement craint une mobilisation importante ce samedi, lors de la nouvelle mobilisation notamment des Gilets jaunes. Emmanuel Macron convoque un conseil de défense à 10h ce vendredi."
-    },
-    {
-     "id": "7efa40745e1e",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un conseil de défense ce vendredi",
-     "url": "https://www.cnews.fr/france/2026-12-18/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce",
-     "published_at": "2026-12-18T06:08:29+00:00",
-     "snippet": "A la veille d'une journée de manifestations classée à «haut risque» par les autorités, Emmanuel Macron présidera ce vendredi à 10 h un conseil de défense et de sécurité nationale à l'Élysée. L'exécutif redoute une réédition du 17 octobre. La crainte d'un nouveau déferlement de violences. A la veille d'une nouvelle journée de mobilisation contre la vie chère que les autorités juge à «haut risque», Emmanuel Macron préside ce vendredi matin à 10h un conseil de défense et de sécurité nationale à l'Élysée, a annoncé la présidence à l'AFP. Pour l'exécutif, l'objectif est clair : éviter un nouveau 17"
-    },
-    {
-     "id": "af30356aa163",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : manifestations classées à \"haut risque\"... Emmanuel Macron convoque un conseil de défense",
-     "url": "https://www.lindependant.fr/2026/12/18/mobilisation-du-19-decembre-manifestations-classees-a-haut-risque-emmanuel-macron-convoque-un-conseil-de-defense-13709736.php",
-     "published_at": "2026-12-18T07:13:18+00:00",
-     "snippet": "Emmanuel Macron présidera ce vendredi un conseil de défense à l'Élysée, en amont d'une journée de manifestations à \"haut risque\" samedi. Face à des appels insurrectionnels sur les réseaux sociaux, 70 000 policiers et..."
-    },
-    {
-     "id": "c233854901f5",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "19 décembre : l'Elysée convoque un conseil de défense à la veille d'une journée à « haut risque »",
-     "url": "https://www.lopinion.fr/politique/19-decembre-lelysee-convoque-un-conseil-de-defense-a-la-veille-dune-journee-a-haut-risque",
-     "published_at": "2026-12-18T08:00:48+00:00",
-     "snippet": "L'exécutif redoute que les cortèges de samedi, premier jour des vacances de Noël, virent au chaos comme ceux du 17 octobre, qui ouvraient les congés de la Toussaint. Le cadre a été posé dès jeudi par Laurent Nuñez"
-    }
-   ]
-  },
-  {
-   "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
-   "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
-   "points": [
-    {
-     "text": "Jeudi 17 décembre, l'entourage d'Emmanuel Macron a confirmé à l'AFP que l'Élysée avait contacté Hamza, un collégien de 14 ans surnommé « la Douane », pour « évoquer sa situation ». L'information avait d'abord été publiée par Le Figaro. Le soir même, sur BFMTV, l'adolescent a affirmé avoir obtenu un rendez-vous au palais mardi, en vue d'un stage de trois semaines dans les cuisines.",
-     "sources": [
-      "5189de696729",
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Selon son récit, il a croisé le couple présidentiel sur les Champs-Élysées, près du marché de Noël. D'abord arrêté par un garde du corps, il dit avoir présenté ses condoléances à Brigitte Macron, dont le frère est mort fin novembre. Elle lui aurait demandé ce qu'il voulait faire plus tard : un CAP cuisine. Emmanuel Macron lui aurait ensuite fait remettre la carte d'une collaboratrice de l'Élysée.",
-     "sources": [
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Vendredi, l'Élysée a nuancé ce récit auprès de TF1-LCI. Le président l'a « croisé par hasard » et, comme pour toute demande de ce type, a saisi ses équipes. La demande « est instruite techniquement et administrativement comme à chaque fois », mais rien n'a encore abouti : l'Élysée ne confirme ni rendez-vous d'embauche ni stage.",
-     "sources": [
-      "d1bc076d04be",
-      "b681d1f1d7e2"
-     ]
-    },
-    {
-     "text": "L'adolescent s'est fait connaître pendant les canicules de l'été avec des vidéos tournées au canal Saint-Martin, à Paris, vues des millions de fois. Il y menaçait d'arroser au pistolet à eau les passants qui ne payaient pas un « péage ». Selon Le Figaro, repris par l'AFP, il était connu de la police pour une dizaine de faits mineurs, dont des outrages à agents. Franceinfo précise qu'il n'a fait l'objet d'aucune condamnation. Sur BFMTV, il a nié avoir réclamé de l'argent.",
-     "sources": [
-      "3f527d0f42ad",
-      "a677f0e6c41d",
-      "3e99d657d06b"
-     ]
-    },
-    {
-     "text": "Plusieurs candidats et responsables de droite et du RN ont critiqué l'Élysée. Jordan Bardella, président du RN, a écrit sur X : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Eric Ciotti a accusé la présidence de « promouvoir la délinquance ». David Lisnard, candidat de Nouvelle Énergie, a dénoncé une « prime à l'irrespect des règles ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Marion Maréchal a jugé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Élysée ». La critique vient aussi de la gauche : le maire socialiste de Montpellier, Michaël Delafosse, a trouvé « absolument lamentable » qu'il soit en stage après s'être fait connaître par des incivilités.",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "François Bayrou, ancien Premier ministre, a pris la défense de l'adolescent. Il a déclaré qu'il aurait « pris Hamza en stage », en ajoutant que tous ses exploits n'étaient pas recommandables mais qu'il trouvait qu'il avait « quelque chose ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si le rendez-vous de mardi aura lieu et débouchera sur un stage. Pour l'Élysée, ce « type d'échange se présente régulièrement » lors des déplacements du président.",
-     "sources": [
-      "d1bc076d04be",
-      "3f527d0f42ad"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://i.f1g.fr/media/cms/1453x817_crop/2026/12/17/084f8a4bda75d4be9d8baf9ddea17b396dadb92557cd22e5a0b220eb417a4d5b.jpg",
-    "source": "Le Figaro",
-    "article_url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
-    "article_id": "5189de696729"
-   },
-   "id": 387,
-   "section": "institutions",
-   "reviewed_at": "2026-12-18T11:41:58+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 28.96,
-   "sources": [
-    {
-     "id": "3e99d657d06b",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "En promenade avec Brigitte Macron, le président sollicité par Hamza \"la Douane\", l'agitateur du canal Saint-Martin, pour lui trouver un stage",
-     "url": "https://www.ladepeche.fr/2026/12/17/en-promenade-avec-brigitte-macron-le-president-sollicite-par-hamza-la-douane-lagitateur-du-canal-saint-martin-pour-lui-trouver-un-stage-13708696.php",
-     "published_at": "2026-12-17T15:47:07+00:00",
-     "snippet": "Lors d'une promenade sur les Champs-Élysées, Emmanuel Macron a été abordé par Hamza F., un adolescent de 14 ans connu sur les réseaux sociaux. Le jeune, surnommé \"Hamza la Douane\", a demandé au président de l'aider à..."
-    },
-    {
-     "id": "3f527d0f42ad",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
-     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
-     "published_at": "2026-12-18T06:34:56+00:00",
-     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "46e37c0cf727",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "VIDÉO Il a abordé le couple Macron et demandé un stage : à 14 ans, Hamza \"la douane\" contacté par l’Elysée pour intégrer ses cuisines",
-     "url": "https://www.midilibre.fr/2026/12/18/video-il-a-aborde-le-couple-macron-et-demande-un-stage-a-14-ans-hamza-la-douane-contacte-par-lelysee-pour-integrer-ses-cuisines-13709902.php",
-     "published_at": "2026-12-18T09:53:23+00:00",
-     "snippet": "Hamza, 14 ans, affirme avoir rendez-vous mardi à l’Elysée en vue d’un stage en cuisine après avoir abordé le couple Macron. L’entourage du président confirme l’avoir contacté pour \"évoquer sa situation\". Ses vidéos de..."
-    },
-    {
-     "id": "4ff22cdef090",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
-     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
-     "published_at": "2026-12-18T08:43:07+00:00",
-     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
-    },
-    {
-     "id": "5189de696729",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "D’une rencontre sur les Champs-Élysées à une demande de stage, l’incroyable histoire d’Emmanuel Macron et « Hamza la Douane »",
-     "url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
-     "published_at": "2026-12-17T14:26:02+00:00",
-     "snippet": "INFO LE FIGARO - Défavorablement connu des services de police, le collégien qui a défrayé la chronique estivale avec ses vidéos aux abords du canal Saint-Martin a croisé le chef de l’État dans Paris et a sollicité son aide pour du travail."
-    },
-    {
-     "id": "6bac1ec6e433",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Paris : Hamza « la douane » a eu une réponse de l’Élysée en vue d’un stage après avoir abordé les Macron",
-     "url": "https://www.20minutes.fr/politique/4270821-20261217-paris-hamza-douane-contacte-elysee-vue-stage-cuisine-apres-avoir-aborde-macron?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-17T19:49:17+00:00",
-     "snippet": "L’adolescent, qui s’est fait remarquer cet été pendant la canicule, a abordé le couple Macron aux abords du marché de Noël et a obtenu un rendez-vous avec une collaboratrice du palais présidentiel"
-    },
-    {
-     "id": "a677f0e6c41d",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-18T08:39:24+00:00",
-     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "b681d1f1d7e2",
-     "name": "Planet",
-     "kind": "media",
-     "title": "Le célèbre \"Hamza la Douane\" convié à faire un stage à l'Elysée par le couple Macron !",
-     "url": "https://www.planet.fr/le-celebre-hamza-la-douane-convie-a-faire-un-stage-a-lelysee-par-le-couple-macron.3000950.817021.html",
-     "published_at": "2026-12-18T08:13:03+00:00",
-     "snippet": "L'invitation d'un adolescent multirécidiviste pour un entretien en vue d'un stage aux cuisines de l'Élysée déclenche une vive tempête politique."
-    },
-    {
-     "id": "d1bc076d04be",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
-     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
-     "published_at": "2026-12-18T10:27:18+00:00",
-     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
-    }
-   ]
-  },
-  {
    "headline": "Marine Le Pen : la Cour de cassation rejette ses demandes, son recours sera examiné le 4 mars",
    "chapo": "La Cour de cassation a refusé mercredi 16 décembre de transmettre au Conseil constitutionnel les questions soulevées par Marine Le Pen et d'autres condamnés. Un oui aurait repoussé l'examen de son recours après la présidentielle. La décision finale est donc attendue début avril, juste avant le premier tour.",
    "points": [
@@ -694,7 +839,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.2,
+   "score": 19.71,
    "sources": [
     {
      "id": "08bfee597557",
@@ -825,151 +970,6 @@
    ]
   },
   {
-   "headline": "Sondages présidentielle : Le Pen en tête, Mélenchon et Lisnard à égalité pour la 2e place, trois enquêtes en désaccord sur le second tour",
-   "chapo": "Trois sondages publiés du 15 au 17 décembre placent Marine Le Pen loin devant au premier tour, entre 31 % et 35,5 %. Derrière, Jean-Luc Mélenchon et David Lisnard se disputent la qualification. Au second tour face à Le Pen, Lisnard gagne dans un sondage et perd dans les deux autres.",
-   "points": [
-    {
-     "text": "Le sondage YouGov pour Le HuffPost, publié jeudi 17 décembre, donne Marine Le Pen à 31 % au premier tour. Jean-Luc Mélenchon et David Lisnard sont à égalité, à 15 % chacun. Raphaël Glucksmann suit avec 12 %. Lisnard gagne 6 points par rapport à la vague du 17 novembre, Mélenchon en perd 4.",
-     "sources": [
-      "21c4180d290b",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Le sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié mercredi 16 décembre, teste plusieurs listes de candidats. Marine Le Pen y obtient entre 31,5 % et 35,5 %, Jean-Luc Mélenchon entre 19 % et 21,5 %. David Lisnard ne passe devant Mélenchon que s'il est le seul candidat de la droite et du centre : 23 % contre 21,5 %.",
-     "sources": [
-      "facc2bb0069c",
-      "cad89506560f"
-     ]
-    },
-    {
-     "text": "Les médias lisent ce sondage Ifop différemment. Pour Valeurs actuelles et BFMTV, David Lisnard « marque le pas » ou « cale » après plusieurs semaines de hausse : il recule pour la première fois, à 18,5 % dans un des scénarios. Le HuffPost, à partir de son sondage YouGov, estime au contraire qu'il « continue de creuser l'écart » avec ses concurrents de droite.",
-     "sources": [
-      "facc2bb0069c",
-      "bb9c35b83887",
-      "21c4180d290b"
-     ]
-    },
-    {
-     "text": "Un troisième sondage, OpinionWay pour CNews publié le 15 décembre, place Jean-Luc Mélenchon à 19 % et David Lisnard à 18 %, selon Toute l'Europe. D'après l'agrégateur de ce site, qui fait la moyenne des enquêtes, Marine Le Pen est à 32,5 %, Mélenchon à 18,5 %, Lisnard à 15,8 %, Glucksmann à 11,9 % et Édouard Philippe à 9,1 %.",
-     "sources": [
-      "cad89506560f"
-     ]
-    },
-    {
-     "text": "Au second tour, les trois sondages ne disent pas la même chose pour un duel entre Le Pen et Lisnard. Ifop donne Marine Le Pen gagnante à 51 % contre 49 %, alors que les deux étaient à égalité une semaine plus tôt. YouGov la donne gagnante à 53 % contre 47 %. OpinionWay donne Lisnard gagnant à 51 % contre 49 %, un écart inférieur à la marge d'erreur.",
-     "sources": [
-      "cad89506560f",
-      "facc2bb0069c",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Face à Jean-Luc Mélenchon, Marine Le Pen l'emporterait largement : 66 % contre 34 % selon Ifop, 67 % contre 33 % selon YouGov. Face à Édouard Philippe, elle obtiendrait 57 % (Ifop) ou 58 % (YouGov).",
-     "sources": [
-      "facc2bb0069c",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Plus bas, Édouard Philippe recule dans les deux enquêtes : il est à 5 % chez YouGov quand tous les candidats de droite et du centre se présentent. Gabriel Attal et Bruno Retailleau sont sous les 5 %. Pour l'éditorialiste de LCI Christophe Barbier, Raphaël Glucksmann peut encore progresser s'il gagne des voix dans les catégories populaires, où il est entre 5 et 7 %.",
-     "sources": [
-      "21c4180d290b",
-      "aae11d19a8ea"
-     ]
-    },
-    {
-     "text": "Un sondage est une photographie du moment, pas une prévision. La marge d'erreur va de 1,4 à 2,5 points pour l'Ifop (1 605 inscrits interrogés en ligne du 14 au 16 décembre). Dans OpinionWay, 36 % des personnes interrogées ne donnent pas de choix pour le duel Lisnard-Le Pen. Ce qu'on ne sait pas encore : si Marine Le Pen pourra se présenter, son éligibilité dépendant encore de la justice. Le premier tour est prévu le 18 avril 2027.",
-     "sources": [
-      "a5ef2ce9f449",
-      "cad89506560f"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://images.lindependant.fr/api/v1/images/view/6b23c8011e2c1172c20dc893/standard/image.jpg?v=1",
-    "source": "L'Indépendant",
-    "article_url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
-    "article_id": "4a2fa43bf085"
-   },
-   "id": 389,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-18T11:42:11+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 18.97,
-   "sources": [
-    {
-     "id": "21c4180d290b",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Dans notre sondage pour la présidentielle, le match est toujours aussi serré pour la deuxième place",
-     "url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
-     "published_at": "2026-12-17T09:48:07+00:00",
-     "snippet": "Avec la forte poussée de David Lisnard et le léger tassement de Jean-Luc Mélenchon, le jeu est très ouvert pour la qualification au second tour."
-    },
-    {
-     "id": "4a2fa43bf085",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "SONDAGE. Présidentielle 2027 : Lisnard recolle à Mélenchon, Glucksmann en embuscade",
-     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
-     "published_at": "2026-12-17T11:35:11+00:00",
-     "snippet": "Selon le dernier sondage YouGov du 15 décembre , Marine Le Pen fait toujours la cours een tête. Mais derrière, ça se reserre."
-    },
-    {
-     "id": "a5ef2ce9f449",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "SONDAGE. Présidentielle 2027 : Marine Le Pen toujours en tête avec une large victoire prévue face à Jean-Luc Mélenchon au second tour",
-     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-marine-le-pen-en-tete-toujours-en-tete-avec-une-large-victoire-prevue-face-a-jean-luc-melenchon-au-second-tour-13707826.php",
-     "published_at": "2026-12-17T08:47:53+00:00",
-     "snippet": "Marine Le Pen, candidate du RN, dominerait la course présidentielle avec 31,5 % à 35,5 % des intentions de vote, selon un sondage Ifop publié mercredi 16 décembre. Jean-Luc Mélenchon et David Lisnard se disputeraient,..."
-    },
-    {
-     "id": "aae11d19a8ea",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Rien n'est impossible\" : après le phénomène Lisnard, le phénomène Glucksmann ? L'analyse de Christophe Barbier",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-rien-n-est-impossible-apres-le-phenomene-lisnard-le-phenomene-glucksmann-l-analyse-de-christophe-barbier-2483153.html",
-     "published_at": "2026-12-17T10:21:40+00:00",
-     "snippet": "Marine Le Pen, Jean-Luc Mélenchon et David Lisnard restent les mieux placés dans la course à l'Élysée, selon le dernier sondage Ifop-Fiducial pour LCI, \"Le Figaro\" et Sud Radio. Mais Raphaël Glucksmann n'a pas dit son dernier mot. Christophe Barbier, éditorialiste politique LCI, analyse la trajectoire du candidat socio-démocrate."
-    },
-    {
-     "id": "bb9c35b83887",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "L'ÉDITO POLITIQUE - Présidentielle: David Lisnard cale dans un nouveau sondage, tandis que la gauche retrouve des couleurs",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-david-lisnard-cale-dans-un-nouveau-sondage-tandis-que-la-gauche-retrouve-des-couleurs_VN-202612170339.html",
-     "published_at": "2026-12-17T09:11:38+00:00",
-     "snippet": "David Lisnard cale dans un nouveau sondage Ifop pour LCI, Le Figaro et Sud Radio, en étant crédité de 17% d'intention de vote au premier tour. Dans le même temps, Marine Le Pen (31,5%) progresse d'un demi point, Jean-Luc Mélenchon d'un point (19%), tandis que Raphaël Glucksmann (11,5%) progresse d'un point et demi."
-    },
-    {
-     "id": "cad89506560f",
-     "name": "Toute l'Europe",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
-     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
-     "published_at": "2026-12-18T09:26:32+00:00",
-     "snippet": "Les écarts dans les intentions de vote se resserrent. Alors que le premier tour de l'élection présidentielle devrait avoir lieu le dimanche 18 avril 2027 si la date est maintenue, Jean-Luc Mélenchon et David Lisnard apparaissent désormais au coude-à-coude dans plusieurs enquêtes. Marine Le Pen, dont l'éligibilité dépend encore de la décision de la Cour […] L’article Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon est apparu en premier sur Touteleurope.eu ."
-    },
-    {
-     "id": "facc2bb0069c",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-marque-le-pas-et-sinclinerait-face-a-marine-le-pen-au-second-tour-selon-un-sondage",
-     "published_at": "2026-12-17T08:30:48+00:00",
-     "snippet": "Après plusieurs semaines de progression, David Lisnard connaît son premier coup d’arrêt dans les intentions de vote pour la présidentielle de 2027, selon un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. L’article Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage est apparu en premier sur Valeurs actuelles ."
-    }
-   ]
-  },
-  {
    "headline": "Marine Tondelier fait campagne pour Mélenchon : ce que prévoit l'accord, et pourquoi il divise les Écologistes",
    "chapo": "La cheffe des Écologistes a tenu mardi 15 décembre à Lille son premier meeting avec La France insoumise (LFI). Deux jours plus tôt, 67 % des votants de son parti avaient approuvé l'alliance avec Jean-Luc Mélenchon. Environ 70 élus et militants annoncent leur départ.",
    "points": [
@@ -1058,7 +1058,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.2,
+   "score": 19.7,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -1274,7 +1274,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.87,
+   "score": 16.75,
    "sources": [
     {
      "id": "1307dc62de27",
@@ -1470,7 +1470,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.2,
+   "score": 15.27,
    "sources": [
     {
      "id": "05bc847586f7",
@@ -1658,7 +1658,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.87,
+   "score": 12.31,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -1820,7 +1820,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.55,
+   "score": 9.36,
    "sources": [
     {
      "id": "0ee713f44764",
@@ -1963,7 +1963,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.32,
+   "score": 7.39,
    "sources": [
     {
      "id": "33a7f1dfb526",
@@ -2101,7 +2101,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.49,
+   "score": 14.29,
    "sources": [
     {
      "id": "0a4558c3bb04",
@@ -2337,7 +2337,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.65,
+   "score": 12.59,
    "sources": [
     {
      "id": "024fccce8a1a",
@@ -2545,7 +2545,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.22,
+   "score": 8.51,
    "sources": [
     {
      "id": "2a4c372a0a41",
@@ -2768,7 +2768,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.85,
+   "score": 8.17,
    "sources": [
     {
      "id": "0e130c9e6fc8",
@@ -2940,7 +2940,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.75,
+   "score": 7.15,
    "sources": [
     {
      "id": "147ce8e9b234",
@@ -3086,7 +3086,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.75,
+   "score": 7.15,
    "sources": [
     {
      "id": "0c75a219f831",
@@ -3231,7 +3231,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.13,
    "sources": [
     {
      "id": "01402d35538e",
@@ -3365,7 +3365,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.13,
    "sources": [
     {
      "id": "3429ea7bd079",
@@ -3503,7 +3503,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.13,
    "sources": [
     {
      "id": "2b333d1855b1",
@@ -3637,7 +3637,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.9,
+   "score": 5.44,
    "sources": [
     {
      "id": "1d1aac24d352",
@@ -3798,7 +3798,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.17,
+   "score": 4.76,
    "sources": [
     {
      "id": "1c5c4e89b0d6",
