@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:42:05+00:00",
+ "generated_at": "2026-12-18T11:42:11+00:00",
  "posts": [
   {
    "headline": "Hommage à Ginette Kolinka : Macron vise les mots de Jean-Marie Le Pen, devant des élus du RN",
@@ -821,6 +821,151 @@
      "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
      "published_at": "2026-12-18T10:27:18+00:00",
      "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
+    }
+   ]
+  },
+  {
+   "headline": "Sondages présidentielle : Le Pen en tête, Mélenchon et Lisnard à égalité pour la 2e place, trois enquêtes en désaccord sur le second tour",
+   "chapo": "Trois sondages publiés du 15 au 17 décembre placent Marine Le Pen loin devant au premier tour, entre 31 % et 35,5 %. Derrière, Jean-Luc Mélenchon et David Lisnard se disputent la qualification. Au second tour face à Le Pen, Lisnard gagne dans un sondage et perd dans les deux autres.",
+   "points": [
+    {
+     "text": "Le sondage YouGov pour Le HuffPost, publié jeudi 17 décembre, donne Marine Le Pen à 31 % au premier tour. Jean-Luc Mélenchon et David Lisnard sont à égalité, à 15 % chacun. Raphaël Glucksmann suit avec 12 %. Lisnard gagne 6 points par rapport à la vague du 17 novembre, Mélenchon en perd 4.",
+     "sources": [
+      "21c4180d290b",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Le sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié mercredi 16 décembre, teste plusieurs listes de candidats. Marine Le Pen y obtient entre 31,5 % et 35,5 %, Jean-Luc Mélenchon entre 19 % et 21,5 %. David Lisnard ne passe devant Mélenchon que s'il est le seul candidat de la droite et du centre : 23 % contre 21,5 %.",
+     "sources": [
+      "facc2bb0069c",
+      "cad89506560f"
+     ]
+    },
+    {
+     "text": "Les médias lisent ce sondage Ifop différemment. Pour Valeurs actuelles et BFMTV, David Lisnard « marque le pas » ou « cale » après plusieurs semaines de hausse : il recule pour la première fois, à 18,5 % dans un des scénarios. Le HuffPost, à partir de son sondage YouGov, estime au contraire qu'il « continue de creuser l'écart » avec ses concurrents de droite.",
+     "sources": [
+      "facc2bb0069c",
+      "bb9c35b83887",
+      "21c4180d290b"
+     ]
+    },
+    {
+     "text": "Un troisième sondage, OpinionWay pour CNews publié le 15 décembre, place Jean-Luc Mélenchon à 19 % et David Lisnard à 18 %, selon Toute l'Europe. D'après l'agrégateur de ce site, qui fait la moyenne des enquêtes, Marine Le Pen est à 32,5 %, Mélenchon à 18,5 %, Lisnard à 15,8 %, Glucksmann à 11,9 % et Édouard Philippe à 9,1 %.",
+     "sources": [
+      "cad89506560f"
+     ]
+    },
+    {
+     "text": "Au second tour, les trois sondages ne disent pas la même chose pour un duel entre Le Pen et Lisnard. Ifop donne Marine Le Pen gagnante à 51 % contre 49 %, alors que les deux étaient à égalité une semaine plus tôt. YouGov la donne gagnante à 53 % contre 47 %. OpinionWay donne Lisnard gagnant à 51 % contre 49 %, un écart inférieur à la marge d'erreur.",
+     "sources": [
+      "cad89506560f",
+      "facc2bb0069c",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Face à Jean-Luc Mélenchon, Marine Le Pen l'emporterait largement : 66 % contre 34 % selon Ifop, 67 % contre 33 % selon YouGov. Face à Édouard Philippe, elle obtiendrait 57 % (Ifop) ou 58 % (YouGov).",
+     "sources": [
+      "facc2bb0069c",
+      "4a2fa43bf085"
+     ]
+    },
+    {
+     "text": "Plus bas, Édouard Philippe recule dans les deux enquêtes : il est à 5 % chez YouGov quand tous les candidats de droite et du centre se présentent. Gabriel Attal et Bruno Retailleau sont sous les 5 %. Pour l'éditorialiste de LCI Christophe Barbier, Raphaël Glucksmann peut encore progresser s'il gagne des voix dans les catégories populaires, où il est entre 5 et 7 %.",
+     "sources": [
+      "21c4180d290b",
+      "aae11d19a8ea"
+     ]
+    },
+    {
+     "text": "Un sondage est une photographie du moment, pas une prévision. La marge d'erreur va de 1,4 à 2,5 points pour l'Ifop (1 605 inscrits interrogés en ligne du 14 au 16 décembre). Dans OpinionWay, 36 % des personnes interrogées ne donnent pas de choix pour le duel Lisnard-Le Pen. Ce qu'on ne sait pas encore : si Marine Le Pen pourra se présenter, son éligibilité dépendant encore de la justice. Le premier tour est prévu le 18 avril 2027.",
+     "sources": [
+      "a5ef2ce9f449",
+      "cad89506560f"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://images.lindependant.fr/api/v1/images/view/6b23c8011e2c1172c20dc893/standard/image.jpg?v=1",
+    "source": "L'Indépendant",
+    "article_url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
+    "article_id": "4a2fa43bf085"
+   },
+   "id": 389,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-18T11:42:11+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "21c4180d290b",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Dans notre sondage pour la présidentielle, le match est toujours aussi serré pour la deuxième place",
+     "url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
+     "published_at": "2026-12-17T09:48:07+00:00",
+     "snippet": "Avec la forte poussée de David Lisnard et le léger tassement de Jean-Luc Mélenchon, le jeu est très ouvert pour la qualification au second tour."
+    },
+    {
+     "id": "4a2fa43bf085",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "SONDAGE. Présidentielle 2027 : Lisnard recolle à Mélenchon, Glucksmann en embuscade",
+     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
+     "published_at": "2026-12-17T11:35:11+00:00",
+     "snippet": "Selon le dernier sondage YouGov du 15 décembre , Marine Le Pen fait toujours la cours een tête. Mais derrière, ça se reserre."
+    },
+    {
+     "id": "a5ef2ce9f449",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "SONDAGE. Présidentielle 2027 : Marine Le Pen toujours en tête avec une large victoire prévue face à Jean-Luc Mélenchon au second tour",
+     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-marine-le-pen-en-tete-toujours-en-tete-avec-une-large-victoire-prevue-face-a-jean-luc-melenchon-au-second-tour-13707826.php",
+     "published_at": "2026-12-17T08:47:53+00:00",
+     "snippet": "Marine Le Pen, candidate du RN, dominerait la course présidentielle avec 31,5 % à 35,5 % des intentions de vote, selon un sondage Ifop publié mercredi 16 décembre. Jean-Luc Mélenchon et David Lisnard se disputeraient,..."
+    },
+    {
+     "id": "aae11d19a8ea",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Rien n'est impossible\" : après le phénomène Lisnard, le phénomène Glucksmann ? L'analyse de Christophe Barbier",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-rien-n-est-impossible-apres-le-phenomene-lisnard-le-phenomene-glucksmann-l-analyse-de-christophe-barbier-2483153.html",
+     "published_at": "2026-12-17T10:21:40+00:00",
+     "snippet": "Marine Le Pen, Jean-Luc Mélenchon et David Lisnard restent les mieux placés dans la course à l'Élysée, selon le dernier sondage Ifop-Fiducial pour LCI, \"Le Figaro\" et Sud Radio. Mais Raphaël Glucksmann n'a pas dit son dernier mot. Christophe Barbier, éditorialiste politique LCI, analyse la trajectoire du candidat socio-démocrate."
+    },
+    {
+     "id": "bb9c35b83887",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "L'ÉDITO POLITIQUE - Présidentielle: David Lisnard cale dans un nouveau sondage, tandis que la gauche retrouve des couleurs",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-david-lisnard-cale-dans-un-nouveau-sondage-tandis-que-la-gauche-retrouve-des-couleurs_VN-202612170339.html",
+     "published_at": "2026-12-17T09:11:38+00:00",
+     "snippet": "David Lisnard cale dans un nouveau sondage Ifop pour LCI, Le Figaro et Sud Radio, en étant crédité de 17% d'intention de vote au premier tour. Dans le même temps, Marine Le Pen (31,5%) progresse d'un demi point, Jean-Luc Mélenchon d'un point (19%), tandis que Raphaël Glucksmann (11,5%) progresse d'un point et demi."
+    },
+    {
+     "id": "cad89506560f",
+     "name": "Toute l'Europe",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
+     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
+     "published_at": "2026-12-18T09:26:32+00:00",
+     "snippet": "Les écarts dans les intentions de vote se resserrent. Alors que le premier tour de l'élection présidentielle devrait avoir lieu le dimanche 18 avril 2027 si la date est maintenue, Jean-Luc Mélenchon et David Lisnard apparaissent désormais au coude-à-coude dans plusieurs enquêtes. Marine Le Pen, dont l'éligibilité dépend encore de la décision de la Cour […] L’article Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon est apparu en premier sur Touteleurope.eu ."
+    },
+    {
+     "id": "facc2bb0069c",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage",
+     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-marque-le-pas-et-sinclinerait-face-a-marine-le-pen-au-second-tour-selon-un-sondage",
+     "published_at": "2026-12-17T08:30:48+00:00",
+     "snippet": "Après plusieurs semaines de progression, David Lisnard connaît son premier coup d’arrêt dans les intentions de vote pour la présidentielle de 2027, selon un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. L’article Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage est apparu en premier sur Valeurs actuelles ."
     }
    ]
   },
@@ -3220,7 +3365,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.65,
+   "score": 6.64,
    "sources": [
     {
      "id": "3429ea7bd079",
