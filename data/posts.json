@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-18T11:42:11+00:00",
+ "generated_at": "2026-12-18T11:44:11+00:00",
  "posts": [
   {
    "headline": "Hommage à Ginette Kolinka : Macron vise les mots de Jean-Marie Le Pen, devant des élus du RN",
@@ -90,7 +90,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.22,
+   "score": 22.2,
    "sources": [
     {
      "id": "0180efc18713",
@@ -328,7 +328,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 30.0,
+   "score": 29.96,
    "sources": [
     {
      "id": "1816adc2a555",
@@ -441,6 +441,172 @@
    ]
   },
   {
+   "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
+   "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
+   "points": [
+    {
+     "text": "Jeudi 17 décembre, l'entourage d'Emmanuel Macron a confirmé à l'AFP que l'Élysée avait contacté Hamza, un collégien de 14 ans surnommé « la Douane », pour « évoquer sa situation ». L'information avait d'abord été publiée par Le Figaro. Le soir même, sur BFMTV, l'adolescent a affirmé avoir obtenu un rendez-vous au palais mardi, en vue d'un stage de trois semaines dans les cuisines.",
+     "sources": [
+      "5189de696729",
+      "3f527d0f42ad",
+      "46e37c0cf727",
+      "6bac1ec6e433"
+     ]
+    },
+    {
+     "text": "Selon son récit, il a croisé le couple présidentiel sur les Champs-Élysées, près du marché de Noël. D'abord arrêté par un garde du corps, il dit avoir présenté ses condoléances à Brigitte Macron, dont le frère est mort fin novembre. Elle lui aurait demandé ce qu'il voulait faire plus tard : un CAP cuisine. Emmanuel Macron lui aurait ensuite fait remettre la carte d'une collaboratrice de l'Élysée.",
+     "sources": [
+      "3f527d0f42ad",
+      "46e37c0cf727",
+      "6bac1ec6e433"
+     ]
+    },
+    {
+     "text": "Vendredi, l'Élysée a nuancé ce récit auprès de TF1-LCI. Le président l'a « croisé par hasard » et, comme pour toute demande de ce type, a saisi ses équipes. La demande « est instruite techniquement et administrativement comme à chaque fois », mais rien n'a encore abouti : l'Élysée ne confirme ni rendez-vous d'embauche ni stage.",
+     "sources": [
+      "d1bc076d04be",
+      "b681d1f1d7e2"
+     ]
+    },
+    {
+     "text": "L'adolescent s'est fait connaître pendant les canicules de l'été avec des vidéos tournées au canal Saint-Martin, à Paris, vues des millions de fois. Il y menaçait d'arroser au pistolet à eau les passants qui ne payaient pas un « péage ». Selon Le Figaro, repris par l'AFP, il était connu de la police pour une dizaine de faits mineurs, dont des outrages à agents. Franceinfo précise qu'il n'a fait l'objet d'aucune condamnation. Sur BFMTV, il a nié avoir réclamé de l'argent.",
+     "sources": [
+      "3f527d0f42ad",
+      "a677f0e6c41d",
+      "3e99d657d06b"
+     ]
+    },
+    {
+     "text": "Plusieurs candidats et responsables de droite et du RN ont critiqué l'Élysée. Jordan Bardella, président du RN, a écrit sur X : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Eric Ciotti a accusé la présidence de « promouvoir la délinquance ». David Lisnard, candidat de Nouvelle Énergie, a dénoncé une « prime à l'irrespect des règles ».",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "Marion Maréchal a jugé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Élysée ». La critique vient aussi de la gauche : le maire socialiste de Montpellier, Michaël Delafosse, a trouvé « absolument lamentable » qu'il soit en stage après s'être fait connaître par des incivilités.",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "François Bayrou, ancien Premier ministre, a pris la défense de l'adolescent. Il a déclaré qu'il aurait « pris Hamza en stage », en ajoutant que tous ses exploits n'étaient pas recommandables mais qu'il trouvait qu'il avait « quelque chose ».",
+     "sources": [
+      "a677f0e6c41d",
+      "4ff22cdef090"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le rendez-vous de mardi aura lieu et débouchera sur un stage. Pour l'Élysée, ce « type d'échange se présente régulièrement » lors des déplacements du président.",
+     "sources": [
+      "d1bc076d04be",
+      "3f527d0f42ad"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://i.f1g.fr/media/cms/1453x817_crop/2026/12/17/084f8a4bda75d4be9d8baf9ddea17b396dadb92557cd22e5a0b220eb417a4d5b.jpg",
+    "source": "Le Figaro",
+    "article_url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
+    "article_id": "5189de696729"
+   },
+   "id": 387,
+   "section": "institutions",
+   "reviewed_at": "2026-12-18T11:41:58+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 28.96,
+   "sources": [
+    {
+     "id": "3e99d657d06b",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "En promenade avec Brigitte Macron, le président sollicité par Hamza \"la Douane\", l'agitateur du canal Saint-Martin, pour lui trouver un stage",
+     "url": "https://www.ladepeche.fr/2026/12/17/en-promenade-avec-brigitte-macron-le-president-sollicite-par-hamza-la-douane-lagitateur-du-canal-saint-martin-pour-lui-trouver-un-stage-13708696.php",
+     "published_at": "2026-12-17T15:47:07+00:00",
+     "snippet": "Lors d'une promenade sur les Champs-Élysées, Emmanuel Macron a été abordé par Hamza F., un adolescent de 14 ans connu sur les réseaux sociaux. Le jeune, surnommé \"Hamza la Douane\", a demandé au président de l'aider à..."
+    },
+    {
+     "id": "3f527d0f42ad",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
+     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
+     "published_at": "2026-12-18T06:34:56+00:00",
+     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
+    },
+    {
+     "id": "46e37c0cf727",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "VIDÉO Il a abordé le couple Macron et demandé un stage : à 14 ans, Hamza \"la douane\" contacté par l’Elysée pour intégrer ses cuisines",
+     "url": "https://www.midilibre.fr/2026/12/18/video-il-a-aborde-le-couple-macron-et-demande-un-stage-a-14-ans-hamza-la-douane-contacte-par-lelysee-pour-integrer-ses-cuisines-13709902.php",
+     "published_at": "2026-12-18T09:53:23+00:00",
+     "snippet": "Hamza, 14 ans, affirme avoir rendez-vous mardi à l’Elysée en vue d’un stage en cuisine après avoir abordé le couple Macron. L’entourage du président confirme l’avoir contacté pour \"évoquer sa situation\". Ses vidéos de..."
+    },
+    {
+     "id": "4ff22cdef090",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
+     "published_at": "2026-12-18T08:43:07+00:00",
+     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
+    },
+    {
+     "id": "5189de696729",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "D’une rencontre sur les Champs-Élysées à une demande de stage, l’incroyable histoire d’Emmanuel Macron et « Hamza la Douane »",
+     "url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
+     "published_at": "2026-12-17T14:26:02+00:00",
+     "snippet": "INFO LE FIGARO - Défavorablement connu des services de police, le collégien qui a défrayé la chronique estivale avec ses vidéos aux abords du canal Saint-Martin a croisé le chef de l’État dans Paris et a sollicité son aide pour du travail."
+    },
+    {
+     "id": "6bac1ec6e433",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Paris : Hamza « la douane » a eu une réponse de l’Élysée en vue d’un stage après avoir abordé les Macron",
+     "url": "https://www.20minutes.fr/politique/4270821-20261217-paris-hamza-douane-contacte-elysee-vue-stage-cuisine-apres-avoir-aborde-macron?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-17T19:49:17+00:00",
+     "snippet": "L’adolescent, qui s’est fait remarquer cet été pendant la canicule, a abordé le couple Macron aux abords du marché de Noël et a obtenu un rendez-vous avec une collaboratrice du palais présidentiel"
+    },
+    {
+     "id": "a677f0e6c41d",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-18T08:39:24+00:00",
+     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
+    },
+    {
+     "id": "b681d1f1d7e2",
+     "name": "Planet",
+     "kind": "media",
+     "title": "Le célèbre \"Hamza la Douane\" convié à faire un stage à l'Elysée par le couple Macron !",
+     "url": "https://www.planet.fr/le-celebre-hamza-la-douane-convie-a-faire-un-stage-a-lelysee-par-le-couple-macron.3000950.817021.html",
+     "published_at": "2026-12-18T08:13:03+00:00",
+     "snippet": "L'invitation d'un adolescent multirécidiviste pour un entretien en vue d'un stage aux cuisines de l'Élysée déclenche une vive tempête politique."
+    },
+    {
+     "id": "d1bc076d04be",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
+     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
+     "published_at": "2026-12-18T10:27:18+00:00",
+     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
+    }
+   ]
+  },
+  {
    "headline": "Marine Le Pen : la Cour de cassation rejette ses demandes, son recours sera examiné le 4 mars",
    "chapo": "La Cour de cassation a refusé mercredi 16 décembre de transmettre au Conseil constitutionnel les questions soulevées par Marine Le Pen et d'autres condamnés. Un oui aurait repoussé l'examen de son recours après la présidentielle. La décision finale est donc attendue début avril, juste avant le premier tour.",
    "points": [
@@ -528,7 +694,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.22,
+   "score": 22.2,
    "sources": [
     {
      "id": "08bfee597557",
@@ -659,172 +825,6 @@
    ]
   },
   {
-   "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
-   "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
-   "points": [
-    {
-     "text": "Jeudi 17 décembre, l'entourage d'Emmanuel Macron a confirmé à l'AFP que l'Élysée avait contacté Hamza, un collégien de 14 ans surnommé « la Douane », pour « évoquer sa situation ». L'information avait d'abord été publiée par Le Figaro. Le soir même, sur BFMTV, l'adolescent a affirmé avoir obtenu un rendez-vous au palais mardi, en vue d'un stage de trois semaines dans les cuisines.",
-     "sources": [
-      "5189de696729",
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Selon son récit, il a croisé le couple présidentiel sur les Champs-Élysées, près du marché de Noël. D'abord arrêté par un garde du corps, il dit avoir présenté ses condoléances à Brigitte Macron, dont le frère est mort fin novembre. Elle lui aurait demandé ce qu'il voulait faire plus tard : un CAP cuisine. Emmanuel Macron lui aurait ensuite fait remettre la carte d'une collaboratrice de l'Élysée.",
-     "sources": [
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Vendredi, l'Élysée a nuancé ce récit auprès de TF1-LCI. Le président l'a « croisé par hasard » et, comme pour toute demande de ce type, a saisi ses équipes. La demande « est instruite techniquement et administrativement comme à chaque fois », mais rien n'a encore abouti : l'Élysée ne confirme ni rendez-vous d'embauche ni stage.",
-     "sources": [
-      "d1bc076d04be",
-      "b681d1f1d7e2"
-     ]
-    },
-    {
-     "text": "L'adolescent s'est fait connaître pendant les canicules de l'été avec des vidéos tournées au canal Saint-Martin, à Paris, vues des millions de fois. Il y menaçait d'arroser au pistolet à eau les passants qui ne payaient pas un « péage ». Selon Le Figaro, repris par l'AFP, il était connu de la police pour une dizaine de faits mineurs, dont des outrages à agents. Franceinfo précise qu'il n'a fait l'objet d'aucune condamnation. Sur BFMTV, il a nié avoir réclamé de l'argent.",
-     "sources": [
-      "3f527d0f42ad",
-      "a677f0e6c41d",
-      "3e99d657d06b"
-     ]
-    },
-    {
-     "text": "Plusieurs candidats et responsables de droite et du RN ont critiqué l'Élysée. Jordan Bardella, président du RN, a écrit sur X : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Eric Ciotti a accusé la présidence de « promouvoir la délinquance ». David Lisnard, candidat de Nouvelle Énergie, a dénoncé une « prime à l'irrespect des règles ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Marion Maréchal a jugé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Élysée ». La critique vient aussi de la gauche : le maire socialiste de Montpellier, Michaël Delafosse, a trouvé « absolument lamentable » qu'il soit en stage après s'être fait connaître par des incivilités.",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "François Bayrou, ancien Premier ministre, a pris la défense de l'adolescent. Il a déclaré qu'il aurait « pris Hamza en stage », en ajoutant que tous ses exploits n'étaient pas recommandables mais qu'il trouvait qu'il avait « quelque chose ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si le rendez-vous de mardi aura lieu et débouchera sur un stage. Pour l'Élysée, ce « type d'échange se présente régulièrement » lors des déplacements du président.",
-     "sources": [
-      "d1bc076d04be",
-      "3f527d0f42ad"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://i.f1g.fr/media/cms/1453x817_crop/2026/12/17/084f8a4bda75d4be9d8baf9ddea17b396dadb92557cd22e5a0b220eb417a4d5b.jpg",
-    "source": "Le Figaro",
-    "article_url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
-    "article_id": "5189de696729"
-   },
-   "id": 387,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-18T11:41:58+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 29.0,
-   "sources": [
-    {
-     "id": "3e99d657d06b",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "En promenade avec Brigitte Macron, le président sollicité par Hamza \"la Douane\", l'agitateur du canal Saint-Martin, pour lui trouver un stage",
-     "url": "https://www.ladepeche.fr/2026/12/17/en-promenade-avec-brigitte-macron-le-president-sollicite-par-hamza-la-douane-lagitateur-du-canal-saint-martin-pour-lui-trouver-un-stage-13708696.php",
-     "published_at": "2026-12-17T15:47:07+00:00",
-     "snippet": "Lors d'une promenade sur les Champs-Élysées, Emmanuel Macron a été abordé par Hamza F., un adolescent de 14 ans connu sur les réseaux sociaux. Le jeune, surnommé \"Hamza la Douane\", a demandé au président de l'aider à..."
-    },
-    {
-     "id": "3f527d0f42ad",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
-     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
-     "published_at": "2026-12-18T06:34:56+00:00",
-     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "46e37c0cf727",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "VIDÉO Il a abordé le couple Macron et demandé un stage : à 14 ans, Hamza \"la douane\" contacté par l’Elysée pour intégrer ses cuisines",
-     "url": "https://www.midilibre.fr/2026/12/18/video-il-a-aborde-le-couple-macron-et-demande-un-stage-a-14-ans-hamza-la-douane-contacte-par-lelysee-pour-integrer-ses-cuisines-13709902.php",
-     "published_at": "2026-12-18T09:53:23+00:00",
-     "snippet": "Hamza, 14 ans, affirme avoir rendez-vous mardi à l’Elysée en vue d’un stage en cuisine après avoir abordé le couple Macron. L’entourage du président confirme l’avoir contacté pour \"évoquer sa situation\". Ses vidéos de..."
-    },
-    {
-     "id": "4ff22cdef090",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
-     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
-     "published_at": "2026-12-18T08:43:07+00:00",
-     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
-    },
-    {
-     "id": "5189de696729",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "D’une rencontre sur les Champs-Élysées à une demande de stage, l’incroyable histoire d’Emmanuel Macron et « Hamza la Douane »",
-     "url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
-     "published_at": "2026-12-17T14:26:02+00:00",
-     "snippet": "INFO LE FIGARO - Défavorablement connu des services de police, le collégien qui a défrayé la chronique estivale avec ses vidéos aux abords du canal Saint-Martin a croisé le chef de l’État dans Paris et a sollicité son aide pour du travail."
-    },
-    {
-     "id": "6bac1ec6e433",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Paris : Hamza « la douane » a eu une réponse de l’Élysée en vue d’un stage après avoir abordé les Macron",
-     "url": "https://www.20minutes.fr/politique/4270821-20261217-paris-hamza-douane-contacte-elysee-vue-stage-cuisine-apres-avoir-aborde-macron?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-17T19:49:17+00:00",
-     "snippet": "L’adolescent, qui s’est fait remarquer cet été pendant la canicule, a abordé le couple Macron aux abords du marché de Noël et a obtenu un rendez-vous avec une collaboratrice du palais présidentiel"
-    },
-    {
-     "id": "a677f0e6c41d",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-18T08:39:24+00:00",
-     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "b681d1f1d7e2",
-     "name": "Planet",
-     "kind": "media",
-     "title": "Le célèbre \"Hamza la Douane\" convié à faire un stage à l'Elysée par le couple Macron !",
-     "url": "https://www.planet.fr/le-celebre-hamza-la-douane-convie-a-faire-un-stage-a-lelysee-par-le-couple-macron.3000950.817021.html",
-     "published_at": "2026-12-18T08:13:03+00:00",
-     "snippet": "L'invitation d'un adolescent multirécidiviste pour un entretien en vue d'un stage aux cuisines de l'Élysée déclenche une vive tempête politique."
-    },
-    {
-     "id": "d1bc076d04be",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
-     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
-     "published_at": "2026-12-18T10:27:18+00:00",
-     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
-    }
-   ]
-  },
-  {
    "headline": "Sondages présidentielle : Le Pen en tête, Mélenchon et Lisnard à égalité pour la 2e place, trois enquêtes en désaccord sur le second tour",
    "chapo": "Trois sondages publiés du 15 au 17 décembre placent Marine Le Pen loin devant au premier tour, entre 31 % et 35,5 %. Derrière, Jean-Luc Mélenchon et David Lisnard se disputent la qualification. Au second tour face à Le Pen, Lisnard gagne dans un sondage et perd dans les deux autres.",
    "points": [
@@ -902,7 +902,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.0,
+   "score": 18.97,
    "sources": [
     {
      "id": "21c4180d290b",
@@ -1058,7 +1058,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.21,
+   "score": 22.2,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -1274,7 +1274,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.88,
+   "score": 18.87,
    "sources": [
     {
      "id": "1307dc62de27",
@@ -1470,7 +1470,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.22,
+   "score": 17.2,
    "sources": [
     {
      "id": "05bc847586f7",
@@ -1658,7 +1658,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.88,
+   "score": 13.87,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -1820,7 +1820,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.56,
+   "score": 10.55,
    "sources": [
     {
      "id": "0ee713f44764",
@@ -1963,7 +1963,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.33,
+   "score": 8.32,
    "sources": [
     {
      "id": "33a7f1dfb526",
@@ -2101,7 +2101,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.5,
+   "score": 15.49,
    "sources": [
     {
      "id": "0a4558c3bb04",
@@ -2337,7 +2337,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.66,
+   "score": 13.65,
    "sources": [
     {
      "id": "024fccce8a1a",
@@ -2545,7 +2545,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.23,
+   "score": 9.22,
    "sources": [
     {
      "id": "2a4c372a0a41",
@@ -2768,7 +2768,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.86,
+   "score": 8.85,
    "sources": [
     {
      "id": "0e130c9e6fc8",
@@ -3231,7 +3231,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.65,
+   "score": 6.64,
    "sources": [
     {
      "id": "01402d35538e",
@@ -3637,7 +3637,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.91,
+   "score": 5.9,
    "sources": [
     {
      "id": "1d1aac24d352",
