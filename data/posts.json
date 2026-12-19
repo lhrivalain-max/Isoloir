@@ -1,6 +1,546 @@
 {
- "generated_at": "2026-12-19T20:21:10+00:00",
+ "generated_at": "2026-12-19T20:21:29+00:00",
  "posts": [
+  {
+   "headline": "Emmanuel Macron déclare près de 975 000 euros de revenus pour son second mandat",
+   "chapo": "La déclaration de patrimoine du président a été publiée au Journal officiel samedi 19 décembre. Elle détaille ses revenus de mai 2022 à fin novembre 2026, ses assurances-vie et une maison de 420 m² achetée 2,3 millions d'euros.",
+   "points": [
+    {
+     "text": "Emmanuel Macron a perçu près de 975 000 € de revenus entre mai 2022 et le 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée samedi 19 décembre au Journal officiel. L'essentiel vient de ses indemnités de président.",
+     "sources": [
+      "3b5c3fb004c7",
+      "59835154e446",
+      "1e6da34d9e3e",
+      "39a563b606e3",
+      "44bb5222b87b"
+     ]
+    },
+    {
+     "text": "Ce document est publié à quelques mois de la fin de son second mandat. 20 Minutes le décrit comme « scruté à chaque fin de quinquennat ». Il est examiné par la Haute Autorité pour la transparence de la vie publique (HATVP), l'organisme chargé de contrôler le patrimoine des responsables publics.",
+     "sources": [
+      "1e7ba340ddef",
+      "1099f8fc40d0",
+      "75feb9e80df5"
+     ]
+    },
+    {
+     "text": "Le salaire du président est fixé par décret, sur la grille dite « hors échelle » des hauts fonctionnaires de l'État. Emmanuel Macron a déclaré 133 129 € d'indemnités en 2022 (pour huit mois), 207 166 € en 2023, 210 325 € en 2024 et 210 807 € en 2025. Pour les onze premiers mois de 2026, elles atteignent 193 448 €.",
+     "sources": [
+      "a44067a5f06c",
+      "1e7ba340ddef",
+      "386a615cc342",
+      "da9410022382"
+     ]
+    },
+    {
+     "text": "S'y ajoutent des revenus de placements et des plus-values, pour des montants plus faibles : 13 317 € de plus-values mobilières et immobilières sur la période. Le Figaro précise que Brigitte Macron, retraitée de l'enseignement, perçoit en moyenne 30 000 € de pension imposable par an, selon la HATVP.",
+     "sources": [
+      "a44067a5f06c",
+      "75feb9e80df5",
+      "1099f8fc40d0"
+     ]
+    },
+    {
+     "text": "Le président a deux contrats d'assurance-vie au Crédit mutuel. Le premier, ouvert en avril 2011, vaut 153 119 €. Le second, ouvert en mars 2023, vaut 319 259 €. Le Monde chiffre l'ensemble à environ 470 000 €. Il détient aussi plusieurs comptes courants et des produits d'épargne : Livret A, livret de développement durable, plan épargne logement, plan d'épargne en actions.",
+     "sources": [
+      "39a563b606e3",
+      "1e7ba340ddef",
+      "3b5c3fb004c7",
+      "44bb5222b87b",
+      "59835154e446"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron possède une maison de 420 m² par une société civile immobilière (SCI), une société qui détient un bien. Elle a été achetée 2,3 millions d'euros et il déclare y avoir fait plus d'un million d'euros de travaux. En mai 2025, il a remboursé un emprunt au Crédit mutuel, soit 32 877 € de dettes en moins, grâce à la vente d'un bien immobilier.",
+     "sources": [
+      "75feb9e80df5",
+      "386a615cc342",
+      "1e6da34d9e3e",
+      "1099f8fc40d0",
+      "44bb5222b87b"
+     ]
+    },
+    {
+     "text": "Pour son premier mandat, Emmanuel Macron avait déclaré 1,07 million d'euros de revenus entre mai 2017 et le 31 décembre 2021, surtout ses indemnités de chef de l'État. La HATVP avait alors jugé que l'évolution de son patrimoine ne présentait « pas de caractère anormal ».",
+     "sources": [
+      "386a615cc342",
+      "1e7ba340ddef",
+      "da9410022382",
+      "3b5c3fb004c7"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : l'avis de la HATVP sur l'évolution du patrimoine du président pendant ce second mandat. Il doit être publié d'ici janvier 2027. « Reste à savoir si ce second bilan sera jugé aussi conforme que le précédent », écrit 20 Minutes.",
+     "sources": [
+      "1099f8fc40d0",
+      "75feb9e80df5",
+      "da9410022382",
+      "1e6da34d9e3e"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://photos.tf1info.fr/images/1024/682/emmanuel-macron-elysee-paris-18-septembre-2026-1dfa98-1@1x.jpeg",
+    "source": "TF1 Info",
+    "article_url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
+    "article_id": "3b5c3fb004c7",
+    "focus_x": 0.7433333333333333,
+    "focus_y": 0.24931571126925783
+   },
+   "id": 391,
+   "section": "institutions",
+   "reviewed_at": "2026-12-19T20:21:29+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 33.0,
+   "sources": [
+    {
+     "id": "1099f8fc40d0",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Patrimoine : Près de 975.000 euros de revenus déclarés par Emmanuel Macron durant son second mandat",
+     "url": "https://www.20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-19T09:54:57+00:00",
+     "snippet": "La déclaration de patrimoine d’Emmanuel Macron a été publiée samedi au Journal officiel. Entre mai 2022 et fin novembre 2026, le chef de l’État a perçu près de 975.000 euros de revenus."
+    },
+    {
+     "id": "1e6da34d9e3e",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis le début de son second mandat à l'Élysée",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-a-l-elysee_AD-202612190063.html",
+     "published_at": "2026-12-19T05:17:10+00:00",
+     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielle. À cela s'ajoutent des assurances-vie, des comptes courants et des revenus de capitaux mobiliers."
+    },
+    {
+     "id": "1e7ba340ddef",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "Indemnités présidentielles, assurances-vie, maison de 420 mètres carrés : les revenus et le patrimoine d'Emmanuel Macron dévoilés",
+     "url": "https://www.parismatch.com/indemnites-presidentielles-assurances-vie-maison-420-metres-carres-revenus-patrimoine-demmanuel-macron-devoiles-5wx5xCAr6gOEmWn35xrGVN",
+     "published_at": "2026-12-19T09:35:01+00:00",
+     "snippet": "La déclaration de situation patrimoniale du président a été publiée, ce samedi, au Journal officiel. Il y a cinq ans, il avait déclaré 1,07 million d’euros de revenus entre le début de son premier mandat et le 31 décembre 2021, provenant pour l’essentiel de ses indemnités présidentielles."
+    },
+    {
+     "id": "386a615cc342",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis le début de son second mandat de président de la République",
+     "url": "https://www.nicematin.com/economie/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-de-president-de-la-republique-10778054",
+     "published_at": "2026-12-19T08:19:39+00:00",
+     "snippet": "Le président de la République Emmanuel Macron a perçu près de 975 000 euros de revenus au cours de son second mandat à l’Élysée de mai 2022 à fin 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre 2026 au Journal officiel."
+    },
+    {
+     "id": "39a563b606e3",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+     "published_at": "2026-12-19T05:30:20+00:00",
+     "snippet": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière."
+    },
+    {
+     "id": "3b5c3fb004c7",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis mai 2022",
+     "url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
+     "published_at": "2026-12-19T07:57:55+00:00",
+     "snippet": "La déclaration de situation patrimoniale d'Emmanuel Macron a été publiée au Journal officiel, ce samedi. Le président de la République a perçu près de 975.000 euros de revenus au cours de son second mandat. L'essentiel du montant provient de ses indemnités présidentielles."
+    },
+    {
+     "id": "44bb5222b87b",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Près d'un million d'euros depuis 2022 : les revenus d'Emmanuel Macron dévoilés",
+     "url": "https://www.cnews.fr/france/2026-12-19/pres-dun-million-deuros-depuis-2022-les-revenus-demmanuel-macron-devoiles-1975143",
+     "published_at": "2026-12-19T05:48:39+00:00",
+     "snippet": "Emmanuel Macron a déclaré près de 975.000 euros de revenus entre mai 2022 et le 30 novembre 2026. Son épargne et ses biens immobiliers ont également été dévoilés. Les finances du chef de l'Etat rendues publiques. Depuis le début de son second mandat, en mai 2022, Emmanuel Macron a perçu près de 975.000 euros de revenus, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre au Journal officiel. L'essentiel provient de ses indemnités présidentielles, dont le montant est indexé sur la grille de rémunération des hauts fonctionnaires de l'Etat. Dans le détail, il a déclaré 13"
+    },
+    {
+     "id": "59835154e446",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-19T08:00:02+00:00",
+     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielles."
+    },
+    {
+     "id": "75feb9e80df5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Près de 975 000 euros de revenus, une maison de 420 m², des assurances vie : le patrimoine d’Emmanuel Macron dévoilé",
+     "url": "https://www.leparisien.fr/politique/pres-dun-million-deuros-de-revenus-maison-de-420-m2-la-situation-patrimoniale-demmanuel-macron-en-fin-de-mandat-19-12-2026-PVGT44PWJRGHVFH3UNDJVTABGM.php",
+     "published_at": "2026-12-19T10:13:28+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a44067a5f06c",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022",
+     "url": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219",
+     "published_at": "2026-12-19T09:39:01+00:00",
+     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics."
+    },
+    {
+     "id": "da9410022382",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Emmanuel Macron : près d'un million d'euros de revenus depuis 2022, une maison de 420 m²... Le patrimoine du chef de l'État dévoilé",
+     "url": "https://www.ladepeche.fr/2026/12/19/emmanuel-macron-pres-dun-million-deuros-de-revenus-depuis-2022-une-maison-de-420-m2-le-patrimoine-du-chef-de-letat-devoile-13711703.php",
+     "published_at": "2026-12-19T09:23:11+00:00",
+     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel, samedi 19 décembre. La Haute Autorité pour la transparence de la vie publique doit rendre son avis sur l'évolution de sa..."
+    }
+   ]
+  },
+  {
+   "headline": "Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
+   "chapo": "L'ancien Premier ministre a apporté son soutien au candidat social-démocrate vendredi 18 décembre, lors d'une conférence de presse commune à Paris. Il refuse de parler de « ralliement » et lui demande de rassembler au-delà de la gauche.",
+   "points": [
+    {
+     "text": "Bernard Cazeneuve et Raphaël Glucksmann ont tenu une conférence de presse commune vendredi 18 décembre, au restaurant La Démocratie, dans le 7e arrondissement de Paris. L'ancien Premier ministre y a officialisé son soutien au candidat de Place publique et du Parti socialiste. « Je suis là pour aider, pour vous aider », a-t-il déclaré.",
+     "sources": [
+      "4dfd3bd8362b",
+      "804841fa6a87",
+      "bb207d9738a4",
+      "3b196e03a757",
+      "1fcd0a9f6fa2",
+      "ae2cc77da261",
+      "f9ba841918e8"
+     ]
+    },
+    {
+     "text": "Bernard Cazeneuve a été ministre de l'Intérieur au moment des attentats de 2015, puis Premier ministre de François Hollande. Il a quitté le PS en 2022, après l'accord de la Nupes, l'alliance électorale entre le PS et La France insoumise. Il a ensuite fondé son mouvement, La Convention. Il envisageait d'être candidat : dès juin, il avait écrit aux maires pour recueillir des parrainages, selon actu.fr.",
+     "sources": [
+      "74c57ca212d8",
+      "f58ebad83453",
+      "bb207d9738a4"
+     ]
+    },
+    {
+     "text": "Bernard Cazeneuve refuse le mot « ralliement », qui signifie selon lui « se mettre derrière ». Il estime que Raphaël Glucksmann défend la ligne qu'il porte lui-même depuis des années : la social-démocratie, sans alliance avec La France insoumise. « Je ne vais pas me rallier à ma ligne », a-t-il résumé.",
+     "sources": [
+      "1e62dbb1afe8",
+      "f58ebad83453",
+      "804841fa6a87"
+     ]
+    },
+    {
+     "text": "Il demande au candidat un « large rassemblement », de la gauche réformiste à la droite modérée, pour éviter un second tour entre le Rassemblement national et La France insoumise. 20 Minutes parle d'une « coalition des engagés », Public Sénat d'une « coalition des démocrates ». Interrogé sur ses échanges avec François Baroin, ancien ministre de droite, il a évoqué des « Républicains authentiques » qui peuvent « faire des choses ensemble ».",
+     "sources": [
+      "0d5897fba410",
+      "4dfd3bd8362b",
+      "aeac0341b9fb",
+      "1e62dbb1afe8"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann veut « rassembler le plus largement possible », à gauche et avec « des personnalités centristes évidemment ». Selon CNews, il ouvre ainsi la porte au MoDem, qui ne soutient officiellement aucun candidat. « Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle », a dit l'eurodéputé.",
+     "sources": [
+      "804841fa6a87",
+      "bb207d9738a4",
+      "1fcd0a9f6fa2",
+      "3b196e03a757"
+     ]
+    },
+    {
+     "text": "Ce soutien s'ajoute à d'autres. Karim Bouamrane, maire socialiste de Saint-Ouen, avait retiré sa candidature le 3 décembre pour rejoindre Raphaël Glucksmann, vainqueur de la primaire de la gauche non mélenchoniste. Boris Vallaud, président des députés socialistes, a salué un « choix de responsabilité et de rassemblement », rapporte Valeurs actuelles.",
+     "sources": [
+      "4dfd3bd8362b",
+      "74c57ca212d8",
+      "1e62dbb1afe8"
+     ]
+    },
+    {
+     "text": "Bernard Cazeneuve veut peser sur le programme. Il a mis en garde le candidat contre une remise en cause du bilan du quinquennat de François Hollande, qui découragerait selon lui la gauche et les autres de le rejoindre. François Hollande n'a toujours pas dit s'il serait candidat. Raphaël Glucksmann espère qu'il rejoindra sa campagne « avant le mois d'avril 2027 ».",
+     "sources": [
+      "0d5897fba410",
+      "aeac0341b9fb",
+      "74c57ca212d8"
+     ]
+    },
+    {
+     "text": "Le coordinateur de La France insoumise, Manuel Bompard, estime que ce rapprochement place « une nouvelle fois la candidature Glucksmann dans la continuité du naufrage du quinquennat Hollande ». Au PS, certains reprochent à Bernard Cazeneuve sa proximité avec le centre droit, selon 20 Minutes. Pour Valeurs actuelles, il apporte au candidat une crédibilité sur la sécurité qui lui manquait.",
+     "sources": [
+      "0d5897fba410",
+      "74c57ca212d8"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si ce soutien changera les sondages. Raphaël Glucksmann y reste derrière Jean-Luc Mélenchon et David Lisnard, loin d'une qualification au second tour face à Marine Le Pen, selon Le HuffPost. CNews le décrit aussi « à la peine dans les sondages ».",
+     "sources": [
+      "1e62dbb1afe8",
+      "1fcd0a9f6fa2"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 12
+   },
+   "image": {
+    "url": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01330396_000046-scaled.jpg",
+    "source": "Public Sénat",
+    "article_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
+    "article_id": "4dfd3bd8362b",
+    "focus_x": 0.5,
+    "focus_y": 0.36744258709576627
+   },
+   "id": 390,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-19T20:21:10+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 35.99,
+   "sources": [
+    {
+     "id": "0d5897fba410",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
+     "url": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-18T23:54:13+00:00",
+     "snippet": "Pour la présidentielle de 2027, Raphaël Glucksmann peut compter sur Bernard Cazeneuve depuis ce vendredi. L’ancien Premier ministre l’a encouragé à élargir sa campagne au-delà de la gauche"
+    },
+    {
+     "id": "1e62dbb1afe8",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Bernard Cazeneuve apporte son « soutien » à Raphaël Glucksmann pour la présidentielle, mais…",
+     "url": "https://www.huffingtonpost.fr/politique/article/bernard-cazeneuve-apporte-son-soutien-a-raphael-glucksmann-pour-la-presidentielle-mais_375557.html",
+     "published_at": "2026-12-18T11:37:30+00:00",
+     "snippet": "L’ancien Premier ministre de François Hollande a appelé à un « large rassemblement » et dit qu’il va « aider » le candidat Place Publique. Il refuse toutefois de parler de « ralliement »."
+    },
+    {
+     "id": "1fcd0a9f6fa2",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : l'ancien Premier ministre socialiste Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann",
+     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-lancien-premier-ministre-socialiste-bernard-cazeneuve",
+     "published_at": "2026-12-18T11:27:52+00:00",
+     "snippet": "A l'occasion d'une conférence de presse organisée ce vendredi 18 décembre, Bernard Cazeneuve a officialisé son soutien à Raphaël Glucksmann. «Je suis là pour vous aider», a lancé l'ancien Premier ministre socialiste à l'adresse du candidat (PS-PP) à l'élection présidentielle, plaidant au passage pour «un large rassemblement». Un soutien bienvenu pour Raphaël Glucksmann. À la peine dans les sondages, le candidat socialiste a reçu officiellement le soutien de l’ancien Premier ministre Bernard Cazeneuve. Réunis ce vendredi 18 décembre pour une conférence de presse commune, le fondateur du mouveme"
+    },
+    {
+     "id": "3b196e03a757",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-18T13:32:53+00:00",
+     "snippet": "Le candidat issu de la primaire socialiste a assuré, vendredi, de sa volonté de \"rassembler le plus largement possible\", à gauche et avec \"des personnalités centristes évidemment\". \"C'est l'enjeu des semaines et des mois qui viennent\", a-t-il affirmé."
+    },
+    {
+     "id": "4dfd3bd8362b",
+     "name": "Public Sénat",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
+     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
+     "published_at": "2026-12-18T15:02:32+00:00",
+     "snippet": "L'ancien Premier ministre de François Hollande a officialisé son soutien au candidat de Place publique, vendredi 18 décembre, lors d'une conférence de presse commune à Paris. Un renfort politique pour Raphaël Glucksmann, qui cherche à élargir sa candidature et à s'imposer comme le point de ralliement de la gauche sociale-démocrate."
+    },
+    {
+     "id": "74c57ca212d8",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Bernard Cazeneuve rallie Raphaël Glucksmann",
+     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/cazeneuve-rallie-glucksmann",
+     "published_at": "2026-12-18T15:29:59+00:00",
+     "snippet": "L’ancien Premier ministre a officialisé ce vendredi 18 décembre son soutien au candidat social-démocrate. Un point politique pour le patron de Place publique, qui en profite pour mettre la pression sur François Hollande et l'inciter à renoncer à ses ambitions présidentielles. L’article Présidentielle 2027 : Bernard Cazeneuve rallie Raphaël Glucksmann est apparu en premier sur Valeurs actuelles ."
+    },
+    {
+     "id": "804841fa6a87",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Je suis là pour vous aider\"… Bernard Cazeneuve veut faire gagner Raphaël Glucksmann et appelle au \"rassemblement\"",
+     "url": "https://www.midilibre.fr/2026/12/18/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-veut-faire-gagner-raphael-glucksmann-et-appelle-au-rassemblement-13710270.php",
+     "published_at": "2026-12-18T13:44:37+00:00",
+     "snippet": "Bernard Cazeneuve a proposé vendredi 18 décembre son aide au candidat social-démocrate Raphaël Glucksmann, tout en précisant qu’il ne s’agit pas d’un ralliement. L’eurodéputé veut rassembler largement à gauche et avec..."
+    },
+    {
+     "id": "ae2cc77da261",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
+     "url": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
+     "published_at": "2026-12-18T13:36:22+00:00",
+     "snippet": "L’ancien premier ministre socialiste a annoncé officiellement son soutien à Raphaël Glucksmann et appelle à un « un large rassemblement »"
+    },
+    {
+     "id": "aeac0341b9fb",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
+     "published_at": "2026-12-18T18:14:31+00:00",
+     "snippet": "Par Soizic BONVARLET , le Vendredi 18 décembre 2026 à 11:43 L'ancien Premier ministre, Bernard Cazeneuve, a annoncé son soutien à la candidature de Raphaël Glucksmann en vue de l'élection présidentielle, ce vendredi 18 décembre. Lors d'une conférence de presse commune à Paris aux côtés du candidat PS-Place publique, l'ancien ministre de François Hollande a appelé à \"un large rassemblement\" pour être en mesure de \"vaincre les dégagismes\". C'est un soutien non négligeable à la candidature de Raphaël Glucksmann. Celui qui avait un temps envisagé de se présenter à l'élection présidentielle , a fai"
+    },
+    {
+     "id": "bb207d9738a4",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Bernard Cazeneuve se dit \"là pour aider\" Raphaël Glucksmann",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-bernard-cazeneuve-se-dit-la-pour-aider-raphael-glucksmann-2483450.html",
+     "published_at": "2026-12-18T12:57:42+00:00",
+     "snippet": "L'ancien Premier ministre Bernard Cazeneuve a apporté vendredi son aide à Raphaël Glucksmann pour la présidentielle. Il a appelé l'eurodéputé à réunir autour de lui \"le plus grand rassemblement\". Il refuse toutefois de parler d'un \"ralliement\" à la candidature du social-démocrate."
+    },
+    {
+     "id": "f58ebad83453",
+     "name": "actu.fr",
+     "kind": "media",
+     "title": "Pressenti pour être candidat, Bernard Cazeneuve soutiendra finalement Raphaël Glucksmann",
+     "url": "https://actu.fr/politique/pressenti-pour-etre-candidat-bernard-cazeneuve-soutiendra-finalement-raphael-glucksmann_65198729.html",
+     "published_at": "2026-12-18T12:22:16+00:00",
+     "snippet": "Bernard Cazeneuve a annoncé ce vendredi 18 décembre 2026 son soutien à la candidature de Raphaël Glucksmann en vue de l'élection présidentielle."
+    },
+    {
+     "id": "f9ba841918e8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bernard-cazeneuve-s-affiche-aux-cotes-de-raphael-glucksmann-pour-2027_VN-202612180531.html",
+     "published_at": "2026-12-18T14:09:52+00:00",
+     "snippet": "Le candidat à l'élection présidentielle Raphaël Glucksmann a engrangé, vendredi 18 décembre, un soutien de poids dans sa campagne avec l'ancien Premier ministre Bernard Cazeneuve, qui l'a encouragé à opérer \"un large rassemblement\", au-delà de la gauche."
+    }
+   ]
+  },
+  {
+   "headline": "Présidentielle : David Lisnard concentre 42 % des mentions des candidats sur les réseaux sociaux",
+   "chapo": "Selon le baromètre BFMTV et Backbone rapporté jeudi 18 décembre par La Dépêche du Midi, le maire de Cannes domine cette semaine les réseaux sociaux, devant Jean-Luc Mélenchon et Marine Le Pen. Près de sept publications sur dix à son sujet lui sont pourtant hostiles.",
+   "points": [
+    {
+     "text": "David Lisnard concentre cette semaine 42 % des mentions consacrées aux quatorze candidats suivis par le baromètre des réseaux sociaux de BFMTV et Backbone, devant Jean-Luc Mélenchon et Marine Le Pen. Il gagne 56 000 abonnés en une semaine, la plus forte progression relevée. Mais environ sept publications sur dix parmi les plus vues sur lui sont hostiles, surtout sur son programme économique et social, attaqué par Mélenchon, Le Pen, Édouard Philippe et Dominique de Villepin.",
+     "sources": [
+      "6239ffb43a1e"
+     ]
+    },
+    {
+     "text": "À la rentrée, David Lisnard n'était presque pas testé dans les sondages. Le publicitaire Frank Tapiro a alors lancé sa campagne en ligne : « On va lever une armée de militants créatifs pour combler son manque de notoriété », avait-il dit le 29 août à Cannes. Ses vidéos ont circulé, comme le slogan « Il se passe quelque chose ».",
+     "sources": [
+      "2eae48f3c705",
+      "ec15ed6bd149"
+     ]
+    },
+    {
+     "text": "Selon Le Figaro, les équipes des candidats misent sur le clivage, qui « continue de payer », et produisent désormais en masse des contenus générés par intelligence artificielle, souvent viraux. David Lisnard est omniprésent dans des vidéos humoristiques faites par IA, quand Édouard Philippe reste beaucoup plus discret. « On est dans la première campagne d'algorithmes », observe-t-on à l'Élysée.",
+     "sources": [
+      "5c4cb21bbfef",
+      "2170fcaf7935"
+     ]
+    },
+    {
+     "text": "Certains accusent David Lisnard d'utiliser des bots, des comptes automatisés, pour gonfler sa visibilité. Son compte Instagram est passé de 150 000 à près de 800 000 abonnés depuis septembre. Mais les Observateurs de France 24 ont analysé plus de 100 000 publications sur X autour de son slogan, sans détecter d'anomalie typique d'un réseau automatisé, rapporte La Dépêche du Midi.",
+     "sources": [
+      "6239ffb43a1e"
+     ]
+    },
+    {
+     "text": "Les autres candidats reculent sur les réseaux. L'indice de Jean-Luc Mélenchon baisse de près de quatre points, les vues de Marine Le Pen de 29 %. Celles d'Édouard Philippe chutent de 60 % et celles de Gabriel Attal de 73 %. Raphaël Glucksmann retombe après son meeting parisien du 6 décembre.",
+     "sources": [
+      "6239ffb43a1e"
+     ]
+    },
+    {
+     "text": "Pour Le Figaro, les dynamiques sur les plateformes semblent désormais se traduire en intentions de vote, comme la percée de David Lisnard et la baisse d'Édouard Philippe. Clément Hammel-Cazenave, cofondateur de l'entreprise d'analyse Agoratlas, décrit un emballement : « Quand deux bulles se touchent, c'est là que l'algorithme s'emballe. »",
+     "sources": [
+      "5c4cb21bbfef",
+      "2170fcaf7935"
+     ]
+    },
+    {
+     "text": "Thierry Vedel, chercheur au CNRS et à Sciences Po, juge l'influence des réseaux « difficile à établir ». Selon lui, ils « servent à mobiliser », mais surtout à « conforter les électeurs dans leur opinion », explique-t-il à RFI.",
+     "sources": [
+      "57afbb15d387"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si cette visibilité se transformera en votes. « Les réseaux sociaux les font connaître et émerger, mais ce n'est pas ce qui va leur permettre ensuite de convaincre les électeurs », dit-on à l'Élysée, selon Le Figaro.",
+     "sources": [
+      "2170fcaf7935"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 5
+   },
+   "image": {
+    "url": "https://images.ladepeche.fr/api/v1/images/view/6b24f88cc879331492026152/standard/image.jpg?v=1",
+    "source": "La Dépêche du Midi",
+    "article_url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-comment-david-lisnard-profite-des-attaques-de-ses-adversaires-pour-gagner-en-visibilite-sur-les-reseaux-sociaux-13709861.php",
+    "article_id": "6239ffb43a1e"
+   },
+   "id": 392,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-19T20:20:56+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.99,
+   "sources": [
+    {
+     "id": "2170fcaf7935",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : les réseaux sociaux et les algorithmes, l’autre grande bataille stratégique de la campagne",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-reseaux-sociaux-et-les-algorithmes-l-autre-grande-bataille-strategique-de-la-campagne-20261218",
+     "published_at": "2026-12-18T17:30:00+00:00",
+     "snippet": "DÉCRYPTAGE - L’émergence soudaine de David Lisnard, liée aux réseaux sociaux, laisse perplexe ses adversaires mais les oblige à intensifier leurs efforts sur les différentes plateformes, qui vont prendre une place importante dans le scrutin du printemps."
+    },
+    {
+     "id": "2eae48f3c705",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "DÉCRYPTAGE Présidentielle 2027 : les cinq raisons qui expliquent la folle dynamique de David Lisnard dans les sondages ces dernières semaines",
+     "url": "https://www.midilibre.fr/2026/12/18/decryptage-presidentielle-2027-les-cinq-raisons-qui-expliquent-la-folle-dynamique-de-david-lisnard-dans-les-sondages-ces-dernieres-semaines-13709800.php",
+     "published_at": "2026-12-18T11:23:11+00:00",
+     "snippet": "David Lisnard perce dans les sondages, porté par le rejet du macronisme, sa campagne sur les réseaux sociaux et son ancrage de maire de Cannes. Dans certaines enquêtes, il atteint le second tour si la droite et le..."
+    },
+    {
+     "id": "57afbb15d387",
+     "name": "RFI",
+     "kind": "media",
+     "title": "Présidentielle 2027: «Les réseaux sociaux sont devenus un espace incontournable de la compétition électorale»",
+     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261218-pr%C3%A9sidentielle-2027-les-r%C3%A9seaux-sociaux-sont-devenus-un-espace-incontournable-de-la-comp%C3%A9tition-%C3%A9lectorale",
+     "published_at": "2026-12-18T17:50:58+00:00",
+     "snippet": "Les réseaux sociaux vont-ils faire l’élection présidentielle ? Les candidats sont omniprésents sur les plateformes numériques, où une grande majorité de jeunes électeurs vont s’informer. « Internet est devenu un espace incontournable de la compétition électorale », mais son « influence » est « difficile à établir », fait valoir Thierry Vedel, chercheur CNRS au Centre de recherches politiques de Sciences Po. Selon le spécialiste des relations entre Internet et démocratie, les réseaux « servent à mobiliser », mais surtout à « conforter les électeurs dans leur opinion »."
+    },
+    {
+     "id": "5c4cb21bbfef",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : jusqu’où les candidats peuvent-ils dompter leur visibilité sur les réseaux sociaux ?",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jusqu-ou-les-candidats-peuvent-ils-dompter-leur-visibilite-sur-les-reseaux-sociaux-20261218",
+     "published_at": "2026-12-18T19:15:00+00:00",
+     "snippet": "DÉCRYPTAGE - Les équipes des candidats redoublent d’ingéniosité pour exister sur les réseaux sociaux. Si la stratégie du clivage continue de payer, elle s’accompagne désormais de la production en pagaille de contenus générés par IA, souvent viraux."
+    },
+    {
+     "id": "6239ffb43a1e",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : comment David Lisnard profite des attaques de ses adversaires pour gagner en visibilité sur les réseaux sociaux",
+     "url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-comment-david-lisnard-profite-des-attaques-de-ses-adversaires-pour-gagner-en-visibilite-sur-les-reseaux-sociaux-13709861.php",
+     "published_at": "2026-12-18T09:50:46+00:00",
+     "snippet": "David Lisnard domine cette semaine le baromètre des réseaux sociaux de BFMTV et Backbone, devant Jean-Luc Mélenchon et Marine Le Pen. Mais cette visibilité record ne traduit pas nécessairement une adhésion à ses idées..."
+    },
+    {
+     "id": "ec15ed6bd149",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Anti-macronisme, réseaux sociaux, ancrage à Cannes… Comment David Lisnard a percé cet automne dans la course à l’Élysée",
+     "url": "https://www.nicematin.com/societe/politique/anti-macronisme-reseaux-sociaux-ancrage-a-cannes-comment-david-lisnard-a-perce-cet-automne-dans-la-course-a-l-elysee-10777730",
+     "published_at": "2026-12-18T08:56:35+00:00",
+     "snippet": "Candidat de la droite libérale à la présidentielle, le maire de Cannes David Lisnard s’est imposé cet automne dans les sondages. Dégagisme, campagne sur les réseaux sociaux, image d’élu de terrain : décryptage d’une percée."
+    }
+   ]
+  },
   {
    "headline": "Manifestations du 19 décembre : 70 000 policiers et gendarmes, cortèges interdits dans les centres-villes, conseil de défense à l'Élysée",
    "chapo": "Le ministre de l'Intérieur Laurent Nuñez a annoncé jeudi 17 décembre qu'aucune manifestation ne serait tolérée dans les centres-villes ce samedi, dernier week-end avant Noël. 70 000 policiers et gendarmes seront déployés. Emmanuel Macron a réuni vendredi matin un conseil de défense : l'exécutif craint une répétition des violences du 17 octobre.",
@@ -204,347 +744,6 @@
    ]
   },
   {
-   "headline": "Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann pour la présidentielle",
-   "chapo": "L'ancien Premier ministre a apporté son soutien au candidat social-démocrate vendredi 18 décembre, lors d'une conférence de presse commune à Paris. Il refuse de parler de « ralliement » et lui demande de rassembler au-delà de la gauche.",
-   "points": [
-    {
-     "text": "Bernard Cazeneuve et Raphaël Glucksmann ont tenu une conférence de presse commune vendredi 18 décembre, au restaurant La Démocratie, dans le 7e arrondissement de Paris. L'ancien Premier ministre y a officialisé son soutien au candidat de Place publique et du Parti socialiste. « Je suis là pour aider, pour vous aider », a-t-il déclaré.",
-     "sources": [
-      "4dfd3bd8362b",
-      "804841fa6a87",
-      "bb207d9738a4",
-      "3b196e03a757",
-      "1fcd0a9f6fa2",
-      "ae2cc77da261",
-      "f9ba841918e8"
-     ]
-    },
-    {
-     "text": "Bernard Cazeneuve a été ministre de l'Intérieur au moment des attentats de 2015, puis Premier ministre de François Hollande. Il a quitté le PS en 2022, après l'accord de la Nupes, l'alliance électorale entre le PS et La France insoumise. Il a ensuite fondé son mouvement, La Convention. Il envisageait d'être candidat : dès juin, il avait écrit aux maires pour recueillir des parrainages, selon actu.fr.",
-     "sources": [
-      "74c57ca212d8",
-      "f58ebad83453",
-      "bb207d9738a4"
-     ]
-    },
-    {
-     "text": "Bernard Cazeneuve refuse le mot « ralliement », qui signifie selon lui « se mettre derrière ». Il estime que Raphaël Glucksmann défend la ligne qu'il porte lui-même depuis des années : la social-démocratie, sans alliance avec La France insoumise. « Je ne vais pas me rallier à ma ligne », a-t-il résumé.",
-     "sources": [
-      "1e62dbb1afe8",
-      "f58ebad83453",
-      "804841fa6a87"
-     ]
-    },
-    {
-     "text": "Il demande au candidat un « large rassemblement », de la gauche réformiste à la droite modérée, pour éviter un second tour entre le Rassemblement national et La France insoumise. 20 Minutes parle d'une « coalition des engagés », Public Sénat d'une « coalition des démocrates ». Interrogé sur ses échanges avec François Baroin, ancien ministre de droite, il a évoqué des « Républicains authentiques » qui peuvent « faire des choses ensemble ».",
-     "sources": [
-      "0d5897fba410",
-      "4dfd3bd8362b",
-      "aeac0341b9fb",
-      "1e62dbb1afe8"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann veut « rassembler le plus largement possible », à gauche et avec « des personnalités centristes évidemment ». Selon CNews, il ouvre ainsi la porte au MoDem, qui ne soutient officiellement aucun candidat. « Mon but n'est pas d'être premier à gauche, mais de gagner l'élection présidentielle », a dit l'eurodéputé.",
-     "sources": [
-      "804841fa6a87",
-      "bb207d9738a4",
-      "1fcd0a9f6fa2",
-      "3b196e03a757"
-     ]
-    },
-    {
-     "text": "Ce soutien s'ajoute à d'autres. Karim Bouamrane, maire socialiste de Saint-Ouen, avait retiré sa candidature le 3 décembre pour rejoindre Raphaël Glucksmann, vainqueur de la primaire de la gauche non mélenchoniste. Boris Vallaud, président des députés socialistes, a salué un « choix de responsabilité et de rassemblement », rapporte Valeurs actuelles.",
-     "sources": [
-      "4dfd3bd8362b",
-      "74c57ca212d8",
-      "1e62dbb1afe8"
-     ]
-    },
-    {
-     "text": "Bernard Cazeneuve veut peser sur le programme. Il a mis en garde le candidat contre une remise en cause du bilan du quinquennat de François Hollande, qui découragerait selon lui la gauche et les autres de le rejoindre. François Hollande n'a toujours pas dit s'il serait candidat. Raphaël Glucksmann espère qu'il rejoindra sa campagne « avant le mois d'avril 2027 ».",
-     "sources": [
-      "0d5897fba410",
-      "aeac0341b9fb",
-      "74c57ca212d8"
-     ]
-    },
-    {
-     "text": "Le coordinateur de La France insoumise, Manuel Bompard, estime que ce rapprochement place « une nouvelle fois la candidature Glucksmann dans la continuité du naufrage du quinquennat Hollande ». Au PS, certains reprochent à Bernard Cazeneuve sa proximité avec le centre droit, selon 20 Minutes. Pour Valeurs actuelles, il apporte au candidat une crédibilité sur la sécurité qui lui manquait.",
-     "sources": [
-      "0d5897fba410",
-      "74c57ca212d8"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si ce soutien changera les sondages. Raphaël Glucksmann y reste derrière Jean-Luc Mélenchon et David Lisnard, loin d'une qualification au second tour face à Marine Le Pen, selon Le HuffPost. CNews le décrit aussi « à la peine dans les sondages ».",
-     "sources": [
-      "1e62dbb1afe8",
-      "1fcd0a9f6fa2"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 12
-   },
-   "image": {
-    "url": "https://www.publicsenat.fr/app/uploads/2026/12/SIPA_01330396_000046-scaled.jpg",
-    "source": "Public Sénat",
-    "article_url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
-    "article_id": "4dfd3bd8362b",
-    "focus_x": 0.5,
-    "focus_y": 0.36744258709576627
-   },
-   "id": 390,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-19T20:21:10+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 36.0,
-   "sources": [
-    {
-     "id": "0d5897fba410",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Cazeneuve soutient Glucksmann et appelle à un « large rassemblement »",
-     "url": "https://www.20minutes.fr/politique/4271057-20261219-presidentielle-2027-cazeneuve-soutient-glucksmann-appelle-large-rassemblement?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-18T23:54:13+00:00",
-     "snippet": "Pour la présidentielle de 2027, Raphaël Glucksmann peut compter sur Bernard Cazeneuve depuis ce vendredi. L’ancien Premier ministre l’a encouragé à élargir sa campagne au-delà de la gauche"
-    },
-    {
-     "id": "1e62dbb1afe8",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Bernard Cazeneuve apporte son « soutien » à Raphaël Glucksmann pour la présidentielle, mais…",
-     "url": "https://www.huffingtonpost.fr/politique/article/bernard-cazeneuve-apporte-son-soutien-a-raphael-glucksmann-pour-la-presidentielle-mais_375557.html",
-     "published_at": "2026-12-18T11:37:30+00:00",
-     "snippet": "L’ancien Premier ministre de François Hollande a appelé à un « large rassemblement » et dit qu’il va « aider » le candidat Place Publique. Il refuse toutefois de parler de « ralliement »."
-    },
-    {
-     "id": "1fcd0a9f6fa2",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : l'ancien Premier ministre socialiste Bernard Cazeneuve officialise son soutien à Raphaël Glucksmann",
-     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-lancien-premier-ministre-socialiste-bernard-cazeneuve",
-     "published_at": "2026-12-18T11:27:52+00:00",
-     "snippet": "A l'occasion d'une conférence de presse organisée ce vendredi 18 décembre, Bernard Cazeneuve a officialisé son soutien à Raphaël Glucksmann. «Je suis là pour vous aider», a lancé l'ancien Premier ministre socialiste à l'adresse du candidat (PS-PP) à l'élection présidentielle, plaidant au passage pour «un large rassemblement». Un soutien bienvenu pour Raphaël Glucksmann. À la peine dans les sondages, le candidat socialiste a reçu officiellement le soutien de l’ancien Premier ministre Bernard Cazeneuve. Réunis ce vendredi 18 décembre pour une conférence de presse commune, le fondateur du mouveme"
-    },
-    {
-     "id": "3b196e03a757",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Bernard Cazeneuve apporte son soutien à la candidature de Raphaël Glucksmann pour la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/bernard-cazeneuve-apporte-son-soutien-a-la-candidature-de-raphael-glucksmann-pour-la-presidentielle_8335101.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-18T13:32:53+00:00",
-     "snippet": "Le candidat issu de la primaire socialiste a assuré, vendredi, de sa volonté de \"rassembler le plus largement possible\", à gauche et avec \"des personnalités centristes évidemment\". \"C'est l'enjeu des semaines et des mois qui viennent\", a-t-il affirmé."
-    },
-    {
-     "id": "4dfd3bd8362b",
-     "name": "Public Sénat",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Je suis là pour vous aider », Bernard Cazeneuve pousse Raphaël Glucksmann au rassemblement au-delà de la gauche",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-pousse-raphael-glucksmann-au-rassemblement-au-dela-de-la-gauche",
-     "published_at": "2026-12-18T15:02:32+00:00",
-     "snippet": "L'ancien Premier ministre de François Hollande a officialisé son soutien au candidat de Place publique, vendredi 18 décembre, lors d'une conférence de presse commune à Paris. Un renfort politique pour Raphaël Glucksmann, qui cherche à élargir sa candidature et à s'imposer comme le point de ralliement de la gauche sociale-démocrate."
-    },
-    {
-     "id": "74c57ca212d8",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Bernard Cazeneuve rallie Raphaël Glucksmann",
-     "url": "https://www.valeursactuelles.com/clubvaleurs/politique/cazeneuve-rallie-glucksmann",
-     "published_at": "2026-12-18T15:29:59+00:00",
-     "snippet": "L’ancien Premier ministre a officialisé ce vendredi 18 décembre son soutien au candidat social-démocrate. Un point politique pour le patron de Place publique, qui en profite pour mettre la pression sur François Hollande et l'inciter à renoncer à ses ambitions présidentielles. L’article Présidentielle 2027 : Bernard Cazeneuve rallie Raphaël Glucksmann est apparu en premier sur Valeurs actuelles ."
-    },
-    {
-     "id": "804841fa6a87",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Je suis là pour vous aider\"… Bernard Cazeneuve veut faire gagner Raphaël Glucksmann et appelle au \"rassemblement\"",
-     "url": "https://www.midilibre.fr/2026/12/18/presidentielle-2027-je-suis-la-pour-vous-aider-bernard-cazeneuve-veut-faire-gagner-raphael-glucksmann-et-appelle-au-rassemblement-13710270.php",
-     "published_at": "2026-12-18T13:44:37+00:00",
-     "snippet": "Bernard Cazeneuve a proposé vendredi 18 décembre son aide au candidat social-démocrate Raphaël Glucksmann, tout en précisant qu’il ne s’agit pas d’un ralliement. L’eurodéputé veut rassembler largement à gauche et avec..."
-    },
-    {
-     "id": "ae2cc77da261",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "« Je suis là pour vous aider » : Bernard Cazeneuve annonce son soutien à Raphaël Glucksmann",
-     "url": "https://www.lemonde.fr/politique/video/2026/12/18/je-suis-la-pour-vous-aider-bernard-cazeneuve-annonce-son-soutien-a-raphael-glucksmann_6822831_823448.html",
-     "published_at": "2026-12-18T13:36:22+00:00",
-     "snippet": "L’ancien premier ministre socialiste a annoncé officiellement son soutien à Raphaël Glucksmann et appelle à un « un large rassemblement »"
-    },
-    {
-     "id": "aeac0341b9fb",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Présidentielle 2027: Bernard Cazeneuve officialise son soutien à la candidature de Raphaël Glucksmann",
-     "url": "https://lcp.fr/actualites/presidentielle-2027-bernard-cazeneuve-officialise-son-soutien-a-la-candidature-de",
-     "published_at": "2026-12-18T18:14:31+00:00",
-     "snippet": "Par Soizic BONVARLET , le Vendredi 18 décembre 2026 à 11:43 L'ancien Premier ministre, Bernard Cazeneuve, a annoncé son soutien à la candidature de Raphaël Glucksmann en vue de l'élection présidentielle, ce vendredi 18 décembre. Lors d'une conférence de presse commune à Paris aux côtés du candidat PS-Place publique, l'ancien ministre de François Hollande a appelé à \"un large rassemblement\" pour être en mesure de \"vaincre les dégagismes\". C'est un soutien non négligeable à la candidature de Raphaël Glucksmann. Celui qui avait un temps envisagé de se présenter à l'élection présidentielle , a fai"
-    },
-    {
-     "id": "bb207d9738a4",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Bernard Cazeneuve se dit \"là pour aider\" Raphaël Glucksmann",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-bernard-cazeneuve-se-dit-la-pour-aider-raphael-glucksmann-2483450.html",
-     "published_at": "2026-12-18T12:57:42+00:00",
-     "snippet": "L'ancien Premier ministre Bernard Cazeneuve a apporté vendredi son aide à Raphaël Glucksmann pour la présidentielle. Il a appelé l'eurodéputé à réunir autour de lui \"le plus grand rassemblement\". Il refuse toutefois de parler d'un \"ralliement\" à la candidature du social-démocrate."
-    },
-    {
-     "id": "f58ebad83453",
-     "name": "actu.fr",
-     "kind": "media",
-     "title": "Pressenti pour être candidat, Bernard Cazeneuve soutiendra finalement Raphaël Glucksmann",
-     "url": "https://actu.fr/politique/pressenti-pour-etre-candidat-bernard-cazeneuve-soutiendra-finalement-raphael-glucksmann_65198729.html",
-     "published_at": "2026-12-18T12:22:16+00:00",
-     "snippet": "Bernard Cazeneuve a annoncé ce vendredi 18 décembre 2026 son soutien à la candidature de Raphaël Glucksmann en vue de l'élection présidentielle."
-    },
-    {
-     "id": "f9ba841918e8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Bernard Cazeneuve s'affiche aux côtés de Raphaël Glucksmann pour 2027",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-bernard-cazeneuve-s-affiche-aux-cotes-de-raphael-glucksmann-pour-2027_VN-202612180531.html",
-     "published_at": "2026-12-18T14:09:52+00:00",
-     "snippet": "Le candidat à l'élection présidentielle Raphaël Glucksmann a engrangé, vendredi 18 décembre, un soutien de poids dans sa campagne avec l'ancien Premier ministre Bernard Cazeneuve, qui l'a encouragé à opérer \"un large rassemblement\", au-delà de la gauche."
-    }
-   ]
-  },
-  {
-   "headline": "Présidentielle : David Lisnard concentre 42 % des mentions des candidats sur les réseaux sociaux",
-   "chapo": "Selon le baromètre BFMTV et Backbone rapporté jeudi 18 décembre par La Dépêche du Midi, le maire de Cannes domine cette semaine les réseaux sociaux, devant Jean-Luc Mélenchon et Marine Le Pen. Près de sept publications sur dix à son sujet lui sont pourtant hostiles.",
-   "points": [
-    {
-     "text": "David Lisnard concentre cette semaine 42 % des mentions consacrées aux quatorze candidats suivis par le baromètre des réseaux sociaux de BFMTV et Backbone, devant Jean-Luc Mélenchon et Marine Le Pen. Il gagne 56 000 abonnés en une semaine, la plus forte progression relevée. Mais environ sept publications sur dix parmi les plus vues sur lui sont hostiles, surtout sur son programme économique et social, attaqué par Mélenchon, Le Pen, Édouard Philippe et Dominique de Villepin.",
-     "sources": [
-      "6239ffb43a1e"
-     ]
-    },
-    {
-     "text": "À la rentrée, David Lisnard n'était presque pas testé dans les sondages. Le publicitaire Frank Tapiro a alors lancé sa campagne en ligne : « On va lever une armée de militants créatifs pour combler son manque de notoriété », avait-il dit le 29 août à Cannes. Ses vidéos ont circulé, comme le slogan « Il se passe quelque chose ».",
-     "sources": [
-      "2eae48f3c705",
-      "ec15ed6bd149"
-     ]
-    },
-    {
-     "text": "Selon Le Figaro, les équipes des candidats misent sur le clivage, qui « continue de payer », et produisent désormais en masse des contenus générés par intelligence artificielle, souvent viraux. David Lisnard est omniprésent dans des vidéos humoristiques faites par IA, quand Édouard Philippe reste beaucoup plus discret. « On est dans la première campagne d'algorithmes », observe-t-on à l'Élysée.",
-     "sources": [
-      "5c4cb21bbfef",
-      "2170fcaf7935"
-     ]
-    },
-    {
-     "text": "Certains accusent David Lisnard d'utiliser des bots, des comptes automatisés, pour gonfler sa visibilité. Son compte Instagram est passé de 150 000 à près de 800 000 abonnés depuis septembre. Mais les Observateurs de France 24 ont analysé plus de 100 000 publications sur X autour de son slogan, sans détecter d'anomalie typique d'un réseau automatisé, rapporte La Dépêche du Midi.",
-     "sources": [
-      "6239ffb43a1e"
-     ]
-    },
-    {
-     "text": "Les autres candidats reculent sur les réseaux. L'indice de Jean-Luc Mélenchon baisse de près de quatre points, les vues de Marine Le Pen de 29 %. Celles d'Édouard Philippe chutent de 60 % et celles de Gabriel Attal de 73 %. Raphaël Glucksmann retombe après son meeting parisien du 6 décembre.",
-     "sources": [
-      "6239ffb43a1e"
-     ]
-    },
-    {
-     "text": "Pour Le Figaro, les dynamiques sur les plateformes semblent désormais se traduire en intentions de vote, comme la percée de David Lisnard et la baisse d'Édouard Philippe. Clément Hammel-Cazenave, cofondateur de l'entreprise d'analyse Agoratlas, décrit un emballement : « Quand deux bulles se touchent, c'est là que l'algorithme s'emballe. »",
-     "sources": [
-      "5c4cb21bbfef",
-      "2170fcaf7935"
-     ]
-    },
-    {
-     "text": "Thierry Vedel, chercheur au CNRS et à Sciences Po, juge l'influence des réseaux « difficile à établir ». Selon lui, ils « servent à mobiliser », mais surtout à « conforter les électeurs dans leur opinion », explique-t-il à RFI.",
-     "sources": [
-      "57afbb15d387"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si cette visibilité se transformera en votes. « Les réseaux sociaux les font connaître et émerger, mais ce n'est pas ce qui va leur permettre ensuite de convaincre les électeurs », dit-on à l'Élysée, selon Le Figaro.",
-     "sources": [
-      "2170fcaf7935"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 5
-   },
-   "image": {
-    "url": "https://images.ladepeche.fr/api/v1/images/view/6b24f88cc879331492026152/standard/image.jpg?v=1",
-    "source": "La Dépêche du Midi",
-    "article_url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-comment-david-lisnard-profite-des-attaques-de-ses-adversaires-pour-gagner-en-visibilite-sur-les-reseaux-sociaux-13709861.php",
-    "article_id": "6239ffb43a1e"
-   },
-   "id": 392,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-19T20:20:56+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 16.0,
-   "sources": [
-    {
-     "id": "2170fcaf7935",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : les réseaux sociaux et les algorithmes, l’autre grande bataille stratégique de la campagne",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-reseaux-sociaux-et-les-algorithmes-l-autre-grande-bataille-strategique-de-la-campagne-20261218",
-     "published_at": "2026-12-18T17:30:00+00:00",
-     "snippet": "DÉCRYPTAGE - L’émergence soudaine de David Lisnard, liée aux réseaux sociaux, laisse perplexe ses adversaires mais les oblige à intensifier leurs efforts sur les différentes plateformes, qui vont prendre une place importante dans le scrutin du printemps."
-    },
-    {
-     "id": "2eae48f3c705",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "DÉCRYPTAGE Présidentielle 2027 : les cinq raisons qui expliquent la folle dynamique de David Lisnard dans les sondages ces dernières semaines",
-     "url": "https://www.midilibre.fr/2026/12/18/decryptage-presidentielle-2027-les-cinq-raisons-qui-expliquent-la-folle-dynamique-de-david-lisnard-dans-les-sondages-ces-dernieres-semaines-13709800.php",
-     "published_at": "2026-12-18T11:23:11+00:00",
-     "snippet": "David Lisnard perce dans les sondages, porté par le rejet du macronisme, sa campagne sur les réseaux sociaux et son ancrage de maire de Cannes. Dans certaines enquêtes, il atteint le second tour si la droite et le..."
-    },
-    {
-     "id": "57afbb15d387",
-     "name": "RFI",
-     "kind": "media",
-     "title": "Présidentielle 2027: «Les réseaux sociaux sont devenus un espace incontournable de la compétition électorale»",
-     "url": "https://www.rfi.fr/fr/podcasts/invit%C3%A9-politique/20261218-pr%C3%A9sidentielle-2027-les-r%C3%A9seaux-sociaux-sont-devenus-un-espace-incontournable-de-la-comp%C3%A9tition-%C3%A9lectorale",
-     "published_at": "2026-12-18T17:50:58+00:00",
-     "snippet": "Les réseaux sociaux vont-ils faire l’élection présidentielle ? Les candidats sont omniprésents sur les plateformes numériques, où une grande majorité de jeunes électeurs vont s’informer. « Internet est devenu un espace incontournable de la compétition électorale », mais son « influence » est « difficile à établir », fait valoir Thierry Vedel, chercheur CNRS au Centre de recherches politiques de Sciences Po. Selon le spécialiste des relations entre Internet et démocratie, les réseaux « servent à mobiliser », mais surtout à « conforter les électeurs dans leur opinion »."
-    },
-    {
-     "id": "5c4cb21bbfef",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : jusqu’où les candidats peuvent-ils dompter leur visibilité sur les réseaux sociaux ?",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jusqu-ou-les-candidats-peuvent-ils-dompter-leur-visibilite-sur-les-reseaux-sociaux-20261218",
-     "published_at": "2026-12-18T19:15:00+00:00",
-     "snippet": "DÉCRYPTAGE - Les équipes des candidats redoublent d’ingéniosité pour exister sur les réseaux sociaux. Si la stratégie du clivage continue de payer, elle s’accompagne désormais de la production en pagaille de contenus générés par IA, souvent viraux."
-    },
-    {
-     "id": "6239ffb43a1e",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : comment David Lisnard profite des attaques de ses adversaires pour gagner en visibilité sur les réseaux sociaux",
-     "url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-comment-david-lisnard-profite-des-attaques-de-ses-adversaires-pour-gagner-en-visibilite-sur-les-reseaux-sociaux-13709861.php",
-     "published_at": "2026-12-18T09:50:46+00:00",
-     "snippet": "David Lisnard domine cette semaine le baromètre des réseaux sociaux de BFMTV et Backbone, devant Jean-Luc Mélenchon et Marine Le Pen. Mais cette visibilité record ne traduit pas nécessairement une adhésion à ses idées..."
-    },
-    {
-     "id": "ec15ed6bd149",
-     "name": "Nice-Matin",
-     "kind": "media",
-     "title": "Anti-macronisme, réseaux sociaux, ancrage à Cannes… Comment David Lisnard a percé cet automne dans la course à l’Élysée",
-     "url": "https://www.nicematin.com/societe/politique/anti-macronisme-reseaux-sociaux-ancrage-a-cannes-comment-david-lisnard-a-perce-cet-automne-dans-la-course-a-l-elysee-10777730",
-     "published_at": "2026-12-18T08:56:35+00:00",
-     "snippet": "Candidat de la droite libérale à la présidentielle, le maire de Cannes David Lisnard s’est imposé cet automne dans les sondages. Dégagisme, campagne sur les réseaux sociaux, image d’élu de terrain : décryptage d’une percée."
-    }
-   ]
-  },
-  {
    "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
    "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
    "points": [
@@ -625,7 +824,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.29,
+   "score": 12.28,
    "sources": [
     {
      "id": "3e99d657d06b",
@@ -1615,7 +1814,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.76,
+   "score": 10.75,
    "sources": [
     {
      "id": "1307dc62de27",
