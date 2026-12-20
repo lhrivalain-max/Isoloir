@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:35:55+00:00",
+ "generated_at": "2026-12-20T14:36:06+00:00",
  "posts": [
   {
    "headline": "Sondage du 20 décembre : Mélenchon et Lisnard se disputent la deuxième place, Le Pen toujours en tête",
@@ -499,7 +499,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 33.96,
+   "score": 33.95,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -787,6 +787,85 @@
      "url": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220",
      "published_at": "2026-12-20T12:42:06+00:00",
      "snippet": "Le banquier d’affaires a mis fin ce dimanche à un faux suspense, en déclarant ne pas vouloir «ajouter une candidature» supplémentaire à une élection présidentielle devenue selon lui «une sorte de carnaval des fous»."
+    }
+   ]
+  },
+  {
+   "headline": "Sur LCP, Marc Levy interroge Marine Le Pen sur l'antisémitisme reproché à des cadres du RN",
+   "chapo": "Dans une émission mise en ligne par LCP samedi 19 décembre, l'écrivain Marc Levy a confronté Marine Le Pen aux écrits antisémites reprochés à certains de ses proches. Selon Le HuffPost, la candidate du RN a répondu en une phrase. La Tribune Dimanche, partenaire de l'émission, en publie une partie.",
+   "points": [
+    {
+     "text": "Marc Levy a évoqué ses grands-parents, morts tous les deux à Auschwitz, puis la députée du Var Laure Lavalette, porte-parole de campagne de Marine Le Pen. Celle-ci avait expliqué ses écrits dans des journaux antisémites dans sa jeunesse par le fait que c'était une autre époque. L'écrivain a aussi évoqué ce qu'on lit sur Jordan Bardella. Selon Le HuffPost, seul média à rapporter cet échange, Marine Le Pen a seulement répondu : « Ne croyez pas tout ce que vous lisez ».",
+     "sources": [
+      "cd47034f920f"
+     ]
+    },
+    {
+     "text": "Le HuffPost rappelle de quoi il s'agit pour Jordan Bardella : des écrits antisémites publiés quand il avait 17 ou 18 ans, révélés en septembre par Mediapart, avec des éléments publiés aussi par Le Monde. Le président du Rassemblement national dément en être l'auteur et a lancé plusieurs procédures en justice.",
+     "sources": [
+      "cd47034f920f"
+     ]
+    },
+    {
+     "text": "Sur d'autres sujets, Marine Le Pen a gardé sa ligne, selon Le HuffPost. Interrogée sur la guerre en Ukraine, elle a répété qu'elle ne souhaitait pas prolonger certaines aides envoyées à Kiev. Sur les dangers de la politique de Trump, elle a renvoyé aux « excès » de la société américaine. Le site relie l'émission, tournée plusieurs semaines avant, à la présence du RN jeudi 17 décembre à l'hommage national à Ginette Kolinka, rescapée d'Auschwitz, malgré l'opposition de ses proches.",
+     "sources": [
+      "cd47034f920f"
+     ]
+    },
+    {
+     "text": "L'émission, sous-titrée Un candidat, un écrivain, est une série de La Tribune Dimanche et de LCP. Chaque mois, la journaliste Anna Cabana y reçoit un candidat à la présidentielle face à un écrivain. Cet épisode est le quatrième, après Édouard Philippe avec Olivier Norek, Fabien Roussel avec Jean-Christophe Rufin et Dominique de Villepin avec François-Henri Désérable.",
+     "sources": [
+      "219575018ea8"
+     ]
+    },
+    {
+     "text": "Dans l'extrait publié par La Tribune, la journaliste demande si être populaire suppose d'être rejeté par les élites. Marc Levy raconte qu'un critique du Point a fini pendant deux ans ses chroniques en comparant tout ce qu'il n'aimait pas à ses romans. Marine Le Pen répond : « Ce qui me gêne, ce n'est pas la critique haineuse, c'est l'injustice ». Elle ajoute que c'est peut-être pour cela qu'elle est devenue avocate.",
+     "sources": [
+      "219575018ea8"
+     ]
+    },
+    {
+     "text": "La Tribune décrit aussi les coulisses : à peine installé, Marc Levy demande à baisser la température du studio. Marine Le Pen, elle, ne cherche pas à lui montrer qu'elle a lu ses livres, contrairement à d'autres candidats avec leur écrivain. La Tribune présente Marine Le Pen comme largement en tête des intentions de vote et Marc Levy comme l'écrivain français le plus lu dans le monde.",
+     "sources": [
+      "219575018ea8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 2,
+    "outlets": 2
+   },
+   "image": {
+    "url": "https://focus.huffingtonpost.fr/2026/12/20/0/92/1194/672/0/0/60/0/9240ac5_upload-1-3474wyuzaihj-capture-d-e-cran-2026-12-20-a-12-54-09.png",
+    "source": "Le HuffPost",
+    "article_url": "https://www.huffingtonpost.fr/politique/article/coincee-par-marc-levy-sur-l-antisemitisme-de-ses-proches-le-pen-est-restee-presque-muette_376169.html",
+    "article_id": "cd47034f920f"
+   },
+   "id": 396,
+   "section": "institutions",
+   "reviewed_at": "2026-12-20T14:36:06+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 6.0,
+   "sources": [
+    {
+     "id": "219575018ea8",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "Un candidat, un écrivain : conversation entre Marine Le Pen et Marc Levy",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/politique/presidentielle/141959751992814/un-candidat-un-ecrivain-conversation-entre-marine-le-pen-et-marc-levy",
+     "published_at": "2026-12-20T10:18:10+00:00",
+     "snippet": "« La Tribune Dimanche » s’associe avec LCP pour proposer chaque mois la rencontre entre un candidat à la présidentielle et un écrivain. Dans ce quatrième épisode : la députée RN du Pas-de-Calais Marine Le Pen et Marc Levy, l’un des romanciers français les plus lus dans le monde."
+    },
+    {
+     "id": "cd47034f920f",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Coincée par Marc Levy sur l’antisémitisme de ses proches, Le Pen est restée (presque) muette",
+     "url": "https://www.huffingtonpost.fr/politique/article/coincee-par-marc-levy-sur-l-antisemitisme-de-ses-proches-le-pen-est-restee-presque-muette_376169.html",
+     "published_at": "2026-12-20T12:37:03+00:00",
+     "snippet": "Le romancier a évoqué l’histoire de ses grands-parents pour déplorer, notamment, la légèreté avec laquelle Laure Lavalette a balayé son passé au sein d’une revue aux écrits antisémites."
     }
    ]
   },
@@ -2987,7 +3066,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.38,
+   "score": 6.37,
    "sources": [
     {
      "id": "0a380502fd1a",
