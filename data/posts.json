@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:34:11+00:00",
+ "generated_at": "2026-12-20T14:35:55+00:00",
  "posts": [
   {
    "headline": "Sondage du 20 décembre : Mélenchon et Lisnard se disputent la deuxième place, Le Pen toujours en tête",
@@ -84,7 +84,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 36.99,
+   "score": 36.94,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -206,201 +206,205 @@
    ]
   },
   {
-   "headline": "Emmanuel Macron déclare près de 975 000 euros de revenus pour son second mandat",
-   "chapo": "La déclaration de patrimoine du président a été publiée au Journal officiel samedi 19 décembre. Elle détaille ses revenus de mai 2022 à fin novembre 2026, ses assurances-vie et une maison de 420 m² achetée 2,3 millions d'euros.",
+   "headline": "Projet d'attentat visant notamment le siège de LFI : deux jeunes de 17 et 18 ans mis en examen",
+   "chapo": "Le parquet national antiterroriste a annoncé dimanche 20 décembre que deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste. Ils sont soupçonnés d'avoir préparé une action violente contre plusieurs cibles, dont le siège de La France insoumise. Les élus insoumis disent l'avoir appris par la presse.",
    "points": [
     {
-     "text": "Emmanuel Macron a perçu près de 975 000 € de revenus entre mai 2022 et le 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée samedi 19 décembre au Journal officiel. L'essentiel vient de ses indemnités de président.",
+     "text": "Dimanche 20 décembre, le parquet national antiterroriste (Pnat), chargé des affaires de terrorisme, a annoncé la mise en examen et l'incarcération de deux jeunes hommes de 17 et 18 ans pour association de malfaiteurs terroriste. Il leur reproche un projet d'action violente dont « les contours devront être précisés » par l'enquête. Les deux suspects contestent les faits, selon La Dépêche du Midi.",
      "sources": [
-      "3b5c3fb004c7",
-      "59835154e446",
-      "1e6da34d9e3e",
-      "39a563b606e3",
-      "44bb5222b87b"
+      "dd67abf3bd39",
+      "570e8ed945d0",
+      "1a7f87289ec7",
+      "e4f66e0ec037",
+      "4980f82835c8"
      ]
     },
     {
-     "text": "Ce document est publié à quelques mois de la fin de son second mandat. 20 Minutes le décrit comme « scruté à chaque fin de quinquennat ». Il est examiné par la Haute Autorité pour la transparence de la vie publique (HATVP), l'organisme chargé de contrôler le patrimoine des responsables publics.",
+     "text": "Le siège parisien de La France insoumise faisait partie des cibles, mais pas seulement. Selon le ministre de l'Intérieur Laurent Nuñez, les suspects visaient des « médias proches de l'extrême droite, des personnalités de La France insoumise et de tout autre bord politique ». Ici (France Bleu) parle d'un projet visant LFI et d'autres partis politiques.",
      "sources": [
-      "1e7ba340ddef",
-      "1099f8fc40d0",
-      "75feb9e80df5"
+      "6d032ab5997d",
+      "dd67abf3bd39",
+      "9713671263fa",
+      "fe5112fd6191"
      ]
     },
     {
-     "text": "Le salaire du président est fixé par décret, sur la grille dite « hors échelle » des hauts fonctionnaires de l'État. Emmanuel Macron a déclaré 133 129 € d'indemnités en 2022 (pour huit mois), 207 166 € en 2023, 210 325 € en 2024 et 210 807 € en 2025. Pour les onze premiers mois de 2026, elles atteignent 193 448 €.",
+     "text": "L'affaire a été révélée par Le Monde : les deux suspects, originaires des Yvelines et des Bouches-du-Rhône, ont été mis en examen dès le 21 novembre. Selon TF1-LCI, ils avaient été interpellés à la mi-novembre après une alerte du FBI, la police fédérale américaine, et une enquête de la DGSI, le renseignement intérieur français. Toujours selon TF1-LCI, ils avaient fabriqué des armes avec des imprimantes 3D et cultivé du poison.",
      "sources": [
-      "a44067a5f06c",
-      "1e7ba340ddef",
-      "386a615cc342",
-      "da9410022382"
+      "828cd9648c12",
+      "5bda82fb8cd8",
+      "95b6f342b1f7"
      ]
     },
     {
-     "text": "S'y ajoutent des revenus de placements et des plus-values, pour des montants plus faibles : 13 317 € de plus-values mobilières et immobilières sur la période. Le Figaro précise que Brigitte Macron, retraitée de l'enseignement, perçoit en moyenne 30 000 € de pension imposable par an, selon la HATVP.",
+     "text": "Les médias décrivent différemment leurs idées. TF1-LCI les présente comme liés à l'ultradroite. Le Monde parle de ressorts idéologiques confus, entre ultradroite radicale et fascination pour le djihadisme. Selon L'Obs, Laurent Nuñez a dit qu'ils suivaient à la fois des théories proches de l'ultradroite et de l'État islamique. France 24 et Nice-Matin rapportent que le ministre les rattache à la mouvance du « nihilisme violent ».",
      "sources": [
-      "a44067a5f06c",
-      "75feb9e80df5",
-      "1099f8fc40d0"
+      "5bda82fb8cd8",
+      "828cd9648c12",
+      "95b6f342b1f7",
+      "1a7f87289ec7",
+      "e4f66e0ec037"
      ]
     },
     {
-     "text": "Le président a deux contrats d'assurance-vie au Crédit mutuel. Le premier, ouvert en avril 2011, vaut 153 119 €. Le second, ouvert en mars 2023, vaut 319 259 €. Le Monde chiffre l'ensemble à environ 470 000 €. Il détient aussi plusieurs comptes courants et des produits d'épargne : Livret A, livret de développement durable, plan épargne logement, plan d'épargne en actions.",
+     "text": "Laurent Nuñez a confirmé dimanche que ce projet d'attentat avait été déjoué. Les jeunes hommes ont été placés en détention après leur mise en examen en novembre, mais l'affaire n'a été rendue publique que ce week-end.",
      "sources": [
-      "39a563b606e3",
-      "1e7ba340ddef",
-      "3b5c3fb004c7",
-      "44bb5222b87b",
-      "59835154e446"
+      "1a7f87289ec7",
+      "fe5112fd6191",
+      "7b4717c143c5"
      ]
     },
     {
-     "text": "Emmanuel Macron possède une maison de 420 m² par une société civile immobilière (SCI), une société qui détient un bien. Elle a été achetée 2,3 millions d'euros et il déclare y avoir fait plus d'un million d'euros de travaux. En mai 2025, il a remboursé un emprunt au Crédit mutuel, soit 32 877 € de dettes en moins, grâce à la vente d'un bien immobilier.",
+     "text": "Plusieurs élus insoumis ont réagi sur X, selon TF1 Info. La députée Clémence Guetté y voit le résultat de « la stratégie de diabolisation de la France insoumise ». L'insoumis Bally Bagayoko demande pourquoi la direction du mouvement n'a pas été prévenue, un mois après les mises en examen. Éric Coquerel dit sa stupéfaction et interpelle le ministre sur la protection des insoumis. Laurent Nuñez répond qu'on n'a pas à prévenir toutes les personnes qui peuvent être concernées.",
      "sources": [
-      "75feb9e80df5",
-      "386a615cc342",
-      "1e6da34d9e3e",
-      "1099f8fc40d0",
-      "44bb5222b87b"
-     ]
-    },
-    {
-     "text": "Pour son premier mandat, Emmanuel Macron avait déclaré 1,07 million d'euros de revenus entre mai 2017 et le 31 décembre 2021, surtout ses indemnités de chef de l'État. La HATVP avait alors jugé que l'évolution de son patrimoine ne présentait « pas de caractère anormal ».",
-     "sources": [
-      "386a615cc342",
-      "1e7ba340ddef",
-      "da9410022382",
-      "3b5c3fb004c7"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : l'avis de la HATVP sur l'évolution du patrimoine du président pendant ce second mandat. Il doit être publié d'ici janvier 2027. « Reste à savoir si ce second bilan sera jugé aussi conforme que le précédent », écrit 20 Minutes.",
-     "sources": [
-      "1099f8fc40d0",
-      "75feb9e80df5",
-      "da9410022382",
-      "1e6da34d9e3e"
+      "5bfbcce0f465",
+      "8211cb24e6e8"
      ]
     }
    ],
    "coverage": {
-    "articles": 11,
-    "outlets": 11
+    "articles": 14,
+    "outlets": 12
    },
    "image": {
-    "url": "https://photos.tf1info.fr/images/1024/682/emmanuel-macron-elysee-paris-18-septembre-2026-1dfa98-1@1x.jpeg",
-    "source": "TF1 Info",
-    "article_url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
-    "article_id": "3b5c3fb004c7",
-    "focus_x": 0.7433333333333333,
-    "focus_y": 0.24931571126925783
+    "url": "https://static.europe1.fr/var/europe1/storage/2026_redaction/Justice/damien_meyer_afp_6a299a5c9fb77.jpg",
+    "source": "Europe 1",
+    "article_url": "https://www.europe1.fr/police-justice/deux-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-1262108?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+    "article_id": "dd67abf3bd39"
    },
-   "id": 391,
+   "id": 397,
    "section": "institutions",
-   "reviewed_at": "2026-12-19T20:21:29+00:00",
+   "reviewed_at": "2026-12-20T14:35:55+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.76,
+   "score": 38.0,
    "sources": [
     {
-     "id": "1099f8fc40d0",
-     "name": "20 Minutes",
+     "id": "1a7f87289ec7",
+     "name": "France 24",
      "kind": "media",
-     "title": "Patrimoine : Près de 975.000 euros de revenus déclarés par Emmanuel Macron durant son second mandat",
-     "url": "https://www.20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-19T09:54:57+00:00",
-     "snippet": "La déclaration de patrimoine d’Emmanuel Macron a été publiée samedi au Journal officiel. Entre mai 2022 et fin novembre 2026, le chef de l’État a perçu près de 975.000 euros de revenus."
+     "title": "France : Laurent Nuñez confirme un projet d’attentat déjoué visant des politiques et des médias",
+     "url": "https://www.france24.com/fr/france/20261220-france-laurent-nu%C3%B1ez-confirme-un-projet-d-attentat-d%C3%A9jou%C3%A9-visant-des-politiques-et-des-m%C3%A9dias",
+     "published_at": "2026-12-20T13:27:12+00:00",
+     "snippet": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour association de malfaiteurs terroriste, a indiqué dimanche le Pnat. Suspectés d'avoir préparé des actions violentes visant notamment des médias et des personnalités politiques, dont La France insoumise, ils appartiendraient à la mouvance du \"nihilisme violent\", selon Laurent Nuñez."
     },
     {
-     "id": "1e6da34d9e3e",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis le début de son second mandat à l'Élysée",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-a-l-elysee_AD-202612190063.html",
-     "published_at": "2026-12-19T05:17:10+00:00",
-     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielle. À cela s'ajoutent des assurances-vie, des comptes courants et des revenus de capitaux mobiliers."
-    },
-    {
-     "id": "1e7ba340ddef",
-     "name": "Paris Match",
-     "kind": "media",
-     "title": "Indemnités présidentielles, assurances-vie, maison de 420 mètres carrés : les revenus et le patrimoine d'Emmanuel Macron dévoilés",
-     "url": "https://www.parismatch.com/indemnites-presidentielles-assurances-vie-maison-420-metres-carres-revenus-patrimoine-demmanuel-macron-devoiles-5wx5xCAr6gOEmWn35xrGVN",
-     "published_at": "2026-12-19T09:35:01+00:00",
-     "snippet": "La déclaration de situation patrimoniale du président a été publiée, ce samedi, au Journal officiel. Il y a cinq ans, il avait déclaré 1,07 million d’euros de revenus entre le début de son premier mandat et le 31 décembre 2021, provenant pour l’essentiel de ses indemnités présidentielles."
-    },
-    {
-     "id": "386a615cc342",
-     "name": "Nice-Matin",
-     "kind": "media",
-     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis le début de son second mandat de président de la République",
-     "url": "https://www.nicematin.com/economie/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-de-president-de-la-republique-10778054",
-     "published_at": "2026-12-19T08:19:39+00:00",
-     "snippet": "Le président de la République Emmanuel Macron a perçu près de 975 000 euros de revenus au cours de son second mandat à l’Élysée de mai 2022 à fin 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre 2026 au Journal officiel."
-    },
-    {
-     "id": "39a563b606e3",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
-     "published_at": "2026-12-19T05:30:20+00:00",
-     "snippet": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière."
-    },
-    {
-     "id": "3b5c3fb004c7",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis mai 2022",
-     "url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
-     "published_at": "2026-12-19T07:57:55+00:00",
-     "snippet": "La déclaration de situation patrimoniale d'Emmanuel Macron a été publiée au Journal officiel, ce samedi. Le président de la République a perçu près de 975.000 euros de revenus au cours de son second mandat. L'essentiel du montant provient de ses indemnités présidentielles."
-    },
-    {
-     "id": "44bb5222b87b",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Près d'un million d'euros depuis 2022 : les revenus d'Emmanuel Macron dévoilés",
-     "url": "https://www.cnews.fr/france/2026-12-19/pres-dun-million-deuros-depuis-2022-les-revenus-demmanuel-macron-devoiles-1975143",
-     "published_at": "2026-12-19T05:48:39+00:00",
-     "snippet": "Emmanuel Macron a déclaré près de 975.000 euros de revenus entre mai 2022 et le 30 novembre 2026. Son épargne et ses biens immobiliers ont également été dévoilés. Les finances du chef de l'Etat rendues publiques. Depuis le début de son second mandat, en mai 2022, Emmanuel Macron a perçu près de 975.000 euros de revenus, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre au Journal officiel. L'essentiel provient de ses indemnités présidentielles, dont le montant est indexé sur la grille de rémunération des hauts fonctionnaires de l'Etat. Dans le détail, il a déclaré 13"
-    },
-    {
-     "id": "59835154e446",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-19T08:00:02+00:00",
-     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielles."
-    },
-    {
-     "id": "75feb9e80df5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Près de 975 000 euros de revenus, une maison de 420 m², des assurances vie : le patrimoine d’Emmanuel Macron dévoilé",
-     "url": "https://www.leparisien.fr/politique/pres-dun-million-deuros-de-revenus-maison-de-420-m2-la-situation-patrimoniale-demmanuel-macron-en-fin-de-mandat-19-12-2026-PVGT44PWJRGHVFH3UNDJVTABGM.php",
-     "published_at": "2026-12-19T10:13:28+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "a44067a5f06c",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022",
-     "url": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219",
-     "published_at": "2026-12-19T09:39:01+00:00",
-     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics."
-    },
-    {
-     "id": "da9410022382",
+     "id": "4980f82835c8",
      "name": "La Dépêche du Midi",
      "kind": "media",
-     "title": "Emmanuel Macron : près d'un million d'euros de revenus depuis 2022, une maison de 420 m²... Le patrimoine du chef de l'État dévoilé",
-     "url": "https://www.ladepeche.fr/2026/12/19/emmanuel-macron-pres-dun-million-deuros-de-revenus-depuis-2022-une-maison-de-420-m2-le-patrimoine-du-chef-de-letat-devoile-13711703.php",
-     "published_at": "2026-12-19T09:23:11+00:00",
-     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel, samedi 19 décembre. La Haute Autorité pour la transparence de la vie publique doit rendre son avis sur l'évolution de sa..."
+     "title": "DIRECT. Présidentielle 2027 : \"Il faut partir maintenant, vous n’avez plus de mandat\"... David Lisnard répond aux critiques de François Bayrou",
+     "url": "https://www.ladepeche.fr/2026/12/20/direct-presidentielle-2027-il-faut-partir-maintenant-vous-navez-plus-de-mandat-david-lisnard-repond-aux-critiques-de-francois-bayrou-13712860.php",
+     "published_at": "2026-12-20T09:35:35+00:00",
+     "snippet": "Vivez la campagne présidentielle 2027, ce dimanche 20 décembre 2026 sur ladepeche.fr"
+    },
+    {
+     "id": "570e8ed945d0",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Terrorisme. Deux adolescents mis en examen pour un projet d'attentat visant notamment le siège de LFI",
+     "url": "https://www.leprogres.fr/faits-divers-justice/2026/12/20/deux-adolescents-mis-en-examen-pour-un-projet-d-attentat-visant-notamment-le-siege-de-lfi",
+     "published_at": "2026-12-20T12:58:00+00:00",
+     "snippet": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour « association de malfaiteurs terroriste », a indiqué ce dimanche le parquet national antiterroriste (Pnat)."
+    },
+    {
+     "id": "5bda82fb8cd8",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "INFO TF1-LCI - Un projet d'acte terroriste visant La France insoumise a été déjoué",
+     "url": "https://www.tf1info.fr/justice-faits-divers/info-tf1-lci-un-projet-d-attentat-terroriste-d-ultra-droite-visant-la-france-insoumise-lfi-a-ete-dejoue-2483734.html",
+     "published_at": "2026-12-20T11:30:10+00:00",
+     "snippet": "D'après nos informations, deux individus liés à l'ultradroite projetaient de s'en prendre à l'arme à feu au siège de La France insoumise, à Paris, et à des personnalités du parti. Après une alerte du FBI et une enquête de la DGSI, les deux jeunes suspects, dont un mineur au moment des faits, ont été interpellés mi-novembre dans les Bouches-du-Rhône et les Yvelines. Ils avaient notamment fabriqué des armes à l'aide d'imprimantes 3D et cultivé du poison."
+    },
+    {
+     "id": "5bfbcce0f465",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "EN DIRECT - Présidentielle 2027 : \"Pas candidat\", Matthieu Pigasse appelle à une \"coalition\" autour de Jean-Luc Mélenchon",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/en-direct-presidentielle-2027-sondages-candidats-le-pen-melenchon-lisnard-philippe-polony-les-dernieres-informations-du-dimanche-20-decembre-2026-2483712.html",
+     "published_at": "2026-12-20T05:45:00+00:00",
+     "snippet": "Le banquier d'affaires Matthieu Pigasse, propriétaire de Radio Nova, ne sera pas candidat à la présidentielle. \"Je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion\", a-t-il déclaré dimanche sur Sud Radio, alors qu'il avait entretenu l'idée de se présenter jusqu'en septembre. Suivez les dernières actualités politiques."
+    },
+    {
+     "id": "6d032ab5997d",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Deux jeunes hommes de 17 et 18 ans mis en examen pour un projet «terroriste» ciblant des personnalités politiques, des médias et le siège de LFI",
+     "url": "https://www.lefigaro.fr/actualite-france/deux-jeunes-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-ciblant-des-personnalites-politiques-des-medias-siege-lfi-20261220",
+     "published_at": "2026-12-20T13:23:43+00:00",
+     "snippet": "Selon le ministre de l’Intérieur, Laurent Nuñez, ils ciblaient des «médias proches de l’extrême droite, des personnalités de La France insoumise et de tout autre bord politique»."
+    },
+    {
+     "id": "7b4717c143c5",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Le siège de La France insoumise faisait partie des cibles : deux jeunes de 17 et 18 ans mis en examen et écroués pour projet \"terroriste\"",
+     "url": "https://www.midilibre.fr/2026/12/20/le-siege-de-la-france-insoumise-faisait-partie-des-cibles-deux-jeunes-de-17-et-18-ans-mis-en-examen-et-ecroues-pour-projet-terroriste-13713045.php",
+     "published_at": "2026-12-20T13:33:47+00:00",
+     "snippet": "Deux adolescents de 17 et 18 ans ont été mis en examen et écroués pour \"association de malfaiteurs terroriste\", a-t-on appris ce dimanche 20 décembre. Plusieurs cibles avaient été établies, notamment le siège de La..."
+    },
+    {
+     "id": "8211cb24e6e8",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"C'est stupéfiant\" : Éric Coquerel réagit sur LCI au projet d'attentat déjoué visant LFI",
+     "url": "https://www.tf1info.fr/justice-faits-divers/video-c-est-stupefiant-eric-coquerel-reagit-sur-lci-au-projet-d-attentat-dejoue-visant-lfi-2483746.html",
+     "published_at": "2026-12-20T13:33:05+00:00",
+     "snippet": "Un projet d'acte terroriste contre La France insoumise a été déjoué. Deux suspects liés à l'ultradroite ont été interpellés le mois dernier. Éric Coquerel, député du mouvement, s'exprime sur LCI, dimanche 20 décembre."
+    },
+    {
+     "id": "828cd9648c12",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Deux adolescents écroués pour avoir élaboré un projet d’attaque terroriste visant notamment le siège de La France insoumise",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/20/deux-adolescents-ecroues-pour-avoir-elabore-un-projet-d-attaque-terroriste-visant-notamment-le-siege-de-la-france-insoumise_6823737_3224.html",
+     "published_at": "2026-12-20T11:27:20+00:00",
+     "snippet": "Selon les informations du « Monde », les deux suspects ont été mis en examen le 21 novembre pour « association de malfaiteurs terroriste criminelle ». Originaires des Yvelines et des Bouches-du-Rhône, ils sont soupçonnés d’avoir planifié une action violente aux ressorts idéologiques confus, entre marqueurs de l’ultradroite radicale et fascination pour le djihadisme."
+    },
+    {
+     "id": "95b6f342b1f7",
+     "name": "L'Obs",
+     "kind": "media",
+     "title": "Projet d’attentat terroriste visant entre autres LFI : deux jeunes de 17 et 18 ans mis en examen",
+     "url": "https://www.nouvelobs.com/justice/20261220.OBS272059/projet-d-attentat-terroriste-visant-entre-autres-lfi-deux-jeunes-de-17-et-18-ans-mis-en-examen.html",
+     "published_at": "2026-12-20T13:28:51+00:00",
+     "snippet": "Deux adolescents, originaires des Yvelines et des Bouches-du-Rhône, surveillés par la DGSI, ont été appréhendés et mis en examen. Selon Laurent Nuñez, « ils épousaient à la fois des théories proches de l’ultradroite » mais aussi de l’Etat islamique."
+    },
+    {
+     "id": "9713671263fa",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Le siège de LFI et des médias proches de l'extrême-droite étaient visés : deux adolescents mis en examen pour un projet \"terroriste\"",
+     "url": "https://www.lindependant.fr/2026/12/20/le-siege-de-lfi-et-des-medias-proches-de-lextreme-droite-etaient-vises-deux-adolescents-mis-en-examen-pour-un-projet-terroriste-13713056.php",
+     "published_at": "2026-12-20T13:19:31+00:00",
+     "snippet": "Une procédure a été ouverte pour association de malfaiteurs terroristes."
+    },
+    {
+     "id": "dd67abf3bd39",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Deux hommes de 17 et 18 ans mis en examen pour un projet «terroriste», le siège de LFI parmi les cibles envisagées",
+     "url": "https://www.europe1.fr/police-justice/deux-hommes-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-le-siege-de-lfi-parmi-les-cibles-envisagees-1262108?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-20T12:52:28+00:00",
+     "snippet": "Ce dimanche, le Parquet national antiterroriste (Pnat) a annoncé que deux hommes, âgés de 17 et 18 ans, ont été mis en examen pour le chef d'association de malfaiteurs terroristes. Les deux individus avait un projet « action violente » dont les « contours devront être précisés », déclare le Pnat. Deux hommes de 17 et 18 ans ont été mis en examen pour un « projet d'action violente ». Invité de l'émission « Franc-Jeu » sur France 2, le ministre de l'Intérieur, Laurent Nuñez, a précisé que les deux individus ciblaient « des médias proches de l'extrême droite, des personnalités de La France insoum"
+    },
+    {
+     "id": "e4f66e0ec037",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Deux adolescents de 17 et 18 ans mis en examen pour un projet terroriste visant notamment le siège de LFI",
+     "url": "https://www.nicematin.com/faits-divers/deux-adolescents-de-17-et-18-ans-mis-en-examen-pour-un-projet-terroriste-visant-notamment-le-siege-de-lfi-10778438",
+     "published_at": "2026-12-20T13:28:07+00:00",
+     "snippet": "Deux jeunes hommes de 17 et 18 ans ont été mis en examen et écroués pour un « projet d’action violente » visant notamment le siège de La France insoumise, a-t-on appris ce dimanche 20 décembre 2026. Selon Laurent Nuñez, ils appartiennent à la mouvance du « nihilisme violent »."
+    },
+    {
+     "id": "fe5112fd6191",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Deux adolescents mis en examen, soupçonnés d'avoir élaboré une attaque terroriste visant des partis politiques, dont LFI",
+     "url": "https://www.ici.fr/ile-de-france/paris-75/paris/deux-adolescents-mis-en-examen-soupconnes-d-avoir-elabore-une-attaque-terroriste-visant-des-partis-politiques-dont-lfi-4751941?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-20T13:07:11+00:00",
+     "snippet": "Le parquet national antiterroriste et le ministre de l'Intérieur indiquent ce dimanche que deux adolescents ont été mis en examen en novembre dernier et placés en détention. Ils sont soupçonnés d'avoir élaboré un projet d’attaque terroriste visant LFI et d'autres partis politiques."
     }
    ]
   },
@@ -495,7 +499,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 34.0,
+   "score": 33.96,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -692,7 +696,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 30.0,
+   "score": 29.96,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -885,7 +889,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.47,
+   "score": 20.45,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -998,6 +1002,205 @@
    ]
   },
   {
+   "headline": "Emmanuel Macron déclare près de 975 000 euros de revenus pour son second mandat",
+   "chapo": "La déclaration de patrimoine du président a été publiée au Journal officiel samedi 19 décembre. Elle détaille ses revenus de mai 2022 à fin novembre 2026, ses assurances-vie et une maison de 420 m² achetée 2,3 millions d'euros.",
+   "points": [
+    {
+     "text": "Emmanuel Macron a perçu près de 975 000 € de revenus entre mai 2022 et le 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée samedi 19 décembre au Journal officiel. L'essentiel vient de ses indemnités de président.",
+     "sources": [
+      "3b5c3fb004c7",
+      "59835154e446",
+      "1e6da34d9e3e",
+      "39a563b606e3",
+      "44bb5222b87b"
+     ]
+    },
+    {
+     "text": "Ce document est publié à quelques mois de la fin de son second mandat. 20 Minutes le décrit comme « scruté à chaque fin de quinquennat ». Il est examiné par la Haute Autorité pour la transparence de la vie publique (HATVP), l'organisme chargé de contrôler le patrimoine des responsables publics.",
+     "sources": [
+      "1e7ba340ddef",
+      "1099f8fc40d0",
+      "75feb9e80df5"
+     ]
+    },
+    {
+     "text": "Le salaire du président est fixé par décret, sur la grille dite « hors échelle » des hauts fonctionnaires de l'État. Emmanuel Macron a déclaré 133 129 € d'indemnités en 2022 (pour huit mois), 207 166 € en 2023, 210 325 € en 2024 et 210 807 € en 2025. Pour les onze premiers mois de 2026, elles atteignent 193 448 €.",
+     "sources": [
+      "a44067a5f06c",
+      "1e7ba340ddef",
+      "386a615cc342",
+      "da9410022382"
+     ]
+    },
+    {
+     "text": "S'y ajoutent des revenus de placements et des plus-values, pour des montants plus faibles : 13 317 € de plus-values mobilières et immobilières sur la période. Le Figaro précise que Brigitte Macron, retraitée de l'enseignement, perçoit en moyenne 30 000 € de pension imposable par an, selon la HATVP.",
+     "sources": [
+      "a44067a5f06c",
+      "75feb9e80df5",
+      "1099f8fc40d0"
+     ]
+    },
+    {
+     "text": "Le président a deux contrats d'assurance-vie au Crédit mutuel. Le premier, ouvert en avril 2011, vaut 153 119 €. Le second, ouvert en mars 2023, vaut 319 259 €. Le Monde chiffre l'ensemble à environ 470 000 €. Il détient aussi plusieurs comptes courants et des produits d'épargne : Livret A, livret de développement durable, plan épargne logement, plan d'épargne en actions.",
+     "sources": [
+      "39a563b606e3",
+      "1e7ba340ddef",
+      "3b5c3fb004c7",
+      "44bb5222b87b",
+      "59835154e446"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron possède une maison de 420 m² par une société civile immobilière (SCI), une société qui détient un bien. Elle a été achetée 2,3 millions d'euros et il déclare y avoir fait plus d'un million d'euros de travaux. En mai 2025, il a remboursé un emprunt au Crédit mutuel, soit 32 877 € de dettes en moins, grâce à la vente d'un bien immobilier.",
+     "sources": [
+      "75feb9e80df5",
+      "386a615cc342",
+      "1e6da34d9e3e",
+      "1099f8fc40d0",
+      "44bb5222b87b"
+     ]
+    },
+    {
+     "text": "Pour son premier mandat, Emmanuel Macron avait déclaré 1,07 million d'euros de revenus entre mai 2017 et le 31 décembre 2021, surtout ses indemnités de chef de l'État. La HATVP avait alors jugé que l'évolution de son patrimoine ne présentait « pas de caractère anormal ».",
+     "sources": [
+      "386a615cc342",
+      "1e7ba340ddef",
+      "da9410022382",
+      "3b5c3fb004c7"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : l'avis de la HATVP sur l'évolution du patrimoine du président pendant ce second mandat. Il doit être publié d'ici janvier 2027. « Reste à savoir si ce second bilan sera jugé aussi conforme que le précédent », écrit 20 Minutes.",
+     "sources": [
+      "1099f8fc40d0",
+      "75feb9e80df5",
+      "da9410022382",
+      "1e6da34d9e3e"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://photos.tf1info.fr/images/1024/682/emmanuel-macron-elysee-paris-18-septembre-2026-1dfa98-1@1x.jpeg",
+    "source": "TF1 Info",
+    "article_url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
+    "article_id": "3b5c3fb004c7",
+    "focus_x": 0.7433333333333333,
+    "focus_y": 0.24931571126925783
+   },
+   "id": 391,
+   "section": "institutions",
+   "reviewed_at": "2026-12-19T20:21:29+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.75,
+   "sources": [
+    {
+     "id": "1099f8fc40d0",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Patrimoine : Près de 975.000 euros de revenus déclarés par Emmanuel Macron durant son second mandat",
+     "url": "https://www.20minutes.fr/politique/4271082-20261219-patrimoine-pres-975-000-euros-revenus-declares-emmanuel-macron-durant-second-mandat?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-19T09:54:57+00:00",
+     "snippet": "La déclaration de patrimoine d’Emmanuel Macron a été publiée samedi au Journal officiel. Entre mai 2022 et fin novembre 2026, le chef de l’État a perçu près de 975.000 euros de revenus."
+    },
+    {
+     "id": "1e6da34d9e3e",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis le début de son second mandat à l'Élysée",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-a-l-elysee_AD-202612190063.html",
+     "published_at": "2026-12-19T05:17:10+00:00",
+     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielle. À cela s'ajoutent des assurances-vie, des comptes courants et des revenus de capitaux mobiliers."
+    },
+    {
+     "id": "1e7ba340ddef",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "Indemnités présidentielles, assurances-vie, maison de 420 mètres carrés : les revenus et le patrimoine d'Emmanuel Macron dévoilés",
+     "url": "https://www.parismatch.com/indemnites-presidentielles-assurances-vie-maison-420-metres-carres-revenus-patrimoine-demmanuel-macron-devoiles-5wx5xCAr6gOEmWn35xrGVN",
+     "published_at": "2026-12-19T09:35:01+00:00",
+     "snippet": "La déclaration de situation patrimoniale du président a été publiée, ce samedi, au Journal officiel. Il y a cinq ans, il avait déclaré 1,07 million d’euros de revenus entre le début de son premier mandat et le 31 décembre 2021, provenant pour l’essentiel de ses indemnités présidentielles."
+    },
+    {
+     "id": "386a615cc342",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis le début de son second mandat de président de la République",
+     "url": "https://www.nicematin.com/economie/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat-de-president-de-la-republique-10778054",
+     "published_at": "2026-12-19T08:19:39+00:00",
+     "snippet": "Le président de la République Emmanuel Macron a perçu près de 975 000 euros de revenus au cours de son second mandat à l’Élysée de mai 2022 à fin 30 novembre 2026, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre 2026 au Journal officiel."
+    },
+    {
+     "id": "39a563b606e3",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Patrimoine d’Emmanuel Macron : le président a perçu près de 975 000 euros de revenus depuis le début de son second mandat",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/19/patrimoine-d-emmanuel-macron-le-president-a-percu-pres-de-975-000-euros-de-revenus-depuis-le-debut-de-son-second-mandat_6823383_823448.html",
+     "published_at": "2026-12-19T05:30:20+00:00",
+     "snippet": "Selon sa déclaration de situation patrimoniale, le chef de l’Etat dispose également de deux contrats d’assurance-vie, dont le rachat serait actuellement d’environ 470 000 euros. Il possède aussi une maison de 420 mètres carrés par le biais d’une société civile immobilière."
+    },
+    {
+     "id": "3b5c3fb004c7",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975.000 euros de revenus depuis mai 2022",
+     "url": "https://www.tf1info.fr/politique/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022-2483592.html",
+     "published_at": "2026-12-19T07:57:55+00:00",
+     "snippet": "La déclaration de situation patrimoniale d'Emmanuel Macron a été publiée au Journal officiel, ce samedi. Le président de la République a perçu près de 975.000 euros de revenus au cours de son second mandat. L'essentiel du montant provient de ses indemnités présidentielles."
+    },
+    {
+     "id": "44bb5222b87b",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Près d'un million d'euros depuis 2022 : les revenus d'Emmanuel Macron dévoilés",
+     "url": "https://www.cnews.fr/france/2026-12-19/pres-dun-million-deuros-depuis-2022-les-revenus-demmanuel-macron-devoiles-1975143",
+     "published_at": "2026-12-19T05:48:39+00:00",
+     "snippet": "Emmanuel Macron a déclaré près de 975.000 euros de revenus entre mai 2022 et le 30 novembre 2026. Son épargne et ses biens immobiliers ont également été dévoilés. Les finances du chef de l'Etat rendues publiques. Depuis le début de son second mandat, en mai 2022, Emmanuel Macron a perçu près de 975.000 euros de revenus, selon sa déclaration de situation patrimoniale publiée ce samedi 19 décembre au Journal officiel. L'essentiel provient de ses indemnités présidentielles, dont le montant est indexé sur la grille de rémunération des hauts fonctionnaires de l'Etat. Dans le détail, il a déclaré 13"
+    },
+    {
+     "id": "59835154e446",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Emmanuel Macron a perçu près de 975 000 euros de revenus depuis mai 2022",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-a-percu-pres-de-975-000-euros-de-revenus-depuis-mai-2022_8336199.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-19T08:00:02+00:00",
+     "snippet": "L'essentiel de ses revenus provient de ses indemnités présidentielles."
+    },
+    {
+     "id": "75feb9e80df5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Près de 975 000 euros de revenus, une maison de 420 m², des assurances vie : le patrimoine d’Emmanuel Macron dévoilé",
+     "url": "https://www.leparisien.fr/politique/pres-dun-million-deuros-de-revenus-maison-de-420-m2-la-situation-patrimoniale-demmanuel-macron-en-fin-de-mandat-19-12-2026-PVGT44PWJRGHVFH3UNDJVTABGM.php",
+     "published_at": "2026-12-19T10:13:28+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a44067a5f06c",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Maison à 2,3 millions d’euros, assurances-vie… Comment le patrimoine d’Emmanuel Macron a évolué depuis 2022",
+     "url": "https://www.lefigaro.fr/politique/maison-a-2-3-millions-d-euros-assurances-vie-comment-le-patrimoine-d-emmanuel-macron-a-evolue-depuis-2022-20261219",
+     "published_at": "2026-12-19T09:39:01+00:00",
+     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel. Le montant de ses revenus annuels, ainsi que ses placements financiers sont rendus publics."
+    },
+    {
+     "id": "da9410022382",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Emmanuel Macron : près d'un million d'euros de revenus depuis 2022, une maison de 420 m²... Le patrimoine du chef de l'État dévoilé",
+     "url": "https://www.ladepeche.fr/2026/12/19/emmanuel-macron-pres-dun-million-deuros-de-revenus-depuis-2022-une-maison-de-420-m2-le-patrimoine-du-chef-de-letat-devoile-13711703.php",
+     "published_at": "2026-12-19T09:23:11+00:00",
+     "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel, samedi 19 décembre. La Haute Autorité pour la transparence de la vie publique doit rendre son avis sur l'évolution de sa..."
+    }
+   ]
+  },
+  {
    "headline": "Présidentielle : David Lisnard concentre 42 % des mentions des candidats sur les réseaux sociaux",
    "chapo": "Selon le baromètre BFMTV et Backbone rapporté jeudi 18 décembre par La Dépêche du Midi, le maire de Cannes domine cette semaine les réseaux sociaux, devant Jean-Luc Mélenchon et Marine Le Pen. Près de sept publications sur dix à son sujet lui sont pourtant hostiles.",
    "points": [
@@ -1069,7 +1272,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.1,
+   "score": 9.09,
    "sources": [
     {
      "id": "2170fcaf7935",
@@ -1217,7 +1420,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.62,
+   "score": 9.61,
    "sources": [
     {
      "id": "1816adc2a555",
@@ -1410,7 +1613,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.3,
+   "score": 9.29,
    "sources": [
     {
      "id": "3e99d657d06b",
