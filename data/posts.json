@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-20T14:33:46+00:00",
+ "generated_at": "2026-12-20T14:34:07+00:00",
  "posts": [
   {
    "headline": "Sondage du 20 décembre : Mélenchon et Lisnard se disputent la deuxième place, Le Pen toujours en tête",
@@ -84,7 +84,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 37.0,
+   "score": 36.99,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -301,7 +301,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.77,
+   "score": 18.76,
    "sources": [
     {
      "id": "1099f8fc40d0",
@@ -401,6 +401,185 @@
      "url": "https://www.ladepeche.fr/2026/12/19/emmanuel-macron-pres-dun-million-deuros-de-revenus-depuis-2022-une-maison-de-420-m2-le-patrimoine-du-chef-de-letat-devoile-13711703.php",
      "published_at": "2026-12-19T09:23:11+00:00",
      "snippet": "La déclaration de patrimoine du président de la République a été publiée au Journal officiel, samedi 19 décembre. La Haute Autorité pour la transparence de la vie publique doit rendre son avis sur l'évolution de sa..."
+    }
+   ]
+  },
+  {
+   "headline": "Matthieu Pigasse ne sera pas candidat et soutient une coalition de gauche menée par Mélenchon",
+   "chapo": "Le banquier d'affaires et patron de presse Matthieu Pigasse a annoncé dimanche 20 décembre sur Sud Radio qu'il ne se présenterait pas à la présidentielle de 2027. Il appelle la gauche à s'unir derrière Jean-Luc Mélenchon et se propose d'être un lien entre la gauche et les milieux économiques.",
+   "points": [
+    {
+     "text": "Dimanche 20 décembre sur Sud Radio, Matthieu Pigasse a mis fin à son projet de candidature : « Non, moi je ne suis pas candidat, et je ne vais pas ajouter une candidature à des candidatures, ou de la confusion à la confusion ». Selon Le Figaro, il juge que l'élection présidentielle est devenue une sorte de carnaval.",
+     "sources": [
+      "b4682591825c",
+      "afe8c6aefde1",
+      "fb2847d28802",
+      "0c6d1f7157b8"
+     ]
+    },
+    {
+     "text": "Matthieu Pigasse est banquier d'affaires, ancien de Bercy et patron de presse engagé à gauche. Il possède Radio Nova, Les Inrockuptibles et Combat Média, selon Challenges. Il avait entretenu l'idée de sa candidature jusqu'à la rentrée de septembre, puis s'était fait plus discret. Le Parisien rappelle qu'il avait dit vouloir se présenter dès le mois de mai 2026.",
+     "sources": [
+      "bdf405e12e04",
+      "afe8c6aefde1",
+      "b4682591825c"
+     ]
+    },
+    {
+     "text": "Son envie de politique est ancienne, selon Le Figaro. Il y a plus de vingt ans, il avait confié à l'homme d'affaires Alain Minc : « je serai président ». Il a envisagé tour à tour les municipales à Regnéville, son berceau normand, les législatives dans l'Aisne et une candidature hors partis en 2017. Aucun de ces projets n'est allé à son terme.",
+     "sources": [
+      "fb2847d28802"
+     ]
+    },
+    {
+     "text": "Matthieu Pigasse estime que la gauche peut gagner si elle est unie. Il demande une coalition « menée par celui qui est aujourd'hui en tête des sondages, en l'occurrence Jean-Luc Mélenchon ». Cette coalition devrait selon lui respecter les sensibilités et les différences de chacun. Le JDD et Le Monde y voient un appel à se ranger derrière le candidat insoumis.",
+     "sources": [
+      "0c6d1f7157b8",
+      "6392f201f5da",
+      "bfd6c81a0371",
+      "5b89367bbfd0"
+     ]
+    },
+    {
+     "text": "Il se donne un rôle de trait d'union à l'intérieur de la gauche, pour parler à toutes ses composantes, et entre la gauche et les milieux économiques. Il insiste sur le rôle des grandes entreprises pour le rayonnement de la France : « Il faut comprendre qu'il ne peut pas y avoir de partage des richesses sans création de richesses ».",
+     "sources": [
+      "bdf405e12e04",
+      "bfd6c81a0371",
+      "0c6d1f7157b8"
+     ]
+    },
+    {
+     "text": "Interrogé sur un éventuel ministère, voire Matignon, en cas de victoire de la gauche, il assure ne pas être « dans une bataille de place ». Il renvoie à plus tard la question de savoir où chacun peut être le plus utile. Le JDD note qu'il souhaite tout de même jouer un rôle dans ce rassemblement.",
+     "sources": [
+      "afe8c6aefde1",
+      "6392f201f5da",
+      "5b89367bbfd0"
+     ]
+    },
+    {
+     "text": "Matthieu Pigasse a critiqué Raphaël Glucksmann, désigné par la primaire sociale-démocrate à laquelle lui-même n'avait pas pu participer. « Il est contre l'union des gauches et il vote un budget présenté par le gouvernement soutenu par l'extrême droite », a-t-il dit. Pour lui, ce n'est pas un positionnement de gauche.",
+     "sources": [
+      "bdf405e12e04",
+      "47ab42bfc1e4",
+      "afe8c6aefde1"
+     ]
+    },
+    {
+     "text": "Matthieu Pigasse s'était déjà montré proche des insoumis : il était à l'université d'été de La France insoumise, à Châteauneuf-sur-Isère (Drôme), le 22 août 2026. Le même dimanche, un sondage Toluna Harris Interactive pour M6, RTL et L'Express donne Jean-Luc Mélenchon à 18-19 % des intentions de vote, derrière Marine Le Pen (31-32 %) et devant David Lisnard (17-18 %).",
+     "sources": [
+      "b4682591825c",
+      "0c6d1f7157b8",
+      "22bbfb8ff2ea"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://www.franceinfo.fr/pictures/fSXCvz7-6RFPehrtK0U9pDBZ0S0/0x126:5000x2939/432x243/filters:format(jpg)/2026/12/20/6b27a7e0b6c85273384356.jpg",
+    "source": "franceinfo",
+    "article_url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D",
+    "article_id": "b4682591825c"
+   },
+   "id": 394,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-20T14:34:07+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 30.0,
+   "sources": [
+    {
+     "id": "0c6d1f7157b8",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Matthieu Pigasse se retire et prône une « coalition » autour de Mélenchon",
+     "url": "https://www.humanite.fr/politique/jean-luc-melenchon/presidentielle-2027-matthieu-pigasse-se-retire-et-prone-une-coalition-autour-de-melenchon",
+     "published_at": "2026-12-20T11:20:44+00:00",
+     "snippet": "Le banquier d’affaires Matthieu Pigasse a annoncé ce dimanche 20 décembre avoir renoncé à se présenter personnellement à la présidentielle et prôné une « coalition » à gauche autour de Jean-Luc Mélenchon, tout en proposant d’être un « trait d’union » entre la gauche et « les milieux économiques »."
+    },
+    {
+     "id": "22bbfb8ff2ea",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "EN DIRECT Présidentielle 2027 : Matthieu Pigasse prône une « coalition » autour de Mélenchon…",
+     "url": "https://www.20minutes.fr/politique/4271154-20261220-direct-presidentielle-2027-bayrou-accuse-lisnard-vouloir-donner-pouvoir-argent?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-20T07:54:33+00:00",
+     "snippet": "Suivez avec nous les informations de la campagne présidentielle 2027 en ce dimanche 20 décembre"
+    },
+    {
+     "id": "47ab42bfc1e4",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Présidentielle 2027 : il prône une \"coalition\" de la gauche, le banquier d'affaires Matthieu Pigasse annonce son soutien à Jean-Luc Mélenchon",
+     "url": "https://www.lindependant.fr/2026/12/20/presidentielle-2027-il-prone-une-coalition-de-gauche-le-banquier-daffaires-matthieu-pigasse-annonce-son-soutien-a-jean-luc-melenchon-13712984.php",
+     "published_at": "2026-12-20T11:02:34+00:00",
+     "snippet": "Matthieu Pigasse, banquier d'affaires et patron de presse, a annoncé dimanche qu'il ne se présenterait pas à la présidentielle, appelant à une coalition de gauche autour de Jean-Luc Mélenchon."
+    },
+    {
+     "id": "5b89367bbfd0",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Présidentielle 2027. Matthieu Pigasse renonce à être candidat et appelle à une « coalition » de gauche autour de Mélenchon",
+     "url": "https://www.republicain-lorrain.fr/politique/2026/12/20/matthieu-pigasse-renonce-a-etre-candidat-et-appelle-a-une-coalition-de-gauche-autour-de-melenchon",
+     "published_at": "2026-12-20T11:00:00+00:00",
+     "snippet": "Le banquier d'affaires a annoncé ce dimanche avoir renoncé à se présenter personnellement à la présidentielle, tout en proposant d'être un « trait d'union » entre la gauche et « les milieux économiques »."
+    },
+    {
+     "id": "6392f201f5da",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Matthieu Pigasse renonce à l’Élysée et appelle la gauche à se ranger derrière Mélenchon",
+     "url": "https://www.lejdd.fr/politique/matthieu-pigasse-renonce-a-lelysee-et-appelle-la-gauche-a-se-ranger-derriere-melenchon-191838",
+     "published_at": "2026-12-20T12:56:57+00:00",
+     "snippet": "Après avoir laissé planer le doute sur ses ambitions présidentielles, le patron de Radio Nova a écarté dimanche toute candidature à l’Élysée. Il défend désormais une coalition des forces de gauche autour de Jean-Luc Mélenchon, tout en souhaitant jouer un rôle dans ce rassemblement."
+    },
+    {
+     "id": "afe8c6aefde1",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Matthieu Pigasse renonce à sa candidature et prône une « coalition » autour de Jean-Luc Mélenchon",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-matthieu-pigasse-renonce-a-sa-candidature-et-prone-une-coalition-autour-de-jean-luc-melenchon-20-12-2026-R5XF6WEGJVG7LI2LR6ZVTALPZ4.php",
+     "published_at": "2026-12-20T10:17:12+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "b4682591825c",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Présidentielle 2027 : le banquier d'affaires Matthieu Pigasse prône une \"coalition\" autour de Jean-Luc Mélenchon",
+     "url": "https://www.franceinfo.fr/elections/presidentielle-2027-le-banquier-d-affaires-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_8337375.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-20T10:09:20+00:00",
+     "snippet": "Matthieu Pigasse a ainsi annoncé avoir renoncé à se présenter personnellement à la présidentielle."
+    },
+    {
+     "id": "bdf405e12e04",
+     "name": "Challenges",
+     "kind": "media",
+     "title": "Un « trait d’union » entre « la gauche et les milieux économiques » : Matthieu Pigasse prône une « coalition » autour de Jean-Luc Mélenchon",
+     "url": "https://www.challenges.fr/politique/un-trait-dunion-entre-la-gauche-et-les-milieux-economiques-matthieu-pigasse-prone-une-coalition-autour-de-jean-luc-melenchon_647718",
+     "published_at": "2026-12-20T13:39:00+00:00",
+     "snippet": "Le banquier d’affaires Matthieu Pigasse a annoncé dimanche avoir renoncé à se présenter personnellement à la présidentielle et a prôné une « coalition » à gauche autour de Jean-Luc Mélenchon, tout en proposant d’être un « trait d’union » entre la gauche et « les milieux économiques »."
+    },
+    {
+     "id": "bfd6c81a0371",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Matthieu Pigasse renonce à se présenter et prône une « coalition » autour de Jean-Luc Mélenchon",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-matthieu-pigasse-renonce-a-se-presenter-et-prone-une-coalition-autour-de-jean-luc-melenchon_6823731_823448.html",
+     "published_at": "2026-12-20T10:18:40+00:00",
+     "snippet": "Le banquier d’affaires, qui prône l’union de la gauche, a déclaré ne pas vouloir ajouter « une candidature à des candidatures », mais a proposé d’être un « trait d’union » entre la gauche et « les milieux économiques »."
+    },
+    {
+     "id": "fb2847d28802",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«Je ne cherche pas la lumière» : Matthieu Pigasse renonce à sa candidature et appelle à une coalition derrière Mélenchon",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/je-ne-cherche-pas-la-lumiere-matthieu-pigasse-renonce-a-sa-candidature-et-appelle-a-une-coalition-derriere-melenchon-20261220",
+     "published_at": "2026-12-20T12:42:06+00:00",
+     "snippet": "Le banquier d’affaires a mis fin ce dimanche à un faux suspense, en déclarant ne pas vouloir «ajouter une candidature» supplémentaire à une élection présidentielle devenue selon lui «une sorte de carnaval des fous»."
     }
    ]
   },
