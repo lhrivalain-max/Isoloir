@@ -67,7 +67,7 @@ function detail(p) {
 
 function carte(p, une) {
   const c = el("article", { class: une ? "card une" : "card" });
-  const lib = libres[p.id];
+  const lib = p.libre || libres[p.id];   // photo libre choisie à la relecture, sinon la sélection faite à la main
   if (lib?.length) {
     const LIC = { "Public domain": "domaine public", "Licence Ouverte": "Licence ouverte", "European Parliament": "© Union européenne" };
     const cases = lib.map((x) => {
