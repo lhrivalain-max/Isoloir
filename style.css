@@ -47,6 +47,11 @@ a { color: var(--bordeaux); text-underline-offset: 3px; text-decoration-thicknes
 .card + .card { margin-top: 56px; }
 .card img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 8px; background: var(--poudre); }
 .card.une img { aspect-ratio: 6 / 5; }
+.card .cases { display: flex; gap: 3px; aspect-ratio: 4 / 3; border-radius: 8px; overflow: hidden; background: var(--poudre); }
+.card.une .cases { aspect-ratio: 6 / 5; }
+.card .case { position: relative; flex: 1; min-width: 0; }
+.card .cases img { height: 100%; aspect-ratio: auto; border-radius: 0; }
+.card .nom { position: absolute; left: 10px; bottom: 8px; color: #fff; font-weight: 900; font-size: 1.5rem; line-height: 1; letter-spacing: -.02em; text-shadow: 0 1px 8px rgba(0,0,0,.55); }
 .card figcaption { padding-top: 5px; color: var(--doux); font-size: 1rem; line-height: 1.2; }
 .card figcaption a { color: inherit; text-decoration: none; }
 .card h3 { margin-top: 12px; font-size: clamp(2.125rem, 9.6vw, 2.75rem); line-height: .84; padding-bottom: .08em; text-wrap: pretty; }
@@ -83,3 +88,4 @@ a { color: var(--bordeaux); text-underline-offset: 3px; text-decoration-thicknes
 
 @media (min-width: 680px) { .card img, .card.une img { aspect-ratio: 16 / 10; } }
 @media (max-width: 359px) { :root { --marge: 16px; } .tabs { gap: 12px; } .tab { font-size: 1.0625rem; } .brand span { font-size: 1.625rem; } .brand img { width: 33px; height: auto; } }
+.card .n3 .nom { font-size: 1.2rem; left: 8px; }

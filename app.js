@@ -15,6 +15,7 @@ const ouverts = new Set();
 const DUREE = 120 * 36e5; // un sujet disparaît 5 jours après sa publication
 const recent = (p) => p.reviewed_at && Date.now() - new Date(p.reviewed_at) < DUREE;
 let posts = null;
+let libres = {}; // photos libres de droits par sujet (photos-libres.json), à la place des photos des médias
 let rubrique = "institutions";
 
 function el(tag, props, ...enfants) {
@@ -66,7 +67,17 @@ function detail(p) {
 
 function carte(p, une) {
   const c = el("article", { class: une ? "card une" : "card" });
-  if (p.image?.url) {
+  const lib = libres[p.id];
+  if (lib?.length) {
+    const LIC = { "Public domain": "domaine public", "Licence Ouverte": "Licence ouverte", "European Parliament": "© Union européenne" };
+    const cases = lib.map((x) => {
+      const img = el("img", { src: x.url, alt: x.nom || "", referrerpolicy: "no-referrer", ...(une ? {} : { loading: "lazy" }) });
+      img.style.objectPosition = `50% ${(x.focus_y ?? .22) * 100}%`;
+      return el("div", { class: "case" }, img, x.nom ? el("span", { class: "nom", text: x.nom }) : null);
+    });
+    const credits = lib.flatMap((x, i) => [i ? " · " : "", lien(x.page, x.licence ? `${x.auteur} (${LIC[x.licence] || x.licence})` : x.auteur)]);
+    c.append(el("figure", { class: "libre n" + lib.length }, el("div", { class: "cases" }, ...cases), el("figcaption", {}, lib.length > 1 ? "Photos : " : "Photo : ", ...credits)));
+  } else if (p.image?.url) {
     const img = el("img", { src: p.image.url, alt: "", width: "1000", height: "562", referrerpolicy: "no-referrer", ...(une ? {} : { loading: "lazy" }) });
     img.style.objectPosition = `${(p.image.focus_x ?? .5) * 100}% ${(p.image.focus_y ?? .3) * 100}%`;
     img.addEventListener("error", () => img.closest("figure").remove());
@@ -165,6 +176,7 @@ async function charger() {
   feed.setAttribute("aria-busy", "true");
   feed.replaceChildren(el("div", { class: "jour", text: "Chargement des récaps" }), el("div", { class: "attente" }), el("div", { class: "attente" }));
   try {
+    libres = await fetch("photos-libres.json", { cache: "no-store" }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
     const r = await fetch("data/posts.json", { cache: "no-store" });
     if (!r.ok) throw new Error(r.status);
     posts = ((await r.json()).posts || []).filter(recent);
@@ -179,3 +191,6 @@ async function charger() {
 }
 
 charger();
+
+// Hors ligne : enregistré ici plutôt qu'en script dans la page, pour que la politique de sécurité interdise tout script en ligne.
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
