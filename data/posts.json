@@ -1,6 +1,612 @@
 {
- "generated_at": "2026-12-21T18:03:21+00:00",
+ "generated_at": "2026-12-21T18:03:43+00:00",
  "posts": [
+  {
+   "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
+   "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
+   "points": [
+    {
+     "text": "Amine Kessaci l'a annoncé dans une lettre aux adhérents et sur ses réseaux sociaux. Il dit respecter la décision du parti, mais ne pas pouvoir la défendre. « Je préfère renoncer à une fonction que de renoncer à mes convictions », écrit-il.",
+     "sources": [
+      "5459e48500d7",
+      "ad69b44fd399"
+     ]
+    },
+    {
+     "text": "Il a 23 ans et a été élu à Marseille aux municipales de mars. Il est connu pour son combat contre le trafic de drogue. Deux de ses frères ont été assassinés. Il vit sous protection policière renforcée.",
+     "sources": [
+      "506ab4310d8c",
+      "8e2817c6b6a8",
+      "615ed2e2315c"
+     ]
+    },
+    {
+     "text": "Il n'était porte-parole que depuis le 26 octobre. Les Écologistes l'avaient élu avec 79 % des voix.",
+     "sources": [
+      "506ab4310d8c"
+     ]
+    },
+    {
+     "text": "L'accord avec La France insoumise (LFI) a été validé dimanche 13 décembre. 67 % des votants ont dit oui, et 75 % des adhérents ont participé. Marine Tondelier a donc retiré sa candidature pour soutenir Jean-Luc Mélenchon.",
+     "sources": [
+      "948f986b98fe",
+      "cd2ac0200e8e"
+     ]
+    },
+    {
+     "text": "Amine Kessaci dit croire en « une Europe fédérale, forte et écologiste ». Il refuse aussi que la lutte contre le trafic de drogue passe au second plan. France 3 note qu'il ne détaille pas ses désaccords avec le programme commun.",
+     "sources": [
+      "615ed2e2315c"
+     ]
+    },
+    {
+     "text": "Il n'est pas le seul à partir. La trésorière du parti, Samia Lakehal, a annoncé son départ, selon franceinfo. La semaine dernière, environ 70 élus et militants avaient rejoint le parti créé par Yannick Jadot. L'ancien maire de Bordeaux, Pierre Hurmic, a lui aussi quitté les Écologistes.",
+     "sources": [
+      "81bd364fa711",
+      "8c7ee37945e8",
+      "a1722c90f3c8"
+     ]
+    },
+    {
+     "text": "Pour Libération, il pourrait rejoindre la campagne de Raphaël Glucksmann. Le Monde écrit qu'il se rapproche du candidat, qui sera à Marseille mardi 22 décembre.",
+     "sources": [
+      "ad69b44fd399",
+      "8e2817c6b6a8",
+      "5459e48500d7"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : s'il soutiendra officiellement Raphaël Glucksmann. Il n'a pas non plus annoncé qu'il quittait le parti. Il se dit toujours écologiste et de gauche.",
+     "sources": [
+      "615ed2e2315c",
+      "fa42ba102084"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
+    "source": "FavierMathieu (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
+    "focus_y": 0.42,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
+     "nom": "Kessaci",
+     "auteur": "FavierMathieu",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
+     "date": "04/11/2024",
+     "focus_y": 0.42
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glucksmann_2026_cropped.jpg",
+     "nom": "Glucksmann",
+     "auteur": "Port!mimi!able",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Glucksmann_2026_cropped.jpg",
+     "date": "2026-09-06",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 400,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-21T18:03:19+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 32.99,
+   "sources": [
+    {
+     "id": "506ab4310d8c",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Présidentielle 2027. Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+     "url": "https://www.republicain-lorrain.fr/elections/2026/12/21/apres-l-accord-avec-lfi-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes",
+     "published_at": "2026-12-21T16:32:00+00:00",
+     "snippet": "Dans une communication sur ses réseaux sociaux ce lundi, Amine Kessaci, militant associatif engagé contre le narcotrafic, annonce démissionner de son poste de porte-parole du parti des Écologistes. Il dénonce l'accord scellé avec Jean-Luc Mélenchon, à la veille d'une rencontre avec Raphaël Glucksmann (PS-Place Publique) à Marseille."
+    },
+    {
+     "id": "5459e48500d7",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+     "url": "https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221",
+     "published_at": "2026-12-21T17:00:55+00:00",
+     "snippet": "Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X."
+    },
+    {
+     "id": "615ed2e2315c",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte son poste de porte-parole des Écologistes",
+     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/je-prefere-renoncer-a-une-fonction-que-de-renoncer-a-mes-convictions-amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-3469907.html",
+     "published_at": "2026-12-21T16:50:57+00:00",
+     "snippet": "Le militant marseillais de 23 ans a annoncé sa démission ce lundi 21 décembre. En désaccord avec le choix de son parti de rejoindre la coalition menée par Jean-Luc Mélenchon et La France insoumise (LFI) pour la présidentielle de 2027, il estime ne pas pouvoir \"partager ni incarner\" cette stratégie."
+    },
+    {
+     "id": "81bd364fa711",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T16:44:09+00:00",
+     "snippet": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
+    },
+    {
+     "id": "8c7ee37945e8",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Accord avec Mélenchon : 70 élus et militants écologistes annoncent leur départ du parti",
+     "url": "https://www.lejdd.fr/politique/accord-avec-melenchon-70-elus-et-militants-ecologistes-annoncent-leur-depart-du-parti-191422",
+     "published_at": "2026-12-15T14:58:10+00:00",
+     "snippet": "Approuvé dimanche par 67 % des adhérents écologistes ayant participé au vote, le ralliement à Jean-Luc Mélenchon provoque une vague de départs au sein du parti de Marine Tondelier. Quelque 70 élus et militants annoncent rejoindre la formation politique créée par Yannick Jadot."
+    },
+    {
+     "id": "8e2817c6b6a8",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+     "published_at": "2026-12-21T15:30:07+00:00",
+     "snippet": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes."
+    },
+    {
+     "id": "948f986b98fe",
+     "name": "Reporterre",
+     "kind": "media",
+     "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
+     "url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon",
+     "published_at": "2026-12-16T15:46:37+00:00",
+     "snippet": "Les Écologistes ont approuvé à 67 %, le 13 décembre, l'accord de coalition avec La France insoumise, entérinant le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Elle a toutefois insisté sur le fait que la « coalition n'est pas une fusion ». Pour la deuxième fois de leur histoire, Les Écologistes ne présenteront pas de candidat à l'élection présidentielle. Après quatre jours de vote, les adhérents du parti au tournesol ont validé, dimanche 13 (…) Lire la suite - Entretien / Politique , Présidentielle"
+    },
+    {
+     "id": "a1722c90f3c8",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+     "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-14T11:36:58+00:00",
+     "snippet": "L’ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, quitte les Écologistes après le ralliement du parti à Jean-Luc Mélenchon pour la présidentielle 2027"
+    },
+    {
+     "id": "ad69b44fd399",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Amine Kessaci quitte son poste de porte-parole des Ecologistes",
+     "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/",
+     "published_at": "2026-12-21T16:23:46+00:00",
+     "snippet": "Le militant anti-narcotrafic a annoncé dans une lettre aux adhérents de son parti ce lundi 21 décembre qu’il renonce à la fonction qu’il occupait depuis deux mois. Il pourrait rejoindre la campagne de Raphaël Glucksmann."
+    },
+    {
+     "id": "cd2ac0200e8e",
+     "name": "Le Média",
+     "kind": "media",
+     "title": "Union Écologistes-Mélenchon : les vérités de la porte-parole de Tondelier",
+     "url": "https://www.lemediatv.fr/emissions/2026/union-ecologistes-melenchon-les-verites-de-la-porte-parole-de-tondelier-MnmsZRoxQFy6UuUV-IF6SA",
+     "published_at": "2026-12-16T07:51:00+00:00",
+     "snippet": "« Une responsabilité envers notre génération » : c’est ainsi que Rania Kissi voit l’union avec les Insoumis."
+    },
+    {
+     "id": "fa42ba102084",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-21T16:34:43+00:00",
+     "snippet": "Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole des Écologistes. Le militant marseillais, engagé dans la lutte contre le narcotrafic, conteste le rapprochement conclu entre Marine Tondelier et La France insoumise en vue de la présidentielle. Désaccord avec la stratégie politique de son parti. Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole du parti Les Ecologistes, en raison de l'accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle. « Notre parti a fait le choix de rejoindr"
+    }
+   ]
+  },
+  {
+   "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
+   "chapo": "Emmanuel Macron est arrivé lundi 21 décembre au Liban, pour deux jours. Il fête Noël avec les 700 Casques bleus français, des soldats de l'ONU chargés du maintien de la paix. Leur force doit commencer à se retirer, alors que le Hezbollah refuse de rendre ses armes.",
+   "points": [
+    {
+     "text": "Le président s'est rendu sur la base de Deir Kifa, dans le sud du pays. En veste de treillis, il a suivi des exercices et est monté dans un blindé. Il devait dîner avec les soldats lundi soir. Il passe un Noël avec des troupes chaque année depuis 2017 ; c'est le dernier de son mandat.",
+     "sources": [
+      "5ef33805294f",
+      "c78ff8b7dcc6",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "La Force intérimaire des Nations unies au Liban (Finul) est déployée depuis 1978 pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres, venus de près de 50 pays. 39 Casques bleus français y ont perdu la vie, dont deux en avril.",
+     "sources": [
+      "f9f8f49b27e2",
+      "5ef33805294f"
+     ]
+    },
+    {
+     "text": "Son mandat se termine le 31 décembre. Les États-Unis et Israël voulaient son départ. Vendredi, l'ONU l'a autorisée à poursuivre certaines missions jusqu'à fin 2027, pendant son retrait. La France défendait cette solution.",
+     "sources": [
+      "f9f8f49b27e2",
+      "ca9579085fa3",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Israël reproche à la Finul de ne pas avoir désarmé le Hezbollah, un mouvement libanais pro-iranien. « Pour nous, la Finul est complice du Hezbollah », a déclaré le ministre israélien de la Défense, Avigdor Liberman.",
+     "sources": [
+      "c78ff8b7dcc6"
+     ]
+    },
+    {
+     "text": "Le Hezbollah, à la fois parti et groupe armé, manifeste depuis le 1er décembre contre son désarmement. Dimanche, il a réuni environ 200 000 personnes à Beyrouth, au moins 150 000 selon franceinfo. Un de ses partisans a été tué par des tirs après le rassemblement.",
+     "sources": [
+      "c3003a542c07",
+      "26b8cf6de3ea",
+      "ca9579085fa3"
+     ]
+    },
+    {
+     "text": "En mars, le Hezbollah a attaqué Israël pour soutenir l'Iran. Les frappes israéliennes ont fait plus de 4 300 morts au Liban, et l'armée israélienne occupe une partie du sud. Un accord signé en juin prévoit son retrait si le Hezbollah est désarmé. Il n'avance pas.",
+     "sources": [
+      "1fad7a71f606",
+      "1234f510bd66"
+     ]
+    },
+    {
+     "text": "L'Élysée voit dans ce voyage un symbole de l'engagement français, rapporte CNews. L'Humanité juge au contraire qu'Emmanuel Macron « n'a jamais réussi à s'imposer comme un véritable acteur » au Liban, malgré la priorité donnée au pays depuis 2017.",
+     "sources": [
+      "785aaa28428d",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Mardi, il doit rendre hommage aux soldats français morts au Liban et rencontrer des maires de villages voisins. Il sera ensuite reçu à Beyrouth par le président libanais, Joseph Aoun.",
+     "sources": [
+      "7b1031afac4c",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : qui prendra le relais des Casques bleus. L'ONU doit en discuter fin mars. Les États-Unis proposent un groupe de vérificateurs aux missions plus limitées. Les Européens défendent une coalition militaire, dont le financement reste à définir.",
+     "sources": [
+      "1234f510bd66",
+      "27800b85a8b7"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
+     "nom": "",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 399,
+   "section": "institutions",
+   "reviewed_at": "2026-12-21T18:03:42+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 34.0,
+   "sources": [
+    {
+     "id": "1234f510bd66",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Pour son dernier Noël de Président de la République, Emmanuel Macron sera aux côtés des troupes françaises au Liban",
+     "url": "https://www.lindependant.fr/2026/12/21/pour-son-dernier-noel-de-president-de-la-republique-emmanuel-macron-sera-aux-cotes-des-troupes-francaises-au-liban-13714018.php",
+     "published_at": "2026-12-21T07:07:43+00:00",
+     "snippet": "Emmanuel Macron célèbre chaque année Noël avec les troupes déployées à l'étranger. Cette visite intervient alors que le mandat de la Finul, qui compte 700 soldats français, arrive à son terme le 31 décembre et que les..."
+    },
+    {
+     "id": "1fad7a71f606",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.republicain-lorrain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "published_at": "2026-12-20T18:50:00+00:00",
+     "snippet": "Le président Emmanuel Macron est attendu lundi au Liban pour sa traditionnelle visite aux troupes armées pour Noël."
+    },
+    {
+     "id": "26b8cf6de3ea",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-20T17:00:04+00:00",
+     "snippet": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026."
+    },
+    {
+     "id": "27800b85a8b7",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Noël avec les troupes: Macron au Liban auprès des Casques bleus français avant le retrait annoncé de la Finul",
+     "url": "https://rmc.bfmtv.com/actualites/politique/noel-avec-les-troupes-macron-au-liban-aupres-des-casques-bleus-francais-avant-le-retrait-annonce-de-la-finul_AD-202612210465.html",
+     "published_at": "2026-12-21T14:42:54+00:00",
+     "snippet": "Emmanuel Macron est arrivé ce lundi 21 décembre au Liban pour célébrer Noël avec les Casques bleus français de la Finul, dans un contexte de tensions dans le pays entre les autorités et le Hezbollah pro-iranien qui refuse de déposer les armes."
+    },
+    {
+     "id": "5ef33805294f",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Emmanuel Macron à bord d'un blindé au Liban avec les Casques bleus français",
+     "url": "https://www.tf1info.fr/politique/videos/video-emmanuel-macron-a-bord-d-un-blinde-au-liban-avec-les-casques-bleus-francais-99940-2484000.html",
+     "published_at": "2026-12-21T16:35:08+00:00",
+     "snippet": "En treillis, Emmanuel Macron a embarqué dans un blindé au Liban aux côtés des Casques bleus français. Le président est en visite sur la base de Deir Kifa, à quelques jours de la fin de la mission de l'ONU, présente dans le pays depuis 1978. Depuis cette date, 39 Casques bleus français y ont perdu la vie, dont deux en avril dernier."
+    },
+    {
+     "id": "785aaa28428d",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.cnews.fr/monde/2026-12-21/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus",
+     "published_at": "2026-12-21T14:38:07+00:00",
+     "snippet": "Emmanuel Macron est arrivé aujourd'hui au Liban pour son dernier Noël avec les troupes, auprès des soldats français de la Force intérimaire des Nations unies (Finul). Un dernier Noël avec les troupes. Emmanuel Macron est arrivé ce lundi 21 décembre au Liban, pour son dernier Noël auprès des soldats français de la Finul. Le président de la République et sa délégation ont été accueillis en début d'après-midi à l'aéroport de Beyrouth par le ministre des Affaires étrangères libanais Youssef Raggi. Ce déplacement, d'une durée de deux jours, est «un symbole très fort» de l'engagement français pour l"
+    },
+    {
+     "id": "7b1031afac4c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_AD-202612210402.html",
+     "published_at": "2026-12-21T12:49:54+00:00",
+     "snippet": "Le chef de l'État est attendu sur la base de Deir Kifa, où il assistera à des démonstrations militaires et participera au traditionnel repas de Noël avec les troupes."
+    },
+    {
+     "id": "8a7a475a6b19",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Accord de paix, Finul, rencontre avec le président… Les enjeux du déplacement d’Emmanuel Macron au Liban",
+     "url": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
+     "published_at": "2026-12-21T16:46:37+00:00",
+     "snippet": "Le président français a rencontré, ce lundi 21 décembre, les casques bleus français de la Finul pour le traditionnel repas de Noël. Avec cette visite, il entend à nouveau peser sur la scène diplomatique régionale alors que l’accord de paix, signé en juin entre Tel-Aviv, Washington et Beyrouth patine."
+    },
+    {
+     "id": "c3003a542c07",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.europe1.fr/politique/emmanuel-macron-atterrit-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul-1262396?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-21T12:44:18+00:00",
+     "snippet": "Emmanuel Macron est arrivé ce lundi au Liban pour célébrer Noël avec les Casques bleus français déployés au sein de la Finul alors que les tensions font rage dans le pays. Le président français est arrivé ce lundi au Liban pour célébrer Noël avec des Casques bleus français dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer. Le Hezbollah fait monter la pression depuis le début du mois et s'est livré dimanche à une démonstration de force en massant à Beyrouth environ 200.000 de ses partisans, dont un a été tué par balles à l'issue "
+    },
+    {
+     "id": "c78ff8b7dcc6",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "DIRECT. Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T17:06:49+00:00",
+     "snippet": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027."
+    },
+    {
+     "id": "ca9579085fa3",
+     "name": "Toute l'Europe",
+     "kind": "media",
+     "title": "Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël",
+     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/",
+     "published_at": "2026-12-21T08:22:44+00:00",
+     "snippet": "Un choix symbolique. Pour sa traditionnelle (et dernière) visite aux troupes armées pour Noël, Emmanuel Macron est attendu ce lundi auprès du contingent français de la Force intérimaire des Nations unies (Finul) au Liban, qui prépare son retrait. Le président de la République doit notamment assister à des démonstrations militaires et partager un dîner avec […] L’article Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël est apparu en premier sur Touteleurope.eu ."
+    },
+    {
+     "id": "f9f8f49b27e2",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
+     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-20T21:12:54+00:00",
+     "snippet": "Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes"
+    }
+   ]
+  },
+  {
+   "headline": "Jeux, application, cartes : comment les candidats veulent s'inviter aux repas de Noël",
+   "chapo": "À quatre mois de la présidentielle, plusieurs candidats donnent à leurs militants des outils pour convaincre leur famille pendant les fêtes. Selon un sondage de Harris publié lundi 21 décembre, 53 % des Français comptent parler de la campagne à cette occasion.",
+   "points": [
+    {
+     "text": "La France insoumise (LFI) a publié jeudi 17 décembre un livret de 48 pages, « Convainquez vos parents ». C'est un jeu des sept familles. Il répond, par exemple, à la grand-mère qui trouve que LFI attise la violence.",
+     "sources": [
+      "02eb1e603f6f",
+      "3deaf46bff15"
+     ]
+    },
+    {
+     "text": "Ce jeu suit une polémique. Début décembre, la députée Mathilde Panot avait été accusée d'inciter les jeunes à ne plus aller voir leurs grands-parents s'ils ne votaient pas Mélenchon. « Je racontais une anecdote », a-t-elle répondu. Le HuffPost juge que ses propos ont été interprétés trop vite.",
+     "sources": [
+      "030a8ab438ad",
+      "66b0cefb86a1"
+     ]
+    },
+    {
+     "text": "Édouard Philippe (Horizons) a lancé une application avec un jeu, « A table ». Onze personnages représentent des proches, comme une sœur étudiante ou un parrain notaire. Le jeu donne des arguments tirés du programme du candidat pour leur répondre.",
+     "sources": [
+      "d72773ba47d5",
+      "66b0cefb86a1"
+     ]
+    },
+    {
+     "text": "Gabriel Attal (Renaissance) prévoit 500 000 courriers à des professionnels et trois millions de cartes présentant ses engagements. Il propose aussi un jeu vidéo et « Joël », une intelligence artificielle qui souffle des réponses à table. Il filme enfin des repas avec des électeurs d'autres bords.",
+     "sources": [
+      "02eb1e603f6f",
+      "d72773ba47d5",
+      "3deaf46bff15"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann, candidat du Parti socialiste et de Place publique, propose un cahier de Noël avec des mots croisés et un bingo des phrases entendues à table. Son équipe dit vouloir favoriser le dialogue avec humour.",
+     "sources": [
+      "b6a197247322",
+      "66b0cefb86a1"
+     ]
+    },
+    {
+     "text": "Bruno Retailleau (LR) propose le jeu « Ferme ta bûche », avec des réponses à la nièce insoumise et au tonton RN. David Lisnard a son jeu vidéo rétro, de Cannes jusqu'à l'Élysée. Marine Le Pen, elle, avait prévu un grand banquet de Noël à Colmar, vendredi 18 décembre.",
+     "sources": [
+      "b6a197247322",
+      "02eb1e603f6f"
+     ]
+    },
+    {
+     "text": "Les équipes misent sur la « théorie de la dinde » : des électeurs fixeraient leur choix pendant les discussions de Noël. TF1 précise que ces outils servent surtout aux militants.",
+     "sources": [
+      "892583ea031d",
+      "b6a197247322",
+      "0d307a760fb5"
+     ]
+    },
+    {
+     "text": "30 % des personnes interrogées par Harris disent qu'elles vont essayer de convaincre leurs proches de voter pour un candidat. Fabien Roussel, le candidat communiste, souhaite que ces débats en famille se passent avec bienveillance.",
+     "sources": [
+      "a391c895ea2b",
+      "d027d41b739f"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
+    "source": "Ismail Aissoub (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
+     "nom": "Attal",
+     "auteur": "Ismail Aissoub",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
+     "date": "2025-03-03",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg/1280px-2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
+     "nom": "Glucksmann",
+     "auteur": "Mathieu Delmestre",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
+     "date": "2024-03-03",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 402,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-21T18:02:20+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 25.97,
+   "sources": [
+    {
+     "id": "02eb1e603f6f",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël",
+     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
+     "published_at": "2026-12-20T05:15:03+00:00",
+     "snippet": "Gabriel Attal lance une vaste campagne de communication pour Noël, avec 500 000 courriers et 3 millions de \"pledge cards\" envoyés aux professionnels. D'autres candidats, comme Jean-Luc Mélenchon et Raphaël Glucksmann,..."
+    },
+    {
+     "id": "030a8ab438ad",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pour tenter d'éteindre la polémique lancée par Mathilde Panot, LFI lance un jeu de 7 familles pour convaincre ses proches à Noël",
+     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-pour-tenter-deteindre-la-polemique-lancee-par-mathilde-panot",
+     "published_at": "2026-12-18T11:50:38+00:00",
+     "snippet": "Mathilde Panot avait fait scandale en déclarant qu’il fallait menacer ses proches de ne plus venir les voir s’ils ne votaient pas pour la France insoumise à la prochaine présidentielle. Pour essayer d'éteindre la polémique, le parti a décidé de miser sur le ludisme en lançant un jeu de 7 familles pour convaincre ses proches à Noël. Plus de menaces mais des jeux de société. Après avoir été au cœur d’ une polémique sur le chantage affectif pour voter insoumis, la France insoumise a décidé de lancer «le jeu des 7 familles pour convaincre tes proches de voter pour nous», une approche moins agressi"
+    },
+    {
+     "id": "0d307a760fb5",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Jeu des 7 familles, cahier de vacances ou jeux vidéo : quand les candidats à la présidentielle appliquent la \"stratégie de la dinde\"",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-tf1-jeu-des-7-familles-cahier-de-vacances-ou-jeux-video-les-candidats-a-la-presidentielle-en-pleine-strategie-de-la-dinde-2483701.html",
+     "published_at": "2026-12-20T11:12:44+00:00",
+     "snippet": "Les fêtes de Noël sont devenues un enjeu de la campagne présidentielle. Certains candidats parient sur des débats familiaux passionnés, d'autres proposent des surprises à déposer au pied du sapin. Tour d'horizon dans ce reportage de TF1."
+    },
+    {
+     "id": "3deaf46bff15",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Un chatbot \"Joël\", un cahier de Noël, un \"jeu des 7 familles\"... Comment les candidats à la présidentielle tentent de s'inviter à votre table de fêtes",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/un-chatbot-joel-un-cahier-de-noel-un-jeu-des-7-familles-comment-les-candidats-a-la-presidentielle-tentent-de-s-inviter-a-votre-table-de-fetes-2483502.html",
+     "published_at": "2026-12-18T16:30:41+00:00",
+     "snippet": "À l'approche des fêtes de fin d'année, les candidats à la présidentielle dévoilent des initiatives pour s'inviter aux repas de famille. Ils sont plusieurs à sortir des jeux ou des applications à leur effigie et mettant en avant leur programme. Avec comme objectif de convaincre et d'élargir leur socle électoral."
+    },
+    {
+     "id": "66b0cefb86a1",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
+     "url": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment_375378.html",
+     "published_at": "2026-12-20T06:40:12+00:00",
+     "snippet": "De Jean-Luc Mélenchon à Gabriel Attal en passant par Édouard Philippe et Raphaël Glucksmann, les équipes des candidats veulent s’assurer qu’ils figurent au menu du repas de Noël."
+    },
+    {
+     "id": "892583ea031d",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Calendrier de l’Avent, carnet de Noël, jeux… Comment les candidats à la présidentielle comptent s’immiscer dans les dîners des Fêtes",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/calendrier-de-l-avent-carnet-de-noel-jeux-comment-les-candidats-a-la-presidentielle-comptent-s-immiscer-dans-les-diners-des-fetes-20261218",
+     "published_at": "2026-12-18T06:00:00+00:00",
+     "snippet": "DÉCRYPTAGE - Les équipes des candidats à l’élection présidentielle redoublent d’imagination afin d’être au cœur des discussions des fêtes de fin d’année. Elles espèrent ainsi profiter de la théorie de « la dinde de Noël » et capter l’attention de potentiels électeurs."
+    },
+    {
+     "id": "a391c895ea2b",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "53% des Français comptent parler de la campagne électorale lors des fêtes de fin d'année",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-53-des-francais-comptent-parler-de-la-campagne-electorale-lors-des-fetes-de-fin-d-annee_VN-202612210240.html",
+     "published_at": "2026-12-21T09:02:09+00:00",
+     "snippet": "Selon un sondage de Harris Interractive, une très courte majorité de Français compte parler de la campagne électorale lors des fêtes de fin d'année. 30% des personnes interrogées confient qu'elles vont tenter de convaincre leurs proches de voter pour un candidat en particulier."
+    },
+    {
+     "id": "b6a197247322",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Comment les candidats à l'Élysée espèrent profiter des fêtes de Noël pour convaincre des électeurs",
+     "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/comment-les-candidats-a-l-elysee-esperent-profiter-des-fetes-de-noel-pour-convaincre-des-electeurs_8315559.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-19T07:02:41+00:00",
+     "snippet": "Les fêtes approchent, l'occasion de se retrouver en famille et peut-être de parler politique pendant les longues heures passées à table. Les candidats misent sur \"la théorie de la dinde\" selon laquelle les votes à la présidentielle pourraient se cristalliser à Noël. Beaucoup proposent des jeux"
+    },
+    {
+     "id": "d027d41b739f",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html",
+     "published_at": "2026-12-20T12:13:26+00:00",
+     "snippet": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre."
+    },
+    {
+     "id": "d72773ba47d5",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
+     "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
+     "published_at": "2026-12-18T18:14:31+00:00",
+     "snippet": "Par Anne-Charlotte Dusseaulx , le Vendredi 18 décembre 2026 à 18:01 Les fêtes de fin d'année approchent, et avec elles les retrouvailles familiales et leurs lots de discussions politiques. A quatre mois de l'élection présidentielle, les équipes de plusieurs candidats ont développé des outils pour tenter d'en être parties prenantes. Avec un objectif : qu'on parle de leur champion et de son programme. Surtout ne pas passer – complètement – sous les radars pendant la trêve de Noël. Pour faire partie des discussions des repas de famille, plusieurs candidats à l'élection présidentielle ont imaginé "
+    }
+   ]
+  },
   {
    "headline": "Chansons à l'école : une enquête à Orléans après un titre contre Bardella, un maire RN saisit le ministre dans la Sarthe",
    "chapo": "À Orléans, une chanson qui se moque de Jordan Bardella a été diffusée jeudi 17 décembre à la fête d'une école. La mairie a ouvert une enquête. À La Flèche (Sarthe), le maire du Rassemblement national (RN) conteste une chanson de Noël qui aurait été apprise en maternelle.",
@@ -155,402 +761,6 @@
      "url": "https://actu.fr/pays-de-la-loire/la-fleche_72154/une-non-affaire-syndicat-et-opposition-taclent-le-maire-apres-une-polemique-sur-une-chanson-daldebert-a-la-fleche_65205922.html",
      "published_at": "2026-12-21T10:25:38+00:00",
      "snippet": "Après la supposée reprise d'une chanson de Noël d'Aldebert, dans une école de La Flèche (Sarthe), plusieurs opposants se sont dressés contre l'action du maire RN, Romain Lemoigne."
-    }
-   ]
-  },
-  {
-   "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
-   "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
-   "points": [
-    {
-     "text": "Amine Kessaci l'a annoncé dans une lettre aux adhérents et sur ses réseaux sociaux. Il dit respecter la décision du parti, mais ne pas pouvoir la défendre. « Je préfère renoncer à une fonction que de renoncer à mes convictions », écrit-il.",
-     "sources": [
-      "5459e48500d7",
-      "ad69b44fd399"
-     ]
-    },
-    {
-     "text": "Il a 23 ans et a été élu à Marseille aux municipales de mars. Il est connu pour son combat contre le trafic de drogue. Deux de ses frères ont été assassinés. Il vit sous protection policière renforcée.",
-     "sources": [
-      "506ab4310d8c",
-      "8e2817c6b6a8",
-      "615ed2e2315c"
-     ]
-    },
-    {
-     "text": "Il n'était porte-parole que depuis le 26 octobre. Les Écologistes l'avaient élu avec 79 % des voix.",
-     "sources": [
-      "506ab4310d8c"
-     ]
-    },
-    {
-     "text": "L'accord avec La France insoumise (LFI) a été validé dimanche 13 décembre. 67 % des votants ont dit oui, et 75 % des adhérents ont participé. Marine Tondelier a donc retiré sa candidature pour soutenir Jean-Luc Mélenchon.",
-     "sources": [
-      "948f986b98fe",
-      "cd2ac0200e8e"
-     ]
-    },
-    {
-     "text": "Amine Kessaci dit croire en « une Europe fédérale, forte et écologiste ». Il refuse aussi que la lutte contre le trafic de drogue passe au second plan. France 3 note qu'il ne détaille pas ses désaccords avec le programme commun.",
-     "sources": [
-      "615ed2e2315c"
-     ]
-    },
-    {
-     "text": "Il n'est pas le seul à partir. La trésorière du parti, Samia Lakehal, a annoncé son départ, selon franceinfo. La semaine dernière, environ 70 élus et militants avaient rejoint le parti créé par Yannick Jadot. L'ancien maire de Bordeaux, Pierre Hurmic, a lui aussi quitté les Écologistes.",
-     "sources": [
-      "81bd364fa711",
-      "8c7ee37945e8",
-      "a1722c90f3c8"
-     ]
-    },
-    {
-     "text": "Pour Libération, il pourrait rejoindre la campagne de Raphaël Glucksmann. Le Monde écrit qu'il se rapproche du candidat, qui sera à Marseille mardi 22 décembre.",
-     "sources": [
-      "ad69b44fd399",
-      "8e2817c6b6a8",
-      "5459e48500d7"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : s'il soutiendra officiellement Raphaël Glucksmann. Il n'a pas non plus annoncé qu'il quittait le parti. Il se dit toujours écologiste et de gauche.",
-     "sources": [
-      "615ed2e2315c",
-      "fa42ba102084"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
-    "source": "FavierMathieu (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
-    "focus_y": 0.42,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
-     "nom": "Kessaci",
-     "auteur": "FavierMathieu",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
-     "date": "04/11/2024",
-     "focus_y": 0.42
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glucksmann_2026_cropped.jpg",
-     "nom": "Glucksmann",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Glucksmann_2026_cropped.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 400,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:03:19+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 33.0,
-   "sources": [
-    {
-     "id": "506ab4310d8c",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Présidentielle 2027. Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
-     "url": "https://www.republicain-lorrain.fr/elections/2026/12/21/apres-l-accord-avec-lfi-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes",
-     "published_at": "2026-12-21T16:32:00+00:00",
-     "snippet": "Dans une communication sur ses réseaux sociaux ce lundi, Amine Kessaci, militant associatif engagé contre le narcotrafic, annonce démissionner de son poste de porte-parole du parti des Écologistes. Il dénonce l'accord scellé avec Jean-Luc Mélenchon, à la veille d'une rencontre avec Raphaël Glucksmann (PS-Place Publique) à Marseille."
-    },
-    {
-     "id": "5459e48500d7",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
-     "url": "https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221",
-     "published_at": "2026-12-21T17:00:55+00:00",
-     "snippet": "Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X."
-    },
-    {
-     "id": "615ed2e2315c",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte son poste de porte-parole des Écologistes",
-     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/je-prefere-renoncer-a-une-fonction-que-de-renoncer-a-mes-convictions-amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-3469907.html",
-     "published_at": "2026-12-21T16:50:57+00:00",
-     "snippet": "Le militant marseillais de 23 ans a annoncé sa démission ce lundi 21 décembre. En désaccord avec le choix de son parti de rejoindre la coalition menée par Jean-Luc Mélenchon et La France insoumise (LFI) pour la présidentielle de 2027, il estime ne pas pouvoir \"partager ni incarner\" cette stratégie."
-    },
-    {
-     "id": "81bd364fa711",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T16:44:09+00:00",
-     "snippet": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
-    },
-    {
-     "id": "8c7ee37945e8",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Accord avec Mélenchon : 70 élus et militants écologistes annoncent leur départ du parti",
-     "url": "https://www.lejdd.fr/politique/accord-avec-melenchon-70-elus-et-militants-ecologistes-annoncent-leur-depart-du-parti-191422",
-     "published_at": "2026-12-15T14:58:10+00:00",
-     "snippet": "Approuvé dimanche par 67 % des adhérents écologistes ayant participé au vote, le ralliement à Jean-Luc Mélenchon provoque une vague de départs au sein du parti de Marine Tondelier. Quelque 70 élus et militants annoncent rejoindre la formation politique créée par Yannick Jadot."
-    },
-    {
-     "id": "8e2817c6b6a8",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-     "published_at": "2026-12-21T15:30:07+00:00",
-     "snippet": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes."
-    },
-    {
-     "id": "948f986b98fe",
-     "name": "Reporterre",
-     "kind": "media",
-     "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
-     "url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon",
-     "published_at": "2026-12-16T15:46:37+00:00",
-     "snippet": "Les Écologistes ont approuvé à 67 %, le 13 décembre, l'accord de coalition avec La France insoumise, entérinant le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Elle a toutefois insisté sur le fait que la « coalition n'est pas une fusion ». Pour la deuxième fois de leur histoire, Les Écologistes ne présenteront pas de candidat à l'élection présidentielle. Après quatre jours de vote, les adhérents du parti au tournesol ont validé, dimanche 13 (…) Lire la suite - Entretien / Politique , Présidentielle"
-    },
-    {
-     "id": "a1722c90f3c8",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
-     "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-14T11:36:58+00:00",
-     "snippet": "L’ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, quitte les Écologistes après le ralliement du parti à Jean-Luc Mélenchon pour la présidentielle 2027"
-    },
-    {
-     "id": "ad69b44fd399",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Amine Kessaci quitte son poste de porte-parole des Ecologistes",
-     "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/",
-     "published_at": "2026-12-21T16:23:46+00:00",
-     "snippet": "Le militant anti-narcotrafic a annoncé dans une lettre aux adhérents de son parti ce lundi 21 décembre qu’il renonce à la fonction qu’il occupait depuis deux mois. Il pourrait rejoindre la campagne de Raphaël Glucksmann."
-    },
-    {
-     "id": "cd2ac0200e8e",
-     "name": "Le Média",
-     "kind": "media",
-     "title": "Union Écologistes-Mélenchon : les vérités de la porte-parole de Tondelier",
-     "url": "https://www.lemediatv.fr/emissions/2026/union-ecologistes-melenchon-les-verites-de-la-porte-parole-de-tondelier-MnmsZRoxQFy6UuUV-IF6SA",
-     "published_at": "2026-12-16T07:51:00+00:00",
-     "snippet": "« Une responsabilité envers notre génération » : c’est ainsi que Rania Kissi voit l’union avec les Insoumis."
-    },
-    {
-     "id": "fa42ba102084",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
-     "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-21T16:34:43+00:00",
-     "snippet": "Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole des Écologistes. Le militant marseillais, engagé dans la lutte contre le narcotrafic, conteste le rapprochement conclu entre Marine Tondelier et La France insoumise en vue de la présidentielle. Désaccord avec la stratégie politique de son parti. Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole du parti Les Ecologistes, en raison de l'accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle. « Notre parti a fait le choix de rejoindr"
-    }
-   ]
-  },
-  {
-   "headline": "Jeux, application, cartes : comment les candidats veulent s'inviter aux repas de Noël",
-   "chapo": "À quatre mois de la présidentielle, plusieurs candidats donnent à leurs militants des outils pour convaincre leur famille pendant les fêtes. Selon un sondage de Harris publié lundi 21 décembre, 53 % des Français comptent parler de la campagne à cette occasion.",
-   "points": [
-    {
-     "text": "La France insoumise (LFI) a publié jeudi 17 décembre un livret de 48 pages, « Convainquez vos parents ». C'est un jeu des sept familles. Il répond, par exemple, à la grand-mère qui trouve que LFI attise la violence.",
-     "sources": [
-      "02eb1e603f6f",
-      "3deaf46bff15"
-     ]
-    },
-    {
-     "text": "Ce jeu suit une polémique. Début décembre, la députée Mathilde Panot avait été accusée d'inciter les jeunes à ne plus aller voir leurs grands-parents s'ils ne votaient pas Mélenchon. « Je racontais une anecdote », a-t-elle répondu. Le HuffPost juge que ses propos ont été interprétés trop vite.",
-     "sources": [
-      "030a8ab438ad",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Édouard Philippe (Horizons) a lancé une application avec un jeu, « A table ». Onze personnages représentent des proches, comme une sœur étudiante ou un parrain notaire. Le jeu donne des arguments tirés du programme du candidat pour leur répondre.",
-     "sources": [
-      "d72773ba47d5",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Gabriel Attal (Renaissance) prévoit 500 000 courriers à des professionnels et trois millions de cartes présentant ses engagements. Il propose aussi un jeu vidéo et « Joël », une intelligence artificielle qui souffle des réponses à table. Il filme enfin des repas avec des électeurs d'autres bords.",
-     "sources": [
-      "02eb1e603f6f",
-      "d72773ba47d5",
-      "3deaf46bff15"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann, candidat du Parti socialiste et de Place publique, propose un cahier de Noël avec des mots croisés et un bingo des phrases entendues à table. Son équipe dit vouloir favoriser le dialogue avec humour.",
-     "sources": [
-      "b6a197247322",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Bruno Retailleau (LR) propose le jeu « Ferme ta bûche », avec des réponses à la nièce insoumise et au tonton RN. David Lisnard a son jeu vidéo rétro, de Cannes jusqu'à l'Élysée. Marine Le Pen, elle, avait prévu un grand banquet de Noël à Colmar, vendredi 18 décembre.",
-     "sources": [
-      "b6a197247322",
-      "02eb1e603f6f"
-     ]
-    },
-    {
-     "text": "Les équipes misent sur la « théorie de la dinde » : des électeurs fixeraient leur choix pendant les discussions de Noël. TF1 précise que ces outils servent surtout aux militants.",
-     "sources": [
-      "892583ea031d",
-      "b6a197247322",
-      "0d307a760fb5"
-     ]
-    },
-    {
-     "text": "30 % des personnes interrogées par Harris disent qu'elles vont essayer de convaincre leurs proches de voter pour un candidat. Fabien Roussel, le candidat communiste, souhaite que ces débats en famille se passent avec bienveillance.",
-     "sources": [
-      "a391c895ea2b",
-      "d027d41b739f"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
-    "source": "Ismail Aissoub (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
-     "nom": "Attal",
-     "auteur": "Ismail Aissoub",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
-     "date": "2025-03-03",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg/1280px-2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
-     "nom": "Glucksmann",
-     "auteur": "Mathieu Delmestre",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
-     "date": "2024-03-03",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 402,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:02:20+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 25.98,
-   "sources": [
-    {
-     "id": "02eb1e603f6f",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël",
-     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-     "published_at": "2026-12-20T05:15:03+00:00",
-     "snippet": "Gabriel Attal lance une vaste campagne de communication pour Noël, avec 500 000 courriers et 3 millions de \"pledge cards\" envoyés aux professionnels. D'autres candidats, comme Jean-Luc Mélenchon et Raphaël Glucksmann,..."
-    },
-    {
-     "id": "030a8ab438ad",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pour tenter d'éteindre la polémique lancée par Mathilde Panot, LFI lance un jeu de 7 familles pour convaincre ses proches à Noël",
-     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-pour-tenter-deteindre-la-polemique-lancee-par-mathilde-panot",
-     "published_at": "2026-12-18T11:50:38+00:00",
-     "snippet": "Mathilde Panot avait fait scandale en déclarant qu’il fallait menacer ses proches de ne plus venir les voir s’ils ne votaient pas pour la France insoumise à la prochaine présidentielle. Pour essayer d'éteindre la polémique, le parti a décidé de miser sur le ludisme en lançant un jeu de 7 familles pour convaincre ses proches à Noël. Plus de menaces mais des jeux de société. Après avoir été au cœur d’ une polémique sur le chantage affectif pour voter insoumis, la France insoumise a décidé de lancer «le jeu des 7 familles pour convaincre tes proches de voter pour nous», une approche moins agressi"
-    },
-    {
-     "id": "0d307a760fb5",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Jeu des 7 familles, cahier de vacances ou jeux vidéo : quand les candidats à la présidentielle appliquent la \"stratégie de la dinde\"",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-tf1-jeu-des-7-familles-cahier-de-vacances-ou-jeux-video-les-candidats-a-la-presidentielle-en-pleine-strategie-de-la-dinde-2483701.html",
-     "published_at": "2026-12-20T11:12:44+00:00",
-     "snippet": "Les fêtes de Noël sont devenues un enjeu de la campagne présidentielle. Certains candidats parient sur des débats familiaux passionnés, d'autres proposent des surprises à déposer au pied du sapin. Tour d'horizon dans ce reportage de TF1."
-    },
-    {
-     "id": "3deaf46bff15",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Un chatbot \"Joël\", un cahier de Noël, un \"jeu des 7 familles\"... Comment les candidats à la présidentielle tentent de s'inviter à votre table de fêtes",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/un-chatbot-joel-un-cahier-de-noel-un-jeu-des-7-familles-comment-les-candidats-a-la-presidentielle-tentent-de-s-inviter-a-votre-table-de-fetes-2483502.html",
-     "published_at": "2026-12-18T16:30:41+00:00",
-     "snippet": "À l'approche des fêtes de fin d'année, les candidats à la présidentielle dévoilent des initiatives pour s'inviter aux repas de famille. Ils sont plusieurs à sortir des jeux ou des applications à leur effigie et mettant en avant leur programme. Avec comme objectif de convaincre et d'élargir leur socle électoral."
-    },
-    {
-     "id": "66b0cefb86a1",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
-     "url": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment_375378.html",
-     "published_at": "2026-12-20T06:40:12+00:00",
-     "snippet": "De Jean-Luc Mélenchon à Gabriel Attal en passant par Édouard Philippe et Raphaël Glucksmann, les équipes des candidats veulent s’assurer qu’ils figurent au menu du repas de Noël."
-    },
-    {
-     "id": "892583ea031d",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Calendrier de l’Avent, carnet de Noël, jeux… Comment les candidats à la présidentielle comptent s’immiscer dans les dîners des Fêtes",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/calendrier-de-l-avent-carnet-de-noel-jeux-comment-les-candidats-a-la-presidentielle-comptent-s-immiscer-dans-les-diners-des-fetes-20261218",
-     "published_at": "2026-12-18T06:00:00+00:00",
-     "snippet": "DÉCRYPTAGE - Les équipes des candidats à l’élection présidentielle redoublent d’imagination afin d’être au cœur des discussions des fêtes de fin d’année. Elles espèrent ainsi profiter de la théorie de « la dinde de Noël » et capter l’attention de potentiels électeurs."
-    },
-    {
-     "id": "a391c895ea2b",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "53% des Français comptent parler de la campagne électorale lors des fêtes de fin d'année",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-53-des-francais-comptent-parler-de-la-campagne-electorale-lors-des-fetes-de-fin-d-annee_VN-202612210240.html",
-     "published_at": "2026-12-21T09:02:09+00:00",
-     "snippet": "Selon un sondage de Harris Interractive, une très courte majorité de Français compte parler de la campagne électorale lors des fêtes de fin d'année. 30% des personnes interrogées confient qu'elles vont tenter de convaincre leurs proches de voter pour un candidat en particulier."
-    },
-    {
-     "id": "b6a197247322",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Comment les candidats à l'Élysée espèrent profiter des fêtes de Noël pour convaincre des électeurs",
-     "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/comment-les-candidats-a-l-elysee-esperent-profiter-des-fetes-de-noel-pour-convaincre-des-electeurs_8315559.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-19T07:02:41+00:00",
-     "snippet": "Les fêtes approchent, l'occasion de se retrouver en famille et peut-être de parler politique pendant les longues heures passées à table. Les candidats misent sur \"la théorie de la dinde\" selon laquelle les votes à la présidentielle pourraient se cristalliser à Noël. Beaucoup proposent des jeux"
-    },
-    {
-     "id": "d027d41b739f",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html",
-     "published_at": "2026-12-20T12:13:26+00:00",
-     "snippet": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre."
-    },
-    {
-     "id": "d72773ba47d5",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
-     "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
-     "published_at": "2026-12-18T18:14:31+00:00",
-     "snippet": "Par Anne-Charlotte Dusseaulx , le Vendredi 18 décembre 2026 à 18:01 Les fêtes de fin d'année approchent, et avec elles les retrouvailles familiales et leurs lots de discussions politiques. A quatre mois de l'élection présidentielle, les équipes de plusieurs candidats ont développé des outils pour tenter d'en être parties prenantes. Avec un objectif : qu'on parle de leur champion et de son programme. Surtout ne pas passer – complètement – sous les radars pendant la trêve de Noël. Pour faire partie des discussions des repas de famille, plusieurs candidats à l'élection présidentielle ont imaginé "
     }
    ]
   },
@@ -1599,7 +1809,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.4,
+   "score": 12.39,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -2486,7 +2696,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.46,
+   "score": 4.45,
    "sources": [
     {
      "id": "21c4180d290b",
