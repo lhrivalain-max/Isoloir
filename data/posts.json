@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-21T18:02:47+00:00",
+ "generated_at": "2026-12-21T18:03:21+00:00",
  "posts": [
   {
    "headline": "Chansons à l'école : une enquête à Orléans après un titre contre Bardella, un maire RN saisit le ministre dans la Sarthe",
@@ -91,7 +91,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.99,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -155,6 +155,208 @@
      "url": "https://actu.fr/pays-de-la-loire/la-fleche_72154/une-non-affaire-syndicat-et-opposition-taclent-le-maire-apres-une-polemique-sur-une-chanson-daldebert-a-la-fleche_65205922.html",
      "published_at": "2026-12-21T10:25:38+00:00",
      "snippet": "Après la supposée reprise d'une chanson de Noël d'Aldebert, dans une école de La Flèche (Sarthe), plusieurs opposants se sont dressés contre l'action du maire RN, Romain Lemoigne."
+    }
+   ]
+  },
+  {
+   "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
+   "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
+   "points": [
+    {
+     "text": "Amine Kessaci l'a annoncé dans une lettre aux adhérents et sur ses réseaux sociaux. Il dit respecter la décision du parti, mais ne pas pouvoir la défendre. « Je préfère renoncer à une fonction que de renoncer à mes convictions », écrit-il.",
+     "sources": [
+      "5459e48500d7",
+      "ad69b44fd399"
+     ]
+    },
+    {
+     "text": "Il a 23 ans et a été élu à Marseille aux municipales de mars. Il est connu pour son combat contre le trafic de drogue. Deux de ses frères ont été assassinés. Il vit sous protection policière renforcée.",
+     "sources": [
+      "506ab4310d8c",
+      "8e2817c6b6a8",
+      "615ed2e2315c"
+     ]
+    },
+    {
+     "text": "Il n'était porte-parole que depuis le 26 octobre. Les Écologistes l'avaient élu avec 79 % des voix.",
+     "sources": [
+      "506ab4310d8c"
+     ]
+    },
+    {
+     "text": "L'accord avec La France insoumise (LFI) a été validé dimanche 13 décembre. 67 % des votants ont dit oui, et 75 % des adhérents ont participé. Marine Tondelier a donc retiré sa candidature pour soutenir Jean-Luc Mélenchon.",
+     "sources": [
+      "948f986b98fe",
+      "cd2ac0200e8e"
+     ]
+    },
+    {
+     "text": "Amine Kessaci dit croire en « une Europe fédérale, forte et écologiste ». Il refuse aussi que la lutte contre le trafic de drogue passe au second plan. France 3 note qu'il ne détaille pas ses désaccords avec le programme commun.",
+     "sources": [
+      "615ed2e2315c"
+     ]
+    },
+    {
+     "text": "Il n'est pas le seul à partir. La trésorière du parti, Samia Lakehal, a annoncé son départ, selon franceinfo. La semaine dernière, environ 70 élus et militants avaient rejoint le parti créé par Yannick Jadot. L'ancien maire de Bordeaux, Pierre Hurmic, a lui aussi quitté les Écologistes.",
+     "sources": [
+      "81bd364fa711",
+      "8c7ee37945e8",
+      "a1722c90f3c8"
+     ]
+    },
+    {
+     "text": "Pour Libération, il pourrait rejoindre la campagne de Raphaël Glucksmann. Le Monde écrit qu'il se rapproche du candidat, qui sera à Marseille mardi 22 décembre.",
+     "sources": [
+      "ad69b44fd399",
+      "8e2817c6b6a8",
+      "5459e48500d7"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : s'il soutiendra officiellement Raphaël Glucksmann. Il n'a pas non plus annoncé qu'il quittait le parti. Il se dit toujours écologiste et de gauche.",
+     "sources": [
+      "615ed2e2315c",
+      "fa42ba102084"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
+    "source": "FavierMathieu (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
+    "focus_y": 0.42,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
+     "nom": "Kessaci",
+     "auteur": "FavierMathieu",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
+     "date": "04/11/2024",
+     "focus_y": 0.42
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glucksmann_2026_cropped.jpg",
+     "nom": "Glucksmann",
+     "auteur": "Port!mimi!able",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Glucksmann_2026_cropped.jpg",
+     "date": "2026-09-06",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 400,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-21T18:03:19+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 33.0,
+   "sources": [
+    {
+     "id": "506ab4310d8c",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Présidentielle 2027. Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+     "url": "https://www.republicain-lorrain.fr/elections/2026/12/21/apres-l-accord-avec-lfi-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes",
+     "published_at": "2026-12-21T16:32:00+00:00",
+     "snippet": "Dans une communication sur ses réseaux sociaux ce lundi, Amine Kessaci, militant associatif engagé contre le narcotrafic, annonce démissionner de son poste de porte-parole du parti des Écologistes. Il dénonce l'accord scellé avec Jean-Luc Mélenchon, à la veille d'une rencontre avec Raphaël Glucksmann (PS-Place Publique) à Marseille."
+    },
+    {
+     "id": "5459e48500d7",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
+     "url": "https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221",
+     "published_at": "2026-12-21T17:00:55+00:00",
+     "snippet": "Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X."
+    },
+    {
+     "id": "615ed2e2315c",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte son poste de porte-parole des Écologistes",
+     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/je-prefere-renoncer-a-une-fonction-que-de-renoncer-a-mes-convictions-amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-3469907.html",
+     "published_at": "2026-12-21T16:50:57+00:00",
+     "snippet": "Le militant marseillais de 23 ans a annoncé sa démission ce lundi 21 décembre. En désaccord avec le choix de son parti de rejoindre la coalition menée par Jean-Luc Mélenchon et La France insoumise (LFI) pour la présidentielle de 2027, il estime ne pas pouvoir \"partager ni incarner\" cette stratégie."
+    },
+    {
+     "id": "81bd364fa711",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T16:44:09+00:00",
+     "snippet": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
+    },
+    {
+     "id": "8c7ee37945e8",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Accord avec Mélenchon : 70 élus et militants écologistes annoncent leur départ du parti",
+     "url": "https://www.lejdd.fr/politique/accord-avec-melenchon-70-elus-et-militants-ecologistes-annoncent-leur-depart-du-parti-191422",
+     "published_at": "2026-12-15T14:58:10+00:00",
+     "snippet": "Approuvé dimanche par 67 % des adhérents écologistes ayant participé au vote, le ralliement à Jean-Luc Mélenchon provoque une vague de départs au sein du parti de Marine Tondelier. Quelque 70 élus et militants annoncent rejoindre la formation politique créée par Yannick Jadot."
+    },
+    {
+     "id": "8e2817c6b6a8",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
+     "published_at": "2026-12-21T15:30:07+00:00",
+     "snippet": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes."
+    },
+    {
+     "id": "948f986b98fe",
+     "name": "Reporterre",
+     "kind": "media",
+     "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
+     "url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon",
+     "published_at": "2026-12-16T15:46:37+00:00",
+     "snippet": "Les Écologistes ont approuvé à 67 %, le 13 décembre, l'accord de coalition avec La France insoumise, entérinant le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Elle a toutefois insisté sur le fait que la « coalition n'est pas une fusion ». Pour la deuxième fois de leur histoire, Les Écologistes ne présenteront pas de candidat à l'élection présidentielle. Après quatre jours de vote, les adhérents du parti au tournesol ont validé, dimanche 13 (…) Lire la suite - Entretien / Politique , Présidentielle"
+    },
+    {
+     "id": "a1722c90f3c8",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
+     "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-14T11:36:58+00:00",
+     "snippet": "L’ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, quitte les Écologistes après le ralliement du parti à Jean-Luc Mélenchon pour la présidentielle 2027"
+    },
+    {
+     "id": "ad69b44fd399",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Amine Kessaci quitte son poste de porte-parole des Ecologistes",
+     "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/",
+     "published_at": "2026-12-21T16:23:46+00:00",
+     "snippet": "Le militant anti-narcotrafic a annoncé dans une lettre aux adhérents de son parti ce lundi 21 décembre qu’il renonce à la fonction qu’il occupait depuis deux mois. Il pourrait rejoindre la campagne de Raphaël Glucksmann."
+    },
+    {
+     "id": "cd2ac0200e8e",
+     "name": "Le Média",
+     "kind": "media",
+     "title": "Union Écologistes-Mélenchon : les vérités de la porte-parole de Tondelier",
+     "url": "https://www.lemediatv.fr/emissions/2026/union-ecologistes-melenchon-les-verites-de-la-porte-parole-de-tondelier-MnmsZRoxQFy6UuUV-IF6SA",
+     "published_at": "2026-12-16T07:51:00+00:00",
+     "snippet": "« Une responsabilité envers notre génération » : c’est ainsi que Rania Kissi voit l’union avec les Insoumis."
+    },
+    {
+     "id": "fa42ba102084",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-21T16:34:43+00:00",
+     "snippet": "Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole des Écologistes. Le militant marseillais, engagé dans la lutte contre le narcotrafic, conteste le rapprochement conclu entre Marine Tondelier et La France insoumise en vue de la présidentielle. Désaccord avec la stratégie politique de son parti. Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole du parti Les Ecologistes, en raison de l'accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle. « Notre parti a fait le choix de rejoindr"
     }
    ]
   },
@@ -258,7 +460,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.99,
+   "score": 25.98,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -437,7 +639,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.73,
+   "score": 17.72,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -671,7 +873,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.25,
+   "score": 17.24,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1113,7 +1315,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.99,
+   "score": 13.98,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -1928,7 +2130,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.04,
+   "score": 7.03,
    "sources": [
     {
      "id": "1816adc2a555",
@@ -4382,7 +4584,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.19,
+   "score": 4.18,
    "sources": [
     {
      "id": "2a4c372a0a41",
