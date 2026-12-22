@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:49:54+00:00",
+ "generated_at": "2026-12-22T12:51:57+00:00",
  "posts": [
   {
    "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
@@ -99,7 +99,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.08,
+   "score": 19.06,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -305,7 +305,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.08,
+   "score": 19.07,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -418,6 +418,196 @@
    ]
   },
   {
+   "headline": "Mettre la Sécu en concurrence : ce que propose Lisnard, et ce qu'on lui reproche",
+   "chapo": "Le candidat veut laisser les Français choisir entre l'Assurance maladie et un assureur privé, comme aux Pays-Bas. Lundi 21 et mardi 22 décembre, un soutien de Gabriel Attal puis Bruno Le Maire ont critiqué cette idée.",
+   "points": [
+    {
+     "text": "David Lisnard, candidat de Nouvelle Énergie, propose deux options. On pourrait garder la caisse nationale et ajouter une complémentaire. Ou prendre une assurance privée qui rembourse tout, « dès le premier euro ».",
+     "sources": [
+      "107003c67459",
+      "28049ba78809"
+     ]
+    },
+    {
+     "text": "Tous les organismes devraient couvrir les mêmes soins de base et ne pourraient refuser personne. Le candidat promet de « mieux couvrir pour moins cher ». Il dit que gérer deux remboursements, celui de la Sécu et celui de la mutuelle, coûte trop cher.",
+     "sources": [
+      "28049ba78809",
+      "24b06a06c5ed"
+     ]
+    },
+    {
+     "text": "Aux Pays-Bas, chacun doit s'assurer auprès d'un organisme privé depuis 2006. Cela coûte en moyenne 157 euros par mois. Il faut aussi payer soi-même les 385 premiers euros de soins de l'année, sauf chez le généraliste. Les plus modestes reçoivent une aide.",
+     "sources": [
+      "107003c67459",
+      "28049ba78809"
+     ]
+    },
+    {
+     "text": "Les dépenses de santé y pèsent 10 % de la richesse nationale, contre 11,5 % en France. Selon CNews, les comptes du système néerlandais sont à l'équilibre. Mais les hôpitaux ont un plafond annuel : une fois atteint, certains suspendent les nouvelles admissions.",
+     "sources": [
+      "28049ba78809",
+      "24b06a06c5ed"
+     ]
+    },
+    {
+     "text": "Les lunettes, la kinésithérapie et une partie des soins dentaires des adultes ne sont pas dans la couverture de base. Un Néerlandais de 77 ans dit à franceinfo payer environ 4 000 euros par an avec sa femme. Il juge que le système « fonctionne bien ».",
+     "sources": [
+      "6a06a5dd71a1",
+      "107003c67459"
+     ]
+    },
+    {
+     "text": "L'économiste Brigitte Dormont doute des économies promises. En France, dit-elle, les frais de gestion représentent 21 % des prestations pour les complémentaires, contre 3 % pour la Sécu. Dans Libération, elle craint « de gros dégâts » si l'État ne contrôle pas strictement les assureurs.",
+     "sources": [
+      "107003c67459",
+      "ac851690545b"
+     ]
+    },
+    {
+     "text": "L'ancien ministre Marc Ferracci craint que les personnes en bonne santé partent dans le privé. La Sécu garderait alors les soins les plus coûteux. Le sénateur Vincent Delahaye, soutien de David Lisnard, répond que le candidat veut « sauver la Sécurité sociale » et parle d'une expérimentation.",
+     "sources": [
+      "295e696fff2d"
+     ]
+    },
+    {
+     "text": "Lundi sur BFMTV, Xavier Iacovelli, soutien de Gabriel Attal, a dit craindre pour l'accès à la Sécu. Bruno Le Maire juge l'idée « baroque ». Marine Le Pen s'y oppose aussi, selon CNews : pour elle, la Sécu, « c'est vraiment très français ».",
+     "sources": [
+      "1ca82fdba056",
+      "7d42f9601c2e",
+      "c80aea1a5ee6"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si ce modèle peut fonctionner en France. Des experts interrogés par L'Obs le jugent inapplicable.",
+     "sources": [
+      "70fcb3cfcd4b"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg/1280px-Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
+    "source": "Gaulliste12224456I9 (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
+    "focus_y": 0.4,
+    "focus_x": 0.5
+   },
+   "social_requested": "2026-12-22T12:50:16+00:00",
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg/1280px-Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
+     "nom": "",
+     "auteur": "Gaulliste12224456I9",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
+     "date": "2024-03-26",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 406,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-22T12:51:56+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "107003c67459",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
+     "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-18T12:32:22+00:00",
+     "snippet": "L’idée est de laisser les assurés choisir leur compagnie d’assurances, laquelle doit proposer un panier de soin minimum encadré et mettre en concurrence la Sécurité sociale, ou du moins l’assurance maladie"
+    },
+    {
+     "id": "1ca82fdba056",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Les propositions de David Lisnard risquent de mettre à mal l'accessibilité à la Sécurité sociale\", estime Xavier Iacovelli, soutien de Gabriel Attal",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-propositions-de-david-lisnard-risquent-de-mettre-a-mal-l-accessibilite-a-la-securite-sociale-estime-xavier-iacovelli-soutien-de-gabriel-attal_VN-202612220240.html",
+     "published_at": "2026-12-22T08:54:55+00:00",
+     "snippet": "David Lisnard répondait aux questions des internautes ce lundi 21 décembre. Xavier Iacovelli, soutien de Gabriel Attal, était en direct sur BFMTV pour réagir aux propositions de David Lisnard sur la Sécurité sociale."
+    },
+    {
+     "id": "24b06a06c5ed",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : comment fonctionne le système d'Assurance maladie des Pays-Bas dont veut s'inspirer David Lisnard ?",
+     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-comment-fonctionne-le-systeme-dassurance-maladie-des-pays-bas",
+     "published_at": "2026-12-18T11:49:40+00:00",
+     "snippet": "Le candidat Nouvelle Énergie à la présidentielle David Lisnard souhaite réformer l'assurance maladie française en s'inspirant du modèle néerlandais. Un système fondé sur la concurrence entre assureurs privés, sous le contrôle de l'État. Mais comment fonctionne-t-il réellement ? Faire jouer la concurrence pour soigner mieux et dépenser moins. Voilà, en substance, l'ambition de David Lisnard pour le système de santé français. Le candidat Nouvelle Énergie à l'élection présidentielle de 2027 entend bousculer le fonctionnement de la Sécurité sociale en prenant exemple sur les Pays-Bas, où l'assuran"
+    },
+    {
+     "id": "28049ba78809",
+     "name": "Challenges",
+     "kind": "media",
+     "title": "10 % du PIB contre 11,5 % en France : l’assurance-maladie des Pays-Bas couvre-t-elle « mieux pour moins cher » comme l’affirme David Lisnard ?",
+     "url": "https://www.challenges.fr/economie/10-du-pib-contre-115-en-france-lassurance-maladie-des-pays-bas-couvre-t-elle-mieux-pour-moins-cher-comme-laffirme-david-lisnard_647708",
+     "published_at": "2026-12-18T18:03:00+00:00",
+     "snippet": "Le candidat de la droite libérale à la présidentielle David Lisnard (Nouvelle Énergie) veut s’inspirer du modèle néerlandais pour réformer l'assurance-maladie. Comment fonctionne-t-elle dans ce pays d’Europe du Nord ?"
+    },
+    {
+     "id": "295e696fff2d",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
+     "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-18T20:10:02+00:00",
+     "snippet": "Vincent Delahaye, sénateur UDI de l’Essonne et soutien de David Lisnard, et Marc Ferracci, député EPR des Français établis hors de France et ancien ministre de l’Industrie, étaient les invités du Duel de franceinfo, vendredi 18 décembre. Ils sont notamment revenus sur le projet de réforme de la Sécurité sociale défendu par le candidat à l’élection présidentielle de 2027."
+    },
+    {
+     "id": "6a06a5dd71a1",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
+     "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T06:08:20+00:00",
+     "snippet": "Entre assurance obligatoire et complémentaires, les patients néerlandais consacrent un budget important à leur santé, avec des cotisations et des franchises parfois élevées. En contrepartie, ils se disent globalement satisfaits du fonctionnement du système."
+    },
+    {
+     "id": "70fcb3cfcd4b",
+     "name": "L'Obs",
+     "kind": "media",
+     "title": "Lisnard veut mettre la Sécu en concurrence : un système « anti-républicain » inapplicable en France, selon des experts",
+     "url": "https://www.nouvelobs.com/politique/20261221.OBS276918/lisnard-veut-mettre-la-secu-en-concurrence-un-systeme-anti-republicain-inapplicable-en-france-selon-des-experts.html",
+     "published_at": "2026-12-21T07:00:15+00:00",
+     "snippet": "Le candidat à la présidentielle, héraut de la droite ultralibérale, entend laisser aux Français la possibilité d’avoir une couverture santé entièrement privée. Un projet qui s’inspire du modèle existant aux Pays-Bas. Mais est-il vraiment transposable en France ?"
+    },
+    {
+     "id": "7d42f9601c2e",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
+     "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-22T09:17:24+00:00",
+     "snippet": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\"."
+    },
+    {
+     "id": "ac851690545b",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Mettre en concurrence l’Assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
+     "url": "https://www.liberation.fr/societe/sante/mettre-en-concurrence-lassurance-maladie-avec-le-prive-comme-le-propose-lisnard-sans-regulation-ca-ne-peut-que-creer-de-gros-degats-20261221_47NVVBMXANFQREHRWISPPFPC7E/",
+     "published_at": "2026-12-21T10:40:27+00:00",
+     "snippet": "Un modèle de couverture santé calqué sur le principe du libre marché conduit à une fragilisation des plus vulnérables et à la faillite des assureurs, explique l’économiste Brigitte Dormont. A moins que l’Etat ne l’encadre strictement, soit l’inverse de l’ultralibéralisme affiché par le candidat à la présidentielle."
+    },
+    {
+     "id": "c80aea1a5ee6",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Marine Le Pen et David Lisnard ?",
+     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-marine-le",
+     "published_at": "2026-12-22T05:01:38+00:00",
+     "snippet": "Donnés au coude-à-coude dans les sondages dans un second tour à l’issue toujours très incertaine, Marine Le Pen et David Lisnard s’imposent de plus en plus comme les favoris de cette élection présidentielle. Mais quelles sont les principales différences entre eux ? Des profils qui diffèrent. Si Jean-Luc Mélenchon est toujours dans la course pour se qualifier au second tour de l’élection présidentielle, David Lisnard gagne du terrain et pourrait lui aussi accéder au duel pressenti face à Marine Le Pen. Si le maire de Cannes appartient à la droite du spectre politique, il présente tout de même d"
+    }
+   ]
+  },
+  {
    "headline": "Sébastien Delogu de plus en plus isolé au sein de LFI, selon Le Monde et Le JDD",
    "chapo": "Le Monde et Le JDD décrivent, lundi 21 décembre, un député de plus en plus isolé dans La France insoumise (LFI), à quatre mois de la présidentielle. Lui dit rester un « insoumis » et parle d'un choix personnel.",
    "points": [
@@ -507,7 +697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.97,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -673,7 +863,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.51,
+   "score": 18.5,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -876,7 +1066,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.58,
+   "score": 14.57,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -1060,7 +1250,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.78,
+   "score": 11.77,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -1212,7 +1402,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.99,
+   "score": 12.98,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -1446,7 +1636,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.64,
+   "score": 12.63,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1888,7 +2078,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.25,
+   "score": 10.24,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -2172,7 +2362,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.77,
+   "score": 9.76,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -2896,7 +3086,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.75,
+   "score": 5.74,
    "sources": [
     {
      "id": "3e99d657d06b",
@@ -4270,7 +4460,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.28,
+   "score": 4.27,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -4575,7 +4765,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.57,
+   "score": 2.56,
    "sources": [
     {
      "id": "33a7f1dfb526",
