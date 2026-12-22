@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T12:55:32+00:00",
+ "generated_at": "2026-12-22T12:56:13+00:00",
  "posts": [
   {
    "headline": "Dates de la présidentielle : Macron va choisir entre un second tour le 25 avril ou le 2 mai",
@@ -95,7 +95,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.04,
+   "score": 19.03,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -303,7 +303,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.94,
+   "score": 23.93,
    "sources": [
     {
      "id": "107003c67459",
@@ -495,7 +495,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.04,
+   "score": 19.03,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -697,7 +697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.99,
    "sources": [
     {
      "id": "2dec90d6a2a7",
@@ -863,7 +863,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.92,
+   "score": 20.91,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -927,6 +927,178 @@
      "url": "https://www.lejdd.fr/politique/presidentielle-2027-la-disgrace-de-sebastien-delogu-au-sein-de-la-france-insoumise-191856",
      "published_at": "2026-12-21T08:33:23+00:00",
      "snippet": "Longtemps mis en avant par Jean-Luc Mélenchon, le député marseillais voit son influence s’éroder au sein du mouvement. Échec aux municipales, condamnations judiciaires et tensions avec ses anciens collaborateurs : à quatre mois de la présidentielle, l’élu insoumis apparaît de plus en plus isolé."
+    }
+   ]
+  },
+  {
+   "headline": "Soldes d'hiver : le gouvernement ajoute une semaine, jusqu'au 9 février",
+   "chapo": "Sébastien Lecornu l'a annoncé lundi 21 décembre sur X. Les soldes dureront cinq semaines au lieu de quatre, à partir du 6 janvier. Le Premier ministre veut aider les commerçants, touchés par les manifestations et les pillages de l'automne.",
+   "points": [
+    {
+     "text": "Les soldes d'hiver commenceront bien le mercredi 6 janvier. Ils devaient finir le mardi 2 février. Ils iront finalement jusqu'au mardi 9 février.",
+     "sources": [
+      "913bd5ddce37",
+      "3ec1c7d4dd17"
+     ]
+    },
+    {
+     "text": "Le ministre du Commerce, Serge Papin, doit signer un arrêté avant Noël. Il faut une dérogation, car le Code de commerce limite d'habitude les soldes à quatre semaines.",
+     "sources": [
+      "9e0959eefe86",
+      "3ec1c7d4dd17"
+     ]
+    },
+    {
+     "text": "Le gouvernement dit vouloir soutenir les commerces de centre-ville « après un automne difficile ». Selon ICI, il y a eu sept week-ends de suite de manifestations contre la vie chère, avec des violences et des dégradations en marge de certains cortèges.",
+     "sources": [
+      "913bd5ddce37",
+      "be27aa825142",
+      "ebf2e97126a9"
+     ]
+    },
+    {
+     "text": "Samedi 19 décembre, le chiffre d'affaires des commerçants a chuté de 40 % par rapport au dernier samedi avant Noël de l'an dernier. Ce calcul vient de CCI France, le réseau des chambres de commerce.",
+     "sources": [
+      "9e0959eefe86",
+      "be27aa825142"
+     ]
+    },
+    {
+     "text": "En octobre, plus de 2 500 boutiques ont été dégradées en marge des manifestations, écrit Numerama. Près de la moitié ont été pillées, saccagées ou incendiées.",
+     "sources": [
+      "a0e29b835cd6"
+     ]
+    },
+    {
+     "text": "L'arrêté complète deux circulaires, c'est-à-dire des consignes envoyées aux services de l'État. L'une facilite l'ouverture des magasins le dimanche. L'autre renforce l'aide aux commerçants touchés par les troubles.",
+     "sources": [
+      "9e0959eefe86",
+      "913bd5ddce37",
+      "62ff832396df"
+     ]
+    },
+    {
+     "text": "Tous les commerçants ne sont pas convaincus. À Marseille, leur représentante Nicole Verspieren estime que « ce qui est perdu ne se rattrapera pas ». La Confédération des commerçants de France demandait plutôt de repousser de trois semaines le début des soldes, selon Numerama, qui cite franceinfo.",
+     "sources": [
+      "be27aa825142",
+      "a0e29b835cd6"
+     ]
+    },
+    {
+     "text": "La mesure devrait valoir aussi pour les sites de vente en ligne. Ce n'est pas une première : cette année, les soldes d'été avaient déjà gagné une semaine à cause de la canicule.",
+     "sources": [
+      "3ec1c7d4dd17",
+      "f6afe0c09458"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si la Lorraine et la Guadeloupe, où les soldes commencent dès le 2 janvier, auront aussi une semaine de plus. Il faut attendre la publication de l'arrêté.",
+     "sources": [
+      "a0e29b835cd6"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg/1280px-Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg",
+    "source": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Serv (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Serge_Papin,_French_Minister_for_Small_and_Medium-sized_Enterprises,_Trade,_Crafts,_Tourism_and_Purchasing_Power,_to_the_EC_-_2025_(03).jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg/1280px-Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg",
+     "nom": "",
+     "auteur": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Serv",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Serge_Papin,_French_Minister_for_Small_and_Medium-sized_Enterprises,_Trade,_Crafts,_Tourism_and_Purchasing_Power,_to_the_EC_-_2025_(03).jpg",
+     "date": "2025-12-08",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 403,
+   "section": "institutions",
+   "reviewed_at": "2026-12-22T12:56:11+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.0,
+   "sources": [
+    {
+     "id": "3ec1c7d4dd17",
+     "name": "Planet",
+     "kind": "media",
+     "title": "Soldes d'hiver 2027 : le gouvernement annonce une prolongation d'une semaine en soutien aux commerçants",
+     "url": "https://www.planet.fr/soldes-dhiver-2027-le-gouvernement-annonce-une-prolongation-dune-semaine-en-soutien-aux-commercants.3000990.817030.html",
+     "published_at": "2026-12-22T10:01:23+00:00",
+     "snippet": "Les soldes d'hiver 2027 dureront exceptionnellement cinq semaines jusqu'au mardi 9 février afin d'aider les commerçants affectés par les récentes mobilisations sociales."
+    },
+    {
+     "id": "62ff832396df",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Les soldes d'hiver prolongés à la demande du Premier ministre pour \"soutenir les commerçants\"",
+     "url": "https://www.tf1info.fr/conso/les-soldes-d-hiver-prolonges-d-une-semaine-a-la-demande-du-premier-ministre-pour-soutenir-les-commercants-6-janvier-9-fevrier-2027-2484015.html",
+     "published_at": "2026-12-21T19:13:38+00:00",
+     "snippet": "Sébastien Lecornu a demandé à prolonger les soldes d'hiver qui s'ouvrent le 6 janvier 2027. Cette mesure vise à soutenir les commerçants \"après un automne difficile\". Un arrêté doit être signé par le gouvernement pour formaliser ce changement."
+    },
+    {
+     "id": "913bd5ddce37",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Le gouvernement annonce des soldes d’hiver plus longues pour soutenir les commerçants",
+     "url": "https://www.huffingtonpost.fr/france/article/le-gouvernement-annonce-des-soldes-d-hiver-plus-longues-pour-soutenir-les-commercants_377126.html",
+     "published_at": "2026-12-21T19:58:03+00:00",
+     "snippet": "Les soldes d’hiver, qui durent habituellement un mois, seront allongées d’une semaine en 2027. Elles débuteront le 6 janvier, et se termineront le 9 février."
+    },
+    {
+     "id": "9e0959eefe86",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Après les pillages, manifestations et violences, les soldes d'hiver seront prolongés d'une semaine, annonce Sébastien Lecornu",
+     "url": "https://www.lefigaro.fr/conso/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-sebastien-lecornu-20261221",
+     "published_at": "2026-12-21T20:19:06+00:00",
+     "snippet": "Le ministre du Commerce, Serge Papin, «signera avant Noël un arrêté prolongeant d’une semaine les soldes d’hiver», qui démarrent le 6 janvier, a indiqué le premier ministre sur X."
+    },
+    {
+     "id": "a0e29b835cd6",
+     "name": "Numerama",
+     "kind": "media",
+     "title": "Les soldes d’hiver vont durer plus longtemps, voici les nouvelles dates à noter dans votre agenda",
+     "url": "https://www.numerama.com/politique/2405973-les-soldes-dhiver-vont-durer-plus-longtemps-voici-les-nouvelles-dates-a-noter-dans-votre-agenda.html",
+     "published_at": "2026-12-22T08:35:16+00:00",
+     "snippet": "Après un automne marqué par des pillages, le gouvernement a revu le calendrier des soldes d'hiver pour soutenir les commerçants. De quoi ressortir votre agenda pour noter les nouvelles dates, si vous comptiez en profiter."
+    },
+    {
+     "id": "be27aa825142",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Mobilisation sociale : les soldes d'hiver prolongés d'une semaine en soutien aux commerçants, annonce le gouvernement",
+     "url": "https://www.ici.fr/infos/economie-social/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-le-gouvernement-2879792?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-21T18:41:35+00:00",
+     "snippet": "Alors que plusieurs représentants des commerçantes et commerçants déplorent des pertes financières à cause des journées de mobilisations sociales, le Premier ministre affirme ce lundi que les soldes d'hiver, prévue du 6 janvier au 2 février, seront prolongés d'une semaine."
+    },
+    {
+     "id": "ebf2e97126a9",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Soldes d'hiver 2027 : le Premier ministre Sébastien Lecornu annonce une prolongation d'une semaine",
+     "url": "https://www.europe1.fr/economie/soldes-dhiver-2027-le-premier-ministre-sebastien-lecornu-annonce-une-prolongation-dune-semaine-1262546?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-21T18:30:19+00:00",
+     "snippet": "Le Premier ministre Sébastien Lecornu a annoncé lundi sur X que les soldes d'hiver allaient être prolongés d'une semaine en soutien aux commerçants touchés par les dégradations cet automne. L'annonce du gouvernement survient alors que les professionnels du secteur signalent d'importantes pertes d'activité liées aux manifestations. Les soldes d'hiver, qui démarrent le 6 janvier, seront prolongés d'une semaine en soutien aux commerçants touchés par les dégradations cet automne, a annoncé lundi le Premier ministre Sébastien Lecornu. Le ministre du Commerce « signera avant Noël un arrêté prolongea"
+    },
+    {
+     "id": "f6afe0c09458",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Sébastien Lecornu annonce que les soldes d'hiver seront prolongés d'une semaine afin de \"soutenir les commerçants après un automne difficile\"",
+     "url": "https://www.bfmtv.com/economie/consommation/sebastien-lecornu-annonce-que-les-soldes-d-hiver-seront-prolongees-d-une-semaine-afin-de-soutenir-les-commercants-apres-un-automne-difficile_AV-202612210595.html",
+     "published_at": "2026-12-21T18:13:25+00:00",
+     "snippet": "Le chef du gouvernement a indiqué sur X que le ministre du Commerce Serge Papin allait signer \"avant Noël un arrêté prolongeant d'une semaine les soldes d'hiver, qui s'ouvrent le 6 janvier\"."
     }
    ]
   },
@@ -1019,7 +1191,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.97,
+   "score": 17.96,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -3058,7 +3230,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.34,
+   "score": 4.33,
    "sources": [
     {
      "id": "2170fcaf7935",
