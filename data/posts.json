@@ -1,216 +1,6 @@
 {
- "generated_at": "2026-12-21T18:04:07+00:00",
+ "generated_at": "2026-12-22T09:03:30+00:00",
  "posts": [
-  {
-   "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
-   "chapo": "Emmanuel Macron est arrivé lundi 21 décembre au Liban, pour deux jours. Il fête Noël avec les 700 Casques bleus français, des soldats de l'ONU chargés du maintien de la paix. Leur force doit commencer à se retirer, alors que le Hezbollah refuse de rendre ses armes.",
-   "points": [
-    {
-     "text": "Le président s'est rendu sur la base de Deir Kifa, dans le sud du pays. En veste de treillis, il a suivi des exercices et est monté dans un blindé. Il devait dîner avec les soldats lundi soir. Il passe un Noël avec des troupes chaque année depuis 2017 ; c'est le dernier de son mandat.",
-     "sources": [
-      "5ef33805294f",
-      "c78ff8b7dcc6",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "La Force intérimaire des Nations unies au Liban (Finul) est déployée depuis 1978 pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres, venus de près de 50 pays. 39 Casques bleus français y ont perdu la vie, dont deux en avril.",
-     "sources": [
-      "f9f8f49b27e2",
-      "5ef33805294f"
-     ]
-    },
-    {
-     "text": "Son mandat se termine le 31 décembre. Les États-Unis et Israël voulaient son départ. Vendredi, l'ONU l'a autorisée à poursuivre certaines missions jusqu'à fin 2027, pendant son retrait. La France défendait cette solution.",
-     "sources": [
-      "f9f8f49b27e2",
-      "ca9579085fa3",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Israël reproche à la Finul de ne pas avoir désarmé le Hezbollah, un mouvement libanais pro-iranien. « Pour nous, la Finul est complice du Hezbollah », a déclaré le ministre israélien de la Défense, Avigdor Liberman.",
-     "sources": [
-      "c78ff8b7dcc6"
-     ]
-    },
-    {
-     "text": "Le Hezbollah, à la fois parti et groupe armé, manifeste depuis le 1er décembre contre son désarmement. Dimanche, il a réuni environ 200 000 personnes à Beyrouth, au moins 150 000 selon franceinfo. Un de ses partisans a été tué par des tirs après le rassemblement.",
-     "sources": [
-      "c3003a542c07",
-      "26b8cf6de3ea",
-      "ca9579085fa3"
-     ]
-    },
-    {
-     "text": "En mars, le Hezbollah a attaqué Israël pour soutenir l'Iran. Les frappes israéliennes ont fait plus de 4 300 morts au Liban, et l'armée israélienne occupe une partie du sud. Un accord signé en juin prévoit son retrait si le Hezbollah est désarmé. Il n'avance pas.",
-     "sources": [
-      "1fad7a71f606",
-      "1234f510bd66"
-     ]
-    },
-    {
-     "text": "L'Élysée voit dans ce voyage un symbole de l'engagement français, rapporte CNews. L'Humanité juge au contraire qu'Emmanuel Macron « n'a jamais réussi à s'imposer comme un véritable acteur » au Liban, malgré la priorité donnée au pays depuis 2017.",
-     "sources": [
-      "785aaa28428d",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Mardi, il doit rendre hommage aux soldats français morts au Liban et rencontrer des maires de villages voisins. Il sera ensuite reçu à Beyrouth par le président libanais, Joseph Aoun.",
-     "sources": [
-      "7b1031afac4c",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : qui prendra le relais des Casques bleus. L'ONU doit en discuter fin mars. Les États-Unis proposent un groupe de vérificateurs aux missions plus limitées. Les Européens défendent une coalition militaire, dont le financement reste à définir.",
-     "sources": [
-      "1234f510bd66",
-      "27800b85a8b7"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 399,
-   "section": "institutions",
-   "reviewed_at": "2026-12-21T18:03:42+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 33.99,
-   "sources": [
-    {
-     "id": "1234f510bd66",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Pour son dernier Noël de Président de la République, Emmanuel Macron sera aux côtés des troupes françaises au Liban",
-     "url": "https://www.lindependant.fr/2026/12/21/pour-son-dernier-noel-de-president-de-la-republique-emmanuel-macron-sera-aux-cotes-des-troupes-francaises-au-liban-13714018.php",
-     "published_at": "2026-12-21T07:07:43+00:00",
-     "snippet": "Emmanuel Macron célèbre chaque année Noël avec les troupes déployées à l'étranger. Cette visite intervient alors que le mandat de la Finul, qui compte 700 soldats français, arrive à son terme le 31 décembre et que les..."
-    },
-    {
-     "id": "1fad7a71f606",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
-     "url": "https://www.republicain-lorrain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
-     "published_at": "2026-12-20T18:50:00+00:00",
-     "snippet": "Le président Emmanuel Macron est attendu lundi au Liban pour sa traditionnelle visite aux troupes armées pour Noël."
-    },
-    {
-     "id": "26b8cf6de3ea",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-20T17:00:04+00:00",
-     "snippet": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026."
-    },
-    {
-     "id": "27800b85a8b7",
-     "name": "RMC",
-     "kind": "media",
-     "title": "Noël avec les troupes: Macron au Liban auprès des Casques bleus français avant le retrait annoncé de la Finul",
-     "url": "https://rmc.bfmtv.com/actualites/politique/noel-avec-les-troupes-macron-au-liban-aupres-des-casques-bleus-francais-avant-le-retrait-annonce-de-la-finul_AD-202612210465.html",
-     "published_at": "2026-12-21T14:42:54+00:00",
-     "snippet": "Emmanuel Macron est arrivé ce lundi 21 décembre au Liban pour célébrer Noël avec les Casques bleus français de la Finul, dans un contexte de tensions dans le pays entre les autorités et le Hezbollah pro-iranien qui refuse de déposer les armes."
-    },
-    {
-     "id": "5ef33805294f",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Emmanuel Macron à bord d'un blindé au Liban avec les Casques bleus français",
-     "url": "https://www.tf1info.fr/politique/videos/video-emmanuel-macron-a-bord-d-un-blinde-au-liban-avec-les-casques-bleus-francais-99940-2484000.html",
-     "published_at": "2026-12-21T16:35:08+00:00",
-     "snippet": "En treillis, Emmanuel Macron a embarqué dans un blindé au Liban aux côtés des Casques bleus français. Le président est en visite sur la base de Deir Kifa, à quelques jours de la fin de la mission de l'ONU, présente dans le pays depuis 1978. Depuis cette date, 39 Casques bleus français y ont perdu la vie, dont deux en avril dernier."
-    },
-    {
-     "id": "785aaa28428d",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.cnews.fr/monde/2026-12-21/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus",
-     "published_at": "2026-12-21T14:38:07+00:00",
-     "snippet": "Emmanuel Macron est arrivé aujourd'hui au Liban pour son dernier Noël avec les troupes, auprès des soldats français de la Force intérimaire des Nations unies (Finul). Un dernier Noël avec les troupes. Emmanuel Macron est arrivé ce lundi 21 décembre au Liban, pour son dernier Noël auprès des soldats français de la Finul. Le président de la République et sa délégation ont été accueillis en début d'après-midi à l'aéroport de Beyrouth par le ministre des Affaires étrangères libanais Youssef Raggi. Ce déplacement, d'une durée de deux jours, est «un symbole très fort» de l'engagement français pour l"
-    },
-    {
-     "id": "7b1031afac4c",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_AD-202612210402.html",
-     "published_at": "2026-12-21T12:49:54+00:00",
-     "snippet": "Le chef de l'État est attendu sur la base de Deir Kifa, où il assistera à des démonstrations militaires et participera au traditionnel repas de Noël avec les troupes."
-    },
-    {
-     "id": "8a7a475a6b19",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Accord de paix, Finul, rencontre avec le président… Les enjeux du déplacement d’Emmanuel Macron au Liban",
-     "url": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
-     "published_at": "2026-12-21T16:46:37+00:00",
-     "snippet": "Le président français a rencontré, ce lundi 21 décembre, les casques bleus français de la Finul pour le traditionnel repas de Noël. Avec cette visite, il entend à nouveau peser sur la scène diplomatique régionale alors que l’accord de paix, signé en juin entre Tel-Aviv, Washington et Beyrouth patine."
-    },
-    {
-     "id": "c3003a542c07",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.europe1.fr/politique/emmanuel-macron-atterrit-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul-1262396?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-21T12:44:18+00:00",
-     "snippet": "Emmanuel Macron est arrivé ce lundi au Liban pour célébrer Noël avec les Casques bleus français déployés au sein de la Finul alors que les tensions font rage dans le pays. Le président français est arrivé ce lundi au Liban pour célébrer Noël avec des Casques bleus français dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer. Le Hezbollah fait monter la pression depuis le début du mois et s'est livré dimanche à une démonstration de force en massant à Beyrouth environ 200.000 de ses partisans, dont un a été tué par balles à l'issue "
-    },
-    {
-     "id": "c78ff8b7dcc6",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "DIRECT. Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T17:06:49+00:00",
-     "snippet": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027."
-    },
-    {
-     "id": "ca9579085fa3",
-     "name": "Toute l'Europe",
-     "kind": "media",
-     "title": "Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël",
-     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/",
-     "published_at": "2026-12-21T08:22:44+00:00",
-     "snippet": "Un choix symbolique. Pour sa traditionnelle (et dernière) visite aux troupes armées pour Noël, Emmanuel Macron est attendu ce lundi auprès du contingent français de la Force intérimaire des Nations unies (Finul) au Liban, qui prépare son retrait. Le président de la République doit notamment assister à des démonstrations militaires et partager un dîner avec […] L’article Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël est apparu en premier sur Touteleurope.eu ."
-    },
-    {
-     "id": "f9f8f49b27e2",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
-     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-20T21:12:54+00:00",
-     "snippet": "Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes"
-    }
-   ]
-  },
   {
    "headline": "Dates de la présidentielle : Macron va choisir entre un second tour le 25 avril ou le 2 mai",
    "chapo": "La décision « sera prise dans les jours qui viennent », a annoncé dimanche 20 décembre le ministre de l'Intérieur, Laurent Nuñez. Le second tour est prévu le 2 mai 2027, au lendemain du 1er-Mai. La plupart des candidats demandent de voter une semaine plus tôt.",
@@ -305,7 +95,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 34.0,
+   "score": 20.93,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -418,6 +208,216 @@
    ]
   },
   {
+   "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
+   "chapo": "Emmanuel Macron est arrivé lundi 21 décembre au Liban, pour deux jours. Il fête Noël avec les 700 Casques bleus français, des soldats de l'ONU chargés du maintien de la paix. Leur force doit commencer à se retirer, alors que le Hezbollah refuse de rendre ses armes.",
+   "points": [
+    {
+     "text": "Le président s'est rendu sur la base de Deir Kifa, dans le sud du pays. En veste de treillis, il a suivi des exercices et est monté dans un blindé. Il devait dîner avec les soldats lundi soir. Il passe un Noël avec des troupes chaque année depuis 2017 ; c'est le dernier de son mandat.",
+     "sources": [
+      "5ef33805294f",
+      "c78ff8b7dcc6",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "La Force intérimaire des Nations unies au Liban (Finul) est déployée depuis 1978 pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres, venus de près de 50 pays. 39 Casques bleus français y ont perdu la vie, dont deux en avril.",
+     "sources": [
+      "f9f8f49b27e2",
+      "5ef33805294f"
+     ]
+    },
+    {
+     "text": "Son mandat se termine le 31 décembre. Les États-Unis et Israël voulaient son départ. Vendredi, l'ONU l'a autorisée à poursuivre certaines missions jusqu'à fin 2027, pendant son retrait. La France défendait cette solution.",
+     "sources": [
+      "f9f8f49b27e2",
+      "ca9579085fa3",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Israël reproche à la Finul de ne pas avoir désarmé le Hezbollah, un mouvement libanais pro-iranien. « Pour nous, la Finul est complice du Hezbollah », a déclaré le ministre israélien de la Défense, Avigdor Liberman.",
+     "sources": [
+      "c78ff8b7dcc6"
+     ]
+    },
+    {
+     "text": "Le Hezbollah, à la fois parti et groupe armé, manifeste depuis le 1er décembre contre son désarmement. Dimanche, il a réuni environ 200 000 personnes à Beyrouth, au moins 150 000 selon franceinfo. Un de ses partisans a été tué par des tirs après le rassemblement.",
+     "sources": [
+      "c3003a542c07",
+      "26b8cf6de3ea",
+      "ca9579085fa3"
+     ]
+    },
+    {
+     "text": "En mars, le Hezbollah a attaqué Israël pour soutenir l'Iran. Les frappes israéliennes ont fait plus de 4 300 morts au Liban, et l'armée israélienne occupe une partie du sud. Un accord signé en juin prévoit son retrait si le Hezbollah est désarmé. Il n'avance pas.",
+     "sources": [
+      "1fad7a71f606",
+      "1234f510bd66"
+     ]
+    },
+    {
+     "text": "L'Élysée voit dans ce voyage un symbole de l'engagement français, rapporte CNews. L'Humanité juge au contraire qu'Emmanuel Macron « n'a jamais réussi à s'imposer comme un véritable acteur » au Liban, malgré la priorité donnée au pays depuis 2017.",
+     "sources": [
+      "785aaa28428d",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Mardi, il doit rendre hommage aux soldats français morts au Liban et rencontrer des maires de villages voisins. Il sera ensuite reçu à Beyrouth par le président libanais, Joseph Aoun.",
+     "sources": [
+      "7b1031afac4c",
+      "8a7a475a6b19"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : qui prendra le relais des Casques bleus. L'ONU doit en discuter fin mars. Les États-Unis proposent un groupe de vérificateurs aux missions plus limitées. Les Européens défendent une coalition militaire, dont le financement reste à définir.",
+     "sources": [
+      "1234f510bd66",
+      "27800b85a8b7"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
+     "nom": "",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 399,
+   "section": "institutions",
+   "reviewed_at": "2026-12-21T18:03:42+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 20.92,
+   "sources": [
+    {
+     "id": "1234f510bd66",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Pour son dernier Noël de Président de la République, Emmanuel Macron sera aux côtés des troupes françaises au Liban",
+     "url": "https://www.lindependant.fr/2026/12/21/pour-son-dernier-noel-de-president-de-la-republique-emmanuel-macron-sera-aux-cotes-des-troupes-francaises-au-liban-13714018.php",
+     "published_at": "2026-12-21T07:07:43+00:00",
+     "snippet": "Emmanuel Macron célèbre chaque année Noël avec les troupes déployées à l'étranger. Cette visite intervient alors que le mandat de la Finul, qui compte 700 soldats français, arrive à son terme le 31 décembre et que les..."
+    },
+    {
+     "id": "1fad7a71f606",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
+     "url": "https://www.republicain-lorrain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
+     "published_at": "2026-12-20T18:50:00+00:00",
+     "snippet": "Le président Emmanuel Macron est attendu lundi au Liban pour sa traditionnelle visite aux troupes armées pour Noël."
+    },
+    {
+     "id": "26b8cf6de3ea",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-20T17:00:04+00:00",
+     "snippet": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026."
+    },
+    {
+     "id": "27800b85a8b7",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Noël avec les troupes: Macron au Liban auprès des Casques bleus français avant le retrait annoncé de la Finul",
+     "url": "https://rmc.bfmtv.com/actualites/politique/noel-avec-les-troupes-macron-au-liban-aupres-des-casques-bleus-francais-avant-le-retrait-annonce-de-la-finul_AD-202612210465.html",
+     "published_at": "2026-12-21T14:42:54+00:00",
+     "snippet": "Emmanuel Macron est arrivé ce lundi 21 décembre au Liban pour célébrer Noël avec les Casques bleus français de la Finul, dans un contexte de tensions dans le pays entre les autorités et le Hezbollah pro-iranien qui refuse de déposer les armes."
+    },
+    {
+     "id": "5ef33805294f",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Emmanuel Macron à bord d'un blindé au Liban avec les Casques bleus français",
+     "url": "https://www.tf1info.fr/politique/videos/video-emmanuel-macron-a-bord-d-un-blinde-au-liban-avec-les-casques-bleus-francais-99940-2484000.html",
+     "published_at": "2026-12-21T16:35:08+00:00",
+     "snippet": "En treillis, Emmanuel Macron a embarqué dans un blindé au Liban aux côtés des Casques bleus français. Le président est en visite sur la base de Deir Kifa, à quelques jours de la fin de la mission de l'ONU, présente dans le pays depuis 1978. Depuis cette date, 39 Casques bleus français y ont perdu la vie, dont deux en avril dernier."
+    },
+    {
+     "id": "785aaa28428d",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.cnews.fr/monde/2026-12-21/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus",
+     "published_at": "2026-12-21T14:38:07+00:00",
+     "snippet": "Emmanuel Macron est arrivé aujourd'hui au Liban pour son dernier Noël avec les troupes, auprès des soldats français de la Force intérimaire des Nations unies (Finul). Un dernier Noël avec les troupes. Emmanuel Macron est arrivé ce lundi 21 décembre au Liban, pour son dernier Noël auprès des soldats français de la Finul. Le président de la République et sa délégation ont été accueillis en début d'après-midi à l'aéroport de Beyrouth par le ministre des Affaires étrangères libanais Youssef Raggi. Ce déplacement, d'une durée de deux jours, est «un symbole très fort» de l'engagement français pour l"
+    },
+    {
+     "id": "7b1031afac4c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_AD-202612210402.html",
+     "published_at": "2026-12-21T12:49:54+00:00",
+     "snippet": "Le chef de l'État est attendu sur la base de Deir Kifa, où il assistera à des démonstrations militaires et participera au traditionnel repas de Noël avec les troupes."
+    },
+    {
+     "id": "8a7a475a6b19",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Accord de paix, Finul, rencontre avec le président… Les enjeux du déplacement d’Emmanuel Macron au Liban",
+     "url": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
+     "published_at": "2026-12-21T16:46:37+00:00",
+     "snippet": "Le président français a rencontré, ce lundi 21 décembre, les casques bleus français de la Finul pour le traditionnel repas de Noël. Avec cette visite, il entend à nouveau peser sur la scène diplomatique régionale alors que l’accord de paix, signé en juin entre Tel-Aviv, Washington et Beyrouth patine."
+    },
+    {
+     "id": "c3003a542c07",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.europe1.fr/politique/emmanuel-macron-atterrit-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul-1262396?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-21T12:44:18+00:00",
+     "snippet": "Emmanuel Macron est arrivé ce lundi au Liban pour célébrer Noël avec les Casques bleus français déployés au sein de la Finul alors que les tensions font rage dans le pays. Le président français est arrivé ce lundi au Liban pour célébrer Noël avec des Casques bleus français dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer. Le Hezbollah fait monter la pression depuis le début du mois et s'est livré dimanche à une démonstration de force en massant à Beyrouth environ 200.000 de ses partisans, dont un a été tué par balles à l'issue "
+    },
+    {
+     "id": "c78ff8b7dcc6",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "DIRECT. Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T17:06:49+00:00",
+     "snippet": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027."
+    },
+    {
+     "id": "ca9579085fa3",
+     "name": "Toute l'Europe",
+     "kind": "media",
+     "title": "Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël",
+     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/",
+     "published_at": "2026-12-21T08:22:44+00:00",
+     "snippet": "Un choix symbolique. Pour sa traditionnelle (et dernière) visite aux troupes armées pour Noël, Emmanuel Macron est attendu ce lundi auprès du contingent français de la Force intérimaire des Nations unies (Finul) au Liban, qui prépare son retrait. Le président de la République doit notamment assister à des démonstrations militaires et partager un dîner avec […] L’article Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël est apparu en premier sur Touteleurope.eu ."
+    },
+    {
+     "id": "f9f8f49b27e2",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
+     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-20T21:12:54+00:00",
+     "snippet": "Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes"
+    }
+   ]
+  },
+  {
    "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
    "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
    "points": [
@@ -516,7 +516,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 32.98,
+   "score": 20.31,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -719,7 +719,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.97,
+   "score": 15.99,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -903,7 +903,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.98,
+   "score": 12.92,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -1055,7 +1055,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.72,
+   "score": 13.72,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -1289,7 +1289,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.24,
+   "score": 13.35,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1522,7 +1522,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.84,
+   "score": 12.27,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -1731,7 +1731,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.98,
+   "score": 10.83,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -1894,7 +1894,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.8,
+   "score": 2.17,
    "sources": [
     {
      "id": "219575018ea8",
@@ -2015,7 +2015,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.39,
+   "score": 10.2,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -2223,7 +2223,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.36,
+   "score": 9.35,
    "sources": [
     {
      "id": "1099f8fc40d0",
@@ -2398,7 +2398,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.51,
+   "score": 4.53,
    "sources": [
     {
      "id": "2170fcaf7935",
@@ -2546,7 +2546,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.03,
+   "score": 6.14,
    "sources": [
     {
      "id": "1816adc2a555",
@@ -2739,7 +2739,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.8,
+   "score": 5.93,
    "sources": [
     {
      "id": "3e99d657d06b",
@@ -2902,7 +2902,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.45,
+   "score": 3.89,
    "sources": [
     {
      "id": "21c4180d290b",
@@ -3058,7 +3058,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.9,
+   "score": 7.03,
    "sources": [
     {
      "id": "0180efc18713",
@@ -3294,7 +3294,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.9,
+   "score": 7.03,
    "sources": [
     {
      "id": "08bfee597557",
@@ -3513,7 +3513,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.9,
+   "score": 7.03,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -3729,7 +3729,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.71,
+   "score": 5.97,
    "sources": [
     {
      "id": "1307dc62de27",
@@ -3925,7 +3925,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.12,
+   "score": 5.45,
    "sources": [
     {
      "id": "05bc847586f7",
@@ -4113,7 +4113,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.93,
+   "score": 4.39,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -4275,7 +4275,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.75,
+   "score": 3.34,
    "sources": [
     {
      "id": "0ee713f44764",
@@ -4418,7 +4418,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.96,
+   "score": 2.64,
    "sources": [
     {
      "id": "33a7f1dfb526",
@@ -4464,1850 +4464,6 @@
      "url": "https://www.cnews.fr/france/2026-12-05/ce-nest-pas-realiste-bruno-retailleau-saisit-le-conseil-constitutionnel-pour",
      "published_at": "2026-12-05T09:33:52+00:00",
      "snippet": "Alors que le premier et le deuxième tour de la présidentielle ont été fixés les 18 avril et 2 mai 2027 par le gouvernement, Bruno Retailleau a demandé au Conseil constitutionnel d’avancer le scrutin pour l’éloigner des manifestations du 1er mai. «J’ai l’honneur de contester devant le Conseil constitutionnel la décision par laquelle le Gouvernement, réuni en Conseil des ministres sous la présidence du Président de la République, a décidé de retenir, pour l’élection présidentielle de 2027» le 18 avril pour le premier tour et le 2 mai 2027 pour le deuxième tour, a écrit Bruno Retailleau dans un c"
-    }
-   ]
-  },
-  {
-   "headline": "Hommage à Ginette Kolinka : le RN sera aux Invalides jeudi, malgré le refus de la famille",
-   "chapo": "L'hommage national à Ginette Kolinka, l'une des dernières rescapées d'Auschwitz, a lieu jeudi 17 décembre. Ses proches ne voulaient pas du Rassemblement national (RN), qui a confirmé mercredi sa venue. L'Élysée a annoncé le même jour que la famille y assistera quand même.",
-   "points": [
-    {
-     "text": "Le RN et la famille de Ginette Kolinka seront tous les deux présents jeudi matin aux Invalides, à Paris, pour la cérémonie présidée par Emmanuel Macron. Les proches avaient envisagé de ne pas venir. L'Élysée a annoncé mercredi 16 décembre leur présence.",
-     "sources": [
-      "bd5de36ce33c",
-      "0fdc414c2c17",
-      "1d39a50f0728"
-     ]
-    },
-    {
-     "text": "Ginette Kolinka est morte le 9 décembre, à 101 ans. Déportée à 19 ans parce que juive, elle a ensuite raconté les camps nazis dans les écoles et dans des émissions.",
-     "sources": [
-      "730c6639edea",
-      "1a5d8892204b"
-     ]
-    },
-    {
-     "text": "Sa belle-fille, Hélène Kolinka, parle sur franceinfo d'« un outrage qu'on fait à sa mémoire ». Les proches expliquent que Ginette Kolinka ne voulait pas entendre parler de l'extrême droite.",
-     "sources": [
-      "ed031ede7197",
-      "cb57787c27a3"
-     ]
-    },
-    {
-     "text": "En novembre, Ginette Kolinka avait dit sur RTL qu'elle ne voterait jamais pour Marine Le Pen, à cause de ses idées. Elle lui reprochait aussi sa condamnation pour détournement de fonds publics. Marine Le Pen a fait un recours contre cette condamnation.",
-     "sources": [
-      "327c399e7daa",
-      "99576ce88200"
-     ]
-    },
-    {
-     "text": "Marine Le Pen répond qu'un hommage national ne peut pas se faire « en excluant une partie de la nation ». Il est d'usage que l'Élysée invite les présidents des groupes parlementaires, et le RN compte 117 députés et 15 sénateurs, apparentés compris. La candidate ajoute que la famille pouvait refuser l'hommage national.",
-     "sources": [
-      "cb57787c27a3",
-      "730c6639edea",
-      "1a5d8892204b"
-     ]
-    },
-    {
-     "text": "Le RN n'était pas allé à l'hommage à Robert Badinter en février 2024, ni à l'entrée au Panthéon de Marc Bloch en juin, pour respecter le souhait des familles. « Je crois qu'en réalité, nous avons eu tort », dit aujourd'hui Marine Le Pen. Elle annonce que son parti ira désormais à tous les hommages nationaux.",
-     "sources": [
-      "1a5d8892204b",
-      "cb57787c27a3",
-      "621ef7ff499b"
-     ]
-    },
-    {
-     "text": "Emmanuel Macron a jugé mardi « normal » que le RN soit invité, mais l'a appelé à la décence et à tenir compte du souhait de la famille. Marine Le Pen lui a répondu mercredi, depuis La Réunion, qu'il ne comprend rien « ni à ce qu'est la Nation, ni à ce qu'est la République ».",
-     "sources": [
-      "1962a8d284ec",
-      "9493ac70f75f",
-      "933738616f80"
-     ]
-    },
-    {
-     "text": "Le fondateur du Front national, Jean-Marie Le Pen, a été condamné plusieurs fois pour des propos négationnistes ; sa fille l'a exclu du parti en 2015. Depuis septembre, Mediapart puis Le Monde attribuent des écrits antisémites à Jordan Bardella, le président du RN. Il dénonce des « faux grossiers ».",
-     "sources": [
-      "1a5d8892204b",
-      "cb57787c27a3",
-      "41d7f575df69"
-     ]
-    },
-    {
-     "text": "Les médias n'ont pas le même avis. Dans un éditorial, Libération parle de « l'indécence du RN ». Boulevard Voltaire estime que la famille pouvait refuser l'hommage, mais pas choisir les élus présents, et que les parlementaires du RN doivent y avoir leur place.",
-     "sources": [
-      "0a4558c3bb04",
-      "e76c262af61b"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 16,
-    "outlets": 13
-   },
-   "image": {
-    "url": "https://s.france24.com/media/display/1c40d1de-f93d-11f1-a9a0-b345180e84f4/w:1024/p:16x9/AFP-20261215-HL-XBOUZAS-3422218-v1-HighRes-FrancePoliticsHolocaustRemembranceGi.jpg",
-    "source": "France 24",
-    "article_url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-    "article_id": "bd5de36ce33c"
-   },
-   "id": 379,
-   "section": "institutions",
-   "reviewed_at": "2026-12-16T18:40:46+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 7.03,
-   "sources": [
-    {
-     "id": "0a4558c3bb04",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Hommage à Ginette Kolinka : l’indécence du RN",
-     "url": "https://www.liberation.fr/idees-et-debats/editorial/hommage-a-ginette-kolinka-lindecence-du-rn-20261215_VH5NDZNO45CNLMABBR422GBTFM/",
-     "published_at": "2026-12-15T19:13:24+00:00",
-     "snippet": "Contre l’avis de la famille, le parti d’extrême droite maintient sa présence à la cérémonie tenue en l’honneur de la rescapée d’Auschwitz-Birkenau, jeudi 17 décembre aux Invalides. Au mépris de tout respect pour son travail de mémoire."
-    },
-    {
-     "id": "0fdc414c2c17",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "La famille de Ginette Kolinka participera bien à l'hommage national malgré la présence du RN",
-     "url": "https://www.bfmtv.com/politique/front-national/la-famille-de-ginette-kolinka-participera-bien-a-l-hommage-national-malgre-la-presence-du-rn_AD-202612160578.html",
-     "published_at": "2026-12-16T15:30:24+00:00",
-     "snippet": "Après s'être opposée à la venue du Rassemblement national (RN) à l'hommage prévu jeudi 17 décembre, la famille de Ginette Kolinka a confirmé sa présence aux Invalides, ce mercredi."
-    },
-    {
-     "id": "1962a8d284ec",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Hommage à Ginette Kolinka : le RN qui clame son droit d'être représenté, est mis sous pression",
-     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/hommage-a-ginette-kolinka-le-rn-qui-clame-son-droit-d-etre-represente-est-mis-sous-pression_8332005.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-16T15:05:24+00:00",
-     "snippet": "La famille de Ginette Kolinka a fait savoir qu'elle ne souhaitait pas que le Rassemblement national participe à l'hommage national prévu jeudi 17 décembre. Pourtant, le parti d'extrême droite assure qu'il sera présent."
-    },
-    {
-     "id": "1a5d8892204b",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Hommage national à Ginette Kolinka : Le RN justifie sa présence et répond à la famille qui ne veut pas le voir",
-     "url": "https://www.20minutes.fr/politique/4270246-20261215-hommage-national-ginette-kolinka-rn-justifie-presence-repond-famille-veut-voir?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-15T15:07:36+00:00",
-     "snippet": "Marine Le Pen a affirmé que le Rassemblement national serait présent lors de l’hommage national pour Ginette Kolinka, rescapée du camp d’extermination d’Auschwitz-BIrkenau. Sa famille a pourtant refusé d’y voir l’extrême droite"
-    },
-    {
-     "id": "1d39a50f0728",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Hommage à Ginette Kolinka : \"Macron ne comprend rien à la République\", le RN maintient sa présence jeudi aux Invalides malgré l'appel à la \"décence\" lancé par le président",
-     "url": "https://www.ladepeche.fr/2026/12/16/hommage-a-ginette-kolinka-le-rn-maintient-sa-presence-jeudi-aux-invalides-emmanuel-macron-appelle-a-la-decence-plusieurs-partis-politiques-denoncent-13706195.php",
-     "published_at": "2026-12-16T15:06:14+00:00",
-     "snippet": "Le Rassemblement national confirme, ce mercredi, qu'il se rendra à l'hommage national à Ginette Kolinka, jeudi 17 décembre aux Invalides à Paris, malgré le refus de la famille. Les opposants politiques au RN..."
-    },
-    {
-     "id": "327c399e7daa",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Hommage national à Ginette Kolinka: malgré l’opposition de la famille, le RN annonce qu’il sera présent",
-     "url": "https://lcp.fr/actualites/hommage-national-a-ginette-kolinka-malgre-l-opposition-de-la-famille-le-rn-annonce-qu-il",
-     "published_at": "2026-12-16T00:35:54+00:00",
-     "snippet": "Par Raphaël Marchal , le Mardi 15 décembre 2026 à 10:27 Alors que la famille de la rescapée de la Shoah, morte la semaine dernière à 101 ans, s'oppose à la présence de représentants du RN à l'hommage national prévu jeudi, Marine Le Pen a estimé qu'il était \"normal\" qu'une partie de ses troupes y assistent. L'hommage ne peut pas se faire en \"excluant une partie de la nation\", a-t-elle soutenu ce mardi en marge d'un déplacement à La Réunion. Le Rassemblement national compte bien se faire représenter à l'hommage national rendu à Ginette Kolinka, malgré l'opposition de la famille de la rescapée du"
-    },
-    {
-     "id": "41d7f575df69",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Hommage à Ginette Kolinka : pourquoi le RN refuse-t-il de se retirer de la cérémonie aux Invalides malgré l'opposition de sa famille ?",
-     "url": "https://www.ladepeche.fr/2026/12/15/hommage-a-ginette-kolinka-pourquoi-le-rn-refuse-t-il-de-se-retirer-de-la-ceremonie-aux-invalides-malgre-lopposition-de-sa-famille-13704297.php",
-     "published_at": "2026-12-15T16:09:02+00:00",
-     "snippet": "Un hommage national sera rendu, jeudi 17 décembre, aux Invalides à Ginette Kolinka, rescapée d'Auschwitz, décédée à 101 ans. La famille s'oppose à la présence du Rassemblement national, mais le parti maintient sa..."
-    },
-    {
-     "id": "621ef7ff499b",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "En s’entêtant à venir à l’hommage national pour Ginette Kolinka, le RN révèle malgré lui son calcul électoral",
-     "url": "https://www.huffingtonpost.fr/politique/article/en-s-entetant-a-venir-a-l-hommage-national-pour-ginette-kolinka-le-rn-revele-malgre-lui-son-calcul-electoral_375057.html",
-     "published_at": "2026-12-16T13:58:51+00:00",
-     "snippet": "Confronté en pleine campagne présidentielle à des accusations d’antisémitisme, le RN tente d’utiliser l’hommage national à la rescapée de la Shoah pour se rattraper. Une stratégie intéressée mais contreproductive."
-    },
-    {
-     "id": "730c6639edea",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Contre l’avis de la famille, le RN défend sa présence à l’hommage à Ginette Kolinka",
-     "url": "https://www.lefigaro.fr/politique/contre-l-avis-de-la-famille-le-rn-defend-sa-presence-a-l-hommage-a-ginette-kolinka-20261215",
-     "published_at": "2026-12-15T20:06:39+00:00",
-     "snippet": "Emmanuel Macron présidera jeudi, aux Invalides, une cérémonie d’hommage national à l’une des dernières rescapées du camp d’extermination d’Auschwitz-Birkenau, décédée mercredi dernier à l’âge de 101 ans."
-    },
-    {
-     "id": "933738616f80",
-     "name": "L'Obs",
-     "kind": "media",
-     "title": "Ginette Kolinka : Le RN appelé à la « décence » et mis sous pression pour ne pas se rendre à l’hommage",
-     "url": "https://www.nouvelobs.com/politique/20261216.OBS242635/le-rn-appele-a-la-decence-et-mis-sous-pression-pour-ne-pas-se-rendre-a-l-hommage-a-ginette-kolinka.html",
-     "published_at": "2026-12-16T13:56:15+00:00",
-     "snippet": "Le Rassemblement national a encore refusé ce mercredi de se tenir à l’écart de l’hommage national à Ginette Kolinka, malgré la volonté de sa famille et en dépit de l’appel de plusieurs personnalités, dont Emmanuel Macron et le grand rabbin de France."
-    },
-    {
-     "id": "9493ac70f75f",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Le Pen prête à faire campagne « avec un boulet au pied »",
-     "url": "https://www.la-croix.com/politique/presidentielle-2027-jour-123-candidats-programmes-propositions-election-aujourdhui-20261216",
-     "published_at": "2026-12-16T15:08:24+00:00",
-     "snippet": "La candidate du RN à l’élection présidentielle assure qu’elle sera dans la course à l’Élysée jusqu’au bout, même si son pourvoi en cassation devait être rejeté. Elle défend également la présence de son parti à l’hommage national à Ginette Kolinka. Suivez l’actualité de la campagne du mercredi 16 décembre."
-    },
-    {
-     "id": "99576ce88200",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Marine Le Pen prête à faire \"campagne avec un boulet au pied\" pour \"sauver\" la France",
-     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-marine-le-pen-prete-a-faire-campagne-avec-un-boulet-au-pied-pour-sauver-la-france-13706708.php",
-     "published_at": "2026-12-16T15:21:34+00:00",
-     "snippet": "Marine Le Pen a déclaré sur BFMTV, mercredi 16 décembre 2027, qu'elle est prête à faire campagne pour la présidentielle avec un bracelet électronique si son pourvoi en cassation est rejeté. Condamnée en appel pour..."
-    },
-    {
-     "id": "bd5de36ce33c",
-     "name": "France 24",
-     "kind": "media",
-     "title": "Hommage à Ginette Kolinka : la famille assistera à la cérémonie malgré la présence du RN",
-     "url": "https://www.france24.com/fr/france/20261216-hommage-ginette-kolinka-indecence-pr%C3%A9sence-rassemblement-national-rn-le-pen",
-     "published_at": "2026-12-16T11:20:27+00:00",
-     "snippet": "La famille assistera jeudi à l'hommage national à Ginette Kolinka, malgré la présence du Rassemblement national, a annoncé l'Elysée mercredi. Le parti d'extrême droite a confirmé plus tôt dans la journée qu'il serait bien représenté lors de la cérémonie, ses proches ayant pourtant formulé leur opposition à leur venue, respectant ainsi la position de l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau."
-    },
-    {
-     "id": "cb57787c27a3",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Marine Le Pen estime que l'hommage à Ginette Kolinka ne peut pas se faire en «excluant» le RN",
-     "url": "https://www.cnews.fr/france/2026-12-15/marine-le-pen-estime-que-lhommage-ginette-kolinka-ne-peut-pas-se-faire-en",
-     "published_at": "2026-12-15T08:42:44+00:00",
-     "snippet": "Marine Le Pen a estimé que l'hommage national à Ginette Kolinka, l'une des dernières rescapées du camp d'extermination d'Auschwitz-Birkenau, ne pouvait pas se faire en «excluant une partie de la nation» et jugé «normal» que des représentants du RN y assistent. Marine Le Pen refuse que le RN soit écarté. Alors que la famille de Ginette Kolinka a dit s'opposer à la présence du RN car «l'extrême droite, elle ne voulait pas en entendre parler», Marine Le Pen trouve quant à elle «normal» que des représentants du parti assistent à son hommage. «Un hommage national ne peut pas se faire en excluant un"
-    },
-    {
-     "id": "e76c262af61b",
-     "name": "Boulevard Voltaire",
-     "kind": "media",
-     "title": "Hommage national à Ginette Kolinka : l’hypocrisie de Macron confine au sublime",
-     "url": "https://www.bvoltaire.fr/hommage-national-a-ginette-kolinka-lhypocrisie-de-macron-confine-au-sublime/",
-     "published_at": "2026-12-16T14:56:52+00:00",
-     "snippet": "Subjectivisme et bon-sentimentalisme pavent l’enfer que devient la cour d’honneur des Invalides."
-    },
-    {
-     "id": "ed031ede7197",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Ginette Kolinka : un hommage au cœur de la polémique",
-     "url": "https://www.franceinfo.fr/societe/shoah/ginette-kolinka/ginette-kolinka-un-hommage-au-c-ur-de-la-polemique_8330325.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-15T16:15:05+00:00",
-     "snippet": "Le RN assure qu'il sera présent aux Invalides, jeudi 17 décembre, pour l'hommage national rendu à Ginette Kolinka. La rescapée d'Auschwitz s'est pourtant toujours opposée au parti d'extrême droite et sa famille a fait savoir qu'elle refusait la présence de ses membres à la cérémonie."
-    }
-   ]
-  },
-  {
-   "headline": "À Mayotte, Le Pen vise les Comores et Mélenchon, sous les huées d'une quinzaine d'opposants",
-   "chapo": "Marine Le Pen est arrivée samedi 12 décembre à Mayotte pour trois jours de campagne consacrés à l'immigration. Elle a appelé à « élever la voix » contre les Comores, qu'elle accuse d'organiser l'immigration clandestine, et accusé Jean-Luc Mélenchon de vouloir « larguer » l'Outre-mer. Son arrivée a été chahutée par un petit groupe d'opposants.",
-   "points": [
-    {
-     "text": "Ce qu'elle a dit : depuis l'îlot de Mtsamboro, le point français le plus proche de l'île comorienne d'Anjouan, la candidate du RN a jugé nécessaire « d'élever la voix à l'égard des Comores qui organisent cette immigration clandestine ». Elle parle d'« une forme d'accaparement du territoire par le nombre ». Elle a aussi visité le chantier d'un ponton destiné à la police aux frontières.",
-     "sources": [
-      "fcccd206c85b",
-      "f76f63a0eaca"
-     ]
-    },
-    {
-     "text": "Les chiffres : Mayotte compte officiellement 330 000 habitants, dont la moitié de nationalité étrangère et 80 000 à 100 000 personnes en situation irrégulière, selon le dernier rapport du Sénat cité par Le Monde et BFMTV. Marine Le Pen avance de son côté le chiffre de « 500 000 » habitants, que ces médias présentent comme le sien.",
-     "sources": [
-      "d35a08377611",
-      "fcccd206c85b",
-      "5e3568a1d8c2"
-     ]
-    },
-    {
-     "text": "Ses propositions : elle réclame les radars promis qui ne sont jamais arrivés ainsi que davantage de forces navales pour intercepter les kwassas, ces embarcations qui transportent des migrants. Selon La Dépêche, elle juge le problème « relativement simple pour peu qu'on ait vraiment la volonté d'y mettre fin ». Elle doit aussi revenir sur la suppression du droit du sol, déjà restreint à Mayotte, lors d'un meeting dimanche à Bouéni, selon RMC.",
-     "sources": [
-      "fcccd206c85b",
-      "80e29e4fcbe7",
-      "2c904ac141ec"
-     ]
-    },
-    {
-     "text": "L'attaque contre Mélenchon : elle accuse le candidat insoumis, en tournée aux Antilles, de vouloir « larguer tout (et) tout le monde » en promettant l'autonomie ou l'indépendance à la Martinique, la Guadeloupe et la Nouvelle-Calédonie. Selon elle, il « organise le largage » de Mayotte en justifiant l'immigration. Mélenchon estime de son côté qu'elle « a peur » de venir en Martinique, rapporte Le Progrès.",
-     "sources": [
-      "5e3568a1d8c2",
-      "959cf1891f19"
-     ]
-    },
-    {
-     "text": "Pourquoi Mayotte : c'est son meilleur territoire. En 2022, elle y était arrivée en tête du premier tour avec 43 % des voix, avec 60 % d'abstention, puis avait obtenu près de 60 % au second tour, selon Le Progrès et RMC. L'île se relève difficilement du cyclone Chido, survenu il y a deux ans. Selon RMC, l'eau n'y coule qu'un jour sur trois dans certains foyers, et trois adolescents ont été tués en moins d'une semaine, dont un dans un lycée de Kahani.",
-     "sources": [
-      "5e3568a1d8c2",
-      "2c904ac141ec",
-      "024fccce8a1a"
-     ]
-    },
-    {
-     "text": "Le chahut à l'arrivée : une cinquantaine de soutiens l'attendaient à l'aéroport avec drapeaux et colliers de fleurs, et une quinzaine d'opposants ont perturbé l'accueil, selon Le Progrès. Le JDD et Le Parisien rapportent les slogans « Marine rends l'argent » et « il est où ton bracelet ». La cérémonie a été écourtée, selon Le JDD.",
-     "sources": [
-      "5e3568a1d8c2",
-      "f610c166febf",
-      "b765efb57310"
-     ]
-    },
-    {
-     "text": "Qui étaient les opposants ? Les médias divergent. Europe 1 parle de « militants de gauche et antifascistes venus de la métropole ». Le HuffPost cite une manifestante qui se présente comme « Mahoraise et contre Marine Le Pen ». Le HuffPost relève aussi que les sept publications du RN sur le déplacement ne montrent aucun opposant.",
-     "sources": [
-      "284c0dd0252d",
-      "29325895f048"
-     ]
-    },
-    {
-     "text": "Un précédent récent : Le JDD rapproche cet épisode de la visite de Jordan Bardella en Guadeloupe, dix jours plus tôt. Son convoi avait été encerclé par une cinquantaine de manifestants, dont des militants autonomistes et de La France insoumise, et les gendarmes avaient utilisé des gaz lacrymogènes.",
-     "sources": [
-      "f610c166febf"
-     ]
-    },
-    {
-     "text": "La suite du programme : dimanche, visite de la maternité du centre hospitalier de Mayotte puis meeting, selon CNews et RMC. Elle doit aussi rendre hommage à des « chatouilleuses », ces militantes du rattachement de Mayotte à la France dans les années 1960, avant de partir pour La Réunion, selon Le JDD et CNews.",
-     "sources": [
-      "8ddb13194131",
-      "2c904ac141ec",
-      "f610c166febf"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 13,
-    "outlets": 12
-   },
-   "image": {
-    "url": "https://img.lemde.fr/2026/12/12/250/0/3000/1500/644/322/60/0/4a7be41_upload-1-1udzjunoxko3-gj3a5903.jpg",
-    "source": "Le Monde",
-    "article_url": "https://www.lemonde.fr/politique/article/2026/12/12/en-deplacement-a-mayotte-marine-le-pen-juge-necessaire-d-elever-la-voix-a-l-egard-des-comores-pour-lutter-contre-l-immigration-clandestine_6821153_823449.html",
-    "article_id": "d35a08377611"
-   },
-   "id": 376,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:02+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 6.19,
-   "sources": [
-    {
-     "id": "024fccce8a1a",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "À Mayotte, Marine Le Pen en terrain (quasi) conquis",
-     "url": "https://www.la-croix.com/politique/a-mayotte-marine-le-pen-en-terrain-quasi-conquis-20261212",
-     "published_at": "2026-12-12T18:35:22+00:00",
-     "snippet": "La candidate du Rassemblement national est en visite à Mayotte les 12 et 13 décembre deux ans après le cyclone Chido. Un territoire où elle enregistre des succès électoraux qui prospèrent sur sa dénonciation de l’immigration clandestine."
-    },
-    {
-     "id": "284c0dd0252d",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Marine Le Pen à Mayotte : des militants antifascistes venus de métropole ont perturbé l'arrivée de la candidate RN",
-     "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-des-militants-antifascistes-venus-de-metropole-ont-perturbe-larrivee-de-la-candidate-rn-1256849?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-12T21:03:02+00:00",
-     "snippet": "En campagne dans ce territoire d'Outre-mer acquis à sa cause, Marine Le Pen vient dénoncer l'immigration massive en provenance des Comores voisines. Sa visite a toutefois été perturbée par la présence de militants de gauche et antifascistes venus de la métropole. « Marine, présidente ! » Écharpe mahoraise sur l'épaule et collier de fleurs autour du cou, Marine Le Pen est presque chez elle à Mayotte. En 2022, 60% de l'île a voté Rassemblement National. La candidate du Rassemblement national a été reçue par un comité d'accueil chaleureux en arrivant sur l'île, où elle est venue parler développem"
-    },
-    {
-     "id": "29325895f048",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Marine Le Pen est arrivée à Mayotte et le RN n’avait pas envie de montrer toutes les images de l’aéroport",
-     "url": "https://www.huffingtonpost.fr/politique/video/marine-le-pen-est-arrivee-a-mayotte-et-me-rn-n-avait-pas-envie-de-montrer-toutes-les-images-de-l-aeroport_373199.html",
-     "published_at": "2026-12-12T15:19:45+00:00",
-     "snippet": "Toutes les publications du parti d’extrême droite montrent Marine Le Pen « chaleureusement » accueillie à Mayotte. La réalité est plus contrastée."
-    },
-    {
-     "id": "2c904ac141ec",
-     "name": "RMC",
-     "kind": "media",
-     "title": "\"Elle est la seule qui propose la sécurité\": Marine Le Pen en terrain conquis à Mayotte?",
-     "url": "https://rmc.bfmtv.com/actualites/politique/elle-est-la-seule-qui-propose-la-securite-marine-le-pen-en-terrain-conquis-a-mayotte_AV-202612110486.html",
-     "published_at": "2026-12-11T11:51:08+00:00",
-     "snippet": "Marine Le Pen arrive sur un terrain où son discours a déjà rencontré un écho électoral. En 2022, elle avait terminé largement en tête de la présidentielle à Mayotte, avec près de 43 % des voix au premier tour, puis 60 % au second. \"Elle est la seule qui propose la sécurité, en disant qu'elle va arrêter l'immigration, car c'est lié\", clame notamment cet habitant interrogé par RMC."
-    },
-    {
-     "id": "5e3568a1d8c2",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Présidentielle 2027. En déplacement à Mayotte, Marine Le Pen accuse Jean-Luc Mélenchon de vouloir « larguer » l'Outre-mer",
-     "url": "https://www.leprogres.fr/elections/2026/12/12/zero-regularisation-en-deplacement-a-mayotte-marine-le-pen-mise-sur-son-discours-anti-immigration",
-     "published_at": "2026-12-12T19:11:00+00:00",
-     "snippet": "Arrivée ce samedi dans l'archipel, la candidate du RN entend défendre ses propositions de fermeté sur l'immigration, un sujet majeur dans ce département où près de la moitié de la population est étrangère."
-    },
-    {
-     "id": "80e29e4fcbe7",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : David Lisnard est \"le contrebandier du macronisme\", estime le président du RN Jordan Bardella",
-     "url": "https://www.ladepeche.fr/2026/12/12/direct-presidentielle-2027-jean-luc-melenchon-en-martinique-emmanuel-macron-en-guadeloupe-le-leader-lfi-tacle-la-tournee-dexcuses-du-chef-de-letat-13698407.php",
-     "published_at": "2026-12-12T13:56:29+00:00",
-     "snippet": "Suivez l'actualité de la campagne de l'élection présidentielle, ce samedi 12 décembre 2026, en direct toute la journée sur ladepeche.fr"
-    },
-    {
-     "id": "8ddb13194131",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Marine Le Pen à Mayotte, Meeting de David Lisnard à Lyon… Quels sont les grands rendez-vous de la campagne présidentielle de ce week-end ?",
-     "url": "https://www.cnews.fr/france/2026-12-12/marine-le-pen-mayotte-meeting-de-david-lisnard-lyon-quels-sont-les-grands-rendez",
-     "published_at": "2026-12-12T05:00:02+00:00",
-     "snippet": "À un peu plus de quatre mois du premier tour de la présidentielle de 2027, le week-end s’annonce chargé. Alors que Marine Le Pen est attendue à Mayotte ce samedi, David Lisnard doit tenir son plus grand meeting de campagne dimanche à Lyon. D'autres rendez-vous sont à prévoir. La campagne présidentielle se poursuit en métropole et outre-mer. Marine Le Pen revient à Mayotte, deux ans après le passage du cyclone Chido, tandis qu’Édouard Philippe fait deux étapes dans l’Ouest ce samedi 12 décembre. Dimanche, David Lisnard, en pleine ascension dans les sondages, prendra la parole à Lyon alors que l"
-    },
-    {
-     "id": "959cf1891f19",
-     "name": "Le Dauphiné libéré",
-     "kind": "media",
-     "title": "Présidentielle 2027. En déplacement à Mayotte, Marine Le Pen accuse Jean-Luc Mélenchon de vouloir « larguer » l'Outre-mer",
-     "url": "https://www.ledauphine.com/elections/2026/12/12/zero-regularisation-en-deplacement-a-mayotte-marine-le-pen-mise-sur-son-discours-anti-immigration",
-     "published_at": "2026-12-12T19:11:00+00:00",
-     "snippet": "Arrivée ce samedi dans l'archipel, la candidate du RN entend défendre ses propositions de fermeté sur l'immigration, un sujet majeur dans ce département où près de la moitié de la population est étrangère."
-    },
-    {
-     "id": "b765efb57310",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Rends l’argent », « il est où ton bracelet »… La candidate à la présidentielle Marine Le Pen chahutée à son arrivée à Mayotte",
-     "url": "https://www.leparisien.fr/elections/presidentielle/rends-largent-il-est-ou-ton-bracelet-la-candidate-a-la-presidentielle-marine-le-pen-chahutee-a-son-arrivee-a-mayotte-12-12-2026-ET2ZRAKYTFCB3GIX4Y4CLZASAA.php",
-     "published_at": "2026-12-12T19:55:53+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d35a08377611",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "En déplacement à Mayotte, Marine Le Pen juge nécessaire « d’élever la voix à l’égard des Comores » pour lutter contre l’immigration clandestine",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/12/en-deplacement-a-mayotte-marine-le-pen-juge-necessaire-d-elever-la-voix-a-l-egard-des-comores-pour-lutter-contre-l-immigration-clandestine_6821153_823449.html",
-     "published_at": "2026-12-12T14:56:44+00:00",
-     "snippet": "Sur les 330 000 habitants officiellement recensés dans le 101ᵉ département français, la moitié sont de nationalité étrangère, dont 80 000 à 100 000 en situation irrégulière, d’après le dernier rapport sénatorial sur le sujet."
-    },
-    {
-     "id": "f610c166febf",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Marine Le Pen prise à partie par des manifestants hostiles dès son arrivée à Mayotte",
-     "url": "https://www.lejdd.fr/politique/marine-le-pen-prise-a-partie-par-des-manifestants-hostiles-des-son-arrivee-a-mayotte-191136",
-     "published_at": "2026-12-12T13:51:23+00:00",
-     "snippet": "En déplacement à Mayotte pour trois jours, Marine Le Pen a été prise à partie par un petit groupe de manifestants à sa descente d’avion, samedi 12 décembre. Cet incident intervient dix jours après les tensions qui avaient émaillé la visite de Jordan Bardella en Guadeloupe."
-    },
-    {
-     "id": "f76f63a0eaca",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Marine Le Pen à Mayotte : la candidate du RN appelle à «élever la voix» contre les Comores qui «organisent l'immigration clandestine»",
-     "url": "https://www.europe1.fr/politique/marine-le-pen-a-mayotte-la-candidate-du-rn-appelle-a-elever-la-voix-contre-les-comores-qui-organisent-limmigration-clandestine-1256807?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-12T19:54:00+00:00",
-     "snippet": "Arrivée largement en tête lors du scrutin présidentiel de 2022, Marine Le Pen a dénoncé l'immigration clandestine massive à Mayotte, où près de la moitié des habitants sont de nationalité étrangère. Elle cible notamment les Comores, qu'elle accuse d'« organiser » cet afflux massif sur le territoire français. Face aux Comores, Marine Le Pen hausse le ton. La candidate RN est arrivée ce matin à Mayotte, un territoire conquis, puisqu'elle y avait recueilli 60% des voix en 2022. Un lieu où l'immigration clandestine domine tous les débats. Ainsi, à cinq mois de la présidentielle, Marine Le Pen veut"
-    },
-    {
-     "id": "fcccd206c85b",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "À Mayotte, Marine Le Pen appelle à \"élever la voix à l'égard des Comores\" sur la question de l'immigration",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/a-mayotte-marine-le-pen-appelle-a-elever-la-voix-a-l-egard-des-comores-sur-la-question-de-l-immigration_AD-202612120271.html",
-     "published_at": "2026-12-12T15:15:00+00:00",
-     "snippet": "En déplacement à Mayotte, la candidate du Rassemblement national à la présidentielle a estimé nécessaire \"d'élever la voix à l'égard des Comores qui organisent\" une \"immigration clandestine\" dans l'archipel."
-    }
-   ]
-  },
-  {
-   "headline": "Sondage Elabe : Lisnard dispute la 2e place à Mélenchon et fait jeu égal avec Le Pen au second tour",
-   "chapo": "Selon un sondage Elabe pour BFMTV et La Tribune Dimanche publié samedi 12 décembre, David Lisnard dispute désormais la deuxième place à Jean-Luc Mélenchon, loin derrière Marine Le Pen. Au second tour, il est le seul testé à faire presque jeu égal avec elle, à 50,5 % contre 49,5 %, dans la marge d'erreur. Le maire de Cannes tient son premier grand meeting ce dimanche à Lyon.",
-   "points": [
-    {
-     "text": "Le premier tour : Marine Le Pen reste nettement en tête, avec 30 à 38,5 % des intentions de vote selon les scénarios. Jean-Luc Mélenchon obtient 17 à 20 %, et David Lisnard 14,5 à 21 %.",
-     "sources": [
-      "8ca6322b270d",
-      "b9d710d9ea3b"
-     ]
-    },
-    {
-     "text": "La bataille pour la 2e place : Jean-Luc Mélenchon devance David Lisnard dans la plupart des scénarios. Le maire de Cannes ne passe devant que s'il est le seul candidat de la droite et du centre : 21 % contre 19 %. Le Dauphiné libéré souligne que tous ces écarts restent dans la marge d'erreur.",
-     "sources": [
-      "52e1f3373e7c",
-      "91d396003782",
-      "2e46568e29d8"
-     ]
-    },
-    {
-     "text": "Une progression rapide : dans la précédente enquête Elabe, le 14 novembre, David Lisnard ne recueillait que 8 à 10,5 %. Quand les quatre candidats de la droite et du centre sont testés ensemble, il obtient 14,5 %, contre 6,5 % pour Édouard Philippe, 3 % pour Gabriel Attal et 2,5 % pour Bruno Retailleau, selon BFMTV.",
-     "sources": [
-      "2e46568e29d8",
-      "91d396003782"
-     ]
-    },
-    {
-     "text": "Le second tour : Marine Le Pen battrait Édouard Philippe (56 % contre 44 %) et Jean-Luc Mélenchon (67,5 % contre 32,5 %). Face à David Lisnard, l'écart n'est que de 50,5 % contre 49,5 %. Les médias ne lisent pas ce chiffre de la même façon : BFMTV, commanditaire du sondage, écrit que Marine Le Pen « l'emporterait de justesse », tandis que Le Progrès et Midi Libre donnent David Lisnard « en mesure de dépasser » la candidate du RN. Ces deux journaux jugent de toute façon cette projection « très incertaine » à cause de la marge d'erreur.",
-     "sources": [
-      "2e46568e29d8",
-      "cd629e585ae6",
-      "8ca6322b270d",
-      "91d396003782"
-     ]
-    },
-    {
-     "text": "Un autre sondage dans le même sens : selon Marianne, un sondage Odoxa publié le 8 décembre donnait David Lisnard vainqueur de Marine Le Pen au second tour avec 53 % des intentions de vote.",
-     "sources": [
-      "6887338bac4a"
-     ]
-    },
-    {
-     "text": "La gauche : Raphaël Glucksmann obtient entre 11,5 et 17 %. L'institut a testé François Hollande à sa place : l'ancien président ferait 8 %, contre 13 % pour Raphaël Glucksmann dans le même scénario, selon L'Est républicain.",
-     "sources": [
-      "b9d710d9ea3b"
-     ]
-    },
-    {
-     "text": "Les réactions : Jordan Bardella (RN) qualifie David Lisnard de « contrebandier du macronisme » et estime que « le système croit avoir trouvé son nouveau Macron ». Jean-Luc Mélenchon réagit : « Le suivant est là, c'est David Lisnard, c'est encore pire » qu'Emmanuel Macron, selon BFMTV.",
-     "sources": [
-      "3ecea064533e",
-      "80e29e4fcbe7",
-      "2a4c372a0a41"
-     ]
-    },
-    {
-     "text": "Le camp Philippe : distancé, Édouard Philippe a appelé samedi en Mayenne à un débat entre les quatre candidats de la droite et du centre : « Qui peut avoir peur d'un débat dans une élection présidentielle ? » David Lisnard refuse un débat sans vote à la fin. Édouard Philippe repousse le choix d'un candidat unique à « la fin du mois de février », selon Le Monde et Le Progrès.",
-     "sources": [
-      "d63725f66bff",
-      "87004ca09a1b"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : plus de 4 électeurs sur 10 disent qu'ils « pourraient changer d'avis » d'ici au scrutin, selon Elabe, même si ceux de Marine Le Pen et de Jean-Luc Mélenchon sont les plus sûrs de leur choix. Le sondage a été réalisé en ligne les 10 et 11 décembre auprès de 1 000 personnes pour les intentions de vote. David Lisnard tient ce dimanche à Lyon son premier grand meeting, où 10 000 personnes sont attendues selon Europe 1.",
-     "sources": [
-      "8ca6322b270d",
-      "a157fb15b28c",
-      "d5abba2bc927"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://io-fsly-bfmtv.cdn.nextradiotv.com/91chiYri6oJJchuWAgc8v-7pBzg=/0x106:2048x1258/800x0/images/Le-president-de-l-Association-des-maires-de-France-AMF-David-Lisnard-Les-Republicains-au-107e-congres-de-l-organisation-a-Paris-le-20-novembre-2025-2253066.jpg",
-    "source": "BFMTV",
-    "article_url": "https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon-pour-la-deuxieme-place_AN-202612120293.html",
-    "article_id": "2e46568e29d8"
-   },
-   "id": 378,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:40:52+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.18,
-   "sources": [
-    {
-     "id": "2a4c372a0a41",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Sondage Elabe pour BFMTV: \"Le suivant est là, c'est David Lisnard, c'est encore pire\" qu'Emmanuel Macron, réagit Jean-Luc Mélenchon, candidat LFI à la présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-sondage-elabe-pour-bfmtv-le-suivant-est-la-c-est-david-lisnard-c-est-encore-pire-qu-emmanuel-macron-reagit-jean-luc-melenchon-candidat-lfi-a-la-presidentielle_VN-202612120401.html",
-     "published_at": "2026-12-12T22:01:58+00:00",
-     "snippet": "Alors que Marine Le Pen continue de faire la course en tête, le maire de Cannes poursuit sa progression dans les intentions de vote, jusqu'à concurrencer Jean-Luc Mélenchon, d'après le dernier sondage Elabe pour BFMTV et La Tribune dimanche."
-    },
-    {
-     "id": "2e46568e29d8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "SONDAGE BFMTV. Présidentielle 2027: David Lisnard continue sa progression et rivalise avec Jean-Luc Mélenchon pour la deuxième place",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/sondage-bfmtv-presidentielle-2027-david-lisnard-continue-sa-progression-et-rivalise-avec-jean-luc-melenchon-pour-la-deuxieme-place_AN-202612120293.html",
-     "published_at": "2026-12-12T19:00:00+00:00",
-     "snippet": "Alors que Marine Le Pen continue de faire la course en tête, le maire de Cannes poursuit sa progression dans les intentions de vote, jusqu'à concurrencer Jean-Luc Mélenchon, d'après le dernier sondage Elabe pour BFMTV et La Tribune dimanche."
-    },
-    {
-     "id": "3ecea064533e",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "\"Le système croit avoir trouvé son nouveau Macron\": Jordan Bardella voit en David Lisnard \"un contrebandier du macronisme\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-systeme-croit-avoir-trouve-son-nouveau-macron-jordan-bardella-voit-en-david-lisnard-un-contrebandier-du-macronisme_AD-202612120258.html",
-     "published_at": "2026-12-12T14:14:19+00:00",
-     "snippet": "Le président du RN Jordan Bardella a déclaré ce samedi 12 décembre que son adversaire David Lisnard est \"un contrebandier du macronisme\", et que le \"système\" a trouvé en lui \"un nouveau Macron\". Il assure que \"le Rassemblement national et Marine Le Pen sont extrêmement solides\"."
-    },
-    {
-     "id": "52e1f3373e7c",
-     "name": "Le Dauphiné libéré",
-     "kind": "media",
-     "title": "Présidentielle 2027. Sondage : Le Pen toujours devant, bataille Mélenchon-Lisnard pour la deuxième place, Glucksmann en embuscade",
-     "url": "https://www.ledauphine.com/elections/2026/12/12/sondage-le-pen-toujours-devant-bataille-melenchon-lisnard-pour-la-deuxieme-place-glucksmann-en-embuscade",
-     "published_at": "2026-12-12T20:13:00+00:00",
-     "snippet": "D'après un sondage Elabe pour BFMTV et La Tribune Dimanche, Marine Le Pen est en tête des intentions de votes. Jean-Luc Mélenchon et David Lisnard sont au coude-à-coude pour la deuxième place."
-    },
-    {
-     "id": "6887338bac4a",
-     "name": "Marianne",
-     "kind": "media",
-     "title": "Lisnard devant Le Pen au second tour ? Pour la gauche, (l'af)front républicain",
-     "url": "https://www.marianne.net/politique/lisnard-devant-le-pen-au-second-tour-pour-la-gauche-l-af-front-republicain#utm_source=RSS-MARIANNE&utm_medium=Flux-Rss&utm_campaign=RSS_general",
-     "published_at": "2026-12-12T10:00:10+00:00",
-     "snippet": "Le candidat libéral et maire de Cannes battrait Marine Le Pen au second tour de la présidentielle avec 53 % des intentions de vote, selon un sondage Odoxa publié le 8 décembre. Avec les voix de qui ?"
-    },
-    {
-     "id": "80e29e4fcbe7",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : David Lisnard est \"le contrebandier du macronisme\", estime le président du RN Jordan Bardella",
-     "url": "https://www.ladepeche.fr/2026/12/12/direct-presidentielle-2027-jean-luc-melenchon-en-martinique-emmanuel-macron-en-guadeloupe-le-leader-lfi-tacle-la-tournee-dexcuses-du-chef-de-letat-13698407.php",
-     "published_at": "2026-12-12T13:56:29+00:00",
-     "snippet": "Suivez l'actualité de la campagne de l'élection présidentielle, ce samedi 12 décembre 2026, en direct toute la journée sur ladepeche.fr"
-    },
-    {
-     "id": "87004ca09a1b",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Edouard Philippe, en déplacement en Mayenne, appelle David Lisnard à débattre",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/12/presidentielle-2027-edouard-philippe-en-deplacement-en-mayenne-appelle-david-lisnard-a-debattre_6821196_6205049.html",
-     "published_at": "2026-12-12T18:02:56+00:00",
-     "snippet": "Le candidat Horizons a demandé samedi du « temps » pour « discuter » et « parler de fond », repoussant l’échéance du choix d’un candidat unique du centre et de la droite à « la fin du mois de février ». M. Philippe s’est aussi affiché avec ses proches, dont la numéro deux de son parti, Christelle Morançais."
-    },
-    {
-     "id": "8ca6322b270d",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "SONDAGE Présidentielle 2027 : ça se resserre entre Jean-Luc Mélenchon et David Lisnard, Marine Le Pen toujours en tête, selon cette dernière étude",
-     "url": "https://www.midilibre.fr/2026/12/12/sondage-presidentielle-2027-ca-se-resserre-entre-jean-luc-melenchon-et-david-lisnard-marine-le-pen-toujours-en-tete-selon-cette-derniere-etude-13700524.php",
-     "published_at": "2026-12-12T20:07:50+00:00",
-     "snippet": "Marine Le Pen recueillerait de 30 à 38,5 % des intentions de vote au premier tour, selon un sondage Elabe pour BFMTV et La Tribune Dimanche paru samedi. Seul David Lisnard pourrait la battre au second tour, mais la..."
-    },
-    {
-     "id": "91d396003782",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 - Sondage : David Lisnard toujours en progression menace la deuxième place de Jean-Luc Mélenchon et talonne Marine Le Pen au second tour",
-     "url": "https://www.ladepeche.fr/2026/12/12/presidentielle-2027-sondage-david-lisnard-toujours-en-progression-menace-la-deuxieme-place-de-jean-luc-melenchon-et-talonne-marine-le-pen-au-second-13700549.php",
-     "published_at": "2026-12-12T21:07:37+00:00",
-     "snippet": "Selon le dernier sondage Elabe, David Lisnard confirme sa progression et s’impose comme un sérieux prétendant à droite, au point de menacer la deuxième place de Jean-Luc Mélenchon. Plus encore, le maire de Cannes..."
-    },
-    {
-     "id": "a157fb15b28c",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Présidentielle 2027. Sondage : Le Pen toujours devant, bataille Mélenchon-Lisnard pour la deuxième place, Glucksmann en embuscade",
-     "url": "https://www.republicain-lorrain.fr/elections/2026/12/12/sondage-le-pen-toujours-devant-bataille-melenchon-lisnard-pour-la-deuxieme-place-glucksmann-en-embuscade",
-     "published_at": "2026-12-12T20:13:00+00:00",
-     "snippet": "D'après un sondage Elabe pour BFMTV et La Tribune Dimanche, Marine Le Pen est en tête des intentions de votes. Jean-Luc Mélenchon et David Lisnard sont au coude-à-coude pour la deuxième place."
-    },
-    {
-     "id": "b9d710d9ea3b",
-     "name": "L'Est républicain",
-     "kind": "media",
-     "title": "Présidentielle 2027. Sondage : Le Pen toujours devant, bataille Mélenchon-Lisnard pour la deuxième place, Glucksmann en embuscade",
-     "url": "https://www.estrepublicain.fr/elections/2026/12/12/sondage-le-pen-toujours-devant-bataille-melenchon-lisnard-pour-la-deuxieme-place-glucksmann-en-embuscade",
-     "published_at": "2026-12-12T20:13:00+00:00",
-     "snippet": "D'après un sondage Elabe pour BFMTV et La Tribune Dimanche, Marine Le Pen est en tête des intentions de votes. Jean-Luc Mélenchon et David Lisnard sont au coude-à-coude pour la deuxième place."
-    },
-    {
-     "id": "cd629e585ae6",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Présidentielle 2027. Sondage : Le Pen toujours devant, bataille Mélenchon-Lisnard pour la deuxième place, Glucksmann en embuscade",
-     "url": "https://www.leprogres.fr/elections/2026/12/12/sondage-le-pen-toujours-devant-bataille-melenchon-lisnard-pour-la-deuxieme-place-glucksmann-en-embuscade",
-     "published_at": "2026-12-12T20:13:00+00:00",
-     "snippet": "D'après un sondage Elabe pour BFMTV et La Tribune Dimanche, Marine Le Pen est en tête des intentions de votes. Jean-Luc Mélenchon et David Lisnard sont au coude-à-coude pour la deuxième place."
-    },
-    {
-     "id": "d5abba2bc927",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Élection présidentielle 2027 : à Lyon ce dimanche, David Lisnard veut marquer les esprits pour son premier grand meeting",
-     "url": "https://www.europe1.fr/politique/election-presidentielle-2027-a-lyon-ce-dimanche-david-lisnard-veut-marquer-les-esprits-pour-son-premier-grand-meeting-1256816?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-12T19:26:00+00:00",
-     "snippet": "Le candidat Nouvelle Énergie à l'élection présidentielle 2027 organise, ce dimanche à 15h, son premier grand meeting de campagne. Il a ainsi choisi l'Eurexpo de Lyon, où 10.000 personnes sont attendues à l'intérieur et 3.000 aux abords. Tous les ingrédients semblent réunis pour asseoir sa domination à droite. Les critiques fusent, mais la dynamique se maintient. En déplacement à Beaucaire (Gard), le président du Rn Jordan Bardella a de nouveau attaqué David Lisnard, qu'il qualifie de « contrebandier du macronisme ». Des attaques auxquelles l'intéressé compte répondre par la démonstration de fo"
-    },
-    {
-     "id": "d63725f66bff",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Présidentielle 2027. « Pas de divisions » : Édouard Philippe affiche l'unité de ses soutiens et appelle David Lisnard au débat",
-     "url": "https://www.leprogres.fr/elections/2026/12/12/pas-de-divisions-edouard-philippe-affiche-l-unite-de-ses-soutiens-et-appelle-david-lisnard-au-debat",
-     "published_at": "2026-12-12T17:45:00+00:00",
-     "snippet": "En Mayenne, Édouard Philippe s'est affiché en compagnie de Christelle Morançais, présidente de la Région Pays de la Loire. C'était la première fois depuis que celle-ci a appelé à se rassembler dès « début janvier » derrière le candidat « le mieux placé », en contradiction avec la volonté du maire du Havre."
-    }
-   ]
-  },
-  {
-   "headline": "Budget 2027 : quatre motions de censure rejetées, les pensions augmentent mais des retraités paieront plus d'impôts",
-   "chapo": "Les députés ont rejeté mercredi 16 décembre quatre motions de censure de la gauche contre le gouvernement de Sébastien Lecornu. Les budgets de l'État et de la Sécurité sociale passent donc une étape de plus sans vote direct. Le dernier mot est attendu vendredi 18 décembre.",
-   "points": [
-    {
-     "text": "Aucune des quatre motions n'a approché les 288 voix nécessaires pour renverser le gouvernement. Contre le budget de la Sécurité sociale, celles des socialistes et du reste de la gauche ont obtenu 169 et 145 voix. Contre le budget de l'État, 167 et 134.",
-     "sources": [
-      "bcde714ab79c",
-      "1b1fcc684968"
-     ]
-    },
-    {
-     "text": "Sébastien Lecornu avait utilisé l'article 49.3 de la Constitution : il permet de faire adopter un texte sans vote, sauf si les députés renversent le gouvernement. La gauche a déposé ces motions en réponse.",
-     "sources": [
-      "7f537fc6ce98",
-      "96b7a7219204",
-      "1b1fcc684968"
-     ]
-    },
-    {
-     "text": "Les voix du Rassemblement national auraient été nécessaires, et le parti ne les a pas données. Son député Christophe Bentz préfère un budget « provisoire et modifiable » à une absence de budget, à quelques mois de la présidentielle. L'Humanité y voit un « blanc-seing » du RN au gouvernement.",
-     "sources": [
-      "7f537fc6ce98",
-      "bcde714ab79c",
-      "30b9ba084c15"
-     ]
-    },
-    {
-     "text": "Toutes les retraites de base augmenteront de 1,8 % au 1er janvier 2027 si le texte est adopté. Le gouvernement voulait d'abord limiter cette hausse aux pensions de moins de 1 260 euros, puis y a renoncé. Pour 1 000 euros de pension de base par mois, cela fait 18 euros de plus.",
-     "sources": [
-      "6781055d19e5",
-      "7f537fc6ce98"
-     ]
-    },
-    {
-     "text": "Une partie des retraités paiera en revanche plus d'impôts. Ils peuvent aujourd'hui retirer 10 % de leurs pensions du revenu imposable, dans la limite de 4 439 euros par foyer. Cette limite tomberait à 1 000 euros. Selon une estimation du Cercle de l'Épargne citée par L'Indépendant, 6 à 7 millions de foyers verraient leur impôt augmenter.",
-     "sources": [
-      "5c3b8486b7fa"
-     ]
-    },
-    {
-     "text": "L'Indépendant a fait le calcul pour une personne seule de plus de 65 ans sans autre revenu. Avec 1 900 euros de pension par mois, elle gagne plus qu'elle ne perd : 352 euros de pension en plus par an, 204 euros d'impôt en plus. Avec 2 500 euros, elle perd 81 euros. Les foyers non imposables en 2025 sont protégés.",
-     "sources": [
-      "5c3b8486b7fa"
-     ]
-    },
-    {
-     "text": "Le budget de la Sécurité sociale prévoit aussi une taxe sur les produits sucrés et une amende possible pour un rendez-vous manqué chez le médecin. Son déficit passerait de 22,3 milliards d'euros en 2026 à 13,7 milliards en 2027. Le budget de l'État prévoit, lui, un déficit à 5 % du PIB, la richesse produite en un an.",
-     "sources": [
-      "7f537fc6ce98",
-      "96b7a7219204"
-     ]
-    },
-    {
-     "text": "La socialiste Christine Pirès Beaune reproche au gouvernement d'avoir refusé le compromis. Elle dénonce aussi « l'introduction d'une forme de préférence nationale » : les étrangers devraient attendre un an avant de toucher les prestations familiales.",
-     "sources": [
-      "7f537fc6ce98",
-      "bcde714ab79c"
-     ]
-    },
-    {
-     "text": "Au Sénat, des élus centristes et LR ont quitté la salle mercredi. Son président, Gérard Larcher, parle d'« une rupture de confiance ». Les sénateurs contestent notamment les efforts demandés aux collectivités locales, estimés à environ 5,4 milliards d'euros par le gouvernement.",
-     "sources": [
-      "1b1fcc684968",
-      "c991326ce6d0"
-     ]
-    },
-    {
-     "text": "Un dernier 49.3 est prévu mercredi soir sur chaque budget, puis les dernières motions de censure vendredi. Si elles sont rejetées, les deux textes seront définitivement adoptés. Le Conseil constitutionnel doit encore les examiner avant leur entrée en vigueur, prévue d'ici au 31 décembre.",
-     "sources": [
-      "1b1fcc684968",
-      "bcde714ab79c",
-      "a8541fc40adc",
-      "0e130c9e6fc8"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-12/Pires%20beaune%2016%2012%2026.jpg?h=c673cd1c&itok=1FRq9Vyt",
-    "source": "LCP",
-    "article_url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
-    "article_id": "bcde714ab79c"
-   },
-   "id": 380,
-   "section": "institutions",
-   "reviewed_at": "2026-12-16T18:40:42+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.02,
-   "sources": [
-    {
-     "id": "0e130c9e6fc8",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Budget 2027 : comment Sébastien Lecornu a manœuvré pour faire passer les textes",
-     "url": "https://www.la-croix.com/politique/budget-2027-comment-sebastien-lecornu-a-manouvre-pour-faire-passer-les-textes-20261214",
-     "published_at": "2026-12-15T05:20:13+00:00",
-     "snippet": "Le premier ministre a échappé à quatre motions de censure et a de nouveau engagé le 49.3, lundi 14 décembre, pour faire passer les textes du budget 2027, comptant sur l’indulgence du Rassemblement national."
-    },
-    {
-     "id": "1b1fcc684968",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Le budgets de l'État et de la Sécu adoptés en nouvelle lecture à l'Assemblée, après le rejet des motions de censure",
-     "url": "https://www.ici.fr/infos/politique/budgets-2027-une-premiere-motion-de-censure-lfi-rejetee-par-les-deputes-vote-en-cours-sur-la-motion-socialiste-3927090?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-16T14:45:03+00:00",
-     "snippet": "Les budgets de l'État et de la Sécurité sociale ont été adoptés en nouvelle lecture mercredi, après l'échec des quatre motions de censure déposées par la gauche sur la partie dépenses des textes. Ces motions répondent aux 49.3 déclenchés lundi par le Premier ministre."
-    },
-    {
-     "id": "30b9ba084c15",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Budgets 2027 : Lecornu échappe à quatre nouvelles motions de censure grâce à l’abstention du RN",
-     "url": "https://www.humanite.fr/politique/motion-de-censure/budgets-2027-lecornu-echappe-aux-deux-premieres-motions-de-censure-de-la-journee-grace-a-labstention-du-rn",
-     "published_at": "2026-12-16T12:24:55+00:00",
-     "snippet": "Sébastien Lecornu était visé, ce mercredi 16 décembre, par quatre nouvelles motions de censure déposées par la gauche. Elles font suite à l’usage de deux nouveaux 49.3 pour faire passer le PLF et le PLFSS. Aucune de ces motions n'a été votée, le RN ayant donné son blanc-seing. Le premier ministre devrait activer de nouveau le 49.3 pour faire passer l’ensemble des textes d’ici la fin de la journée, après un passage express dans l’après-midi au Sénat… pour permettre à la représentation nationale de partir en vacances."
-    },
-    {
-     "id": "5c3b8486b7fa",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Retraites : abattement de 10 %, indexation des pensions sur l'inflation... après le rejet des motions de censure à l'Assemblée, qui sera gagnant et qui sera perdant en 2027 ?",
-     "url": "https://www.lindependant.fr/2026/12/15/retraites-abattement-de-10-indexation-des-pensions-sur-linflation-apres-le-rejet-des-motions-de-censure-a-lassemblee-qui-sera-gagnant-et-qui-sera-13703032.php",
-     "published_at": "2026-12-15T12:59:28+00:00",
-     "snippet": "Le 14 décembre 2026, les députés n'ont pas censuré le gouvernement : la partie recettes du budget de l'État, qui plafonne à 1 000 euros l'abattement fiscal de 10 % des retraités, et le budget de la Sécurité sociale,..."
-    },
-    {
-     "id": "6781055d19e5",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Retraites 2027 : Après le rejet des motions de censure à l'Assemblée, la revalorisation des pensions est actée, quand pourrez-vous en bénéficier ?",
-     "url": "https://www.lindependant.fr/2026/12/16/retraites-2027-apres-le-rejet-des-motions-de-censure-a-lassemblee-la-revalorisation-des-pensions-est-actee-quand-pourrez-vous-en-beneficier-13704504.php",
-     "published_at": "2026-12-16T05:02:02+00:00",
-     "snippet": "Si vous êtes retraité du régime général ou de la MSA, votre pension de base augmentera de 1,8 %. L'Assemblée a rejeté quatre motions de censure le 14 décembre, mais le vote final du budget de la Sécurité sociale reste..."
-    },
-    {
-     "id": "7f537fc6ce98",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Budget de la Sécu : le texte adopté par les députés après l'échec des motions de censure",
-     "url": "https://www.cnews.fr/france/2026-12-16/budget-de-la-secu-le-texte-adopte-par-les-deputes-apres-lechec-des-motions-de",
-     "published_at": "2026-12-16T12:09:08+00:00",
-     "snippet": "A la suite de l’échec de nouvelles motions de censure, déposées par les Écologistes-LFI-Communistes et par le PS, la partie dépenses du budget de la Sécurité sociale a été adoptée. Une victoire pour le gouvernement. Le Premier ministre Sébastien Lecornu a surmonté ce mercredi 16 décembre deux nouvelles motions de censure de la gauche sur le budget de la Sécurité sociale pour 2027, qui est désormais considéré comme adopté par l'Assemblée en nouvelle lecture, et doit être transmis dans la foulée au Sénat. Ces motions de censure, qui répondaient à l'utilisation par Sébastien Lecornu de l'article "
-    },
-    {
-     "id": "96b7a7219204",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Le budget de la Sécurité sociale adopté en nouvelle lecture à l'Assemblée après l'échec de nouvelles motions de censure",
-     "url": "https://www.bfmtv.com/politique/parlement/le-budget-de-la-securite-sociale-adopte-en-nouvelle-lecture-a-l-assemblee-apres-l-echec-de-nouvelles-motions-de-censure_AV-202612160451.html",
-     "published_at": "2026-12-16T12:27:04+00:00",
-     "snippet": "Ces motions de censure répondaient à l'utilisation par Sébastien Lecornu de l'article 49.3 de la Constitution sur la dernière partie du budget de la Sécurité sociale pour 2027. Le texte doit être transmis au Sénat."
-    },
-    {
-     "id": "a8541fc40adc",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Budget 2027: le projet de loi de finances adopté en nouvelle lecture à l'Assemblée nationale après le rejet de nouvelles motions de censure",
-     "url": "https://www.bfmtv.com/politique/parlement/budget-2027-le-projet-de-loi-de-finances-adopte-en-nouvelle-lecture-a-l-assemblee-nationale-apres-le-rejet-de-nouvelles-motions-de-censure_AD-202612160579.html",
-     "published_at": "2026-12-16T15:30:35+00:00",
-     "snippet": "Les deux motions de censure déposées ce merdredi d'un côté par les Insoumis, écologistes et communistes et de l'autre par le Parti socialiste ont échoué à plus d'une centaine de voix de la majorité absolue nécessaire."
-    },
-    {
-     "id": "bcde714ab79c",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Budget 2027: quatre motions de censure rejetées, deux nouveaux 49.3 attendus ce soir à l'Assemblée",
-     "url": "https://lcp.fr/actualites/budget-2027-quatre-motions-de-censure-rejetees-deux-nouveaux-493-attendus-ce-soir-a-l",
-     "published_at": "2026-12-16T15:31:33+00:00",
-     "snippet": "Par Maxence Kagni , le Mercredi 16 décembre 2026 à 12:32 L'Assemblée nationale a rejeté, ce mercredi 16 décembre, les quatre motions de censure défendues par la gauche, deux contre le budget de la Sécurité sociale, et deux contre le budget de l'Etat. Les deux textes sont désormais considérés comme adoptés en nouvelle lecture, avant le déclenchement de nouveaux 49.3 dans la soirée en vue de leur adoption définitive prévue vendredi. Quatre motions de censure rejetées et un marathon budgétaire qui s'approche de son dénouement. Le rejet des motions de censure de la gauche contre le budget de l'Eta"
-    },
-    {
-     "id": "c991326ce6d0",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Budget 2027 : remontés contre le Premier ministre Sébastien Lecornu, les sénateurs Les Républicains et les centristes quittent l'hémicycle",
-     "url": "https://www.bfmtv.com/politique/les-republicains/video-budget-2027-remontes-contre-le-premier-ministre-sebastien-lecornu-les-senateurs-les-republicains-et-les-centristes-quittent-l-hemicycle_VN-202612160553.html",
-     "published_at": "2026-12-16T14:57:32+00:00",
-     "snippet": "Ce mercredi 16 décembre 2026 après-midi, en pleine séance des questions d'actualité au gouvernement au Sénat, les sénateurs du groupe Les Républicains, emmenés par leur président Mathieu Darnaud, ont quitté les travées de la Chambre haute, emboîtant le pas aux élus du groupe Union centriste d'Hervé Marseille partis quelques instants plus tôt."
-    }
-   ]
-  },
-  {
-   "headline": "Karim Bouamrane abandonne la présidentielle et rejoint Raphaël Glucksmann",
-   "chapo": "Faute de décoller dans les sondages, le maire PS de Saint-Ouen retire sa candidature. Il appelle Hollande, Cazeneuve ou Taubira à suivre le candidat du PS et de Place publique.",
-   "points": [
-    {
-     "text": "L'annonce : le 3 décembre sur BFMTV, Karim Bouamrane a retiré sa candidature. « Force est de constater que le meilleur candidat pour incarner la social-démocratie, c'est Raphaël Glucksmann », a-t-il dit, selon LCP.",
-     "sources": [
-      "b65db8b52d7b"
-     ]
-    },
-    {
-     "text": "Qui est-il ? Maire socialiste de Saint-Ouen (Seine-Saint-Denis), 53 ans, il s'était déclaré début juin comme le candidat « qui fédère » la gauche qui ne veut pas de Jean-Luc Mélenchon, rappelle franceinfo.",
-     "sources": [
-      "a6258e8aa11d"
-     ]
-    },
-    {
-     "text": "Pourquoi il arrête : « J'avais un critère, un baromètre : les sondages », explique-t-il. Il était crédité de moins de 1 % au premier tour dans le dernier sondage OpinionWay pour CNews, contre 10 % pour Raphaël Glucksmann.",
-     "sources": [
-      "1673fa237cb0"
-     ]
-    },
-    {
-     "text": "Un changement rapide : la veille, dans Marianne, il maintenait sa candidature et disait que « le compte n'y est pas à 100 % » avec Raphaël Glucksmann, relève Libération. Il avait refusé de participer à la primaire du PS, gagnée par ce dernier.",
-     "sources": [
-      "147ce8e9b234"
-     ]
-    },
-    {
-     "text": "Rien en échange ? « Je n'ai rien négocié du tout », assure-t-il, sa décision n'ayant « rien à voir avec une négociation ou une contrepartie », selon Public Sénat. Il dit se retrouver « à 90 % » dans le projet de Raphaël Glucksmann, rapporte franceinfo.",
-     "sources": [
-      "aa10a1f09cb9",
-      "a6258e8aa11d"
-     ]
-    },
-    {
-     "text": "Son appel : il invite François Hollande, Bernard Cazeneuve, Christiane Taubira et Laurent Berger à rejoindre Raphaël Glucksmann. Il sera à son meeting le 6 décembre à Paris, selon Midi Libre.",
-     "sources": [
-      "dfbc60b90fd0"
-     ]
-    },
-    {
-     "text": "Ce qu'il croit possible : « Ça fait quatre fois que Jean-Luc Mélenchon est candidat, il est à 20 % (...) Raphaël Glucksmann est entre 12 et 14, c'est jouable », a-t-il dit, cité par Midi Libre.",
-     "sources": [
-      "dfbc60b90fd0"
-     ]
-    },
-    {
-     "text": "Ce que disent les sondages : selon l'agrégateur du Monde cité par Libération, Raphaël Glucksmann est à 10-12 %, derrière David Lisnard (11-14 %), Jean-Luc Mélenchon (16-20 %) et Marine Le Pen (31-35 %).",
-     "sources": [
-      "147ce8e9b234"
-     ]
-    },
-    {
-     "text": "La réponse de Glucksmann : « Merci cher Karim Bouamrane pour ton soutien, ton engagement, ta clarté ! Le rassemblement avance », a-t-il écrit sur X. François Hollande doit, lui, décider fin janvier ou début février s'il se présente, selon BFMTV.",
-     "sources": [
-      "a6258e8aa11d",
-      "9d58c4054608"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-12/Bouamrane%203%20dec%202026.jpg?h=5e35f452&itok=YK3booLx",
-    "source": "LCP",
-    "article_url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-    "article_id": "b65db8b52d7b"
-   },
-   "id": 366,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:55+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.52,
-   "sources": [
-    {
-     "id": "147ce8e9b234",
-     "name": "Libération",
-     "kind": "media",
-     "title": "N’ayant pas réussi à convaincre, Karim Bouamrane retire sa candidature à l’élection présidentielle et se rallie à Raphaël Glucksmann",
-     "url": "https://www.liberation.fr/politique/elections/nayant-pas-reussi-a-convaincre-karim-bouamrane-retire-sa-candidature-a-lelection-presidentielle-et-se-rallie-a-raphael-glucksmann-20261203_LZ2MQOFVEJGVFED375C7IJ4VCM/",
-     "published_at": "2026-12-03T10:09:39+00:00",
-     "snippet": "Le maire socialiste de Saint-Ouen a annoncé ce jeudi 3 décembre sur BFM TV se retirer de la course à la présidentielle. Avec des intentions de vote à 0 % dans les sondages, il se rallie à Raphaël Glucksmann."
-    },
-    {
-     "id": "1673fa237cb0",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : le socialiste Karim Bouamrane retire sa candidature et soutient Raphaël Glucksmann",
-     "url": "https://www.cnews.fr/france/2026-12-03/presidentielle-2027-le-socialiste-karim-bouamrane-retire-sa-candidature-et",
-     "published_at": "2026-12-03T07:41:52+00:00",
-     "snippet": "Le maire de Saint-Ouen, Karim Bouamrane, a annoncé ce jeudi 3 décembre qu’il renonçait à se présenter à l’élection présidentielle, indiquant qu’il soutenait la candidature du vainqueur de la primaire Raphaël Glucksmann. Un candidat de moins dans la course à l’Élysée. Le socialiste Karim Bouamrane a annoncé ce jeudi 3 décembre sur RMC, qu’il renonçait à se présenter à l’ élection présidentielle. 💬 \"Je soutiens Raphaël Glucksmann\" ➡️ Karim Bouamrane, maire PS de Saint-Ouen, annonce retirer sa candidature à la présidentielle https://t.co/gmHSEX7Pkd — RMC (@RMCInfo) December 3, 2026 Le maire de Sa"
-    },
-    {
-     "id": "9d58c4054608",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Présidentielle 2027: Raphaël Glucksmann promet que \"nous allons gagner ensemble\" après le ralliement de Karim Bouamrane",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-raphael-glucksmann-promet-que-nous-allons-gagner-ensemble-apres-le-ralliement-de-karim-bouamrane_AN-202612030468.html",
-     "published_at": "2026-12-03T11:42:01+00:00",
-     "snippet": "Le fondateur de Place publique a remercié Karim Bouamrane après l'annonce du retrait de sa candidature et son appui en vue de l'élection présidentielle de 2027, dans un message partagé sur le réseau social X, ce jeudi 3 décembre."
-    },
-    {
-     "id": "a6258e8aa11d",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Le maire de Saint-Ouen Karim Bouamrane annonce le retrait de sa candidature à l'élection présidentielle et son soutien à Raphaël Glucksmann",
-     "url": "https://www.franceinfo.fr/elections/le-maire-de-saint-ouen-karim-bouamrane-annonce-le-retrait-de-sa-candidature-a-l-election-presidentielle-et-son-soutien-a-raphael-glucksmann_8312481.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-03T10:43:56+00:00",
-     "snippet": "L'édile socialiste sera présent au meeting du candidat du PS et de Place publique dimanche à La Villette, dans le 19e arrondissement de Paris."
-    },
-    {
-     "id": "aa10a1f09cb9",
-     "name": "Public Sénat",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Karim Bouamrane retire sa candidature et rallie Raphaël Glucksmann",
-     "url": "https://www.publicsenat.fr/actualites/politique/presidentielle-2027-karim-bouamrane-retire-sa-candidature-et-rallie-raphael-glucksmann",
-     "published_at": "2026-12-03T09:18:43+00:00",
-     "snippet": "Le maire socialiste de Saint-Ouen, qui s'était lancé en juin comme le candidat « qui fédère » la gauche non mélenchoniste, estime que Raphaël Glucksmann est « le meilleur candidat pour incarner la social-démocratie ». Il appelle les figures de ce courant à lui emboîter le pas."
-    },
-    {
-     "id": "b65db8b52d7b",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Présidentielle 2027: Karim Bouamrane, le maire PS de Saint-Ouen, retire sa candidature et soutient Raphaël Glucksmann",
-     "url": "https://lcp.fr/actualites/presidentielle-2027-karim-bouamrane-le-maire-ps-de-saint-ouen-retire-sa-candidature-et",
-     "published_at": "2026-12-03T11:51:36+00:00",
-     "snippet": "Par Maxence Kagni , le Jeudi 3 décembre 2026 à 09:34 Le maire de Saint-Ouen, Karim Bouamrane (Parti socialiste), qui avait annoncé en juin dernier sa candidature à l'élection présidentielle, a annoncé ce jeudi 3 décembre sur BFMTV qu'il se retirait de la course à l'Elysée au profit de Raphäel Glucksmann, le candidat PS-Place publique. Un candidat de moins dans la longue liste des prétendants à l'Elysée. Le maire socialiste de Saint-Ouen, Karim Bouamrane, a annoncé ce jeudi 3 décembre sur BFMTV qu'il renonçait à sa candidature à l'élection présidentielle au profit de celle de Raphaël Glucksmann"
-    },
-    {
-     "id": "dfbc60b90fd0",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Ce n’est pas une histoire d’ego\"… Karim Bouamrane retire sa candidature et annonce soutenir le socialiste Raphaël Glucksmann",
-     "url": "https://www.midilibre.fr/2026/12/03/presidentielle-2027-ce-nest-pas-une-histoire-dego-karim-bouamrane-retire-sa-candidature-et-annonce-soutenir-le-socialiste-raphael-glucksmann-13684076.php",
-     "published_at": "2026-12-03T09:02:29+00:00",
-     "snippet": "Ce jeudi 3 décembre 2026, Karim Bouamrane a annoncé, sur le plateau de BFMTV, retirer sa candidature. L’élu soutient désormais le candidat socialiste Raphaël Glucksmann pour l’élection présidentielle de 2027."
-    }
-   ]
-  },
-  {
-   "headline": "Bardella pris à partie en Guadeloupe : ce qui s'est passé et les versions qui s'opposent",
-   "chapo": "Le convoi du président du RN a été bloqué par une cinquantaine de manifestants à Pointe-à-Pitre. Le RN parle de « guet-apens », d'autres contestent sa version.",
-   "points": [
-    {
-     "text": "Les faits : jeudi 3 décembre au soir, Jordan Bardella se rendait à la chaîne Guadeloupe La 1ère pour une interview. Une cinquantaine de manifestants, du parti autonomiste local ANG et de LFI, ont encerclé ses voitures, selon CNews.",
-     "sources": [
-      "0c75a219f831"
-     ]
-    },
-    {
-     "text": "Pendant combien de temps ? Environ 40 minutes avant que les gendarmes dégagent la voie avec des gaz lacrymogènes, selon franceinfo. BFMTV évoquait une heure, rapporte L'Indépendant.",
-     "sources": [
-      "9c6bc89a34a5",
-      "56accbf184af"
-     ]
-    },
-    {
-     "text": "Pourquoi ils manifestaient : « M. Bardella n'est pas le bienvenu ici », a dit une porte-parole de l'ANG, opposée à ce que ses « idées dangereuses » trouvent « un quelconque écho » sur l'île, selon CNews.",
-     "sources": [
-      "0c75a219f831"
-     ]
-    },
-    {
-     "text": "La version du RN : Jordan Bardella parle d'un « guet-apens » et de militants qui ont tenté de « briser les vitres » et de « crever les pneus ». Le député RN Yoann Gillet a été visé par des jets d'eau et des projectiles, selon CNews. Une plainte pour violences est envisagée, rapporte L'Indépendant.",
-     "sources": [
-      "0c75a219f831",
-      "56accbf184af"
-     ]
-    },
-    {
-     "text": "Une vidéo qui fait débat : ICI (France Bleu) montre Yoann Gillet écarter violemment une manifestante avant qu'elle lui jette sa bouteille d'eau. Lui dit qu'elle l'avait saisi par le bras. Le député LFI Paul Vannier y voit la preuve que « c'est le député RN qui agresse ».",
-     "sources": [
-      "2c4d3686c1a5"
-     ]
-    },
-    {
-     "text": "Une autre version : selon Le Canard enchaîné, les manifestants étaient surtout des profs, artistes et musiciens qui chantaient avec des casseroles, dont « pas plus d'une dizaine » de LFI.",
-     "sources": [
-      "3dc302bd2c9d"
-     ]
-    },
-    {
-     "text": "Les accusations : Jordan Bardella dénonce des « manquements de la préfecture et de la part de l'État » et met en cause LFI : sans apaisement, « il y aura un drame et ce sera de la responsabilité directe de Jean-Luc Mélenchon », selon Le JDD. Marine Le Pen accuse LFI d'une « stratégie de la tension », rapporte franceinfo.",
-     "sources": [
-      "f3ad27acfb43",
-      "9c6bc89a34a5"
-     ]
-    },
-    {
-     "text": "La phrase de Barrot : le ministre des Affaires étrangères a condamné des comportements « inacceptables », mais demandé si Bardella devait « s'étonner » de « réactions de répulsion », en citant les accusations d'antisémitisme qu'il conteste. Le RN a dénoncé des propos « indignes », selon Le JDD.",
-     "sources": [
-      "2e4f601322c2"
-     ]
-    },
-    {
-     "text": "Pas une première : en 2022, Marine Le Pen avait déjà été chahutée en Guadeloupe, et l'avion de Jean-Marie Le Pen n'avait pas pu se poser en Martinique à la fin des années 1980, rappelle franceinfo.",
-     "sources": [
-      "9c6bc89a34a5"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://www.franceinfo.fr/pictures/woGPpZMbf8fatF2Uft0cqQpI4zU/0x93:7728x4440/432x243/filters:format(jpg)/2026/12/04/6b12518524d93463858471.jpg",
-    "source": "franceinfo",
-    "article_url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bpolitique%5D",
-    "article_id": "9c6bc89a34a5"
-   },
-   "id": 368,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:44+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.52,
-   "sources": [
-    {
-     "id": "0c75a219f831",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Guadeloupe : Jordan Bardella et son équipe agressés par des militants d'ultragauche et des indépendantistes, le RN dénonce un «guet-apens violent»",
-     "url": "https://www.cnews.fr/france/2026-12-04/guadeloupe-jordan-bardella-et-son-equipe-agresses-par-des-militants-dultragauche",
-     "published_at": "2026-12-04T05:55:40+00:00",
-     "snippet": "La venue de Jordan Bardella en Guadeloupe a provoqué de vives tensions jeudi soir à Pointe-à-Pitre. Une cinquantaine de militants d'ultragauche et des indépendantistes ont pris à partie le président du Rassemblement national pour l'empêcher d'accéder aux locaux de Guadeloupe la 1ère, où il devait être interviewé. Jets de projectiles, gaz lacrymogènes... La venue de Jordan Bardella en Guadeloupe a viré à l'affrontement jeudi soir à Pointe-à-Pitre. Vers 18h, une cinquantaine de personnes, des militants du mouvement autonomiste Alyans Nasyonal Gwadloup (ANG) et de La France insoumise (LFI), se so"
-    },
-    {
-     "id": "2c4d3686c1a5",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Le député du Gard Yoann Gillet (RN) au cœur d'une polémique après une bousculade en Guadeloupe",
-     "url": "https://www.ici.fr/occitanie/gard-30/nimes/le-depute-du-gard-yoann-gillet-rn-au-coeur-d-une-polemique-apres-une-bousculade-en-guadeloupe-5647750?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-05T08:04:04+00:00",
-     "snippet": "Il accompagne Jordan Bardella lors d'un déplacement en Guadeloupe, en campagne présidentielle. Le député du Gard Yoann Gillet dénonce depuis jeudi soir une agression \"de militants d'ultra-gauche\", mais il est aussi filmé repoussant fortement une manifestante."
-    },
-    {
-     "id": "2e4f601322c2",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Bardella pris à partie en Guadeloupe : Jean-Noël Barrot condamne les violences… mais met en cause le RN",
-     "url": "https://www.lejdd.fr/politique/bardella-pris-a-partie-en-guadeloupe-jean-noel-barrot-condamne-les-violences-mais-met-en-cause-le-rn-190422",
-     "published_at": "2026-12-04T11:16:49+00:00",
-     "snippet": "Interrogé sur les violences ayant entouré le déplacement de Jordan Bardella en Guadeloupe, Jean-Noël Barrot a condamné des comportements « inacceptables », tout en imputant au RN une responsabilité dans ces « réactions de répulsion ». Des propos vivement contestés par les élus du parti."
-    },
-    {
-     "id": "3dc302bd2c9d",
-     "name": "Le Canard enchaîné",
-     "kind": "media",
-     "title": "Bardella en Guadeloupe Comment le RN accorde ses violents",
-     "url": "https://www.lecanardenchaine.fr/politique/55554-comment-le-rn-accorde-ses-violents",
-     "published_at": "2026-12-04T17:52:00+00:00",
-     "snippet": "Le président du Rassemblement national a-t-il échappé à un « guet-apens » de militants d'extrême gauche, comme l'affirme son parti dans des communiqués ? Selon des témoignages et vidéos recueillis par « Le Canard », ce n’était pas vraiment le cas."
-    },
-    {
-     "id": "56accbf184af",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Présidentielle 2027 : ils auraient tenté de \"briser les vitres et de crever les pneus\"... Le convoi de Jordan Bardella bloqué pendant 40 minutes au milieu de 50 opposants en Guadeloupe",
-     "url": "https://www.lindependant.fr/2026/12/04/presidentielle-2027-ils-auraient-tente-de-briser-les-vitres-et-de-crever-les-pneus-le-convoi-de-jordan-bardella-bloque-pendant-40-minutes-au-milieu-de-13685823.php",
-     "published_at": "2026-12-04T06:55:24+00:00",
-     "snippet": "Jordan Bardella, président du Rassemblement national, a été pris à partie jeudi soir en Guadeloupe par une cinquantaine de manifestants, dont des militants de l'Alyans Nasyonal Gwadloup et de La France insoumise. Son..."
-    },
-    {
-     "id": "9c6bc89a34a5",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Le convoi de Jordan Bardella bloqué en Guadeloupe, le patron du RN dénonce un \"guet-apens\" et dit envisager une plainte \"pour des violences\"",
-     "url": "https://www.franceinfo.fr/politique/jordan-bardella/jordan-bardella-envisage-de-deposer-plainte-pour-des-agressions-physiques-des-violences-apres-le-blocage-de-son-convoi-en-guadeloupe_8313699.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-04T05:53:48+00:00",
-     "snippet": "Le patron du Rassemblement national (RN) s'apprêtait jeudi à donner une interview à la chaîne Guadeloupe la Première, à Pointe-à-Pitre, quand une soixantaine de manifestants s'en sont pris à son convoi."
-    },
-    {
-     "id": "f3ad27acfb43",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Pris à partie en Guadeloupe, Jordan Bardella dénonce les défaillances de l’État et interpelle Mélenchon",
-     "url": "https://www.lejdd.fr/politique/pris-a-partie-en-guadeloupe-jordan-bardella-denonce-les-defaillances-de-letat-et-interpelle-melenchon-190473",
-     "published_at": "2026-12-05T09:16:33+00:00",
-     "snippet": "Au lendemain des violences ayant émaillé son déplacement en Guadeloupe, Jordan Bardella dénonce les « manquements » de l’État et de la préfecture. Le président du RN met également en cause La France insoumise et appelle Jean-Luc Mélenchon à condamner les violences."
-    }
-   ]
-  },
-  {
-   "headline": "À La Villette, Glucksmann lance sa campagne et cible Mélenchon",
-   "chapo": "Le candidat du PS et de Place publique a tenu dimanche 6 décembre à Paris son premier grand meeting. Autour de 10 % dans les sondages, il veut s'imposer face à Jean-Luc Mélenchon et François Hollande.",
-   "points": [
-    {
-     "text": "La salle : 12 000 personnes selon les organisateurs. Jamais depuis le meeting de Benoît Hamon en 2017 un meeting du PS n'avait réuni autant de monde, souligne Le Progrès. Martine Aubry, Bertrand Delanoë et Anne Hidalgo étaient au premier rang.",
-     "sources": [
-      "0eda840157a4"
-     ]
-    },
-    {
-     "text": "L'enjeu : Raphaël Glucksmann fait face à « une double menace », explique LCP : Jean-Luc Mélenchon, qui le devance largement dans les sondages, et François Hollande, qui n'est pas candidat mais reste présent dans la campagne.",
-     "sources": [
-      "01402d35538e"
-     ]
-    },
-    {
-     "text": "Contre le duel annoncé : il refuse « ce second tour suicidaire, fureur contre fureur, meute contre meute, Poutine contre Poutine » entre Marine Le Pen et Jean-Luc Mélenchon. « Si la France tombe à l'extrême droite, alors toute l'Europe tombera », a-t-il dit, selon La Dépêche.",
-     "sources": [
-      "9f4da8c27ea0"
-     ]
-    },
-    {
-     "text": "Les piques à LFI : « Certains ont du mal à prononcer mon nom », a-t-il lancé, visant Jean-Luc Mélenchon, et « un président n'est pas sérieux s'il est complaisant avec la Chine », rapporte Le Figaro.",
-     "sources": [
-      "44cabcec35e5"
-     ]
-    },
-    {
-     "text": "Sur l'antisémitisme : il vise « la gauche qui capitule devant la haine, c'est celle qui n'a que le mot fascisme à la bouche mais clame que l'antisémitisme est résiduel », selon Le Progrès.",
-     "sources": [
-      "0eda840157a4"
-     ]
-    },
-    {
-     "text": "Les institutions : la proportionnelle avant toute dissolution, pour une Assemblée « représentatif des choix du peuple français » (HuffPost), le vote de confiance obligatoire et la fin du 49.3. « Jupiter c'est fini, place au collectif », dit-il (La Dépêche).",
-     "sources": [
-      "d2aeda6569ef",
-      "9f4da8c27ea0"
-     ]
-    },
-    {
-     "text": "L'économie et l'Europe : il promet « l'état d'urgence industrielle », d'assumer « le bras de fer avec Pékin » et un « pacte de souveraineté » européen avec l'extension du parapluie nucléaire français, selon Midi Libre.",
-     "sources": [
-      "1dad918a2ab0"
-     ]
-    },
-    {
-     "text": "Son « ennemi » : le « capitalisme algorithmique », en référence aux grandes plateformes, paraphrasant François Hollande qui désignait la finance en 2012, note Le Progrès.",
-     "sources": [
-      "0eda840157a4",
-      "1dad918a2ab0"
-     ]
-    },
-    {
-     "text": "Le message aux militants : en réponse à LFI, il leur demande : « n'annulez pas vos dîners de famille, ayez des discussions animées et enjouées, lâchez vos téléphones », rapporte Le Figaro.",
-     "sources": [
-      "44cabcec35e5"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-12/Meeting%20de%20R.Glucksmann%20au%20Paris%20Event%20Center%2C%20le%206%20d%C3%A9cembre%202026.jpeg?h=08b866d1&itok=EXsIjLVk",
-    "source": "LCP",
-    "article_url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-    "article_id": "01402d35538e"
-   },
-   "id": 370,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:33+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.01,
-   "sources": [
-    {
-     "id": "01402d35538e",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Lors de son premier grand meeting parisien, Raphaël Glucksmann se rêve en recours d'un \"second tour suicidaire\" entre Mélenchon et Le Pen",
-     "url": "https://lcp.fr/actualites/lors-de-son-premier-grand-meeting-parisien-raphael-glucksmann-se-reve-en-recours-d-un",
-     "published_at": "2026-12-06T18:03:19+00:00",
-     "snippet": "Par Soizic BONVARLET , le Dimanche 6 décembre 2026 à 18:56 Raphaël Glucksmann a tenu son premier grand meeting de campagne, ce dimanche 6 décembre à Paris. L'occasion de faire montre du rassemblement de la famille socialiste derrière lui, et de défier Jean-Luc Mélenchon et Marine Le Pen, donnés à ce stade finalistes de l'élection présidentielle, fustigeant \"un second tour suicidaire\". Près de deux mois après sa victoire à la primaire sociale-démocrate , c'était un rendez-vous décisif pour Raphaël Glucksmann afin d'asseoir définitivement sa candidature à l'élection présidentielle. Alors que ses"
-    },
-    {
-     "id": "0eda840157a4",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Présidentielle 2027. « La République, c’est nous ! » : face à 12 000 personnes, Raphaël Glucksmann montre sa gauche",
-     "url": "https://www.leprogres.fr/elections/2026/12/06/si-la-france-tombe-a-l-extreme-droite-toute-l-europe-tombera-avertit-glucksmann",
-     "published_at": "2026-12-06T17:49:00+00:00",
-     "snippet": "Le candidat de la gauche sociale-démocrate a réuni plus de 10 000 personnes à Paris et promis d’être la surprise de cette élection présidentielle, attaquant sans le nommer son rival Jean-Luc Mélenchon."
-    },
-    {
-     "id": "1dad918a2ab0",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Bras de fer avec Pékin\" et parapluie nucléaire européen, Raphaël Glucksmann lance sa campagne à Paris",
-     "url": "https://www.midilibre.fr/2026/12/06/presidentielle-2027-bras-de-fer-avec-pekin-et-parapluie-nucleaire-europeen-raphael-glucksmann-lance-sa-campagne-a-paris-13689528.php",
-     "published_at": "2026-12-06T17:31:36+00:00",
-     "snippet": "Raphaël Glucksmann, candidat de Place Publique, a tenu son premier grand meeting à Paris, dimanche 6 octobre. Il a promis de proclamer \"l’état d’urgence industrielle\" s’il est élu président, et de s’opposer fermement..."
-    },
-    {
-     "id": "44cabcec35e5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "«Certains ont du mal à prononcer mon nom», raille Raphaël Glucksmann lors de son premier meeting à Paris, visant Jean-Luc Mélenchon",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/certains-ont-du-mal-a-prononcer-mon-nom-raille-raphael-glucksmann-lors-de-son-premier-meeting-a-paris-visant-jean-luc-melenchon-20261206",
-     "published_at": "2026-12-06T17:25:58+00:00",
-     "snippet": "Porte de la Villette, le candidat à la présidentielle a rassemblé ses militants pour un premier meeting où il a dévoilé sa vision politique, et lancé de multiples piques au leader de la France Insoumise."
-    },
-    {
-     "id": "9f4da8c27ea0",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : à Paris, Raphaël Glucksmann dénonce un \"second tour suicidaire\" entre Marine Le Pen et Jean-Luc Mélenchon",
-     "url": "https://www.ladepeche.fr/2026/12/06/presidentielle-2027-a-paris-raphael-glucksmann-denonce-un-second-tour-suicidaire-entre-marine-le-pen-et-jean-luc-melenchon-13689488.php",
-     "published_at": "2026-12-06T17:36:30+00:00",
-     "snippet": "Pour son premier grand meeting de campagne, dimanche 6 décembre à Paris, le candidat social-démocrate a multiplié les attaques contre l'extrême droite et La France Insoumise, tout en tentant de convaincre qu'une autre..."
-    },
-    {
-     "id": "d2aeda6569ef",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Glucksmann a surtout ciblé Mélenchon pour son premier meeting, même avec cette promesse",
-     "url": "https://www.huffingtonpost.fr/politique/article/glucksmann-a-surtout-cible-melenchon-pour-son-premier-meeting-meme-avec-cette-promesse_370430.html",
-     "published_at": "2026-12-06T17:37:09+00:00",
-     "snippet": "Le candidat social-démocrate a réuni 12 000 militants (selon les organisateurs) pour son premier meeting de campagne à Paris."
-    }
-   ]
-  },
-  {
-   "headline": "Lisnard rallie deux macronistes et rattrape Mélenchon dans un sondage",
-   "chapo": "Le maire de Cannes, candidat Nouvelle Énergie, a reçu dimanche 6 décembre le soutien de deux députés du groupe de Gabriel Attal. Un sondage le place au niveau de Jean-Luc Mélenchon au premier tour.",
-   "points": [
-    {
-     "text": "Le ralliement : l'ancien ministre du Logement Guillaume Kasbarian quitte Renaissance pour soutenir David Lisnard. « Je vais tirer les conséquences de ce soutien en quittant Renaissance », dit-il au Figaro, cité par franceinfo.",
-     "sources": [
-      "ff94d5075d42"
-     ]
-    },
-    {
-     "text": "Ses raisons : David Lisnard « porte un projet authentiquement libéral et réformateur ». « David Lisnard peut les unir dans le respect de leurs différences, c'est une opportunité historique qu'il ne faut pas rater », ajoute-t-il, selon CNews.",
-     "sources": [
-      "48abd1042bc5"
-     ]
-    },
-    {
-     "text": "Un deuxième député : Nicolas Metzdorf, élu de Nouvelle-Calédonie, le rejoint aussi. « Gabriel Attal est un gars génial, un vrai talent, mais son barycentre est plus à gauche que le mien », explique-t-il au JDD, cité par franceinfo.",
-     "sources": [
-      "ff94d5075d42"
-     ]
-    },
-    {
-     "text": "Le désaccord avec Attal : Guillaume Kasbarian critique sa volonté de bâtir une large coalition, de la gauche à la droite, pour faire barrage au RN, rapporte Midi Libre. Il sera au meeting de David Lisnard à Lyon le 13 décembre.",
-     "sources": [
-      "389d4764ac95"
-     ]
-    },
-    {
-     "text": "Le sondage : selon Toluna Harris Interactive pour RTL, M6 et L'Express, David Lisnard obtient 16 à 18 % au premier tour, presque au niveau de Jean-Luc Mélenchon (17 à 18 %). Marine Le Pen reste largement en tête (31 à 33 %), selon La Dépêche.",
-     "sources": [
-      "f0f6fbb21131"
-     ]
-    },
-    {
-     "text": "Le second tour : il ferait jeu égal avec Marine Le Pen, une première pour un candidat dans cette enquête. Il n'était testé qu'à 7 % il y a deux mois. Édouard Philippe est à 6 à 8 %, Gabriel Attal à 5 à 6 %, Bruno Retailleau à 3 à 5 %, note La Dépêche.",
-     "sources": [
-      "f0f6fbb21131"
-     ]
-    },
-    {
-     "text": "La critique de Bayrou : sur BFM TV, l'ancien Premier ministre dénonce une « volonté de destruction de la sécurité sociale, de l'éducation nationale, du droit du travail ». Selon lui, la France « ne se laissera pas entraîner dans ce qu'ils appellent l'ultralibéralisme », rapporte Libération.",
-     "sources": [
-      "38e6d05ad5d4"
-     ]
-    },
-    {
-     "text": "Le débat demandé : 187 parlementaires de droite et du centre veulent un débat entre Édouard Philippe, Gabriel Attal, Bruno Retailleau et David Lisnard. Les trois premiers ont dit oui, David Lisnard n'avait pas répondu dimanche, selon ICI.",
-     "sources": [
-      "3429ea7bd079"
-     ]
-    },
-    {
-     "text": "Le blocage : Édouard Philippe refuse une primaire, ce qui entraîne le refus de David Lisnard de débattre sans cette sélection, explique ICI. Lundi, un dîner chez Gérard Larcher n'avait pas permis de s'accorder sur un mode de « départage ».",
-     "sources": [
-      "3429ea7bd079"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://www.franceinfo.fr/pictures/Vw8fADhpEoHeqxPzpsro_2DuUCo/0x0:1672x940/432x243/filters:format(jpg)/2026/12/06/6b1521a43ba39181140941.png",
-    "source": "franceinfo",
-    "article_url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D",
-    "article_id": "ff94d5075d42"
-   },
-   "id": 371,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:27+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.01,
-   "sources": [
-    {
-     "id": "3429ea7bd079",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Présidentielle : Édouard Philippe, Gabriel Attal et Bruno Retailleau d'accord pour un débat, silence de David Lisnard",
-     "url": "https://www.ici.fr/infos/politique/presidentielle-edouard-philippe-gabriel-attal-et-bruno-retailleau-d-accord-pour-un-debat-silence-de-david-lisnard-9001068?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-06T10:08:43+00:00",
-     "snippet": "Un débat des candidats de la droite à l'élection présidentielle se profile : Édouard Philippe, Gabriel Attal et Bruno Retailleau ont donné leur accord ce dimanche selon franceinfo. En revanche, David Lisnard n'a pas répondu à la demande de 200 parlementaires dans La Tribune Dimanche."
-    },
-    {
-     "id": "389d4764ac95",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : un ancien ministre et un député… Porté par les sondages, David Lisnard attire de nouveaux soutiens issus de la macronie",
-     "url": "https://www.midilibre.fr/2026/12/06/presidentielle-2027-un-ancien-ministre-et-un-depute-porte-par-les-sondages-david-lisnard-attire-de-nouveaux-soutiens-issus-de-la-macronie-13689150.php",
-     "published_at": "2026-12-06T11:08:06+00:00",
-     "snippet": "David Lisnard reçoit le soutien de Guillaume Kasbarian et de Nicolas Metzdorf en vue de la présidentielle de 2027. L’ancien ministre du Logement quitte Renaissance pour Nouvelle Énergie et participera au meeting du..."
-    },
-    {
-     "id": "38e6d05ad5d4",
-     "name": "Libération",
-     "kind": "media",
-     "title": "«Désordre» et «destruction» : François Bayrou attaque le programme de David Lisnard",
-     "url": "https://www.liberation.fr/politique/elections/desordre-et-destruction-francois-bayrou-attaque-le-programme-de-david-lisnard-20261206_H2N2K5CXHVFG5BMRK6UH6XTNJU/",
-     "published_at": "2026-12-06T15:47:21+00:00",
-     "snippet": "L’ex-Premier ministre d’Emmanuel Macron a vivement critiqué sur BFM TV, ce dimanche 6 décembre, le projet du candidat de droite, symbole de «l’ultralibéralisme»."
-    },
-    {
-     "id": "48abd1042bc5",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : l'ex-ministre macroniste Guillaume Kasbarian annonce soutenir David Lisnard",
-     "url": "https://www.cnews.fr/france/2026-12-06/presidentielle-2027-lex-ministre-macroniste-guillaume-kasbarian-annonce-soutenir",
-     "published_at": "2026-12-06T10:37:28+00:00",
-     "snippet": "Proche de Gabriel Attal, l’ancien ministre macroniste Guillaume Kasbarian a pourtant annoncé ce dimanche 6 décembre qu’il allait soutenir la candidature de David Lisnard pour la présidentielle 2027. Une défection de taille pour l’ancien Premier ministre. Dans un entretien accordé au Figaro ce dimanche 6 décembre, l’ancien ministre du Logement de Gabriel Attal, Guillaume Kasbarian, a annoncé qu’il ne le soutiendrait pas pour la présidentielle, lui préférant un autre candidat. Je suis convaincu que le libéralisme n’est pas fongible dans le socialisme. @davidlisnard porte un projet authentiquemen"
-    },
-    {
-     "id": "f0f6fbb21131",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard donné à égalité au second tour face à Marine Le Pen dans un sondage",
-     "url": "https://www.ladepeche.fr/2026/12/06/presidentielle-2027-david-lisnard-donne-a-egalite-au-second-tour-face-a-marine-le-pen-dans-un-sondage-13689301.php",
-     "published_at": "2026-12-06T15:23:12+00:00",
-     "snippet": "David Lisnard, maire de Cannes, progresse dans les sondages pour la présidentielle 2027, atteignant le même niveau que Jean-Luc Mélenchon au premier tour avec 16 à 18 % des intentions de vote. Selon une enquête Toluna..."
-    },
-    {
-     "id": "ff94d5075d42",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Deux députés macronistes annoncent soutenir la candidature à la présidentielle de David Lisnard plutôt que celle de Gabriel Attal, président de leur groupe à l'Assemblée",
-     "url": "https://www.franceinfo.fr/elections/presidentielle-2027-deux-deputes-macronistes-annoncent-soutenir-david-lisnard-plutot-que-gabriel-attal-le-president-de-leur-groupe_8316876.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-06T09:34:07+00:00",
-     "snippet": "L'ancien ministre Guillaume Kasbarian et le député néo-calédonien David Metzdorf annoncent, dans deux interviews, qu'ils vont soutenir le candidat de Nouvelle Energie plutôt que celui de leur famille politique."
-    }
-   ]
-  },
-  {
-   "headline": "Le Pen saura-t-elle avant le premier tour si sa condamnation est définitive ?",
-   "chapo": "Jusqu'ici, on ignorait si la justice trancherait l'affaire des assistants parlementaires du FN avant ou après la présidentielle. Jeudi 10 décembre, la Cour de cassation a donné une date : la décision pourrait tomber début avril, deux semaines avant le premier tour. Les électeurs sauraient alors, avant de voter, si la condamnation de la candidate du RN devient définitive.",
-   "points": [
-    {
-     "text": "Ce qui change : l'entourage de Marine Le Pen misait sur la complexité du dossier pour une décision après le scrutin. Le calendrier annoncé jeudi rend désormais possible une décision avant la présidentielle, explique Le JDD. La Cour s'était engagée à trancher avant, pour que l'affaire soit « définitivement jugée ou renvoyée » devant une cour d'appel au moment où les électeurs voteront, rappelle La Dépêche.",
-     "sources": [
-      "351d873511cf",
-      "86fe8b47bebb"
-     ]
-    },
-    {
-     "text": "L'affaire : la justice reproche au parti d'avoir utilisé des fonds du Parlement européen pour rémunérer des assistants parlementaires qui travaillaient en réalité pour le Front national, devenu Rassemblement national, rappelle La Dépêche.",
-     "sources": [
-      "86fe8b47bebb"
-     ]
-    },
-    {
-     "text": "La condamnation : en appel, le 7 juillet, Marine Le Pen a été condamnée à trois ans de prison, dont un an ferme sous bracelet électronique, à 100 000 euros d'amende et à 45 mois d'inéligibilité, dont 30 avec sursis, rappelle Le JDD.",
-     "sources": [
-      "351d873511cf"
-     ]
-    },
-    {
-     "text": "Pourquoi elle peut être candidate : son inéligibilité, réduite en appel, sera déjà purgée au moment de l'élection, précise franceinfo. Et sa peine est suspendue par son pourvoi en cassation, ce qui lui permet de faire campagne librement, ajoute Le HuffPost.",
-     "sources": [
-      "910536847ed2",
-      "b73acb304ee9"
-     ]
-    },
-    {
-     "text": "Le rôle de la Cour de cassation : la plus haute juridiction de l'ordre judiciaire décidera si la décision de la cour d'appel doit être cassée ou si les pourvois doivent être rejetés, explique LCP. En cas de cassation, l'affaire peut être renvoyée devant une cour d'appel, précise La Dépêche.",
-     "sources": [
-      "4da67ab5347c",
-      "86fe8b47bebb"
-     ]
-    },
-    {
-     "text": "Le calendrier : après l'audience du 4 mars, la décision serait rendue environ quatre semaines plus tard, soit début avril, avant le premier tour prévu le 18 avril, selon LCP.",
-     "sources": [
-      "4da67ab5347c"
-     ]
-    },
-    {
-     "text": "Le grain de sable, les QPC : ces questions prioritaires de constitutionnalité, déposées par la défense, demandent si une loi appliquée est conforme à la Constitution. Le 16 décembre, les juges diront si elles sont « nouvelle ou sérieuse ». Si l'une est transmise au Conseil constitutionnel, il aura trois mois pour trancher et l'audience glisserait au « début du mois de juin 2027 », après la présidentielle, selon Le HuffPost.",
-     "sources": [
-      "b73acb304ee9"
-     ]
-    },
-    {
-     "text": "L'avis du parquet : le parquet général de la Cour de cassation a préconisé de ne pas transmettre les QPC au Conseil constitutionnel, rapporte franceinfo. La Cour n'est pas tenue de suivre cet avis, note L'Humanité.",
-     "sources": [
-      "910536847ed2",
-      "2b333d1855b1"
-     ]
-    },
-    {
-     "text": "Les options de Marine Le Pen : elle pourrait retirer son pourvoi avant la décision. Selon une analyse publiée dans Le Monde, une cassation pourrait faire renaître l'inéligibilité avec exécution provisoire prononcée en première instance, une interprétation contestée par son camp, rapporte Le JDD.",
-     "sources": [
-      "351d873511cf"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "image": {
-    "url": "https://resize-lejdd.lanmedia.fr/var/jdd/public/styles/paysage/public/media/image/2026/12/11/10/sipa_sipahub60258380_000050.jpg?VersionId=8bBcluXuHD5xmFfa22JQ1qcCGqbcGJIu",
-    "source": "Le JDD",
-    "article_url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-pourrait-etre-fixee-sur-son-sort-judiciaire-debut-avril-191073",
-    "article_id": "351d873511cf"
-   },
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "id": 374,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-16T18:41:06+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.01,
-   "sources": [
-    {
-     "id": "2b333d1855b1",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Procès RN : l’examen du pourvoi de Le Pen pourrait se tenir le 4 mars, avec une décision avant la présidentielle",
-     "url": "https://www.humanite.fr/politique/marine-le-pen/proces-rn-lexamen-du-pourvoi-de-le-pen-pourrait-se-tenir-le-4-mars-avec-une-decision-avant-la-presidentielle-2",
-     "published_at": "2026-12-10T19:58:01+00:00",
-     "snippet": "L’examen des pourvois en cassation de Marine Le Pen et ses coprévenus dans l’affaire des assistants parlementaires du Front national « devrait se tenir » le 4 mars 2027 avec une décision rendue avant la présidentielle, si aucune suite n’est donnée la semaine prochaine aux QPC déposées, a annoncé jeudi la Cour de cassation."
-    },
-    {
-     "id": "351d873511cf",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Marine Le Pen pourrait être fixée sur son sort judiciaire début avril",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-pourrait-etre-fixee-sur-son-sort-judiciaire-debut-avril-191073",
-     "published_at": "2026-12-11T09:51:45+00:00",
-     "snippet": "La Cour de cassation envisage d’examiner le pourvoi de Marine Le Pen le 4 mars 2027, avec une décision attendue au plus tard début avril. Mais l’examen de questions prioritaires de constitutionnalité, mercredi 16 décembre, pourrait repousser cette échéance après la présidentielle."
-    },
-    {
-     "id": "4da67ab5347c",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Procès du RN: Marine Le Pen pourrait être fixée sur son pourvoi début avril, selon la Cour de cassation",
-     "url": "https://lcp.fr/actualites/proces-du-rn-marine-le-pen-pourrait-etre-fixee-sur-son-pourvoi-debut-avril-selon-la-cour",
-     "published_at": "2026-12-11T11:25:58+00:00",
-     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 08:52 Dans un communiqué publié ce jeudi 10 décembre, la Cour de cassation indique que l'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national pourrait se tenir le 4 mars 2027. Dans cette hypothèse, la candidate du Rassemblement national à l'élection présidentielle serait ensuite fixée sur son sort environ un mois plus tard, début avril, à quelques encablures du premier tour. C'est un agenda judiciaire à tiroirs que la Cour de cassation a dévoilé ce jeudi soir, dépendant encore de plusieurs scénari"
-    },
-    {
-     "id": "86fe8b47bebb",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Procès du RN : l'examen du pourvoi de Marine Le Pen \"devrait se tenir\" le 4 mars 2027... juste avant l'élection présidentielle",
-     "url": "https://www.ladepeche.fr/2026/12/10/proces-du-rn-lexamen-du-pourvoi-de-marine-le-pen-devrait-se-tenir-le-4-mars-2027-juste-avant-lelection-presidentielle-13696635.php",
-     "published_at": "2026-12-10T21:45:49+00:00",
-     "snippet": "Selon la Cour de cassation, l'examen des pourvois de Marine Le Pen et de ses coprévenus dans l'affaire des assistants parlementaires du Front national pourrait se tenir le 4 mars 2027, peu avant l'élection..."
-    },
-    {
-     "id": "910536847ed2",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "L'examen du pourvoi de Marine Le Pen dans l'affaire des assistants parlementaires du Front national \"devrait se tenir\" le 4 mars, selon la Cour de cassation",
-     "url": "https://www.franceinfo.fr/politique/front-national/affaire-des-assistants-fn-au-parlement-europeen/l-examen-du-pourvoi-de-marine-le-pen-dans-l-affaire-des-assistants-parlementaires-du-front-national-devrait-se-tenir-le-4-mars-selon-la-cour-de-cassation_8324142.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-10T19:29:00+00:00",
-     "snippet": "Cette date sera retenue si aucune question prioritaire de constitutionnalité n'est transmise au Conseil constitutionnel la semaine prochaine à l'issue de l'audience dédiée."
-    },
-    {
-     "id": "b73acb304ee9",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Marine Le Pen connaît la date de l’examen de son pourvoi en cassation, à un détail près",
-     "url": "https://www.huffingtonpost.fr/politique/article/marine-le-pen-connait-la-date-de-l-examen-de-son-pourvoi-en-cassation-a-un-detail-pres_372275.html",
-     "published_at": "2026-12-10T19:48:42+00:00",
-     "snippet": "L’examen du pourvoi en cassation de Marine Le Pen « devrait se tenir » le 4 mars 2027. Mais seulement si aucune suite n’est donnée la semaine prochaine aux QPC déposées."
-    }
-   ]
-  },
-  {
-   "headline": "Budget 2027 : 4 800 postes supprimés dans l'État pour trouver 4 milliards de plus",
-   "chapo": "Pour tenir un déficit public à 5 % du PIB en 2027, Sébastien Lecornu a annoncé jeudi 4 milliards d'euros d'économies supplémentaires. Samedi, le ministre de l'Économie Roland Lescure a précisé dans Le Parisien qui paiera : « plus de la moitié » reposera sur l'État et ses agences, avec 4 800 suppressions de postes. Les sénateurs de droite et du centre dénoncent un « matraquage fiscal ».",
-   "points": [
-    {
-     "text": "Pourquoi 4 milliards de plus : le gouvernement a revu sa prévision de croissance à 0,5 % en 2027, contre 1 % auparavant, explique LCP. Avec moins de croissance, il y a moins de recettes. Pour garder le cap d'un déficit à 5 % du PIB, l'effort total passe de 54 à 58 milliards d'euros. Les concessions faites à l'automne, notamment pour la jeunesse, ont aussi rendu la copie initiale caduque, selon Le Dauphiné libéré.",
-     "sources": [
-      "fd8406e1471c",
-      "9ed889dff1b9"
-     ]
-    },
-    {
-     "text": "Qui paie : « Plus de la moitié de l'effort de 4 milliards reposera sur l'État et ses opérateurs », a déclaré Roland Lescure au Parisien. Les opérateurs sont les agences et établissements publics financés par l'État. Au total, l'effort sur les dépenses de l'État atteindrait « 11 milliards d'euros ».",
-     "sources": [
-      "bc39ca863257",
-      "e7f354047077",
-      "7895430d7543"
-     ]
-    },
-    {
-     "text": "Les postes supprimés : 1 800 dans les administrations centrales des ministères et 3 000 chez les opérateurs, contre respectivement 800 et 1 200 dans le projet d'octobre. Tous les ministères sont concernés, sauf ceux qui ont connu des « crises structurelles » cette année, comme l'Éducation nationale, l'Enseignement supérieur et l'Agriculture.",
-     "sources": [
-      "95618c31c593",
-      "e7f354047077"
-     ]
-    },
-    {
-     "text": "Les recettes en plus : la surtaxe sur les bénéfices des grandes entreprises rapporterait 700 millions d'euros de plus que prévu, soit 5,7 milliards au lieu de 5. C'est moins qu'en 2026, où elle rapportait environ 7 milliards, précisent Le Républicain lorrain et Europe 1. Roland Lescure n'exclut pas non plus de prélever 3,3 milliards sur les avoirs en déshérence gérés par la Caisse des dépôts, une idée du Sénat.",
-     "sources": [
-      "1d1aac24d352",
-      "4f38dfbbd7a2",
-      "1f85fe32f6b5"
-     ]
-    },
-    {
-     "text": "Ce qui change pour les familles : Sébastien Lecornu a annoncé jeudi que les dons familiaux exonérés d'impôt pourront monter à 70 000 euros, contre 31 865 euros aujourd'hui, et que la limite d'âge de 80 ans pour donner sera supprimée. Le prêt à taux zéro sera ouvert aux moins de 35 ans qui achètent dans l'ancien, y compris en zone tendue, selon LCP.",
-     "sources": [
-      "fd8406e1471c"
-     ]
-    },
-    {
-     "text": "La critique du Sénat : Mathieu Darnaud (LR) et Hervé Marseille (Union centriste), qui dirigent la majorité sénatoriale, dénoncent un budget marqué par « un manque d'ambition, un pilotage à vue et un matraquage fiscal ». Ils visent la contribution de « 5,4 milliards » demandée aux collectivités et la hausse de la surtaxe. Ils accusent le gouvernement d'avoir « délibérément sacrifié » le travail du Sénat, rapporte Europe 1.",
-     "sources": [
-      "4f38dfbbd7a2"
-     ]
-    },
-    {
-     "text": "Ce que le gouvernement a repris du Sénat : la hausse de la CSG sur les allocations chômage, chiffrée à 300 millions d'euros, et une réduction d'impôt pour les frais de scolarité des enfants au collège, au lycée ou dans le supérieur, selon Europe 1.",
-     "sources": [
-      "4f38dfbbd7a2"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : le détail des économies sur les dépenses doit être dévoilé d'ici lundi. Le même jour, de nouvelles motions de censure seront examinées. Si elles échouent, Sébastien Lecornu devrait utiliser deux nouveaux 49.3 pour une adoption définitive espérée le 18 décembre, selon Europe 1 et Le Dauphiné libéré.",
-     "sources": [
-      "4f38dfbbd7a2",
-      "9ed889dff1b9"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 5
-   },
-   "image": {
-    "url": "https://lcp.fr/sites/lcp.fr/files/styles/rss/public/2026-08/AFP__20260722__HL_CSCHMITT_3240100__v1__HighRes__FrancePoliticsGovernmentMinistersEl.jpg?h=f184258e&itok=p6K0xWX9",
-    "source": "LCP",
-    "article_url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
-    "article_id": "fd8406e1471c"
-   },
-   "id": 377,
-   "section": "institutions",
-   "reviewed_at": "2026-12-16T18:40:56+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.68,
-   "sources": [
-    {
-     "id": "1d1aac24d352",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
-     "url": "https://www.republicain-lorrain.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
-     "published_at": "2026-12-12T19:47:00+00:00",
-     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
-    },
-    {
-     "id": "1f85fe32f6b5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Budget 2027 : le gouvernement vise 700 millions d’euros supplémentaires de surtaxe sur les grandes entreprises pour tenir le déficit",
-     "url": "https://www.leparisien.fr/politique/budget-2027-le-gouvernement-vise-700-millions-deuros-supplementaires-de-surtaxe-sur-les-grandes-entreprises-pour-tenir-le-deficit-11-12-2026-IPFD7TXA25GNDOLS4XDYJ6E454.php",
-     "published_at": "2026-12-11T21:10:16+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "4f38dfbbd7a2",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Budget : les chefs de la majorité sénatoriale fustigent les premiers arbitrages de Lecornu",
-     "url": "https://www.europe1.fr/politique/budget-les-chefs-de-la-majorite-senatoriale-fustigent-les-premiers-arbitrages-de-lecornu-1256762?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-12T13:49:00+00:00",
-     "snippet": "Les chefs de la majorité sénatoriale dénoncent un « matraquage fiscal » dans les premiers arbitrages du budget 2027. Mathieu Darnaud et Hervé Marseille accusent le gouvernement de sacrifier le travail du Sénat et espèrent encore peser sur les dernières décisions concernant les dépenses de l'État. Les chefs de la majorité sénatoriale ont sévèrement critiqué les premiers arbitrages budgétaires du gouvernement, - un « matraquage fiscal sur les ménages, les entreprises et les collectivités » -, espérant peser dans les dernières décisions à venir dans les prochains jours sur les réductions de dépen"
-    },
-    {
-     "id": "7895430d7543",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Déficit à 5 %, fiscalité des retraités, pouvoir d’achat… Roland Lescure défend les compromis du budget 2027",
-     "url": "https://www.leparisien.fr/economie/roland-lescure-un-nouveau-gouvernement-pourra-revenir-sur-ce-budget-12-12-2026-D532BUWA3FBRTN46QEM4PSXB3A.php",
-     "published_at": "2026-12-12T19:55:53+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "95618c31c593",
-     "name": "L'Est républicain",
-     "kind": "media",
-     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
-     "url": "https://www.estrepublicain.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
-     "published_at": "2026-12-12T19:47:00+00:00",
-     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
-    },
-    {
-     "id": "9ed889dff1b9",
-     "name": "Le Dauphiné libéré",
-     "kind": "media",
-     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
-     "url": "https://www.ledauphine.com/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
-     "published_at": "2026-12-12T19:47:00+00:00",
-     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
-    },
-    {
-     "id": "bc39ca863257",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Budget 2027. Le ministre de l'Economie annonce des suppressions de poste dans l'administration et les opérateurs de l’État",
-     "url": "https://www.leprogres.fr/economie/2026/12/12/le-ministre-de-l-economie-annonce-des-suppressions-de-poste-dans-l-administration-et-les-operateurs-de-l-etat",
-     "published_at": "2026-12-12T19:47:00+00:00",
-     "snippet": "Tous les ministères seront concernés, a précisé Roland Lescure, « à l'exception de ceux qui ont connu des crises structurelles cette année », à l'instar de l'Enseignement supérieur, l’Éducation nationale, et l'Agriculture."
-    },
-    {
-     "id": "e7f354047077",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Budget 2027 : l’Etat et ses opérateurs assumeront « plus de la moitié » de l’effort supplémentaire de 4 milliards d’euros, annonce le ministre de l’économie, Roland Lescure",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/12/budget-2027-l-etat-et-ses-operateurs-assumeront-plus-de-la-moitie-de-l-effort-supplementaire-de-4-milliards-d-euros-annonce-le-ministre-de-l-economie-roland-lescure_6821203_823448.html",
-     "published_at": "2026-12-12T20:05:45+00:00",
-     "snippet": "Tous les ministères seront concernés, a précisé le ministre au « Parisien », « à l’exception de ceux qui ont connu des crises structurelles cette année », à l’instar de l’enseignement supérieur, l’éducation nationale, et l’agriculture."
-    },
-    {
-     "id": "fd8406e1471c",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Budget 2027: Sébastien Lecornu prévoit un effort supplémentaire de quatre milliards d'euros d'économies",
-     "url": "https://lcp.fr/actualites/budget-2027-sebastien-lecornu-prevoit-un-effort-supplementaire-de-quatre-milliards-d",
-     "published_at": "2026-12-11T11:25:58+00:00",
-     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 09:33 Alors que le marathon budgétaire entre dans sa phase décisive, le Premier ministre estime nécessaire de réaliser un effort supplémentaire de quatre milliards d'euros d'économies. Sébastien Lecornu souhaite en parallèle faciliter les dons familiaux et étendre l'accès aux prêts à taux zéro. C'est le moment des derniers ajustements budgétaires. Sébastien Lecornu a réuni son gouvernement en séminaire, ce vendredi 11 décembre au matin, avant une journée décisive à l'Assemblée nationale . L'objectif ? \"Écarter durablement toute perspective d"
-    }
-   ]
-  },
-  {
-   "headline": "Budget de la Sécu : les deux motions de censure rejetées, Lecornu dégaine un nouveau 49.3",
-   "chapo": "L'Assemblée nationale a rejeté vendredi 11 décembre les deux motions de censure de la gauche. Le gouvernement de Sébastien Lecornu reste en place, mais le budget de l'État pourrait le menacer.",
-   "points": [
-    {
-     "text": "Le mécanisme : mardi, Sébastien Lecornu a utilisé l'article 49.3 pour faire passer, sans vote, le premier volet du budget de la Sécurité sociale. Il a ainsi engagé la responsabilité du gouvernement, explique CNews. Les oppositions peuvent alors répondre par une motion de censure.",
-     "sources": [
-      "83810cc48487"
-     ]
-    },
-    {
-     "text": "Le seuil : pour renverser le gouvernement, une motion devait réunir 288 voix, soit la majorité absolue des sièges actuellement pourvus, précise LCP.",
-     "sources": [
-      "de0a49b6f1b4"
-     ]
-    },
-    {
-     "text": "Les résultats : la motion de LFI, des Écologistes et des communistes a obtenu 125 voix, celle des socialistes 172. Cinq députés socialistes sur 67 ont aussi voté la première, détaille Le Progrès.",
-     "sources": [
-      "1c5c4e89b0d6"
-     ]
-    },
-    {
-     "text": "Pourquoi deux motions : à quelques mois de la présidentielle, les socialistes ont déposé leur propre texte, tandis que les autres groupes de gauche ont fait front commun, explique LCP. Les deux textes n'avancent pas les mêmes arguments.",
-     "sources": [
-      "791c839fc553"
-     ]
-    },
-    {
-     "text": "Le choix du RN : il n'a pas voté la censure après avoir obtenu la réindexation complète des pensions sur l'inflation. « Nous avons obtenu l'indexation des retraites, c'était notre ligne rouge », a dit le député RN Jean-Philippe Tanguy, selon CNews.",
-     "sources": [
-      "3dbf19a811bf"
-     ]
-    },
-    {
-     "text": "La gauche : « Vous devez votre survie à la complicité du Rassemblement national », a lancé Mathilde Panot (LFI) au gouvernement, selon Le HuffPost. Sandrine Rousseau (Écologistes) a dénoncé un « naufrage » en « fin de règne ».",
-     "sources": [
-      "a61a8c83f5a2"
-     ]
-    },
-    {
-     "text": "Le gouvernement : Sébastien Lecornu a démenti un budget « austéritaire ». « La crise est à cette heure écartée. (...) Mais le chemin de crête est fragile », a-t-il prévenu, selon LCP.",
-     "sources": [
-      "de0a49b6f1b4"
-     ]
-    },
-    {
-     "text": "Et maintenant : le Premier ministre a aussitôt annoncé un nouveau 49.3 sur la partie « recettes », nécessaire pour que le budget de la Sécu poursuive son chemin, rapporte LCP.",
-     "sources": [
-      "de0a49b6f1b4"
-     ]
-    },
-    {
-     "text": "La prochaine menace : le budget de l'État. Le RN conteste l'abaissement à 1 000 euros, contre 4 439 euros aujourd'hui, du plafond de l'abattement fiscal de 10 % des retraités. « Elle ne préjuge en rien de notre position sur le budget de l'État », a prévenu Sébastien Chenu (RN), selon Le HuffPost.",
-     "sources": [
-      "a61a8c83f5a2"
-     ]
-    }
-   ],
-   "perspectives": [],
-   "coverage": {
-    "articles": 6,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://www.cnews.fr/sites/default/files/styles/image_960_540/public/2026-12-08t161853z_798781500_rc2r3pac8o70_rtrmadp_3_france-budget-taille1200_6b1b862f62e95.jpg?h=1483d620&itok=OGUdZojz",
-    "source": "CNews",
-    "article_url": "https://www.cnews.fr/france/2026-12-11/budget-de-la-secu-sebastien-lecornu-face-aux-motions-de-censure-de-la-gauche-ce",
-    "article_id": "83810cc48487"
-   },
-   "id": 373,
-   "section": "institutions",
-   "reviewed_at": "2026-12-16T18:41:21+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.34,
-   "sources": [
-    {
-     "id": "1c5c4e89b0d6",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Politique. Les deux motions de censure rejetées par l'Assemblée nationale, Sébastien Lecornu déclenche un nouveau 49.3",
-     "url": "https://www.leprogres.fr/politique/2026/12/11/budget-de-la-secu-apres-le-49-3-sebastien-lecornu-face-aux-motions-de-censure",
-     "published_at": "2026-12-11T10:40:00+00:00",
-     "snippet": "Après avoir enclenché l'article 49.3 de la Constitution, le Premier ministre a échappé ce vendredi à la censure puisque les deux motions de censure déposées par la gauche ont été rejetées. Suivez notre direct."
-    },
-    {
-     "id": "3dbf19a811bf",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Le RN écarte une censure vendredi sur le budget de la Sécu mais met la pression sur le budget de l'Etat",
-     "url": "https://www.cnews.fr/france/2026-12-10/le-rn-ecarte-une-censure-vendredi-sur-le-budget-de-la-secu-mais-met-la-pression",
-     "published_at": "2026-12-10T05:24:46+00:00",
-     "snippet": "Le RN a accordé un sursis au gouvernement mercredi 9 décembre en faisant savoir qu'il ne voterait pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale, tout en maintenant le suspense concernant le budget de l’État. Une bonne nouvelle pour le gouvernement. Le Rassemblement national ne votera pas les motions de censure déposées par la gauche sur le budget de la Sécurité sociale, ce vendredi 11 décembre. Rien n'est moins sur cependant concernant le budget de l’État. «Nous avons obtenu l'indexation des retraites, c'était notre ligne rouge. Si la mesure est effecti"
-    },
-    {
-     "id": "791c839fc553",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Pourquoi la gauche a-t-elle déposé deux motions de censure plutôt qu'une seule?",
-     "url": "https://lcp.fr/actualites/pourquoi-la-gauche-a-t-elle-depose-deux-motions-de-censure-plutot-qu-une-seule-446656",
-     "published_at": "2026-12-11T11:25:58+00:00",
-     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 11:01 L'Assemblée nationale examine ce vendredi 11 décembre deux motions de censure, déposées par les groupes de gauche en réponse à l'utilisation du 49.3 sur le budget de la Sécu. L'une est portée par le seul groupe des Socialistes, l'autre par le restant des élus de gauche. C'est une gauche divisée qui tente de faire tomber le gouvernement ce vendredi. Deux motions de censure distinctes ont en effet été déposées par les groupes de gauche du Palais-Bourbon, en réponse à l'engagement de la responsabilité du gouvernement sur la première parti"
-    },
-    {
-     "id": "83810cc48487",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Budget de la Sécu : Sébastien Lecornu face aux motions de censure de la gauche ce vendredi",
-     "url": "https://www.cnews.fr/france/2026-12-11/budget-de-la-secu-sebastien-lecornu-face-aux-motions-de-censure-de-la-gauche-ce",
-     "published_at": "2026-12-11T05:08:31+00:00",
-     "snippet": "L’Assemblée nationale examine ce vendredi les deux motions de censure déposées par la gauche. S’il devrait être épargné, par l’abstention du Rassemblement national, le Premier ministre n’exclut pas d’avoir recours plusieurs fois à l’article 49.3 pour parvenir à l’adoption du budget de l’État. Un Premier ministre soumis au vote des parlementaires. Ce vendredi, l’Assemblée nationale examinera à partir de 9h les deux motions de censure déposées par la gauche après l’utilisation de l’article 49.3 de Sébastien Lecornu pour faire passer, sans vote, le premier volet du projet de loi de financement de"
-    },
-    {
-     "id": "a61a8c83f5a2",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Sébastien Lecornu échappe à cette motion de censure mais son avenir à Matignon reste incertain",
-     "url": "https://www.huffingtonpost.fr/politique/article/sebastien-lecornu-echappe-a-cette-motion-de-censure-mais-son-avenir-a-matignon-reste-incertain_372508.html",
-     "published_at": "2026-12-11T11:15:43+00:00",
-     "snippet": "Le Premier ministre pourrait chuter la semaine prochaine, sur le budget de l’État, dont les tensions se cristallisent autour de la fiscalité des retraités."
-    },
-    {
-     "id": "de0a49b6f1b4",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Budget de la Sécurité sociale: les motions de censure de gauche rejetées par l'Assemblée, Sébastien Lecornu annonce un nouveau 49.3",
-     "url": "https://lcp.fr/actualites/budget-de-la-securite-sociale-les-motions-de-censure-de-gauche-rejetees-par-l-assemblee",
-     "published_at": "2026-12-11T11:25:58+00:00",
-     "snippet": "Par Raphaël Marchal , le Vendredi 11 décembre 2026 à 11:36 Les deux motions de censure déposées par les députés insoumis, écologistes et communistes d'une part, et les députés socialistes d'autre part, en réponse au premier 49.3 déclenché mardi par Sébastien Lecornu sur le projet de loi de financement de la Sécurité sociale, ont été rejetées ce vendredi 11 décembre par l'Assemblée nationale. Le Premier ministre a immédiatement annoncé un nouveau 49.3, nécessaire pour que le budget de la Sécu poursuive son cheminement législatif. Premier sursis pour le gouvernement. L'Assemblée nationale a reje"
     }
    ]
   }
