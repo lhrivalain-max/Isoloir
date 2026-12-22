@@ -1,212 +1,6 @@
 {
- "generated_at": "2026-12-22T09:03:30+00:00",
+ "generated_at": "2026-12-22T12:49:54+00:00",
  "posts": [
-  {
-   "headline": "Dates de la présidentielle : Macron va choisir entre un second tour le 25 avril ou le 2 mai",
-   "chapo": "La décision « sera prise dans les jours qui viennent », a annoncé dimanche 20 décembre le ministre de l'Intérieur, Laurent Nuñez. Le second tour est prévu le 2 mai 2027, au lendemain du 1er-Mai. La plupart des candidats demandent de voter une semaine plus tôt.",
-   "points": [
-    {
-     "text": "Laurent Nuñez a reçu les partis mardi 15 décembre, à la demande d'Emmanuel Macron. Il lui a ensuite transmis leurs réponses. Selon le ministre, une majorité demande d'avancer le vote. C'est le président qui tranche.",
-     "sources": [
-      "0f39da2ae230",
-      "118576b75c5b",
-      "cf6fe274a204"
-     ]
-    },
-    {
-     "text": "Il n'y a que deux calendriers possibles : les 18 avril et 2 mai, prévus aujourd'hui, ou les 11 et 25 avril. La Constitution impose de voter entre 20 et 35 jours avant la fin du mandat du président en place.",
-     "sources": [
-      "db5832e6d5d8",
-      "85c2774b9c9b"
-     ]
-    },
-    {
-     "text": "Le 2 mai pose problème parce qu'il suit les défilés du 1er-Mai. Des candidats craignent des violences, après les pillages du 17 octobre. Avec le décalage horaire, certains territoires d'outre-mer voteraient même le samedi 1er mai.",
-     "sources": [
-      "ce2c2e522d5b",
-      "db5832e6d5d8"
-     ]
-    },
-    {
-     "text": "Marine Le Pen, Bruno Retailleau, Édouard Philippe, Gabriel Attal, David Lisnard et Raphaël Glucksmann veulent changer de date. Bruno Retailleau a même saisi le Conseil constitutionnel. La CFDT est du même avis.",
-     "sources": [
-      "4c8877971735",
-      "ce2c2e522d5b",
-      "4e5b73465b8e"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon et le communiste Fabien Roussel veulent garder le 2 mai, comme François Asselineau et Nicolas Dupont-Aignan. La France insoumise (LFI) dit qu'elle devrait refaire son matériel de campagne. « Qui a peur du 1er mai ? », demande Sophie Binet, de la CGT.",
-     "sources": [
-      "db5832e6d5d8",
-      "ce2c2e522d5b",
-      "4c8877971735"
-     ]
-    },
-    {
-     "text": "Le 25 avril a aussi un défaut : deux zones scolaires sur trois seraient en vacances, contre une seule le 2 mai. Le gouvernement craint que davantage d'électeurs ne votent pas.",
-     "sources": [
-      "2f33a6ab7b3a",
-      "54ea9a1ef484",
-      "ce2c2e522d5b"
-     ]
-    },
-    {
-     "text": "Autre difficulté : l'élu attendrait 19 jours avant d'entrer à l'Élysée, le 14 mai. Laurent Nuñez affirme que ce délai n'a jamais dépassé dix jours lors des trois derniers scrutins. L'Indépendant conteste ce calcul : en 2022, il y avait eu 20 jours entre le second tour et le nouveau mandat.",
-     "sources": [
-      "54ea9a1ef484",
-      "88af2547df82"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : le jour de l'annonce. Le décret qui fixe la date doit paraître dix semaines avant le premier tour. Emmanuel Macron a donc jusqu'à fin janvier, selon BFMTV, ou début février au plus tard, selon L'Indépendant.",
-     "sources": [
-      "54ea9a1ef484",
-      "7a25b8aaafd8",
-      "db5832e6d5d8"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 398,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:04:01+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 20.93,
-   "sources": [
-    {
-     "id": "0f39da2ae230",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
-     "published_at": "2026-12-20T14:07:55+00:00",
-     "snippet": "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027. Plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril, pour éviter un deuxième tour au lendemain du 1ᵉʳ-Mai."
-    },
-    {
-     "id": "118576b75c5b",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Dates de la présidentielle : «La décision sera prise dans les jours qui viennent», affirme Laurent Nuñez",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-     "published_at": "2026-12-20T13:36:53+00:00",
-     "snippet": "Le ministre de l’Intérieur a reçu mardi les formations politiques pour discuter du calendrier de l’élection présidentielle."
-    },
-    {
-     "id": "2f33a6ab7b3a",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Dates de la présidentielle : le casse-tête pourrait être résolu «dans les jours qui viennent», selon Laurent Nuñez",
-     "url": "https://www.cnews.fr/france/2026-12-20/dates-de-la-presidentielle-le-casse-tete-pourrait-etre-resolu-dans-les-jours-qui",
-     "published_at": "2026-12-20T15:19:21+00:00",
-     "snippet": "Le gouvernement réfléchit actuellement à déplacer les dates de la présidentielle, qui coïncident avec celles des vacances scolaires et sont rapprochées du 1er mai, journée chômée à la connotation politique. La décision sera prise dans les prochains jours. Le calendrier de l'élection présidentielle donne du fil à retordre. Le premier tour des élections est prévu le 18 avril et le second le 2 mai, soit en pleine période des vacances scolaires. La seconde date est également très rapprochée de la fête du travail, jour chômé à la connotation politique. Face aux nombreuses critiques, le gouvernement"
-    },
-    {
-     "id": "4c8877971735",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 25 avril ou 2 mai ? La date du second tour toujours en suspens",
-     "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-25-avril-ou-2-mai-la-date-du-second-tour-toujours-en-suspens",
-     "published_at": "2026-12-15T17:58:17+00:00",
-     "snippet": "Les dates de l’élection présidentielle sont toujours en débat, le ministre de l’Intérieur reçoit pour la seconde fois les partis politiques sur le sujet ce mardi 15 décembre."
-    },
-    {
-     "id": "4e5b73465b8e",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Dates de l’élection présidentielle : une majorité de candidats veut avancer le scrutin, pas LFI",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/dates-de-l-election-presidentielle-une-majorite-de-candidats-veut-avancer-le-scrutin-mais-pas-lfi-20261215",
-     "published_at": "2026-12-16T15:57:52+00:00",
-     "snippet": "DÉCRYPTAGE - Laurent Nuñez mène ce mardi en fin d’après-midi une «consultation» des partis politiques au sujet du calendrier. La plupart des prétendants à l’Élysée ne souhaitent pas que le second tour se tienne le 2 mai, lendemain du très politique défilé du 1er mai."
-    },
-    {
-     "id": "54ea9a1ef484",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 11 et 25 avril ou 18 avril et 2 mai, Emmanuel Macron tranchera sur les dates de l'élection \"dans les jours qui viennent\"",
-     "url": "https://www.lindependant.fr/2026/12/20/presidentielle-2027-11-et-25-avril-ou-18-avril-et-2-mai-emmanuel-macron-tranchera-sur-les-dates-de-lelection-dans-les-jours-qui-viennent-13713161.php",
-     "published_at": "2026-12-20T15:31:15+00:00",
-     "snippet": "Le ministre de l'Intérieur Laurent Nuñez annonce que la date de la présidentielle d'avril 2027 sera fixée \"dans les jours qui viennent\". Deux calendriers restent en lice, 18 avril et 2 mai ou 11 et 25 avril, et..."
-    },
-    {
-     "id": "7a25b8aaafd8",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : une décision sur la date du scrutin « sera prise dans les jours qui viennent », promet Laurent Nuñez",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-decision-sur-la-date-du-scrutin-sera-prise-dans-les-jours-qui-viennent-promet-laurent-nunez-20-12-2026-VWQZILFK65AMXKQ42QG3P2QQSY.php",
-     "published_at": "2026-12-20T17:52:15+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "85c2774b9c9b",
-     "name": "Centre Presse Aveyron",
-     "kind": "media",
-     "title": "Présidentielle 2027 : les discussions concernant un changement de dates sont en cours, la décision sera bientôt annoncée",
-     "url": "https://www.centrepresseaveyron.fr/2026/12/21/presidentielle-2027-les-discussions-concernant-un-changement-de-dates-sont-en-cours-la-decision-sera-bientot-annoncee-13714060.php",
-     "published_at": "2026-12-21T09:23:25+00:00",
-     "snippet": "Le ministre de l’Intérieur, Laurent Nuñez, s’est exprimé, dimanche 20 décembre 2026, au sujet des dates qui vont animer la prochaine présidentielle. Vont-elles être avancées ?"
-    },
-    {
-     "id": "88af2547df82",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-a-quelles-dates-l-election-aura-t-elle-lieu-la-decision-prise-dans-les-jours-qui-viennent-2483775.html",
-     "published_at": "2026-12-20T16:29:19+00:00",
-     "snippet": "Les dates de l'élection présidentielle 2027, dont le dossier vient d'être rouvert, s'apprêtent à être fixées. Le président de la République Emmanuel Macron va prendre sa décision \"dans les jours qui viennent\", a annoncé le ministre de l'Intérieur Laurent Nuñez."
-    },
-    {
-     "id": "ce2c2e522d5b",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "« Il faut choisir au plus vite » : les candidats pressent l’exécutif de fixer les dates de la présidentielle",
-     "url": "https://www.lopinion.fr/politique/il-faut-choisir-au-plus-vite-les-candidats-pressent-lexecutif-de-fixer-les-dates-de-la-presidentielle",
-     "published_at": "2026-12-15T18:48:41+00:00",
-     "snippet": "L’écrasante majorité des candidats à l’élection présidentielle a plaidé mardi auprès de Laurent Nuñez pour décaler les dates du scrutin. La décision finale peut être prise jusqu’à la fin du mois de janvier."
-    },
-    {
-     "id": "cf6fe274a204",
-     "name": "Marianne",
-     "kind": "media",
-     "title": "Les dates de la présidentielle seront connues \"dans les jours qui viennent\", révèle Laurent Nuñez",
-     "url": "https://www.marianne.net/politique/les-dates-de-la-presidentielle-seront-connues-dans-les-jours-qui-viennent-revele-laurent-nunez#utm_source=RSS-MARIANNE&utm_medium=Flux-Rss&utm_campaign=RSS_general",
-     "published_at": "2026-12-20T15:18:11+00:00",
-     "snippet": "Le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés très politiques du 1er-Mai. Mais plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril."
-    },
-    {
-     "id": "db5832e6d5d8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Voter pour le second tour de l'élection présidentielle le 25 avril au lieu du 2 mai: qui est pour et qui est contre parmi les candidats?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/voter-pour-le-second-tour-de-l-election-presidentielle-le-18-avril-au-lieu-du-2-mai-qui-est-pour-et-qui-est-contre-parmi-les-candidats_AN-202612210541.html",
-     "published_at": "2026-12-21T17:01:42+00:00",
-     "snippet": "Une partie des candidats à la présidentielle s'inquiètent d'un second tour le 2 mai, au lendemain d'éventuels débordements liés au 1er-Mai. Seuls Jean-Luc Mélenchon et Fabien Roussel y sont favorables. Mais, entre le calendrier des vacances scolaires et le délai entre l'élection du nouveau président et le départ d'Emmanuel Macron, un second tour au 25 avril pose également question."
-    }
-   ]
-  },
   {
    "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
    "chapo": "Emmanuel Macron est arrivé lundi 21 décembre au Liban, pour deux jours. Il fête Noël avec les 700 Casques bleus français, des soldats de l'ONU chargés du maintien de la paix. Leur force doit commencer à se retirer, alors que le Hezbollah refuse de rendre ses armes.",
@@ -305,7 +99,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.92,
+   "score": 19.08,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -418,6 +212,369 @@
    ]
   },
   {
+   "headline": "Dates de la présidentielle : Macron va choisir entre un second tour le 25 avril ou le 2 mai",
+   "chapo": "La décision « sera prise dans les jours qui viennent », a annoncé dimanche 20 décembre le ministre de l'Intérieur, Laurent Nuñez. Le second tour est prévu le 2 mai 2027, au lendemain du 1er-Mai. La plupart des candidats demandent de voter une semaine plus tôt.",
+   "points": [
+    {
+     "text": "Laurent Nuñez a reçu les partis mardi 15 décembre, à la demande d'Emmanuel Macron. Il lui a ensuite transmis leurs réponses. Selon le ministre, une majorité demande d'avancer le vote. C'est le président qui tranche.",
+     "sources": [
+      "0f39da2ae230",
+      "118576b75c5b",
+      "cf6fe274a204"
+     ]
+    },
+    {
+     "text": "Il n'y a que deux calendriers possibles : les 18 avril et 2 mai, prévus aujourd'hui, ou les 11 et 25 avril. La Constitution impose de voter entre 20 et 35 jours avant la fin du mandat du président en place.",
+     "sources": [
+      "db5832e6d5d8",
+      "85c2774b9c9b"
+     ]
+    },
+    {
+     "text": "Le 2 mai pose problème parce qu'il suit les défilés du 1er-Mai. Des candidats craignent des violences, après les pillages du 17 octobre. Avec le décalage horaire, certains territoires d'outre-mer voteraient même le samedi 1er mai.",
+     "sources": [
+      "ce2c2e522d5b",
+      "db5832e6d5d8"
+     ]
+    },
+    {
+     "text": "Marine Le Pen, Bruno Retailleau, Édouard Philippe, Gabriel Attal, David Lisnard et Raphaël Glucksmann veulent changer de date. Bruno Retailleau a même saisi le Conseil constitutionnel. La CFDT est du même avis.",
+     "sources": [
+      "4c8877971735",
+      "ce2c2e522d5b",
+      "4e5b73465b8e"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon et le communiste Fabien Roussel veulent garder le 2 mai, comme François Asselineau et Nicolas Dupont-Aignan. La France insoumise (LFI) dit qu'elle devrait refaire son matériel de campagne. « Qui a peur du 1er mai ? », demande Sophie Binet, de la CGT.",
+     "sources": [
+      "db5832e6d5d8",
+      "ce2c2e522d5b",
+      "4c8877971735"
+     ]
+    },
+    {
+     "text": "Le 25 avril a aussi un défaut : deux zones scolaires sur trois seraient en vacances, contre une seule le 2 mai. Le gouvernement craint que davantage d'électeurs ne votent pas.",
+     "sources": [
+      "2f33a6ab7b3a",
+      "54ea9a1ef484",
+      "ce2c2e522d5b"
+     ]
+    },
+    {
+     "text": "Autre difficulté : l'élu attendrait 19 jours avant d'entrer à l'Élysée, le 14 mai. Laurent Nuñez affirme que ce délai n'a jamais dépassé dix jours lors des trois derniers scrutins. L'Indépendant conteste ce calcul : en 2022, il y avait eu 20 jours entre le second tour et le nouveau mandat.",
+     "sources": [
+      "54ea9a1ef484",
+      "88af2547df82"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : le jour de l'annonce. Le décret qui fixe la date doit paraître dix semaines avant le premier tour. Emmanuel Macron a donc jusqu'à fin janvier, selon BFMTV, ou début février au plus tard, selon L'Indépendant.",
+     "sources": [
+      "54ea9a1ef484",
+      "7a25b8aaafd8",
+      "db5832e6d5d8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
+     "nom": "",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 398,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-21T18:04:01+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.08,
+   "sources": [
+    {
+     "id": "0f39da2ae230",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
+     "published_at": "2026-12-20T14:07:55+00:00",
+     "snippet": "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027. Plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril, pour éviter un deuxième tour au lendemain du 1ᵉʳ-Mai."
+    },
+    {
+     "id": "118576b75c5b",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Dates de la présidentielle : «La décision sera prise dans les jours qui viennent», affirme Laurent Nuñez",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
+     "published_at": "2026-12-20T13:36:53+00:00",
+     "snippet": "Le ministre de l’Intérieur a reçu mardi les formations politiques pour discuter du calendrier de l’élection présidentielle."
+    },
+    {
+     "id": "2f33a6ab7b3a",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Dates de la présidentielle : le casse-tête pourrait être résolu «dans les jours qui viennent», selon Laurent Nuñez",
+     "url": "https://www.cnews.fr/france/2026-12-20/dates-de-la-presidentielle-le-casse-tete-pourrait-etre-resolu-dans-les-jours-qui",
+     "published_at": "2026-12-20T15:19:21+00:00",
+     "snippet": "Le gouvernement réfléchit actuellement à déplacer les dates de la présidentielle, qui coïncident avec celles des vacances scolaires et sont rapprochées du 1er mai, journée chômée à la connotation politique. La décision sera prise dans les prochains jours. Le calendrier de l'élection présidentielle donne du fil à retordre. Le premier tour des élections est prévu le 18 avril et le second le 2 mai, soit en pleine période des vacances scolaires. La seconde date est également très rapprochée de la fête du travail, jour chômé à la connotation politique. Face aux nombreuses critiques, le gouvernement"
+    },
+    {
+     "id": "4c8877971735",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : 25 avril ou 2 mai ? La date du second tour toujours en suspens",
+     "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-25-avril-ou-2-mai-la-date-du-second-tour-toujours-en-suspens",
+     "published_at": "2026-12-15T17:58:17+00:00",
+     "snippet": "Les dates de l’élection présidentielle sont toujours en débat, le ministre de l’Intérieur reçoit pour la seconde fois les partis politiques sur le sujet ce mardi 15 décembre."
+    },
+    {
+     "id": "4e5b73465b8e",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Dates de l’élection présidentielle : une majorité de candidats veut avancer le scrutin, pas LFI",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/dates-de-l-election-presidentielle-une-majorite-de-candidats-veut-avancer-le-scrutin-mais-pas-lfi-20261215",
+     "published_at": "2026-12-16T15:57:52+00:00",
+     "snippet": "DÉCRYPTAGE - Laurent Nuñez mène ce mardi en fin d’après-midi une «consultation» des partis politiques au sujet du calendrier. La plupart des prétendants à l’Élysée ne souhaitent pas que le second tour se tienne le 2 mai, lendemain du très politique défilé du 1er mai."
+    },
+    {
+     "id": "54ea9a1ef484",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Présidentielle 2027 : 11 et 25 avril ou 18 avril et 2 mai, Emmanuel Macron tranchera sur les dates de l'élection \"dans les jours qui viennent\"",
+     "url": "https://www.lindependant.fr/2026/12/20/presidentielle-2027-11-et-25-avril-ou-18-avril-et-2-mai-emmanuel-macron-tranchera-sur-les-dates-de-lelection-dans-les-jours-qui-viennent-13713161.php",
+     "published_at": "2026-12-20T15:31:15+00:00",
+     "snippet": "Le ministre de l'Intérieur Laurent Nuñez annonce que la date de la présidentielle d'avril 2027 sera fixée \"dans les jours qui viennent\". Deux calendriers restent en lice, 18 avril et 2 mai ou 11 et 25 avril, et..."
+    },
+    {
+     "id": "7a25b8aaafd8",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : une décision sur la date du scrutin « sera prise dans les jours qui viennent », promet Laurent Nuñez",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-decision-sur-la-date-du-scrutin-sera-prise-dans-les-jours-qui-viennent-promet-laurent-nunez-20-12-2026-VWQZILFK65AMXKQ42QG3P2QQSY.php",
+     "published_at": "2026-12-20T17:52:15+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "85c2774b9c9b",
+     "name": "Centre Presse Aveyron",
+     "kind": "media",
+     "title": "Présidentielle 2027 : les discussions concernant un changement de dates sont en cours, la décision sera bientôt annoncée",
+     "url": "https://www.centrepresseaveyron.fr/2026/12/21/presidentielle-2027-les-discussions-concernant-un-changement-de-dates-sont-en-cours-la-decision-sera-bientot-annoncee-13714060.php",
+     "published_at": "2026-12-21T09:23:25+00:00",
+     "snippet": "Le ministre de l’Intérieur, Laurent Nuñez, s’est exprimé, dimanche 20 décembre 2026, au sujet des dates qui vont animer la prochaine présidentielle. Vont-elles être avancées ?"
+    },
+    {
+     "id": "88af2547df82",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-a-quelles-dates-l-election-aura-t-elle-lieu-la-decision-prise-dans-les-jours-qui-viennent-2483775.html",
+     "published_at": "2026-12-20T16:29:19+00:00",
+     "snippet": "Les dates de l'élection présidentielle 2027, dont le dossier vient d'être rouvert, s'apprêtent à être fixées. Le président de la République Emmanuel Macron va prendre sa décision \"dans les jours qui viennent\", a annoncé le ministre de l'Intérieur Laurent Nuñez."
+    },
+    {
+     "id": "ce2c2e522d5b",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "« Il faut choisir au plus vite » : les candidats pressent l’exécutif de fixer les dates de la présidentielle",
+     "url": "https://www.lopinion.fr/politique/il-faut-choisir-au-plus-vite-les-candidats-pressent-lexecutif-de-fixer-les-dates-de-la-presidentielle",
+     "published_at": "2026-12-15T18:48:41+00:00",
+     "snippet": "L’écrasante majorité des candidats à l’élection présidentielle a plaidé mardi auprès de Laurent Nuñez pour décaler les dates du scrutin. La décision finale peut être prise jusqu’à la fin du mois de janvier."
+    },
+    {
+     "id": "cf6fe274a204",
+     "name": "Marianne",
+     "kind": "media",
+     "title": "Les dates de la présidentielle seront connues \"dans les jours qui viennent\", révèle Laurent Nuñez",
+     "url": "https://www.marianne.net/politique/les-dates-de-la-presidentielle-seront-connues-dans-les-jours-qui-viennent-revele-laurent-nunez#utm_source=RSS-MARIANNE&utm_medium=Flux-Rss&utm_campaign=RSS_general",
+     "published_at": "2026-12-20T15:18:11+00:00",
+     "snippet": "Le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés très politiques du 1er-Mai. Mais plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril."
+    },
+    {
+     "id": "db5832e6d5d8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Voter pour le second tour de l'élection présidentielle le 25 avril au lieu du 2 mai: qui est pour et qui est contre parmi les candidats?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/voter-pour-le-second-tour-de-l-election-presidentielle-le-18-avril-au-lieu-du-2-mai-qui-est-pour-et-qui-est-contre-parmi-les-candidats_AN-202612210541.html",
+     "published_at": "2026-12-21T17:01:42+00:00",
+     "snippet": "Une partie des candidats à la présidentielle s'inquiètent d'un second tour le 2 mai, au lendemain d'éventuels débordements liés au 1er-Mai. Seuls Jean-Luc Mélenchon et Fabien Roussel y sont favorables. Mais, entre le calendrier des vacances scolaires et le délai entre l'élection du nouveau président et le départ d'Emmanuel Macron, un second tour au 25 avril pose également question."
+    }
+   ]
+  },
+  {
+   "headline": "Sébastien Delogu de plus en plus isolé au sein de LFI, selon Le Monde et Le JDD",
+   "chapo": "Le Monde et Le JDD décrivent, lundi 21 décembre, un député de plus en plus isolé dans La France insoumise (LFI), à quatre mois de la présidentielle. Lui dit rester un « insoumis » et parle d'un choix personnel.",
+   "points": [
+    {
+     "text": "Sébastien Delogu a longtemps été le visage de LFI à Marseille. Jean-Luc Mélenchon l'avait surnommé le « député du peuple ». Selon Le Monde, son mouvement l'écarte peu à peu depuis son échec aux élections municipales de mars.",
+     "sources": [
+      "082c23ff883b"
+     ]
+    },
+    {
+     "text": "Le 11 décembre, il a été condamné à deux ans de prison avec sursis, un an d'inéligibilité et 10 000 euros d'amende. Aucun militant LFI n'était présent au tribunal, selon Le Monde. Il a fait appel.",
+     "sources": [
+      "082c23ff883b",
+      "34292bed571c",
+      "c9100cac7a35"
+     ]
+    },
+    {
+     "text": "En 2024, il avait publié sur Instagram des documents volés à un chef d'entreprise marseillais, pendant une grève. Ils parlaient d'un voyage en Israël. Le tribunal a jugé les faits « d'extrêmement graves ». Au procès, le député a présenté des excuses.",
+     "sources": [
+      "c9100cac7a35",
+      "43e3e071ea63",
+      "c3a34b2021ce"
+     ]
+    },
+    {
+     "text": "L'inéligibilité ne s'applique pas tout de suite. Il peut donc encore se présenter à une élection en attendant l'appel. La procureure avait demandé cinq ans d'inéligibilité, avec effet immédiat. Il avait déjà été condamné en 2025 pour des violences sur deux cadres de l'Éducation nationale.",
+     "sources": [
+      "c9100cac7a35",
+      "4a2b83ceef9f",
+      "c3a34b2021ce"
+     ]
+    },
+    {
+     "text": "Aux municipales, il avait obtenu 11,94 % des voix, puis s'était retiré entre les deux tours. Selon Le JDD, des militants lui reprochent un manque d'investissement en fin de campagne. D'anciens collaborateurs ont rejoint l'équipe présidentielle de Jean-Luc Mélenchon.",
+     "sources": [
+      "d1ac220fb70a",
+      "082c23ff883b"
+     ]
+    },
+    {
+     "text": "À Marseille, LFI met désormais en avant Manuel Bompard, Marina Mesure ou Alma Dufour. Sébastien Delogu n'était pas non plus sur la photo de groupe de la rentrée du parti. Il dit avoir manqué ce rendez-vous « volontairement », pour rester sur le terrain.",
+     "sources": [
+      "d1ac220fb70a"
+     ]
+    },
+    {
+     "text": "Il refuse de parler de rupture : « Je n'ai pas de problème particulier avec mon mouvement. » Il dit avoir choisi de s'éloigner des médias et des réseaux sociaux.",
+     "sources": [
+      "d1ac220fb70a"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : la date du procès en appel. Deux autres procès sont prévus en 2027. L'un, en avril, porte sur la phrase « La police tue », prononcée en meeting. L'autre, en juin, sur une altercation avec des policiers.",
+     "sources": [
+      "d1ac220fb70a",
+      "c9100cac7a35",
+      "c3a34b2021ce"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/S%C3%A9bastien_Delogu_Manifestation.jpg/1280px-S%C3%A9bastien_Delogu_Manifestation.jpg",
+    "source": "SachaLintignat (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Delogu_Manifestation.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/S%C3%A9bastien_Delogu_Manifestation.jpg/1280px-S%C3%A9bastien_Delogu_Manifestation.jpg",
+     "nom": "",
+     "auteur": "SachaLintignat",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Delogu_Manifestation.jpg",
+     "date": "2025-03-18",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 407,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-22T12:49:53+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "082c23ff883b",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
+     "published_at": "2026-12-21T05:00:02+00:00",
+     "snippet": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne."
+    },
+    {
+     "id": "34292bed571c",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Marseille : Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
+     "url": "https://www.20minutes.fr/justice/4269450-20261211-marseille-depute-lfi-sebastien-delogu-condamne-deux-ans-prison-sursis-an-ineligibilite?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-11T13:35:08+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "43e3e071ea63",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Procès de Sébastien Delogu : le député LFI condamné pour recel et publication de documents privés",
+     "url": "https://www.la-croix.com/politique/proces-de-sebastien-delogu-le-depute-lfi-condamne-pour-recel-et-publication-de-documents-prives-20261211",
+     "published_at": "2026-12-11T14:24:16+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4a2b83ceef9f",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Affaire des documents volés : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
+     "url": "https://www.humanite.fr/politique/crif/affaire-des-documents-voles-le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis",
+     "published_at": "2026-12-11T14:30:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "c3a34b2021ce",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Sébastien Delogu et l'affaire des documents cachés : le député LFI condamné à deux ans de prison avec sursis et une inéligibilité d'un an sans exécution immédiate",
+     "url": "https://www.cnews.fr/france/2026-12-11/sebastien-delogu-et-laffaire-des-documents-caches-le-depute-lfi-condamne-deux-ans",
+     "published_at": "2026-12-11T13:23:50+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "c9100cac7a35",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Le député LFI Sébastien Delogu condamné à 1 an d'inéligibilité pour avoir divulgué des documents dérobés à un chef d'entreprise lors d'un conflit social",
+     "url": "https://www.ladepeche.fr/2026/12/11/le-depute-lfi-sebastien-delogu-condamne-a-1-an-dineligibilite-pour-avoir-divulgue-des-documents-derobes-a-un-chef-dentreprise-juif-lors-dun-conflit-13698262.php",
+     "published_at": "2026-12-11T14:39:33+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d1ac220fb70a",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : la disgrâce de Sébastien Delogu au sein de La France insoumise",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-la-disgrace-de-sebastien-delogu-au-sein-de-la-france-insoumise-191856",
+     "published_at": "2026-12-21T08:33:23+00:00",
+     "snippet": "Longtemps mis en avant par Jean-Luc Mélenchon, le député marseillais voit son influence s’éroder au sein du mouvement. Échec aux municipales, condamnations judiciaires et tensions avec ses anciens collaborateurs : à quatre mois de la présidentielle, l’élu insoumis apparaît de plus en plus isolé."
+    }
+   ]
+  },
+  {
    "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
    "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
    "points": [
@@ -516,7 +673,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.31,
+   "score": 18.51,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -719,7 +876,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.99,
+   "score": 14.58,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -903,7 +1060,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.92,
+   "score": 11.78,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -1055,7 +1212,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.72,
+   "score": 12.99,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -1289,7 +1446,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.35,
+   "score": 12.64,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1522,7 +1679,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.27,
+   "score": 11.61,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -1731,7 +1888,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.83,
+   "score": 10.25,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -1894,7 +2051,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.17,
+   "score": 2.05,
    "sources": [
     {
      "id": "219575018ea8",
@@ -2015,7 +2172,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.2,
+   "score": 9.77,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -2223,7 +2380,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.35,
+   "score": 8.95,
    "sources": [
     {
      "id": "1099f8fc40d0",
@@ -2398,7 +2555,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.53,
+   "score": 4.34,
    "sources": [
     {
      "id": "2170fcaf7935",
@@ -2546,7 +2703,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.14,
+   "score": 5.94,
    "sources": [
     {
      "id": "1816adc2a555",
@@ -2739,7 +2896,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.93,
+   "score": 5.75,
    "sources": [
     {
      "id": "3e99d657d06b",
@@ -2902,7 +3059,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.89,
+   "score": 3.76,
    "sources": [
     {
      "id": "21c4180d290b",
@@ -3058,7 +3215,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.03,
+   "score": 6.84,
    "sources": [
     {
      "id": "0180efc18713",
@@ -3294,7 +3451,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.03,
+   "score": 6.84,
    "sources": [
     {
      "id": "08bfee597557",
@@ -3513,7 +3670,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.03,
+   "score": 6.84,
    "sources": [
     {
      "id": "215c577b70ea",
@@ -3729,7 +3886,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.97,
+   "score": 5.81,
    "sources": [
     {
      "id": "1307dc62de27",
@@ -3925,7 +4082,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.45,
+   "score": 5.3,
    "sources": [
     {
      "id": "05bc847586f7",
@@ -4113,7 +4270,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.39,
+   "score": 4.28,
    "sources": [
     {
      "id": "0a380502fd1a",
@@ -4275,7 +4432,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.34,
+   "score": 3.25,
    "sources": [
     {
      "id": "0ee713f44764",
@@ -4418,7 +4575,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.64,
+   "score": 2.57,
    "sources": [
     {
      "id": "33a7f1dfb526",
