@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:28:02+00:00",
+ "generated_at": "2026-12-23T16:28:11+00:00",
  "posts": [
   {
    "headline": "Mettre la Sécu en concurrence : ce que propose Lisnard, et ce qu'on lui reproche",
@@ -188,6 +188,154 @@
      "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-marine-le",
      "published_at": "2026-12-22T05:01:38+00:00",
      "snippet": "Donnés au coude-à-coude dans les sondages dans un second tour à l’issue toujours très incertaine, Marine Le Pen et David Lisnard s’imposent de plus en plus comme les favoris de cette élection présidentielle. Mais quelles sont les principales différences entre eux ? Des profils qui diffèrent. Si Jean-Luc Mélenchon est toujours dans la course pour se qualifier au second tour de l’élection présidentielle, David Lisnard gagne du terrain et pourrait lui aussi accéder au duel pressenti face à Marine Le Pen. Si le maire de Cannes appartient à la droite du spectre politique, il présente tout de même d"
+    }
+   ]
+  },
+  {
+   "headline": "49 ans de Macron : une centaine de jeunes manifestent à Paris, des poubelles incendiées",
+   "chapo": "Lundi 21 décembre, vers 19 h 30, une manifestation non déclarée a eu lieu à Paris pour l'anniversaire d'Emmanuel Macron. La police l'a dispersée. Le président fêtait ses 49 ans au Liban, avec des soldats français.",
+   "points": [
+    {
+     "text": "« Une centaine de jeunes » ont renversé des barrières et mis le feu à des poubelles dans le 10e arrondissement, selon la préfecture de police, citée par Le Parisien.",
+     "sources": [
+      "1f501a5bc09d",
+      "c8cf68e381a0"
+     ]
+    },
+    {
+     "text": "Le groupe est parti de la place de la République. Des mortiers d'artifice ont été tirés, rapporte CNews. La soirée s'est terminée par des courses-poursuites avec la police près de Châtelet, dans le centre de Paris.",
+     "sources": [
+      "aa602bceee72",
+      "1f501a5bc09d"
+     ]
+    },
+    {
+     "text": "Les manifestants ont détourné un chant d'anniversaire et crié des insultes et des slogans hostiles. L'un d'eux faisait allusion à l'exécution de Louis XVI : « Macron, Macron, on peut recommencer », rapporte Midi Libre. CNews parle de menaces graves.",
+     "sources": [
+      "c8cf68e381a0",
+      "aa602bceee72"
+     ]
+    },
+    {
+     "text": "Au même moment, le président était en visite auprès des Casques bleus français au Liban. Après un dîner de Noël, des militaires lui ont chanté « Joyeux anniversaire ». C'est le dernier qu'il fête à l'Élysée : son mandat s'achève au printemps.",
+     "sources": [
+      "1f501a5bc09d",
+      "23939901eeda"
+     ]
+    },
+    {
+     "text": "Deux jours plus tôt, samedi 19 décembre, 73 000 personnes avaient manifesté en France contre la vie chère, dont 5 500 à Paris, selon le ministère de l'Intérieur. Elles étaient plus de 550 000 le 17 octobre et 82 500 le 21 novembre.",
+     "sources": [
+      "83584a05b9f0",
+      "db920f482942"
+     ]
+    },
+    {
+     "text": "Ce mouvement est porté par des gilets jaunes et des syndicats étudiants. Le 19 décembre, 70 000 policiers et gendarmes étaient mobilisés et 662 personnes ont été interpellées. Pour le ministre de l'Intérieur, Laurent Nuñez, le dispositif « a parfaitement fonctionné ».",
+     "sources": [
+      "db920f482942",
+      "29b0281d1a9f"
+     ]
+    },
+    {
+     "text": "La préfecture n'a pas dit s'il y avait eu des interpellations lundi soir.",
+     "sources": [
+      "c8cf68e381a0"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "source": "Jules* (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "nom": "",
+     "auteur": "Jules*",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "date": "2026-10-06",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 411,
+   "section": "institutions",
+   "reviewed_at": "2026-12-23T16:28:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "1f501a5bc09d",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Pour l’anniversaire d’Emmanuel Macron, deux salles deux ambiances entre les rues de Paris et le Liban",
+     "url": "https://www.huffingtonpost.fr/france/video/pour-l-anniversaire-d-emmanuel-macron-deux-salles-deux-ambiances-entre-les-rues-de-paris-et-le-liban_377229.html",
+     "published_at": "2026-12-22T10:04:08+00:00",
+     "snippet": "Pendant que des militaires chantaient « Joyeux anniversaire » au président de la République en visite au Liban, un autre genre de fête était organisé à Paris."
+    },
+    {
+     "id": "23939901eeda",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html",
+     "published_at": "2026-12-21T22:25:14+00:00",
+     "snippet": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans."
+    },
+    {
+     "id": "29b0281d1a9f",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 662 interpellations, cortèges sauvages... Ce qu'il faut retenir du point presse de Laurent Nuñez",
+     "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-662-interpellations-corteges-sauvages-ce-quil-faut",
+     "published_at": "2026-12-19T20:10:32+00:00",
+     "snippet": "Après un nouveau samedi de mobilisation sociale dans toute la France, le ministre de l'Intérieur Laurent Nuñez a dressé le bilan de cette journée lors d'un point presse qui s'est tenu ce soir. Une nouvelle journée de mobilisation «extrêmement compliquée», selon Laurent Nuñez. Ces manifestations ont réuni 73.000 personnes en France dont 5.500 à Paris, et malgré la difficulté évoquée par le ministre de l'Intérieur, il n'y a pas eu «d'incident majeur», le dispositif de sécurité «a parfaitement fonctionné», a-t-il indiqué lors d'un point presse tenu ce samedi 19 décembre au soir. «Nous sommes à 66"
+    },
+    {
+     "id": "83584a05b9f0",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+     "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-19T19:58:22+00:00",
+     "snippet": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI."
+    },
+    {
+     "id": "aa602bceee72",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-22/paris-des-debordements-observes-dans-les-rues-loccasion-de-lanniversaire",
+     "published_at": "2026-12-22T09:00:03+00:00",
+     "snippet": "À l'occasion du 49e anniversaire d'Emmanuel Macron, des manifestants se sont rassemblés dans Paris pour s'en prendre au président de la République en chantant des slogans à son encontre. Un chant d'anniversaire pour le moins hostile. Des débordements ont eu lieu lundi soir dans Paris, aux alentours de 19h30. Une manifestation non déclarée à l'occasion du 49e anniversaire d' Emmanuel Macron ce 21 décembre. Le cortège, parti de la place de la République, s'est terminé par des dégradations et des courses-poursuites avec la police près de Châtelet. des menaces graves Une manifestation non déclarée"
+    },
+    {
+     "id": "c8cf68e381a0",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
+     "url": "https://www.midilibre.fr/2026/12/22/poubelles-en-feu-courses-poursuites-avec-la-police-a-paris-une-manifestation-illegale-degenere-le-jour-de-lanniversaire-de-macron-13715495.php",
+     "published_at": "2026-12-22T06:54:45+00:00",
+     "snippet": "Une manifestation non déclarée a eu lieu lundi 21 décembre dans les rues de Paris. Le mouvement, qui s’est déroulé aux alentours de 19 h 30, a réuni une centaine de manifestants, dispersés par les autorités, selon des..."
+    },
+    {
+     "id": "db920f482942",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
+     "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219",
+     "published_at": "2026-12-19T19:27:13+00:00",
+     "snippet": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des forces de l’ordre. Au moins 662 personnes ont été interpellées."
     }
    ]
   },
@@ -933,7 +1081,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.38,
+   "score": 8.37,
    "sources": [
     {
      "id": "18dca3cdb01d",
