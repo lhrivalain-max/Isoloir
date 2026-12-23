@@ -73,6 +73,7 @@ function carte(p, une) {
     const cases = lib.map((x) => {
       const img = el("img", { src: x.url, alt: x.nom || "", referrerpolicy: "no-referrer", ...(une ? {} : { loading: "lazy" }) });
       img.style.objectPosition = `50% ${(x.focus_y ?? .22) * 100}%`;
+      img.addEventListener("error", () => img.closest("figure").remove()); // photo en panne : pas de case grise
       return el("div", { class: "case" }, img, x.nom ? el("span", { class: "nom", text: x.nom }) : null);
     });
     const credits = lib.flatMap((x, i) => [i ? " · " : "", lien(x.page, x.licence ? `${x.auteur} (${LIC[x.licence] || x.licence})` : x.auteur)]);
@@ -83,7 +84,7 @@ function carte(p, une) {
     img.addEventListener("error", () => img.closest("figure").remove());
     c.append(el("figure", {}, img, el("figcaption", {}, "Photo : ", lien(p.image.article_url, p.image.source))));
   }
-  const medias = p.coverage?.outlets || new Set(p.sources.map((s) => s.name)).size;
+  const medias = new Set(p.sources.map((s) => s.name)).size; // les médias des articles listés, comme dans l'app
   const bouton = el("button", { class: "bouton", type: "button", "aria-controls": "more-" + p.id });
   c.append(el("h3", { text: p.headline }), el("p", { class: "chapo", text: p.chapo }),
     el("p", { class: "infos", text: `${pluriel(medias, "média")} et ${pluriel(p.sources.length, "article")} lus` }), bouton);
@@ -172,16 +173,30 @@ onglets.forEach((b, i) => {
   b.addEventListener("keydown", (e) => { if (e.key === "ArrowRight" || e.key === "ArrowLeft") choisir(onglets[(i + 1) % onglets.length], true); });
 });
 
+let empreinte = ""; // ce qui est affiché : version des données, jour et sujets encore en ligne
+let charge = 0;
+
+async function lire() {
+  libres = await fetch("photos-libres.json", { cache: "no-store" }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
+  const r = await fetch("data/posts.json", { cache: "no-store" });
+  if (!r.ok) throw new Error(r.status);
+  const data = await r.json();
+  const liste = (data.posts || []).filter(recent);
+  for (const p of liste) { p.headline = propre(p.headline); p.chapo = propre(p.chapo); for (const x of [...p.points, ...(p.perspectives || [])]) x.text = propre(x.text); }
+  charge = Date.now();
+  const nouvelle = [data.generated_at, jourParis(charge), ...liste.map((p) => p.id)].join();
+  if (nouvelle === empreinte) return;
+  empreinte = nouvelle;
+  posts = liste;
+  afficherListe();
+}
+
 async function charger() {
   feed.setAttribute("aria-busy", "true");
   feed.replaceChildren(el("div", { class: "jour", text: "Chargement des récaps" }), el("div", { class: "attente" }), el("div", { class: "attente" }));
   try {
-    libres = await fetch("photos-libres.json", { cache: "no-store" }).then((x) => (x.ok ? x.json() : {})).catch(() => ({}));
-    const r = await fetch("data/posts.json", { cache: "no-store" });
-    if (!r.ok) throw new Error(r.status);
-    posts = ((await r.json()).posts || []).filter(recent);
-    for (const p of posts) { p.headline = propre(p.headline); p.chapo = propre(p.chapo); for (const x of [...p.points, ...(p.perspectives || [])]) x.text = propre(x.text); }
-    afficherListe();
+    empreinte = "";
+    await lire();
   } catch {
     const b = el("button", { class: "bouton", type: "button", text: "Réessayer" });
     b.addEventListener("click", charger);
@@ -191,6 +206,11 @@ async function charger() {
 }
 
 charger();
+
+// Retour sur la page restée ouverte : on relit les données sans rien effacer si le réseau manque.
+document.addEventListener("visibilitychange", () => {
+  if (document.visibilityState === "visible" && posts && Date.now() - charge > 5 * 6e4) lire().catch(() => {});
+});
 
 // Hors ligne : enregistré ici plutôt qu'en script dans la page, pour que la politique de sécurité interdise tout script en ligne.
 if ("serviceWorker" in navigator) navigator.serviceWorker.register("sw.js");
