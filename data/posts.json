@@ -1,6 +1,344 @@
 {
- "generated_at": "2026-12-23T16:28:16+00:00",
+ "generated_at": "2026-12-23T16:28:37+00:00",
  "posts": [
+  {
+   "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
+   "chapo": "Jean-Luc Mélenchon l'a dit dans un entretien au Grand Continent publié lundi 21 décembre : élu président en 2027, il demanderait au gouverneur « de s'en aller ». Il lui reproche d'avoir commenté la campagne. Le mandat d'Emmanuel Moulin court jusqu'en 2032.",
+   "points": [
+    {
+     "text": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare le candidat de La France insoumise. Plusieurs médias titrent qu'il veut « limoger » le gouverneur ; ses mots exacts parlent d'une demande de départ.",
+     "sources": [
+      "fd229a129163",
+      "6977879afc33"
+     ]
+    },
+    {
+     "text": "La faute, selon lui : en parlant de la campagne électorale, Emmanuel Moulin serait sorti de son devoir de réserve, alors que l'État doit être impartial. Il vise aussi les préfets qui poursuivent des députés en justice. « Il faut arrêter la dérive », dit-il.",
+     "sources": [
+      "db0850b068e7",
+      "005ac372c82c"
+     ]
+    },
+    {
+     "text": "La Banque de France est la banque centrale du pays. Son gouverneur siège à la Banque centrale européenne, qui fixe les taux d'intérêt de la zone euro. Emmanuel Moulin, ancien secrétaire général de l'Élysée d'Emmanuel Macron, est en poste depuis juin 2026, pour six ans.",
+     "sources": [
+      "9c87712ebef8",
+      "d5615c6d38b9"
+     ]
+    },
+    {
+     "text": "Le conflit porte d'abord sur la dette. Jean-Luc Mélenchon veut annuler la part de la dette française détenue par la banque centrale. En septembre, sur RTL, le gouverneur a jugé cette idée illégale, car contraire aux traités, dangereuse, car source d'inflation, et inutile, car elle ne réduit pas le déficit.",
+     "sources": [
+      "6977879afc33",
+      "975b9d52d19c"
+     ]
+    },
+    {
+     "text": "En octobre, Emmanuel Moulin a dit au Financial Times que la France risquait d'être étranglée par la hausse des taux d'intérêt si elle ne redressait pas ses comptes. Jean-Luc Mélenchon y a vu « un acte de trahison » et promis des poursuites en 2027. L'article ne mentionnait ni lui ni son parti, précise 20 Minutes.",
+     "sources": [
+      "975b9d52d19c",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "« Je ne me laisserai pas intimider », a répondu le gouverneur sur France Inter. Il a rappelé que son indépendance est inscrite dans la loi française et dans les traités. Il a comparé ces attaques à celles de Donald Trump contre l'ancien patron de la banque centrale américaine.",
+     "sources": [
+      "d5615c6d38b9",
+      "1646a8dd40f6"
+     ]
+    },
+    {
+     "text": "Le Rassemblement national a lui aussi demandé sa démission, le 15 octobre. Emmanuel Moulin venait de rappeler qu'un budget peut être adopté même sans majorité au Parlement. Le député RN Jean-Philippe Tanguy l'a accusé de se comporter « toujours comme un macroniste ».",
+     "sources": [
+      "6aee48ab4ae0",
+      "789be77d61a5"
+     ]
+    },
+    {
+     "text": "L'Opinion voit dans cette annonce une nouvelle attaque contre l'indépendance de la Banque de France. Le HuffPost note de son côté que le gouverneur « n'hésite pas à descendre dans l'arène politique ».",
+     "sources": [
+      "9c87712ebef8",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon ne dit pas ce qu'il ferait si le gouverneur refusait de partir. En octobre, Emmanuel Moulin avait assuré qu'il se voyait diriger la Banque de France même avec lui à l'Élysée.",
+     "sources": [
+      "d5615c6d38b9",
+      "005ac372c82c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "source": "jlm2017.fr (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "nom": "",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "date": "2026-05-03",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 409,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-23T16:28:35+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 28.0,
+   "sources": [
+    {
+     "id": "005ac372c82c",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
+     "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
+     "published_at": "2026-12-22T17:29:19+00:00",
+     "snippet": "Jean-Luc Mélenchon entend faire respecter le devoir de réserve des hauts fonctionnaires. Dans un entretien accordé à la revue Le Grand Continent, le candidat insoumis annonce qu'il demandera le départ du gouverneur de..."
+    },
+    {
+     "id": "1646a8dd40f6",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
+     "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
+     "published_at": "2026-12-23T13:00:37+00:00",
+     "snippet": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il accuse le..."
+    },
+    {
+     "id": "6977879afc33",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
+     "published_at": "2026-12-22T11:22:03+00:00",
+     "snippet": "Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve»."
+    },
+    {
+     "id": "6aee48ab4ae0",
+     "name": "LCP",
+     "kind": "media",
+     "title": "\"Il faut qu'il parte\": le Rassemblement national demande la démission du gouverneur de la Banque de France",
+     "url": "https://lcp.fr/actualites/il-faut-qu-il-parte-le-rassemblement-national-demande-la-demission-du-gouverneur-de-la",
+     "published_at": "2026-10-15T22:32:11+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "789be77d61a5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Après celle de Ferrand, le RN demande la démission du gouverneur de la Banque de France",
+     "url": "https://www.lefigaro.fr/flash-eco/apres-celle-de-ferrand-le-rn-demande-la-demission-du-gouverneur-de-la-banque-de-france-20261015",
+     "published_at": "2026-10-15T07:07:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "975b9d52d19c",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Dette : Mélenchon veut poursuivre le gouverneur de la Banque de France, qui « refuse de se laisser intimider »",
+     "url": "https://www.20minutes.fr/politique/4252042-20261007-dette-melenchon-veut-poursuivre-gouverneur-banque-france-trahison?at_medium=display&at_campaign=149",
+     "published_at": "2026-10-07T07:00:03+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "9c87712ebef8",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
+     "url": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
+     "published_at": "2026-12-22T15:49:27+00:00",
+     "snippet": "Le leader insoumis maintient son appel à limoger le gouverneur Emmanuel Moulin, lui reprochant ses « commentaires sur la campagne électorale ». Une nouvelle attaque contre l’indépendance de l’institution"
+    },
+    {
+     "id": "d5615c6d38b9",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Je ne me laisserai pas intimider » : le gouverneur de la Banque de France répond à Mélenchon, qui veut le poursuivre pour « trahison »",
+     "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-me-laisserai-pas-intimider-le-gouverneur-de-la-banque-de-france-repond-a-melenchon-qui-veut-le-poursuivre-pour-trahison-07-10-2026-T4E6C2KNEFCLXBB2FIX7EBBMFE.php",
+     "published_at": "2026-10-07T15:58:34+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "db0850b068e7",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de",
+     "published_at": "2026-12-22T16:27:04+00:00",
+     "snippet": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon poursuit son offensive contre Emmanuel Moulin, gouverneur de la Banque de France. S'il accède à l'Elysée, le candidat insoumis à la présidentielle a assuré qu'il le démettra de ses fonctions. Le bras de fer se poursuit. En cas d'accession à l'Élysée en 2027, le chef de file des Insoumis Jean-Luc Mélenchon entend pousser Emmanuel Moulin, gouverneur de la Banque de France, vers la sortie. Dans un entretien accordé à la revue Le Grand Continent, publié ce lundi, il a clairement affiché ses intentions : «Si je suis élu, nous lui demanderons "
+    },
+    {
+     "id": "fd229a129163",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "S’il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
+     "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
+     "published_at": "2026-12-22T12:54:08+00:00",
+     "snippet": "Le candidat de La France insoumise estime que le proche d’Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle."
+    }
+   ]
+  },
+  {
+   "headline": "49 ans de Macron : une centaine de jeunes manifestent à Paris, des poubelles incendiées",
+   "chapo": "Lundi 21 décembre, vers 19 h 30, une manifestation non déclarée a eu lieu à Paris pour l'anniversaire d'Emmanuel Macron. La police l'a dispersée. Le président fêtait ses 49 ans au Liban, avec des soldats français.",
+   "points": [
+    {
+     "text": "« Une centaine de jeunes » ont renversé des barrières et mis le feu à des poubelles dans le 10e arrondissement, selon la préfecture de police, citée par Le Parisien.",
+     "sources": [
+      "1f501a5bc09d",
+      "c8cf68e381a0"
+     ]
+    },
+    {
+     "text": "Le groupe est parti de la place de la République. Des mortiers d'artifice ont été tirés, rapporte CNews. La soirée s'est terminée par des courses-poursuites avec la police près de Châtelet, dans le centre de Paris.",
+     "sources": [
+      "aa602bceee72",
+      "1f501a5bc09d"
+     ]
+    },
+    {
+     "text": "Les manifestants ont détourné un chant d'anniversaire et crié des insultes et des slogans hostiles. L'un d'eux faisait allusion à l'exécution de Louis XVI : « Macron, Macron, on peut recommencer », rapporte Midi Libre. CNews parle de menaces graves.",
+     "sources": [
+      "c8cf68e381a0",
+      "aa602bceee72"
+     ]
+    },
+    {
+     "text": "Au même moment, le président était en visite auprès des Casques bleus français au Liban. Après un dîner de Noël, des militaires lui ont chanté « Joyeux anniversaire ». C'est le dernier qu'il fête à l'Élysée : son mandat s'achève au printemps.",
+     "sources": [
+      "1f501a5bc09d",
+      "23939901eeda"
+     ]
+    },
+    {
+     "text": "Deux jours plus tôt, samedi 19 décembre, 73 000 personnes avaient manifesté en France contre la vie chère, dont 5 500 à Paris, selon le ministère de l'Intérieur. Elles étaient plus de 550 000 le 17 octobre et 82 500 le 21 novembre.",
+     "sources": [
+      "83584a05b9f0",
+      "db920f482942"
+     ]
+    },
+    {
+     "text": "Ce mouvement est porté par des gilets jaunes et des syndicats étudiants. Le 19 décembre, 70 000 policiers et gendarmes étaient mobilisés et 662 personnes ont été interpellées. Pour le ministre de l'Intérieur, Laurent Nuñez, le dispositif « a parfaitement fonctionné ».",
+     "sources": [
+      "db920f482942",
+      "29b0281d1a9f"
+     ]
+    },
+    {
+     "text": "La préfecture n'a pas dit s'il y avait eu des interpellations lundi soir.",
+     "sources": [
+      "c8cf68e381a0"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "source": "Jules* (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "nom": "",
+     "auteur": "Jules*",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "date": "2026-10-06",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 411,
+   "section": "institutions",
+   "reviewed_at": "2026-12-23T16:28:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.99,
+   "sources": [
+    {
+     "id": "1f501a5bc09d",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Pour l’anniversaire d’Emmanuel Macron, deux salles deux ambiances entre les rues de Paris et le Liban",
+     "url": "https://www.huffingtonpost.fr/france/video/pour-l-anniversaire-d-emmanuel-macron-deux-salles-deux-ambiances-entre-les-rues-de-paris-et-le-liban_377229.html",
+     "published_at": "2026-12-22T10:04:08+00:00",
+     "snippet": "Pendant que des militaires chantaient « Joyeux anniversaire » au président de la République en visite au Liban, un autre genre de fête était organisé à Paris."
+    },
+    {
+     "id": "23939901eeda",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html",
+     "published_at": "2026-12-21T22:25:14+00:00",
+     "snippet": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans."
+    },
+    {
+     "id": "29b0281d1a9f",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 662 interpellations, cortèges sauvages... Ce qu'il faut retenir du point presse de Laurent Nuñez",
+     "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-662-interpellations-corteges-sauvages-ce-quil-faut",
+     "published_at": "2026-12-19T20:10:32+00:00",
+     "snippet": "Après un nouveau samedi de mobilisation sociale dans toute la France, le ministre de l'Intérieur Laurent Nuñez a dressé le bilan de cette journée lors d'un point presse qui s'est tenu ce soir. Une nouvelle journée de mobilisation «extrêmement compliquée», selon Laurent Nuñez. Ces manifestations ont réuni 73.000 personnes en France dont 5.500 à Paris, et malgré la difficulté évoquée par le ministre de l'Intérieur, il n'y a pas eu «d'incident majeur», le dispositif de sécurité «a parfaitement fonctionné», a-t-il indiqué lors d'un point presse tenu ce samedi 19 décembre au soir. «Nous sommes à 66"
+    },
+    {
+     "id": "83584a05b9f0",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+     "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-19T19:58:22+00:00",
+     "snippet": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI."
+    },
+    {
+     "id": "aa602bceee72",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-22/paris-des-debordements-observes-dans-les-rues-loccasion-de-lanniversaire",
+     "published_at": "2026-12-22T09:00:03+00:00",
+     "snippet": "À l'occasion du 49e anniversaire d'Emmanuel Macron, des manifestants se sont rassemblés dans Paris pour s'en prendre au président de la République en chantant des slogans à son encontre. Un chant d'anniversaire pour le moins hostile. Des débordements ont eu lieu lundi soir dans Paris, aux alentours de 19h30. Une manifestation non déclarée à l'occasion du 49e anniversaire d' Emmanuel Macron ce 21 décembre. Le cortège, parti de la place de la République, s'est terminé par des dégradations et des courses-poursuites avec la police près de Châtelet. des menaces graves Une manifestation non déclarée"
+    },
+    {
+     "id": "c8cf68e381a0",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
+     "url": "https://www.midilibre.fr/2026/12/22/poubelles-en-feu-courses-poursuites-avec-la-police-a-paris-une-manifestation-illegale-degenere-le-jour-de-lanniversaire-de-macron-13715495.php",
+     "published_at": "2026-12-22T06:54:45+00:00",
+     "snippet": "Une manifestation non déclarée a eu lieu lundi 21 décembre dans les rues de Paris. Le mouvement, qui s’est déroulé aux alentours de 19 h 30, a réuni une centaine de manifestants, dispersés par les autorités, selon des..."
+    },
+    {
+     "id": "db920f482942",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
+     "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219",
+     "published_at": "2026-12-19T19:27:13+00:00",
+     "snippet": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des forces de l’ordre. Au moins 662 personnes ont été interpellées."
+    }
+   ]
+  },
   {
    "headline": "Florange : Glucksmann dénonce trente ans de renoncement, Hollande défend son bilan",
    "chapo": "En visite à l'usine ArcelorMittal de Florange, en Moselle, le 17 décembre, Raphaël Glucksmann a critiqué la politique industrielle de la droite et de la gauche. François Hollande lui a répondu dimanche. Mardi, 20 Minutes a vérifié ses arguments : pas de plan social, mais des emplois en moins.",
@@ -103,7 +441,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.0,
+   "score": 22.99,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -185,154 +523,6 @@
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-industrie-il-faut-une-loi-florange-2-beaucoup-plus-dure-et-ambitieuse-affirme-raphael-glucksmann-en-deplacement-a-florange_VN-202612170531.html",
      "published_at": "2026-12-17T13:39:56+00:00",
      "snippet": "Le candidat à l'élection présidentielle et co-président de Place publique s'exprime sur la souveraineté industrielle et ses propositions lors d'un déplacement à Florange, jeudi 17 décembre."
-    }
-   ]
-  },
-  {
-   "headline": "49 ans de Macron : une centaine de jeunes manifestent à Paris, des poubelles incendiées",
-   "chapo": "Lundi 21 décembre, vers 19 h 30, une manifestation non déclarée a eu lieu à Paris pour l'anniversaire d'Emmanuel Macron. La police l'a dispersée. Le président fêtait ses 49 ans au Liban, avec des soldats français.",
-   "points": [
-    {
-     "text": "« Une centaine de jeunes » ont renversé des barrières et mis le feu à des poubelles dans le 10e arrondissement, selon la préfecture de police, citée par Le Parisien.",
-     "sources": [
-      "1f501a5bc09d",
-      "c8cf68e381a0"
-     ]
-    },
-    {
-     "text": "Le groupe est parti de la place de la République. Des mortiers d'artifice ont été tirés, rapporte CNews. La soirée s'est terminée par des courses-poursuites avec la police près de Châtelet, dans le centre de Paris.",
-     "sources": [
-      "aa602bceee72",
-      "1f501a5bc09d"
-     ]
-    },
-    {
-     "text": "Les manifestants ont détourné un chant d'anniversaire et crié des insultes et des slogans hostiles. L'un d'eux faisait allusion à l'exécution de Louis XVI : « Macron, Macron, on peut recommencer », rapporte Midi Libre. CNews parle de menaces graves.",
-     "sources": [
-      "c8cf68e381a0",
-      "aa602bceee72"
-     ]
-    },
-    {
-     "text": "Au même moment, le président était en visite auprès des Casques bleus français au Liban. Après un dîner de Noël, des militaires lui ont chanté « Joyeux anniversaire ». C'est le dernier qu'il fête à l'Élysée : son mandat s'achève au printemps.",
-     "sources": [
-      "1f501a5bc09d",
-      "23939901eeda"
-     ]
-    },
-    {
-     "text": "Deux jours plus tôt, samedi 19 décembre, 73 000 personnes avaient manifesté en France contre la vie chère, dont 5 500 à Paris, selon le ministère de l'Intérieur. Elles étaient plus de 550 000 le 17 octobre et 82 500 le 21 novembre.",
-     "sources": [
-      "83584a05b9f0",
-      "db920f482942"
-     ]
-    },
-    {
-     "text": "Ce mouvement est porté par des gilets jaunes et des syndicats étudiants. Le 19 décembre, 70 000 policiers et gendarmes étaient mobilisés et 662 personnes ont été interpellées. Pour le ministre de l'Intérieur, Laurent Nuñez, le dispositif « a parfaitement fonctionné ».",
-     "sources": [
-      "db920f482942",
-      "29b0281d1a9f"
-     ]
-    },
-    {
-     "text": "La préfecture n'a pas dit s'il y avait eu des interpellations lundi soir.",
-     "sources": [
-      "c8cf68e381a0"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-    "source": "Jules* (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-     "nom": "",
-     "auteur": "Jules*",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-     "date": "2026-10-06",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 411,
-   "section": "institutions",
-   "reviewed_at": "2026-12-23T16:28:04+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 19.0,
-   "sources": [
-    {
-     "id": "1f501a5bc09d",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Pour l’anniversaire d’Emmanuel Macron, deux salles deux ambiances entre les rues de Paris et le Liban",
-     "url": "https://www.huffingtonpost.fr/france/video/pour-l-anniversaire-d-emmanuel-macron-deux-salles-deux-ambiances-entre-les-rues-de-paris-et-le-liban_377229.html",
-     "published_at": "2026-12-22T10:04:08+00:00",
-     "snippet": "Pendant que des militaires chantaient « Joyeux anniversaire » au président de la République en visite au Liban, un autre genre de fête était organisé à Paris."
-    },
-    {
-     "id": "23939901eeda",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html",
-     "published_at": "2026-12-21T22:25:14+00:00",
-     "snippet": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans."
-    },
-    {
-     "id": "29b0281d1a9f",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : 662 interpellations, cortèges sauvages... Ce qu'il faut retenir du point presse de Laurent Nuñez",
-     "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-662-interpellations-corteges-sauvages-ce-quil-faut",
-     "published_at": "2026-12-19T20:10:32+00:00",
-     "snippet": "Après un nouveau samedi de mobilisation sociale dans toute la France, le ministre de l'Intérieur Laurent Nuñez a dressé le bilan de cette journée lors d'un point presse qui s'est tenu ce soir. Une nouvelle journée de mobilisation «extrêmement compliquée», selon Laurent Nuñez. Ces manifestations ont réuni 73.000 personnes en France dont 5.500 à Paris, et malgré la difficulté évoquée par le ministre de l'Intérieur, il n'y a pas eu «d'incident majeur», le dispositif de sécurité «a parfaitement fonctionné», a-t-il indiqué lors d'un point presse tenu ce samedi 19 décembre au soir. «Nous sommes à 66"
-    },
-    {
-     "id": "83584a05b9f0",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
-     "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-19T19:58:22+00:00",
-     "snippet": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI."
-    },
-    {
-     "id": "aa602bceee72",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
-     "url": "https://www.cnews.fr/france/2026-12-22/paris-des-debordements-observes-dans-les-rues-loccasion-de-lanniversaire",
-     "published_at": "2026-12-22T09:00:03+00:00",
-     "snippet": "À l'occasion du 49e anniversaire d'Emmanuel Macron, des manifestants se sont rassemblés dans Paris pour s'en prendre au président de la République en chantant des slogans à son encontre. Un chant d'anniversaire pour le moins hostile. Des débordements ont eu lieu lundi soir dans Paris, aux alentours de 19h30. Une manifestation non déclarée à l'occasion du 49e anniversaire d' Emmanuel Macron ce 21 décembre. Le cortège, parti de la place de la République, s'est terminé par des dégradations et des courses-poursuites avec la police près de Châtelet. des menaces graves Une manifestation non déclarée"
-    },
-    {
-     "id": "c8cf68e381a0",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
-     "url": "https://www.midilibre.fr/2026/12/22/poubelles-en-feu-courses-poursuites-avec-la-police-a-paris-une-manifestation-illegale-degenere-le-jour-de-lanniversaire-de-macron-13715495.php",
-     "published_at": "2026-12-22T06:54:45+00:00",
-     "snippet": "Une manifestation non déclarée a eu lieu lundi 21 décembre dans les rues de Paris. Le mouvement, qui s’est déroulé aux alentours de 19 h 30, a réuni une centaine de manifestants, dispersés par les autorités, selon des..."
-    },
-    {
-     "id": "db920f482942",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
-     "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219",
-     "published_at": "2026-12-19T19:27:13+00:00",
-     "snippet": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des forces de l’ordre. Au moins 662 personnes ont été interpellées."
     }
    ]
   },
@@ -427,7 +617,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.0,
+   "score": 18.99,
    "sources": [
     {
      "id": "135f1d726bf6",
