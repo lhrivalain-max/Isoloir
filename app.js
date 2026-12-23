@@ -129,8 +129,8 @@ function afficherListe() {
   feed.replaceChildren(...noeuds);
 }
 
-// Dates du scrutin : 18 avril et 2 mai 2027.
-const ELECTION_START = new Date("2027-04-17T22:00:00Z"); // 18 avril 2027, 00h00 à Paris (UTC+2)
+// Dates du scrutin : 11 et 25 avril 2027.
+const ELECTION_START = new Date("2027-04-10T22:00:00Z"); // 11 avril 2027, 00h00 à Paris (UTC+2)
 let countdownTimer = null;
 
 function tickCountdown() {
@@ -148,7 +148,7 @@ function tickCountdown() {
   document.getElementById("cd-m").textContent = pad(minutes);
   document.getElementById("cd-s").textContent = pad(seconds);
   // Lecteurs d'écran : une phrase mise à jour à la minute, sans les secondes qui défilent.
-  box.setAttribute("aria-label", `Plus que ${days} jours, ${hours} heures et ${minutes} minutes avant le 18 avril 2027`);
+  box.setAttribute("aria-label", `Plus que ${days} jours, ${hours} heures et ${minutes} minutes avant le 11 avril 2027`);
 }
 
 function setCountdown(actif) {
