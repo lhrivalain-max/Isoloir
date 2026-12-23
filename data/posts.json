@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T16:28:37+00:00",
+ "generated_at": "2026-12-23T16:29:00+00:00",
  "posts": [
   {
    "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
@@ -97,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 28.0,
+   "score": 27.99,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -192,150 +192,212 @@
    ]
   },
   {
-   "headline": "49 ans de Macron : une centaine de jeunes manifestent à Paris, des poubelles incendiées",
-   "chapo": "Lundi 21 décembre, vers 19 h 30, une manifestation non déclarée a eu lieu à Paris pour l'anniversaire d'Emmanuel Macron. La police l'a dispersée. Le président fêtait ses 49 ans au Liban, avec des soldats français.",
+   "headline": "Stage à l'Élysée : la demande d'un collégien de 14 ans est refusée, faute d'« exemplarité »",
+   "chapo": "L'Élysée a refusé mardi 22 décembre le stage en cuisine demandé par un collégien de 14 ans. Depuis cinq jours, cette demande faite en croisant Emmanuel Macron dans la rue était critiquée par la droite, le RN et un maire socialiste.",
    "points": [
     {
-     "text": "« Une centaine de jeunes » ont renversé des barrières et mis le feu à des poubelles dans le 10e arrondissement, selon la préfecture de police, citée par Le Parisien.",
+     "text": "Mardi soir, la présidence a écrit sur X que le demandeur « ne remplissait pas les conditions d'exemplarité requises pour effectuer un stage à l'Élysée ». Le message ne cite pas son nom. Franceinfo relève qu'il ne dit pas non plus quels faits motivent ce refus.",
      "sources": [
-      "1f501a5bc09d",
-      "c8cf68e381a0"
+      "3d698accf450",
+      "84b6836aa0d5"
      ]
     },
     {
-     "text": "Le groupe est parti de la place de la République. Des mortiers d'artifice ont été tirés, rapporte CNews. La soirée s'est terminée par des courses-poursuites avec la police près de Châtelet, dans le centre de Paris.",
+     "text": "L'adolescent avait été reçu le jour même, pendant une heure, par deux membres du personnel du palais, selon Europe 1. Il espérait trois semaines dans les cuisines de l'Élysée. Il veut préparer un CAP cuisine.",
      "sources": [
-      "aa602bceee72",
-      "1f501a5bc09d"
+      "ed790b76a868",
+      "e8b8a14fe5e0"
      ]
     },
     {
-     "text": "Les manifestants ont détourné un chant d'anniversaire et crié des insultes et des slogans hostiles. L'un d'eux faisait allusion à l'exécution de Louis XVI : « Macron, Macron, on peut recommencer », rapporte Midi Libre. CNews parle de menaces graves.",
+     "text": "À la sortie, il a donné une autre version : il aurait « eu le stage, pas à l'Élysée, mais autre part ». Planet écrit aussi que sa demande a été dirigée vers un autre établissement. Europe 1 rapporte au contraire que la présidence dément lui avoir proposé une solution. Officiellement, l'Élysée dit seulement que son dossier sera transmis à des structures spécialisées.",
      "sources": [
-      "c8cf68e381a0",
-      "aa602bceee72"
+      "69f5da556b5e",
+      "9b7947d9578a",
+      "ed790b76a868"
      ]
     },
     {
-     "text": "Au même moment, le président était en visite auprès des Casques bleus français au Liban. Après un dîner de Noël, des militaires lui ont chanté « Joyeux anniversaire ». C'est le dernier qu'il fête à l'Élysée : son mandat s'achève au printemps.",
+     "text": "Tout est parti d'une rencontre sur les Champs-Élysées, près du marché de Noël. L'adolescent a raconté le 17 décembre sur BFMTV avoir abordé Emmanuel et Brigitte Macron et leur avoir demandé un stage. L'entourage du président a confirmé qu'il l'avait « croisé par hasard » et qu'il avait saisi ses équipes.",
      "sources": [
-      "1f501a5bc09d",
-      "23939901eeda"
+      "d1bc076d04be",
+      "3f527d0f42ad"
      ]
     },
     {
-     "text": "Deux jours plus tôt, samedi 19 décembre, 73 000 personnes avaient manifesté en France contre la vie chère, dont 5 500 à Paris, selon le ministère de l'Intérieur. Elles étaient plus de 550 000 le 17 octobre et 82 500 le 21 novembre.",
+     "text": "Marine Le Pen, Bruno Retailleau et David Lisnard, tous trois candidats à la présidentielle, ont critiqué l'idée de ce stage. David Lisnard a demandé d'en finir avec « la prime à l'irrespect des règles ». Le maire socialiste de Montpellier, Michaël Delafosse, l'a jugée « absolument lamentable ».",
      "sources": [
-      "83584a05b9f0",
-      "db920f482942"
+      "a677f0e6c41d",
+      "1c7cc29366de"
      ]
     },
     {
-     "text": "Ce mouvement est porté par des gilets jaunes et des syndicats étudiants. Le 19 décembre, 70 000 policiers et gendarmes étaient mobilisés et 662 personnes ont été interpellées. Pour le ministre de l'Intérieur, Laurent Nuñez, le dispositif « a parfaitement fonctionné ».",
+     "text": "L'ancien Premier ministre François Bayrou a pris la défense du collégien et a dit qu'il l'aurait pris en stage. Il a rappelé avoir créé les stages de troisième quand il était ministre de l'Éducation.",
      "sources": [
-      "db920f482942",
-      "29b0281d1a9f"
+      "4ff22cdef090"
      ]
     },
     {
-     "text": "La préfecture n'a pas dit s'il y avait eu des interpellations lundi soir.",
+     "text": "L'Élysée avait répondu dès vendredi que « rencontrer le président ne donne aucun passe-droit ». La demande était étudiée, disait-il, comme des centaines d'autres chaque année.",
      "sources": [
-      "c8cf68e381a0"
+      "a50c9a0eca96",
+      "84b6836aa0d5"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore où il ferait son stage, ni si un établissement l'a accepté. L'adolescent n'a pas donné de précision.",
+     "sources": [
+      "1c7cc29366de",
+      "6cc992996713"
      ]
     }
    ],
    "coverage": {
-    "articles": 7,
-    "outlets": 6
+    "articles": 13,
+    "outlets": 10
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-    "source": "Jules* (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-    "focus_y": 0.5,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Macron_Alden-Biesen_2026.jpg/1280px-Macron_Alden-Biesen_2026.jpg",
+    "source": "Alexandros Michaildis / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Macron_Alden-Biesen_2026.jpg",
+    "focus_y": 0.35,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Macron_Alden-Biesen_2026.jpg/1280px-Macron_Alden-Biesen_2026.jpg",
      "nom": "",
-     "auteur": "Jules*",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
-     "date": "2026-10-06",
-     "focus_y": 0.5
+     "auteur": "Alexandros Michaildis / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:Macron_Alden-Biesen_2026.jpg",
+     "date": "2026-02-12",
+     "focus_y": 0.35
     }
    ],
-   "id": 411,
+   "id": 408,
    "section": "institutions",
-   "reviewed_at": "2026-12-23T16:28:04+00:00",
+   "reviewed_at": "2026-12-23T16:28:59+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.99,
+   "score": 33.0,
    "sources": [
     {
-     "id": "1f501a5bc09d",
-     "name": "Le HuffPost",
+     "id": "1c7cc29366de",
+     "name": "TF1 Info",
      "kind": "media",
-     "title": "Pour l’anniversaire d’Emmanuel Macron, deux salles deux ambiances entre les rues de Paris et le Liban",
-     "url": "https://www.huffingtonpost.fr/france/video/pour-l-anniversaire-d-emmanuel-macron-deux-salles-deux-ambiances-entre-les-rues-de-paris-et-le-liban_377229.html",
-     "published_at": "2026-12-22T10:04:08+00:00",
-     "snippet": "Pendant que des militaires chantaient « Joyeux anniversaire » au président de la République en visite au Liban, un autre genre de fête était organisé à Paris."
+     "title": "Hamza \"la douane\" ne fera pas de stage à l'Élysée : \"Il ne remplissait pas les conditions d'exemplarité\"",
+     "url": "https://www.tf1info.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-il-ne-remplissait-pas-les-conditions-d-exemplarite-2484281.html",
+     "published_at": "2026-12-22T22:10:16+00:00",
+     "snippet": "L'adolescent médiatisé cet été ne fera pas de stage à l'Élysée, a annoncé le palais présidentiel ce mardi. Hamza \"la douane\" avait assuré avoir obtenu un rendez-vous à l'Élysée après avoir croisé Emmanuel et Brigitte Macron. Une affaire qui avait indigné une partie de la classe politique, notamment à droite et à l'extrême droite."
     },
     {
-     "id": "23939901eeda",
+     "id": "3d698accf450",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Hamza \"La Douane\" ne fera pas de stage à l'Elysée car il ne remplit pas \"les conditions d'exemplarité requises\"",
+     "url": "https://www.franceinfo.fr/politique/hamza-la-douane-ne-fera-pas-de-stage-a-l-elysee-car-il-ne-remplit-pas-les-conditions-d-exemplarite-requises_8340710.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-22T21:27:01+00:00",
+     "snippet": "Le collégien de 14 ans avait annoncé qu'il avait un entretien mardi à la présidence pour une demande de stage."
+    },
+    {
+     "id": "3f527d0f42ad",
      "name": "BFMTV",
      "kind": "media",
-     "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
-     "url": "https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html",
-     "published_at": "2026-12-21T22:25:14+00:00",
-     "snippet": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans."
+     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
+     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
+     "published_at": "2026-12-18T06:34:56+00:00",
+     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
     },
     {
-     "id": "29b0281d1a9f",
+     "id": "4ff22cdef090",
      "name": "CNews",
      "kind": "media",
-     "title": "Mobilisation du 19 décembre : 662 interpellations, cortèges sauvages... Ce qu'il faut retenir du point presse de Laurent Nuñez",
-     "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-662-interpellations-corteges-sauvages-ce-quil-faut",
-     "published_at": "2026-12-19T20:10:32+00:00",
-     "snippet": "Après un nouveau samedi de mobilisation sociale dans toute la France, le ministre de l'Intérieur Laurent Nuñez a dressé le bilan de cette journée lors d'un point presse qui s'est tenu ce soir. Une nouvelle journée de mobilisation «extrêmement compliquée», selon Laurent Nuñez. Ces manifestations ont réuni 73.000 personnes en France dont 5.500 à Paris, et malgré la difficulté évoquée par le ministre de l'Intérieur, il n'y a pas eu «d'incident majeur», le dispositif de sécurité «a parfaitement fonctionné», a-t-il indiqué lors d'un point presse tenu ce samedi 19 décembre au soir. «Nous sommes à 66"
+     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
+     "published_at": "2026-12-18T08:43:07+00:00",
+     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
     },
     {
-     "id": "83584a05b9f0",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
-     "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-19T19:58:22+00:00",
-     "snippet": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI."
-    },
-    {
-     "id": "aa602bceee72",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
-     "url": "https://www.cnews.fr/france/2026-12-22/paris-des-debordements-observes-dans-les-rues-loccasion-de-lanniversaire",
-     "published_at": "2026-12-22T09:00:03+00:00",
-     "snippet": "À l'occasion du 49e anniversaire d'Emmanuel Macron, des manifestants se sont rassemblés dans Paris pour s'en prendre au président de la République en chantant des slogans à son encontre. Un chant d'anniversaire pour le moins hostile. Des débordements ont eu lieu lundi soir dans Paris, aux alentours de 19h30. Une manifestation non déclarée à l'occasion du 49e anniversaire d' Emmanuel Macron ce 21 décembre. Le cortège, parti de la place de la République, s'est terminé par des dégradations et des courses-poursuites avec la police près de Châtelet. des menaces graves Une manifestation non déclarée"
-    },
-    {
-     "id": "c8cf68e381a0",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
-     "url": "https://www.midilibre.fr/2026/12/22/poubelles-en-feu-courses-poursuites-avec-la-police-a-paris-une-manifestation-illegale-degenere-le-jour-de-lanniversaire-de-macron-13715495.php",
-     "published_at": "2026-12-22T06:54:45+00:00",
-     "snippet": "Une manifestation non déclarée a eu lieu lundi 21 décembre dans les rues de Paris. Le mouvement, qui s’est déroulé aux alentours de 19 h 30, a réuni une centaine de manifestants, dispersés par les autorités, selon des..."
-    },
-    {
-     "id": "db920f482942",
+     "id": "69f5da556b5e",
      "name": "Le Figaro",
      "kind": "media",
-     "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
-     "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219",
-     "published_at": "2026-12-19T19:27:13+00:00",
-     "snippet": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des forces de l’ordre. Au moins 662 personnes ont été interpellées."
+     "title": "Demande de stage à l’Élysée : recalé faute d’«exemplarité», Hamza «la douane» dit avoir trouvé ailleurs",
+     "url": "https://www.lefigaro.fr/politique/demande-de-stage-a-l-elysee-recale-faute-d-exemplarite-hamza-la-douane-dit-avoir-trouve-ailleurs-20261222",
+     "published_at": "2026-12-22T22:01:58+00:00",
+     "snippet": "Dans une vidéo sur son compte TikTok, l’adolescent de 14 ans a dit, à sa sortie d’un entretien au palais présidentiel, avoir «eu le stage, pas à l’Élysée, mais autre part», sans plus de précisions."
+    },
+    {
+     "id": "6cc992996713",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Hamza «La Douane» ne fera finalement pas de stage à l'Élysée",
+     "url": "https://www.cnews.fr/france/2026-12-23/hamza-la-douane-ne-fera-finalement-pas-de-stage-lelysee-1977508",
+     "published_at": "2026-12-23T10:35:38+00:00",
+     "snippet": "Malgré un rendez-vous ce mardi avec les services d'Emmanuel Macron, Hamza «La Douane», ne fera pas de stage au sein de l'Elysée. Mais selon ses dires, il aurait obtenu un stage de trois semaines hors de la structure présidentielle. Hamza «La Douane» ne fera finalement pas son stage à l'Elysée. En revanche, l'adolescent de 14 ans, qui a été reçu pendant une heure dans le palais présidentiel ce mardi selon Europe 1, aurait obtenu trois semaines de stage hors de la structure présidentielle, sans plus de précision. Dans une publication sur ses réseaux sociaux, l'Elysée justifie ce refus car il «ne"
+    },
+    {
+     "id": "84b6836aa0d5",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Hamza « la douane » n’aura finalement pas de stage à l’Élysée par manque « d’exemplarité »",
+     "url": "https://www.huffingtonpost.fr/france/article/hamza-la-douane-n-aura-finalement-pas-de-stage-a-l-elysee_377357.html",
+     "published_at": "2026-12-23T06:36:55+00:00",
+     "snippet": "L’adolescent avait sollicité un stage après une rencontre avec Emmanuel et Brigitte Macron sur le marché de Noël des Champs-Élysées."
+    },
+    {
+     "id": "9b7947d9578a",
+     "name": "Planet",
+     "kind": "media",
+     "title": "\"Hamza la douane\" a bien obtenu son stage ...mais pas à l'Elysée : il ne remplit pas les \"conditions d'exemplarité\"",
+     "url": "https://www.planet.fr/hamza-la-douane-a-bien-obtenu-son-stage-mais-pas-a-lelysee-il-ne-remplit-pas-les-conditions-dexemplarite.3001005.817022.html",
+     "published_at": "2026-12-23T08:57:10+00:00",
+     "snippet": "Reçu discrètement au palais présidentiel ce mardi 22 décembre, le collégien connu sous le pseudonyme de \"Hamza la douane\" n'effectuera pas son stage d'observation aux cuisines de l'Élysée faute d'exemplarité, mais bénéficiera d'une réorientation externe."
+    },
+    {
+     "id": "a50c9a0eca96",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Hamza \"la douane\" recalé par l’Élysée : l’adolescent qui avait rencontré Emmanuel Macron ne remplit \"pas les conditions d’exemplarité requises\" pour faire un stage",
+     "url": "https://www.midilibre.fr/2026/12/23/hamza-la-douane-recale-par-lelysee-ladolescent-qui-avait-rencontre-emmanuel-macron-ne-remplit-pas-les-conditions-dexemplarite-requises-pour-faire-un-13717040.php",
+     "published_at": "2026-12-23T08:30:56+00:00",
+     "snippet": "L’Élysée a refusé la demande de stage de Hamza, 14 ans, estimant qu’il ne remplit pas les conditions d’exemplarité requises, a annoncé mardi la présidence. Le dossier de l’adolescent sera transmis à des structures..."
+    },
+    {
+     "id": "a677f0e6c41d",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
+     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-18T08:39:24+00:00",
+     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
+    },
+    {
+     "id": "d1bc076d04be",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
+     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
+     "published_at": "2026-12-18T10:27:18+00:00",
+     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
+    },
+    {
+     "id": "e8b8a14fe5e0",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "« Il ne remplissait pas les conditions d’exemplarité » : reçu à l’Élysée, Hamza « la douane » finalement privé de stage au palais",
+     "url": "https://www.valeursactuelles.com/societe/il-ne-remplissait-pas-les-conditions-dexemplarite-recu-a-lelysee-hamza-la-douane-finalement-prive-de-stage-au-palais",
+     "published_at": "2026-12-23T07:40:00+00:00",
+     "snippet": "Reçu à l’Élysée après avoir sollicité Emmanuel Macron pour effectuer son stage de troisième dans les cuisines du palais présidentiel, Hamza, 14 ans, n'obtiendra finalement pas le précieux sésame. L’article « Il ne remplissait pas les conditions d’exemplarité » : reçu à l’Élysée, Hamza « la douane » finalement privé de stage au palais est apparu en premier sur Valeurs actuelles ."
+    },
+    {
+     "id": "ed790b76a868",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Hamza «La Douane» à l'Élysée ? La candidature de l'adolescent refusée",
+     "url": "https://www.europe1.fr/politique/hamza-la-douane-a-lelysee-la-candidature-de-ladolescent-refusee-1263056?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-23T07:12:00+00:00",
+     "snippet": "Reçu ce mardi 22 décembre à l'Élysée, Hamza «La Douane», 14 ans, n'a pas obtenu le stage de trois semaines qu'il espérait effectuer dans les cuisines du palais présidentiel. L'adolescent affirme toutefois qu'une autre solution lui a été proposée, ce que dément la présidence de la République. Hamza «La Douane» a bien été reçu à l'Élysée, mais il n'y effectuera pas son stage. Ce mardi 22 décembre, l'adolescent de 14 ans, connu pour ses vidéos tournées aux abords du canal Saint-Martin à Paris, s'est entretenu pendant une heure avec deux membres du personnel du palais présidentiel. Sa candidature "
     }
    ]
   },
@@ -523,6 +585,154 @@
      "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-industrie-il-faut-une-loi-florange-2-beaucoup-plus-dure-et-ambitieuse-affirme-raphael-glucksmann-en-deplacement-a-florange_VN-202612170531.html",
      "published_at": "2026-12-17T13:39:56+00:00",
      "snippet": "Le candidat à l'élection présidentielle et co-président de Place publique s'exprime sur la souveraineté industrielle et ses propositions lors d'un déplacement à Florange, jeudi 17 décembre."
+    }
+   ]
+  },
+  {
+   "headline": "49 ans de Macron : une centaine de jeunes manifestent à Paris, des poubelles incendiées",
+   "chapo": "Lundi 21 décembre, vers 19 h 30, une manifestation non déclarée a eu lieu à Paris pour l'anniversaire d'Emmanuel Macron. La police l'a dispersée. Le président fêtait ses 49 ans au Liban, avec des soldats français.",
+   "points": [
+    {
+     "text": "« Une centaine de jeunes » ont renversé des barrières et mis le feu à des poubelles dans le 10e arrondissement, selon la préfecture de police, citée par Le Parisien.",
+     "sources": [
+      "1f501a5bc09d",
+      "c8cf68e381a0"
+     ]
+    },
+    {
+     "text": "Le groupe est parti de la place de la République. Des mortiers d'artifice ont été tirés, rapporte CNews. La soirée s'est terminée par des courses-poursuites avec la police près de Châtelet, dans le centre de Paris.",
+     "sources": [
+      "aa602bceee72",
+      "1f501a5bc09d"
+     ]
+    },
+    {
+     "text": "Les manifestants ont détourné un chant d'anniversaire et crié des insultes et des slogans hostiles. L'un d'eux faisait allusion à l'exécution de Louis XVI : « Macron, Macron, on peut recommencer », rapporte Midi Libre. CNews parle de menaces graves.",
+     "sources": [
+      "c8cf68e381a0",
+      "aa602bceee72"
+     ]
+    },
+    {
+     "text": "Au même moment, le président était en visite auprès des Casques bleus français au Liban. Après un dîner de Noël, des militaires lui ont chanté « Joyeux anniversaire ». C'est le dernier qu'il fête à l'Élysée : son mandat s'achève au printemps.",
+     "sources": [
+      "1f501a5bc09d",
+      "23939901eeda"
+     ]
+    },
+    {
+     "text": "Deux jours plus tôt, samedi 19 décembre, 73 000 personnes avaient manifesté en France contre la vie chère, dont 5 500 à Paris, selon le ministère de l'Intérieur. Elles étaient plus de 550 000 le 17 octobre et 82 500 le 21 novembre.",
+     "sources": [
+      "83584a05b9f0",
+      "db920f482942"
+     ]
+    },
+    {
+     "text": "Ce mouvement est porté par des gilets jaunes et des syndicats étudiants. Le 19 décembre, 70 000 policiers et gendarmes étaient mobilisés et 662 personnes ont été interpellées. Pour le ministre de l'Intérieur, Laurent Nuñez, le dispositif « a parfaitement fonctionné ».",
+     "sources": [
+      "db920f482942",
+      "29b0281d1a9f"
+     ]
+    },
+    {
+     "text": "La préfecture n'a pas dit s'il y avait eu des interpellations lundi soir.",
+     "sources": [
+      "c8cf68e381a0"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "source": "Jules* (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg/1280px-Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "nom": "",
+     "auteur": "Jules*",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_lyc%C3%A9enne_et_%C3%A9tudiante_du_6_octobre_2026_%C3%A0_Paris_002.jpg",
+     "date": "2026-10-06",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 411,
+   "section": "institutions",
+   "reviewed_at": "2026-12-23T16:28:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.99,
+   "sources": [
+    {
+     "id": "1f501a5bc09d",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Pour l’anniversaire d’Emmanuel Macron, deux salles deux ambiances entre les rues de Paris et le Liban",
+     "url": "https://www.huffingtonpost.fr/france/video/pour-l-anniversaire-d-emmanuel-macron-deux-salles-deux-ambiances-entre-les-rues-de-paris-et-le-liban_377229.html",
+     "published_at": "2026-12-22T10:04:08+00:00",
+     "snippet": "Pendant que des militaires chantaient « Joyeux anniversaire » au président de la République en visite au Liban, un autre genre de fête était organisé à Paris."
+    },
+    {
+     "id": "23939901eeda",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron",
+     "url": "https://www.bfmtv.com/politique/video-au-liban-les-militaires-francais-chantent-joyeux-anniversaire-a-emmanuel-macron_VN-202612210744.html",
+     "published_at": "2026-12-21T22:25:14+00:00",
+     "snippet": "Au Liban, les militaires français chantent joyeux anniversaire à Emmanuel Macron. Le président de la République est né en effet le 21 décembre 1977 et fête ce lundi ses 49 ans."
+    },
+    {
+     "id": "29b0281d1a9f",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 662 interpellations, cortèges sauvages... Ce qu'il faut retenir du point presse de Laurent Nuñez",
+     "url": "https://www.cnews.fr/france/2026-12-19/mobilisation-du-19-decembre-662-interpellations-corteges-sauvages-ce-quil-faut",
+     "published_at": "2026-12-19T20:10:32+00:00",
+     "snippet": "Après un nouveau samedi de mobilisation sociale dans toute la France, le ministre de l'Intérieur Laurent Nuñez a dressé le bilan de cette journée lors d'un point presse qui s'est tenu ce soir. Une nouvelle journée de mobilisation «extrêmement compliquée», selon Laurent Nuñez. Ces manifestations ont réuni 73.000 personnes en France dont 5.500 à Paris, et malgré la difficulté évoquée par le ministre de l'Intérieur, il n'y a pas eu «d'incident majeur», le dispositif de sécurité «a parfaitement fonctionné», a-t-il indiqué lors d'un point presse tenu ce samedi 19 décembre au soir. «Nous sommes à 66"
+    },
+    {
+     "id": "83584a05b9f0",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Mobilisation du 19 décembre : 73.000 manifestants en France selon le gouvernement, des tensions dans quelques villes",
+     "url": "https://www.ici.fr/infos/economie-social/mobilisation-du-19-decembre-manifestants-en-France-selon-le-gouvernement-des-tensions-dans-quelques-villes-7120012?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-19T19:58:22+00:00",
+     "snippet": "Des appels à se mobiliser contre la vie chère étaient lancés dans environ 70 villes ce samedi. Une mobilisation en recul avec 73.000 personnes mobilisées partout en France, dont 5.500 à Paris, selon le gouvernement. Retrouvez les temps forts de la journée sur ICI."
+    },
+    {
+     "id": "aa602bceee72",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Paris : des débordements observés dans les rues à l'occasion de l'anniversaire d'Emmanuel Macron",
+     "url": "https://www.cnews.fr/france/2026-12-22/paris-des-debordements-observes-dans-les-rues-loccasion-de-lanniversaire",
+     "published_at": "2026-12-22T09:00:03+00:00",
+     "snippet": "À l'occasion du 49e anniversaire d'Emmanuel Macron, des manifestants se sont rassemblés dans Paris pour s'en prendre au président de la République en chantant des slogans à son encontre. Un chant d'anniversaire pour le moins hostile. Des débordements ont eu lieu lundi soir dans Paris, aux alentours de 19h30. Une manifestation non déclarée à l'occasion du 49e anniversaire d' Emmanuel Macron ce 21 décembre. Le cortège, parti de la place de la République, s'est terminé par des dégradations et des courses-poursuites avec la police près de Châtelet. des menaces graves Une manifestation non déclarée"
+    },
+    {
+     "id": "c8cf68e381a0",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Poubelles en feu, courses-poursuites avec la police : à Paris, une manifestation illégale dégénère \"le jour de l’anniversaire de Macron\"",
+     "url": "https://www.midilibre.fr/2026/12/22/poubelles-en-feu-courses-poursuites-avec-la-police-a-paris-une-manifestation-illegale-degenere-le-jour-de-lanniversaire-de-macron-13715495.php",
+     "published_at": "2026-12-22T06:54:45+00:00",
+     "snippet": "Une manifestation non déclarée a eu lieu lundi 21 décembre dans les rues de Paris. Le mouvement, qui s’est déroulé aux alentours de 19 h 30, a réuni une centaine de manifestants, dispersés par les autorités, selon des..."
+    },
+    {
+     "id": "db920f482942",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Manifestations du 19 décembre : le recul de la mobilisation et l’imposant dispositif policier ont permis d’éviter un «17 octobre bis»",
+     "url": "https://www.lefigaro.fr/actualite-france/manifestations-du-19-decembre-le-recul-de-la-mobilisation-et-l-imposant-dispositif-policier-ont-permis-d-eviter-un-17-octobre-bis-20261219",
+     "published_at": "2026-12-19T19:27:13+00:00",
+     "snippet": "RÉCIT - 73.000 manifestants ont poursuivi ce samedi leur mobilisation contre la vie chère, à l’appel des gilets jaunes ou de syndicats étudiants. Les incidents et provocations survenus dans de nombreux centres-villes ont été vite maîtrisés par la présence massive des forces de l’ordre. Au moins 662 personnes ont été interpellées."
     }
    ]
   },
