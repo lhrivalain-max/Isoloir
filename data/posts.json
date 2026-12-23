@@ -1,172 +1,6 @@
 {
- "generated_at": "2026-12-23T09:00:03+00:00",
+ "generated_at": "2026-12-23T16:28:02+00:00",
  "posts": [
-  {
-   "headline": "Barrot dit être entré à Gaza, Israël répond qu'il n'a pas quitté le poste-frontière",
-   "chapo": "Le ministre des Affaires étrangères a accompagné sept camions d'aide lundi 21 décembre. Il parle d'une première pour un ministre des Affaires étrangères depuis le début de la guerre. Un responsable israélien conteste ce récit.",
-   "points": [
-    {
-     "text": "Jean-Noël Barrot s'est rendu lundi à Kerem Shalom, un point de passage entre Israël, l'Égypte et la bande de Gaza. « Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins », a-t-il déclaré. Des responsables français disent qu'il y est resté quelques minutes.",
-     "sources": [
-      "7ce19f557255",
-      "2dec90d6a2a7",
-      "808b123ec1a0"
-     ]
-    },
-    {
-     "text": "Israël donne une autre version. Un responsable de son ministère des Affaires étrangères affirme que Jean-Noël Barrot est arrivé à un endroit « situé à l'intérieur du point de passage ». Des sources israéliennes disent au Jerusalem Post qu'il n'a jamais franchi la frontière.",
-     "sources": [
-      "d06708e637ba",
-      "2f1861665e6a"
-     ]
-    },
-    {
-     "text": "La France maintient sa position. Une source diplomatique affirme au Jerusalem Post que les autorités israéliennes ont confirmé l'entrée par écrit. Une source israélienne parle d'un accès limité à une zone qui faisait autrefois partie de la bande de Gaza. Les journalistes, eux, n'ont pas pu suivre le ministre.",
-     "sources": [
-      "2f1861665e6a",
-      "7ce19f557255"
-     ]
-    },
-    {
-     "text": "Les deux pays s'opposent aussi sur le mot « blocus ». Jean-Noël Barrot dit que celui imposé par le gouvernement de Benyamin Netanyahou est levé pour la première fois depuis trois ans. Le responsable israélien répond qu'« il n'y avait pas de blocus » et que l'aide entre sans entrave.",
-     "sources": [
-      "4dc9396fbcb5",
-      "d06708e637ba"
-     ]
-    },
-    {
-     "text": "Les sept camions transportaient des tentes achetées par la France pour des familles palestiniennes. Le ministre annonce 90 tonnes d'aide et des ambulances dans les prochains jours. Une partie était bloquée depuis deux ans, selon lui.",
-     "sources": [
-      "bef3b6629697",
-      "4dc9396fbcb5"
-     ]
-    },
-    {
-     "text": "Presque tous les habitants de Gaza ont été déplacés par la guerre, et les pluies ont inondé les abris. Un cessez-le-feu a été conclu en octobre 2025, mais les frappes continuent. Huit personnes ont été tuées lundi, selon les secours du territoire, qui dépendent du Hamas.",
-     "sources": [
-      "7ce19f557255",
-      "eaf451ff8149"
-     ]
-    },
-    {
-     "text": "Cette visite arrive juste après un changement de pouvoir en Israël. Gadi Eisenkot est Premier ministre depuis le 10 décembre. Il veut restaurer l'image du pays à l'étranger, mais il a prévenu que l'armée ne quitterait pas Gaza dans un « avenir proche ».",
-     "sources": [
-      "7ce19f557255",
-      "2dec90d6a2a7"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si l'accès à Gaza va vraiment s'ouvrir. Le ministre demande que la porte reste ouverte à l'aide, aux journalistes et aux diplomates. Israël interdit toujours l'entrée aux journalistes internationaux.",
-     "sources": [
-      "bef3b6629697",
-      "2dec90d6a2a7"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-    "source": "FinnishGovernment (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-     "nom": "",
-     "auteur": "FinnishGovernment",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-     "date": "2026-09-14",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 404,
-   "section": "institutions",
-   "reviewed_at": "2026-12-22T12:55:30+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 11.43,
-   "sources": [
-    {
-     "id": "2dec90d6a2a7",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "\"Absolument catastrophique\" : le ministre des Affaires Étrangères Jean-Noël Barrot est entré brièvement à Gaza avec sept camions d’aides",
-     "url": "https://www.midilibre.fr/2026/12/21/absolument-catastrophique-jean-noel-barrot-entre-a-gaza-avec-sept-camions-daide-pour-une-visite-de-quelques-minutes-13714343.php",
-     "published_at": "2026-12-21T11:48:17+00:00",
-     "snippet": "Jean-Noël Barrot a annoncé être brièvement entré lundi dans la bande de Gaza pour y acheminer de l’aide. Le ministre français a accompagné sept camions, notamment chargés de tentes. Une première pour un chef de la..."
-    },
-    {
-     "id": "2f1861665e6a",
-     "name": "The Jerusalem Post",
-     "kind": "media",
-     "title": "Israel, France clash over whether French FM Barrot entered Gaza during visit",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
-     "published_at": "2026-12-21T14:17:00+00:00",
-     "snippet": "French Foreign Minister Jean-Noël Barrot demanded to enter the Gaza Strip during a visit to the Kerem Shalom crossing on Monday, where humanitarian aid shipments entering Gaza are inspected, according to several sources familiar with the incident. A heated exchange ensued between Israeli and French "
-    },
-    {
-     "id": "4dc9396fbcb5",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T08:19:48+00:00",
-     "snippet": "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre."
-    },
-    {
-     "id": "7ce19f557255",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.lefigaro.fr/international/jean-noel-barrot-entre-brievement-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-20261221",
-     "published_at": "2026-12-21T09:36:15+00:00",
-     "snippet": "Le chef de la diplomatie française s’est brièvement rendu lundi dans le territoire palestinien. Une visite inédite depuis le début de la guerre, alors que la France dénonce depuis plusieurs années le blocus imposé par le gouvernement israélien."
-    },
-    {
-     "id": "808b123ec1a0",
-     "name": "Nice-Matin",
-     "kind": "media",
-     "title": "« La porte de Gaza s'est entrouverte » : Jean-Noël Barrot entre brièvement dans l'enclave, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.nicematin.com/societe/conflits/la-porte-de-gaza-s-est-entrouverte-jean-noel-barrot-entre-brievement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-10778669",
-     "published_at": "2026-12-21T09:22:03+00:00",
-     "snippet": "Le chef de la diplomatie française a franchi lundi le poste-frontière de Kerem Shalom pour accompagner sept camions d'aide humanitaire, un « geste symbolique » qui intervient alors que la situation des Gazaouis, frappés par les pluies d'hiver, inquiète de plus en plus."
-    },
-    {
-     "id": "bef3b6629697",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "\"La porte ne doit plus jamais se refermer\" : Jean-Noël Barrot pénètre brièvement à Gaza, une première pour un ministre des Affaires étrangères depuis trois ans",
-     "url": "https://www.ladepeche.fr/2026/12/21/la-porte-ne-doit-plus-jamais-se-refermer-jean-noel-barrot-penetre-brievement-a-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-trois-13714080.php",
-     "published_at": "2026-12-21T08:55:02+00:00",
-     "snippet": "Jean-Noël Barrot s'est rendu brièvement dans la bande de Gaza ce lundi 21 décembre, une première pour un ministre des Affaires étrangères depuis le début de la guerre. Le chef de la diplomatie française y a acheminé..."
-    },
-    {
-     "id": "d06708e637ba",
-     "name": "The Times of Israël",
-     "kind": "media",
-     "title": "Israël répond à Jean-Noël Barrot : le ministre français n'a levé aucun blocus ni quitté Kerem Shalom",
-     "url": "https://fr.timesofisrael.com/liveblog_entry/israel-repond-a-jean-noel-barrot-il-na-leve-aucun-blocus-ni-quitte-kerem-shalom/",
-     "published_at": "2026-12-21T11:13:00+00:00",
-     "snippet": "Israël réfute l'affirmation du ministre français des Affaires étrangères, Jean-Noël Barrot, selon laquelle il serait entré à Gaza et aurait levé le « blocus » imposé au territoire. « Aucun blocus n'a été brisé parce qu'il n'y avait pas de blocus », a déclaré un responsable du ministère des Affaires "
-    },
-    {
-     "id": "eaf451ff8149",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
-     "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221",
-     "published_at": "2026-12-21T10:50:47+00:00",
-     "snippet": "Emmanuel Macron se rend auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d’année. Deux navires ont été touchés dans le détroit d’Ormuz. Suivez l’actualité de la guerre au Moyen-Orient ce lundi 21 décembre."
-    }
-   ]
-  },
   {
    "headline": "Mettre la Sécu en concurrence : ce que propose Lisnard, et ce qu'on lui reproche",
    "chapo": "Le candidat veut laisser les Français choisir entre l'Assurance maladie et un assureur privé, comme aux Pays-Bas. Lundi 21 et mardi 22 décembre, un soutien de Gabriel Attal puis Bruno Le Maire ont critiqué cette idée.",
@@ -263,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.05,
+   "score": 11.16,
    "sources": [
     {
      "id": "107003c67459",
@@ -358,6 +192,330 @@
    ]
   },
   {
+   "headline": "Dette : l'État prévoit d'emprunter 340 milliards d'euros en 2027, un record",
+   "chapo": "L'Agence France Trésor, le service de Bercy qui emprunte pour l'État, a confirmé ce montant mardi 22 décembre. C'est plus que les 310 milliards de 2026, déjà un record. La même semaine, le gouvernement demande aux ministères de mettre plus d'argent de côté avant la présidentielle.",
+   "points": [
+    {
+     "text": "L'État prévoit d'emprunter 340 milliards d'euros sur les marchés en 2027. L'agence qui s'en charge dépend du ministère de l'Économie, dirigé par Roland Lescure. Ce chiffre, déjà annoncé en septembre, compte les emprunts de plus d'un an, moins les dettes remboursées en avance.",
+     "sources": [
+      "2cc34a44e73c"
+     ]
+    },
+    {
+     "text": "Cet argent sert à deux choses : couvrir le déficit, c'est-à-dire ce que l'État dépense en plus de ce qu'il gagne, et remplacer d'anciens emprunts qui arrivent à échéance, dont certains datent du Covid. Le déficit public est attendu à 5 % de la richesse nationale en 2027.",
+     "sources": [
+      "2cc34a44e73c",
+      "ea38bd1d18be"
+     ]
+    },
+    {
+     "text": "Emprunter coûte plus cher. L'État a payé en moyenne 3,71 % d'intérêts cette année sur ses emprunts de plus d'un an, contre 3,14 % en 2025 et 2,91 % en 2024. Entre 2009 et 2021, c'était 1,16 %.",
+     "sources": [
+      "2cc34a44e73c"
+     ]
+    },
+    {
+     "text": "Les taux ont monté partout, à cause de la hausse du pétrole liée à la guerre au Moyen-Orient. La France est plus touchée que ses voisins, en raison de ses déficits, des blocages sur le budget et de l'incertitude avant la présidentielle.",
+     "sources": [
+      "2cc34a44e73c"
+     ]
+    },
+    {
+     "text": "La pression a un peu baissé. Le taux à dix ans, le plus suivi, avait atteint 5,14 % fin octobre, un sommet depuis 2002. Il tourne autour de 4,5 % depuis que le budget 2027 a été adopté, le 18 décembre.",
+     "sources": [
+      "b2f84eaa64f8"
+     ]
+    },
+    {
+     "text": "Pour emprunter, l'Agence France Trésor vend aux enchères des titres de dette à une quinzaine de banques, qui les revendent ensuite. Selon L'Express, environ 20 milliards d'euros de dette française changent de mains chaque jour, et l'État ne sait pas toujours qui la détient.",
+     "sources": [
+      "8b19b0807256"
+     ]
+    },
+    {
+     "text": "La dette publique totale est bien plus large : elle inclut la Sécurité sociale et les collectivités. Elle atteignait 3 631 milliards d'euros fin septembre, soit 119,6 % de la richesse produite en un an. Dans l'Union européenne, seules la Grèce et l'Italie sont plus endettées par rapport à leur richesse.",
+     "sources": [
+      "827fb6699b46",
+      "a7bf2d78d97a"
+     ]
+    },
+    {
+     "text": "Le ministre des Comptes publics, David Amiel, demande aussi aux ministères de bloquer 10,9 milliards d'euros de crédits en 2027, contre environ 9 milliards en 2026. Le prochain gouvernement pourra les débloquer. Éric Coquerel, député LFI et président de la commission des Finances, dénonce une « annonce en catimini ».",
+     "sources": [
+      "ea38bd1d18be",
+      "135f1d726bf6"
+     ]
+    },
+    {
+     "text": "La suite dépendra du vainqueur de la présidentielle. L'objectif officiel reste un déficit ramené à 3 % en 2029, mais ce sera au prochain gouvernement de dire comment.",
+     "sources": [
+      "a7bf2d78d97a",
+      "b2f84eaa64f8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Roland_Lescure_au_S%C3%A9nat.jpg/1280px-Roland_Lescure_au_S%C3%A9nat.jpg",
+    "source": "Llisluk (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Roland_Lescure_au_S%C3%A9nat.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Roland_Lescure_au_S%C3%A9nat.jpg/1280px-Roland_Lescure_au_S%C3%A9nat.jpg",
+     "nom": "",
+     "auteur": "Llisluk",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Roland_Lescure_au_S%C3%A9nat.jpg",
+     "date": "2022-11-23",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 412,
+   "section": "institutions",
+   "reviewed_at": "2026-12-23T16:28:01+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "135f1d726bf6",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget 2027: le gouvernement renforce le gel des crédits des ministères avant l'élection présidentielle",
+     "url": "https://lcp.fr/actualites/budget-2027-le-gouvernement-renforce-le-gel-des-credits-des-ministeres-avant-l-election",
+     "published_at": "2026-12-23T13:07:34+00:00",
+     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 13:51 Dans une circulaire publiée par la direction du budget, le gouvernement demande aux ministères de geler une part plus importante que prévue de leurs crédits budgétaires pour 2027, et de reporter leurs principaux engagements financiers après l'élection présidentielle. Le président de la commission des finances de l'Assemblée, Eric Coquerel (LFI) dénonce une \"annonce en catimini qui modifie sensiblement le budget\". Une \"réserve de précaution\". C'est ainsi que le gouvernement qualifie sa volonté de garantir au gouvernement issu des élect"
+    },
+    {
+     "id": "2cc34a44e73c",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Dette : la France devrait emprunter un montant record de 340 milliards d’euros en 2027, selon l’Agence France Trésor",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/dette-la-france-devrait-emprunter-un-montant-record-de-340-milliards-d-euros-en-2027-selon-l-agence-france-tresor_6824542_823448.html",
+     "published_at": "2026-12-22T16:59:24+00:00",
+     "snippet": "Le service chargé de la gestion de la dette a confirmé, mardi, sa précédente estimation établie dès septembre. En 2026, le montant de dette émise établi à 310 milliards d’euros était déjà inédit."
+    },
+    {
+     "id": "827fb6699b46",
+     "name": "Public Sénat",
+     "kind": "media",
+     "title": "La dette publique de la France explose à 119,6 % du PIB au troisième trimestre",
+     "url": "https://www.publicsenat.fr/actualites/economie/la-dette-publique-de-la-france-explose-a-1196-du-pib-au-troisieme-trimestre",
+     "published_at": "2026-12-18T09:23:02+00:00",
+     "snippet": "La dette publique française a atteint à 119,6 % du produit intérieur brut (PIB) à la fin du troisième trimestre, a annoncé l'Insee vendredi. La France est le troisième pays le plus endetté de l'UE en points de PIB, derrière la Grèce et l'Italie. Le gouvernement prévoit que la dette atteindra 121,7 % du PIB l'an prochain."
+    },
+    {
+     "id": "8b19b0807256",
+     "name": "L'Express",
+     "kind": "media",
+     "title": "Dette française : ces investisseurs étrangers qui peuvent fragiliser les finances de l'Etat",
+     "url": "https://www.lexpress.fr/economie/politique-economique/dette-francaise-ces-investisseurs-etrangers-qui-peuvent-fragiliser-les-finances-de-letat-YCJFDJV6UVCOJJ2JMMDA5IJBGA/",
+     "published_at": "2026-12-22T16:00:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a7bf2d78d97a",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "À 3631 milliards d’euros, la dette française continue d'exploser tandis que le gouvernement peine à réduire le déficit",
+     "url": "https://www.lefigaro.fr/conjoncture/a-3631-milliards-d-euros-la-dette-francaise-continue-d-exploser-tandis-que-le-gouvernement-peine-a-reduire-le-deficit-20261218",
+     "published_at": "2026-12-18T09:21:56+00:00",
+     "snippet": "La dette publique, à la fin du troisième trimestre, représente désormais 119,6% du PIB. Un record. La France doit de toute urgence reprendre en main ses finances."
+    },
+    {
+     "id": "b2f84eaa64f8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Dette : après l’adoption du budget, les marchés accordent un répit à la France mais restent sur leurs gardes",
+     "url": "https://www.lefigaro.fr/conjoncture/dette-apres-l-adoption-du-budget-les-marches-accordent-un-repit-a-la-france-mais-restent-sur-leurs-gardes-20261221",
+     "published_at": "2026-12-21T11:49:14+00:00",
+     "snippet": "Les taux à dix ans ont reflué depuis leur pic d’octobre, mais le coût de l’endettement reste élevé et les investisseurs attendent des garanties sur la réduction du déficit."
+    },
+    {
+     "id": "ea38bd1d18be",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "\"Rendre des comptes bien tenus\": le gouvernement renforce le gel de crédits pour laisser des marges de manoeuvre budgetaires au vainqueur de la présidentielle",
+     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/rendre-des-comptes-bien-tenus-le-gouvernement-renforce-le-gel-de-credits-pour-laisser-des-marges-de-manoeuvre-budgetaires-au-vainqueur-de-la-presidentielle_AD-202612230349.html",
+     "published_at": "2026-12-23T11:39:28+00:00",
+     "snippet": "Au total, les crédits mis en réserve atteindraient 10,9 milliards d'euros, contre environ 9 milliards en 2026, afin de permettre au prochain gouvernement de faire face aux imprévus."
+    }
+   ]
+  },
+  {
+   "headline": "Barrot dit être entré à Gaza, Israël répond qu'il n'a pas quitté le poste-frontière",
+   "chapo": "Le ministre des Affaires étrangères a accompagné sept camions d'aide lundi 21 décembre. Il parle d'une première pour un ministre des Affaires étrangères depuis le début de la guerre. Un responsable israélien conteste ce récit.",
+   "points": [
+    {
+     "text": "Jean-Noël Barrot s'est rendu lundi à Kerem Shalom, un point de passage entre Israël, l'Égypte et la bande de Gaza. « Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins », a-t-il déclaré. Des responsables français disent qu'il y est resté quelques minutes.",
+     "sources": [
+      "7ce19f557255",
+      "2dec90d6a2a7",
+      "808b123ec1a0"
+     ]
+    },
+    {
+     "text": "Israël donne une autre version. Un responsable de son ministère des Affaires étrangères affirme que Jean-Noël Barrot est arrivé à un endroit « situé à l'intérieur du point de passage ». Des sources israéliennes disent au Jerusalem Post qu'il n'a jamais franchi la frontière.",
+     "sources": [
+      "d06708e637ba",
+      "2f1861665e6a"
+     ]
+    },
+    {
+     "text": "La France maintient sa position. Une source diplomatique affirme au Jerusalem Post que les autorités israéliennes ont confirmé l'entrée par écrit. Une source israélienne parle d'un accès limité à une zone qui faisait autrefois partie de la bande de Gaza. Les journalistes, eux, n'ont pas pu suivre le ministre.",
+     "sources": [
+      "2f1861665e6a",
+      "7ce19f557255"
+     ]
+    },
+    {
+     "text": "Les deux pays s'opposent aussi sur le mot « blocus ». Jean-Noël Barrot dit que celui imposé par le gouvernement de Benyamin Netanyahou est levé pour la première fois depuis trois ans. Le responsable israélien répond qu'« il n'y avait pas de blocus » et que l'aide entre sans entrave.",
+     "sources": [
+      "4dc9396fbcb5",
+      "d06708e637ba"
+     ]
+    },
+    {
+     "text": "Les sept camions transportaient des tentes achetées par la France pour des familles palestiniennes. Le ministre annonce 90 tonnes d'aide et des ambulances dans les prochains jours. Une partie était bloquée depuis deux ans, selon lui.",
+     "sources": [
+      "bef3b6629697",
+      "4dc9396fbcb5"
+     ]
+    },
+    {
+     "text": "Presque tous les habitants de Gaza ont été déplacés par la guerre, et les pluies ont inondé les abris. Un cessez-le-feu a été conclu en octobre 2025, mais les frappes continuent. Huit personnes ont été tuées lundi, selon les secours du territoire, qui dépendent du Hamas.",
+     "sources": [
+      "7ce19f557255",
+      "eaf451ff8149"
+     ]
+    },
+    {
+     "text": "Cette visite arrive juste après un changement de pouvoir en Israël. Gadi Eisenkot est Premier ministre depuis le 10 décembre. Il veut restaurer l'image du pays à l'étranger, mais il a prévenu que l'armée ne quitterait pas Gaza dans un « avenir proche ».",
+     "sources": [
+      "7ce19f557255",
+      "2dec90d6a2a7"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si l'accès à Gaza va vraiment s'ouvrir. Le ministre demande que la porte reste ouverte à l'aide, aux journalistes et aux diplomates. Israël interdit toujours l'entrée aux journalistes internationaux.",
+     "sources": [
+      "bef3b6629697",
+      "2dec90d6a2a7"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
+    "source": "FinnishGovernment (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
+     "nom": "",
+     "auteur": "FinnishGovernment",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
+     "date": "2026-09-14",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 404,
+   "section": "institutions",
+   "reviewed_at": "2026-12-22T12:55:30+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 9.78,
+   "sources": [
+    {
+     "id": "2dec90d6a2a7",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "\"Absolument catastrophique\" : le ministre des Affaires Étrangères Jean-Noël Barrot est entré brièvement à Gaza avec sept camions d’aides",
+     "url": "https://www.midilibre.fr/2026/12/21/absolument-catastrophique-jean-noel-barrot-entre-a-gaza-avec-sept-camions-daide-pour-une-visite-de-quelques-minutes-13714343.php",
+     "published_at": "2026-12-21T11:48:17+00:00",
+     "snippet": "Jean-Noël Barrot a annoncé être brièvement entré lundi dans la bande de Gaza pour y acheminer de l’aide. Le ministre français a accompagné sept camions, notamment chargés de tentes. Une première pour un chef de la..."
+    },
+    {
+     "id": "2f1861665e6a",
+     "name": "The Jerusalem Post",
+     "kind": "media",
+     "title": "Israel, France clash over whether French FM Barrot entered Gaza during visit",
+     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
+     "published_at": "2026-12-21T14:17:00+00:00",
+     "snippet": "French Foreign Minister Jean-Noël Barrot demanded to enter the Gaza Strip during a visit to the Kerem Shalom crossing on Monday, where humanitarian aid shipments entering Gaza are inspected, according to several sources familiar with the incident. A heated exchange ensued between Israeli and French "
+    },
+    {
+     "id": "4dc9396fbcb5",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-21T08:19:48+00:00",
+     "snippet": "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre."
+    },
+    {
+     "id": "7ce19f557255",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "url": "https://www.lefigaro.fr/international/jean-noel-barrot-entre-brievement-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-20261221",
+     "published_at": "2026-12-21T09:36:15+00:00",
+     "snippet": "Le chef de la diplomatie française s’est brièvement rendu lundi dans le territoire palestinien. Une visite inédite depuis le début de la guerre, alors que la France dénonce depuis plusieurs années le blocus imposé par le gouvernement israélien."
+    },
+    {
+     "id": "808b123ec1a0",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« La porte de Gaza s'est entrouverte » : Jean-Noël Barrot entre brièvement dans l'enclave, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
+     "url": "https://www.nicematin.com/societe/conflits/la-porte-de-gaza-s-est-entrouverte-jean-noel-barrot-entre-brievement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-10778669",
+     "published_at": "2026-12-21T09:22:03+00:00",
+     "snippet": "Le chef de la diplomatie française a franchi lundi le poste-frontière de Kerem Shalom pour accompagner sept camions d'aide humanitaire, un « geste symbolique » qui intervient alors que la situation des Gazaouis, frappés par les pluies d'hiver, inquiète de plus en plus."
+    },
+    {
+     "id": "bef3b6629697",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "\"La porte ne doit plus jamais se refermer\" : Jean-Noël Barrot pénètre brièvement à Gaza, une première pour un ministre des Affaires étrangères depuis trois ans",
+     "url": "https://www.ladepeche.fr/2026/12/21/la-porte-ne-doit-plus-jamais-se-refermer-jean-noel-barrot-penetre-brievement-a-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-trois-13714080.php",
+     "published_at": "2026-12-21T08:55:02+00:00",
+     "snippet": "Jean-Noël Barrot s'est rendu brièvement dans la bande de Gaza ce lundi 21 décembre, une première pour un ministre des Affaires étrangères depuis le début de la guerre. Le chef de la diplomatie française y a acheminé..."
+    },
+    {
+     "id": "d06708e637ba",
+     "name": "The Times of Israël",
+     "kind": "media",
+     "title": "Israël répond à Jean-Noël Barrot : le ministre français n'a levé aucun blocus ni quitté Kerem Shalom",
+     "url": "https://fr.timesofisrael.com/liveblog_entry/israel-repond-a-jean-noel-barrot-il-na-leve-aucun-blocus-ni-quitte-kerem-shalom/",
+     "published_at": "2026-12-21T11:13:00+00:00",
+     "snippet": "Israël réfute l'affirmation du ministre français des Affaires étrangères, Jean-Noël Barrot, selon laquelle il serait entré à Gaza et aurait levé le « blocus » imposé au territoire. « Aucun blocus n'a été brisé parce qu'il n'y avait pas de blocus », a déclaré un responsable du ministère des Affaires "
+    },
+    {
+     "id": "eaf451ff8149",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
+     "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221",
+     "published_at": "2026-12-21T10:50:47+00:00",
+     "snippet": "Emmanuel Macron se rend auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d’année. Deux navires ont été touchés dans le détroit d’Ormuz. Suivez l’actualité de la guerre au Moyen-Orient ce lundi 21 décembre."
+    }
+   ]
+  },
+  {
    "headline": "Sébastien Delogu de plus en plus isolé au sein de LFI, selon Le Monde et Le JDD",
    "chapo": "Le Monde et Le JDD décrivent, lundi 21 décembre, un député de plus en plus isolé dans La France insoumise (LFI), à quatre mois de la présidentielle. Lui dit rester un « insoumis » et parle d'un choix personnel.",
    "points": [
@@ -447,7 +605,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.41,
+   "score": 9.76,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -610,7 +768,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.8,
+   "score": 8.38,
    "sources": [
     {
      "id": "3ec1c7d4dd17",
@@ -775,7 +933,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.79,
+   "score": 8.38,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -927,7 +1085,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.97,
+   "score": 11.59,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -1137,7 +1295,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.96,
+   "score": 11.59,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -1348,7 +1506,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.58,
+   "score": 11.25,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -1551,7 +1709,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.91,
+   "score": 8.86,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -1735,7 +1893,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.01,
+   "score": 7.16,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -1887,7 +2045,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.09,
+   "score": 9.32,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -2121,7 +2279,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.82,
+   "score": 9.07,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -2354,7 +2512,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.02,
+   "score": 8.34,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -2563,7 +2721,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.96,
+   "score": 7.35,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -2726,7 +2884,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 1.59,
+   "score": 1.47,
    "sources": [
     {
      "id": "219575018ea8",
@@ -2862,7 +3020,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.95,
+   "score": 7.44,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -3078,7 +3236,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.29,
+   "score": 6.82,
    "sources": [
     {
      "id": "1099f8fc40d0",
@@ -3263,7 +3421,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.53,
+   "score": 3.31,
    "sources": [
     {
      "id": "2170fcaf7935",
@@ -3318,565 +3476,6 @@
      "url": "https://www.nicematin.com/societe/politique/anti-macronisme-reseaux-sociaux-ancrage-a-cannes-comment-david-lisnard-a-perce-cet-automne-dans-la-course-a-l-elysee-10777730",
      "published_at": "2026-12-18T08:56:35+00:00",
      "snippet": "Candidat de la droite libérale à la présidentielle, le maire de Cannes David Lisnard s’est imposé cet automne dans les sondages. Dégagisme, campagne sur les réseaux sociaux, image d’élu de terrain : décryptage d’une percée."
-    }
-   ]
-  },
-  {
-   "headline": "Manifestations du 19 décembre : 70 000 policiers et gendarmes, cortèges interdits dans les centres-villes, conseil de défense à l'Élysée",
-   "chapo": "Le ministre de l'Intérieur Laurent Nuñez a annoncé jeudi 17 décembre qu'aucune manifestation ne serait tolérée dans les centres-villes ce samedi, dernier week-end avant Noël. 70 000 policiers et gendarmes seront déployés. Emmanuel Macron a réuni vendredi matin un conseil de défense : l'exécutif craint une répétition des violences du 17 octobre.",
-   "points": [
-    {
-     "text": "Lors d'un point presse jeudi, Laurent Nuñez a annoncé que les préfets ne toléreraient « aucune manifestation dans les centres-villes » samedi 19 décembre, ni à proximité des centres commerciaux. 70 000 policiers et gendarmes seront mobilisés dans tout le pays, avec le GIGN, le RAID et la BRI. Le dispositif sera maintenu dimanche, car d'autres rassemblements sont annoncés ce jour-là.",
-     "sources": [
-      "1816adc2a555",
-      "4f59066c3950",
-      "2bc54f9a0106",
-      "1fc87a334e6e",
-      "5a604e860a21"
-     ]
-    },
-    {
-     "text": "Le ministre justifie ce choix par le calendrier : c'est le premier jour des vacances scolaires et un samedi « extrêmement commerçant ». Protéger les commerces des centres-villes et des zones commerciales est son « objectif prioritaire ».",
-     "sources": [
-      "1816adc2a555",
-      "2bc54f9a0106"
-     ]
-    },
-    {
-     "text": "Laurent Nuñez évoque des « appels inquiétants » à « tonalité insurrectionnelle » sur les réseaux sociaux, face auxquels les forces de l'ordre seront « intraitables ». Selon lui, ces appels viennent de l'extrême gauche et de l'ultragauche. Ils parlent de barricades, de blocages de gares et de s'en prendre aux bâtiments publics. Selon le ministre, cité par RFI, « à peu près 70 villes » sont concernées par des appels à la mobilisation.",
-     "sources": [
-      "4f59066c3950",
-      "1816adc2a555",
-      "2bc54f9a0106",
-      "4a4201b4d2cb"
-     ]
-    },
-    {
-     "text": "La mobilisation est appelée par la coordination des gilets jaunes, des organisations de jeunesse, Solidaires et la CGT Paris, contre « la vie chère ». Les gilets jaunes veulent en faire un « acte X » sous le mot d'ordre « Le Noël du peuple ! ». La CFDT, FO et la FSU ne s'y joignent pas.",
-     "sources": [
-      "7efa40745e1e",
-      "af30356aa163",
-      "27781291432f"
-     ]
-    },
-    {
-     "text": "Le pouvoir veut éviter un nouveau 17 octobre. Ce jour-là, entre 565 000 et 800 000 personnes avaient manifesté en France. Les violences en marge des cortèges auraient causé 207 millions d'euros de dommages, selon une estimation de France Assureurs. CNews ajoute que plus de 150 policiers avaient été blessés. Selon L'Opinion, Laurent Nuñez avait alors reconnu un « manque d'anticipation » et proposé sa démission.",
-     "sources": [
-      "73579718fe97",
-      "7efa40745e1e",
-      "c233854901f5",
-      "af30356aa163"
-     ]
-    },
-    {
-     "text": "Emmanuel Macron a présidé vendredi à 10 heures un conseil de défense et de sécurité nationale à l'Élysée. Il en avait déjà réuni un le 23 octobre. La journée de manifestations suivante s'était révélée plus calme qu'attendu, malgré quelques heurts et pillages.",
-     "sources": [
-      "27781291432f",
-      "1fc87a334e6e",
-      "44f4fd8bff78",
-      "af30356aa163"
-     ]
-    },
-    {
-     "text": "À Paris, la préfecture de police a interdit le parcours République-Nation et proposé un rassemblement statique cours de Vincennes, en lisière de la capitale. Les organisateurs ont déposé un recours devant le tribunal administratif, examiné vendredi midi. Pour Alice de Brito, vice-présidente du syndicat étudiant Unef, interdire les manifestations en centre-ville est « une mesure liberticide ».",
-     "sources": [
-      "4a4201b4d2cb",
-      "1fc87a334e6e",
-      "73579718fe97",
-      "c233854901f5"
-     ]
-    },
-    {
-     "text": "Selon un télégramme du ministère de l'Intérieur aux préfets, les mobilisations des dernières semaines « ont connu un essoufflement en intensité comme en nombre de participants ». Ce qu'on ne sait pas encore : la décision du tribunal administratif sur le parcours parisien, et l'ampleur de la mobilisation samedi.",
-     "sources": [
-      "73579718fe97",
-      "1fc87a334e6e",
-      "af30356aa163"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 10
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg/1280px-Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg",
-    "source": "Jules* (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg",
-    "focus_y": 0.7,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg/1280px-Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg",
-     "auteur": "Jules*",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Manifestation_du_1er_mai_2023_%C3%A0_Paris_%E2%80%94_24.jpg",
-     "focus_y": 0.7,
-     "nom": ""
-    }
-   ],
-   "id": 388,
-   "section": "institutions",
-   "reviewed_at": "2026-12-18T11:42:05+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.1,
-   "sources": [
-    {
-     "id": "1816adc2a555",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Manifestations du 19 décembre : pas de cortèges dans les centres-villes, 70.000 forces de l’ordre mobilisées… Laurent Nuñez annonce un dispositif massif",
-     "url": "https://www.lefigaro.fr/actualite-france/mobilisation-du-19-decembre-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-20261217",
-     "published_at": "2026-12-17T15:14:04+00:00",
-     "snippet": "Le ministre de l’Intérieur a dévoilé jeudi un dispositif de sécurité massif sur l’ensemble du territoire pour ce samedi «extrêmement commerçant». Le gouvernement craint une journée similaire à celle du 17 octobre."
-    },
-    {
-     "id": "1fc87a334e6e",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un Conseil de défense ce vendredi à 10h",
-     "url": "https://www.ici.fr/infos/societe/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-a-10h-5359775?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-18T06:44:18+00:00",
-     "snippet": "Emmanuel Macron préside ce vendredi à 10h un Conseil de défense à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. Le gouvernement redoute une réitération du 17 octobre en raison de nombreux appels à la violence relayés par les réseaux sociaux."
-    },
-    {
-     "id": "27781291432f",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Manifestations du 19 décembre : Macron convoque un conseil de défense",
-     "url": "https://www.la-croix.com/societe/manifestations-du-19-decembre-macron-convoque-un-conseil-de-defense-a-10-h-00-20261218",
-     "published_at": "2026-12-18T06:16:12+00:00",
-     "snippet": "À la veille d’une journée classée à « haut risque » par les autorités, Emmanuel Macron préside vendredi 18 décembre un conseil de défense à l’Élysée, en prévision des mobilisations annoncées ce samedi."
-    },
-    {
-     "id": "2bc54f9a0106",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : \"Il n'y aura aucune manifestation dans les centres-villes\", annonce Laurent Nuñez",
-     "url": "https://www.tf1info.fr/politique/mobilisation-du-19-decembre-il-n-y-aura-aucune-manifestation-dans-les-centres-villes-annonce-laurent-nunez-2483272.html",
-     "published_at": "2026-12-17T16:50:46+00:00",
-     "snippet": "De nouvelles manifestations sont prévues ce samedi 19 décembre dans toute la France. Sur les réseaux, des appels aux pillages et aux violences se sont multipliés à cette occasion. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé, jeudi 17 décembre, que tous les rassemblements en centre-ville seront interdits."
-    },
-    {
-     "id": "44f4fd8bff78",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Emmanuel Macron convoque un conseil de défense en amont de la mobilisation de samedi",
-     "url": "https://www.europe1.fr/politique/emmanuel-macron-convoque-un-conseil-de-defense-en-amont-de-la-mobilisation-de-samedi-1260767?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-18T06:15:00+00:00",
-     "snippet": "Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, à la veille d'une journée de manifestations classée à \"haut risque\". Emmanuel Macron présidera vendredi à 10H00 un conseil de défense et de sécurité nationale à l'Élysée, a indiqué à l'AFP la présidence, à la veille d'une journée de manifestations classée à \"haut risque\" par les autorités. L'exécutif redoute une réédition du 17 octobre, marqué par d'importantes violences urbaines en marge des cortèges. Le ministre de l'Intérieur Laurent Nuñez a fait état jeudi d'\"appels inquiétants\" à \"tonalit"
-    },
-    {
-     "id": "4a4201b4d2cb",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Manifestation du 19 décembre : le parcours République-Nation interdit à Paris ; 70 000 policiers et gendarmes mobilisés dans tout le pays",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/17/manifestation-du-19-decembre-a-paris-le-parcours-republique-nation-interdit-la-prefecture-de-police-propose-un-rassemblement-statique_6822543_823449.html",
-     "published_at": "2026-12-17T14:10:02+00:00",
-     "snippet": "Evoquant des « appels inquiétants », à « tonalité insurrectionnelle », publiés sur les réseaux sociaux, le ministre de l’intérieur, Laurent Nuñez, a prévenu que les forces de l’ordre seraient « intraitables »."
-    },
-    {
-     "id": "4f59066c3950",
-     "name": "RFI",
-     "kind": "media",
-     "title": "France: Laurent Nuñez mobilise 70000 forces de l'ordre et interdit les manifestations dans le centre-ville",
-     "url": "https://www.rfi.fr/fr/france/20261217-france-laurent-nu%C3%B1ez-mobilise-70000-forces-de-l-ordre-et-interdit-les-manifestations-dans-le-centre-ville",
-     "published_at": "2026-12-17T23:18:01+00:00",
-     "snippet": "À la veille de la journée de mobilisation de samedi 19 décembre, la dernière avant Noël, le gouvernement serre la vis. Le ministre de l'Intérieur, Laurent Nuñez, a annoncé le déploiement de 70 000 policiers et gendarmes et l'interdiction de toute manifestation dans les centres-villes. Les autorités craignent une répétition des violences du 17 octobre. Les organisateurs dénoncent une atteinte au droit de manifester."
-    },
-    {
-     "id": "5a604e860a21",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Mobilisations du 19 décembre: Laurent Nuñez annonce l'interdiction des manifestations en centre-ville",
-     "url": "https://www.bfmtv.com/politique/video-mobilisations-du-19-decembre-laurent-nunez-annonce-l-interdiction-des-manifestations-en-centre-ville_VN-202612170642.html",
-     "published_at": "2026-12-17T15:41:56+00:00",
-     "snippet": "Lors de sa conférence de presse, Laurent Nuñez annonce qu'\"aucune manifestation dans les centres-villes\" ne sera autorisée. Celles qui sont déclarées se verront proposer un autre point de ralliement, pour une mobilisation statique."
-    },
-    {
-     "id": "73579718fe97",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Crise sociale. Mobilisation de samedi 19 : Emmanuel Macron convoque un conseil de défense ce vendredi matin",
-     "url": "https://www.republicain-lorrain.fr/social/2026/12/18/mobilisation-de-samedi-19-emmanuel-macron-convoque-un-conseil-de-defense-ce-vendredi-matin",
-     "published_at": "2026-12-18T06:15:00+00:00",
-     "snippet": "Le gouvernement craint une mobilisation importante ce samedi, lors de la nouvelle mobilisation notamment des Gilets jaunes. Emmanuel Macron convoque un conseil de défense à 10h ce vendredi."
-    },
-    {
-     "id": "7efa40745e1e",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : Emmanuel Macron convoque un conseil de défense ce vendredi",
-     "url": "https://www.cnews.fr/france/2026-12-18/mobilisation-du-19-decembre-emmanuel-macron-convoque-un-conseil-de-defense-ce",
-     "published_at": "2026-12-18T06:08:29+00:00",
-     "snippet": "A la veille d'une journée de manifestations classée à «haut risque» par les autorités, Emmanuel Macron présidera ce vendredi à 10 h un conseil de défense et de sécurité nationale à l'Élysée. L'exécutif redoute une réédition du 17 octobre. La crainte d'un nouveau déferlement de violences. A la veille d'une nouvelle journée de mobilisation contre la vie chère que les autorités juge à «haut risque», Emmanuel Macron préside ce vendredi matin à 10h un conseil de défense et de sécurité nationale à l'Élysée, a annoncé la présidence à l'AFP. Pour l'exécutif, l'objectif est clair : éviter un nouveau 17"
-    },
-    {
-     "id": "af30356aa163",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Mobilisation du 19 décembre : manifestations classées à \"haut risque\"... Emmanuel Macron convoque un conseil de défense",
-     "url": "https://www.lindependant.fr/2026/12/18/mobilisation-du-19-decembre-manifestations-classees-a-haut-risque-emmanuel-macron-convoque-un-conseil-de-defense-13709736.php",
-     "published_at": "2026-12-18T07:13:18+00:00",
-     "snippet": "Emmanuel Macron présidera ce vendredi un conseil de défense à l'Élysée, en amont d'une journée de manifestations à \"haut risque\" samedi. Face à des appels insurrectionnels sur les réseaux sociaux, 70 000 policiers et..."
-    },
-    {
-     "id": "c233854901f5",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "19 décembre : l'Elysée convoque un conseil de défense à la veille d'une journée à « haut risque »",
-     "url": "https://www.lopinion.fr/politique/19-decembre-lelysee-convoque-un-conseil-de-defense-a-la-veille-dune-journee-a-haut-risque",
-     "published_at": "2026-12-18T08:00:48+00:00",
-     "snippet": "L'exécutif redoute que les cortèges de samedi, premier jour des vacances de Noël, virent au chaos comme ceux du 17 octobre, qui ouvraient les congés de la Toussaint. Le cadre a été posé dès jeudi par Laurent Nuñez"
-    }
-   ]
-  },
-  {
-   "headline": "Hamza « la Douane » reçu à l'Élysée mardi pour un stage : la droite et le RN critiquent Macron, Bayrou le défend",
-   "chapo": "Hamza, 14 ans, connu l'été dernier pour ses vidéos au pistolet à eau au bord du canal Saint-Martin, a abordé Emmanuel et Brigitte Macron sur les Champs-Élysées et demandé un stage dans les cuisines de l'Élysée. Il dit avoir rendez-vous mardi 22 décembre. L'Élysée confirme l'avoir contacté, mais pas qu'un stage lui a été accordé.",
-   "points": [
-    {
-     "text": "Jeudi 17 décembre, l'entourage d'Emmanuel Macron a confirmé à l'AFP que l'Élysée avait contacté Hamza, un collégien de 14 ans surnommé « la Douane », pour « évoquer sa situation ». L'information avait d'abord été publiée par Le Figaro. Le soir même, sur BFMTV, l'adolescent a affirmé avoir obtenu un rendez-vous au palais mardi, en vue d'un stage de trois semaines dans les cuisines.",
-     "sources": [
-      "5189de696729",
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Selon son récit, il a croisé le couple présidentiel sur les Champs-Élysées, près du marché de Noël. D'abord arrêté par un garde du corps, il dit avoir présenté ses condoléances à Brigitte Macron, dont le frère est mort fin novembre. Elle lui aurait demandé ce qu'il voulait faire plus tard : un CAP cuisine. Emmanuel Macron lui aurait ensuite fait remettre la carte d'une collaboratrice de l'Élysée.",
-     "sources": [
-      "3f527d0f42ad",
-      "46e37c0cf727",
-      "6bac1ec6e433"
-     ]
-    },
-    {
-     "text": "Vendredi, l'Élysée a nuancé ce récit auprès de TF1-LCI. Le président l'a « croisé par hasard » et, comme pour toute demande de ce type, a saisi ses équipes. La demande « est instruite techniquement et administrativement comme à chaque fois », mais rien n'a encore abouti : l'Élysée ne confirme ni rendez-vous d'embauche ni stage.",
-     "sources": [
-      "d1bc076d04be",
-      "b681d1f1d7e2"
-     ]
-    },
-    {
-     "text": "L'adolescent s'est fait connaître pendant les canicules de l'été avec des vidéos tournées au canal Saint-Martin, à Paris, vues des millions de fois. Il y menaçait d'arroser au pistolet à eau les passants qui ne payaient pas un « péage ». Selon Le Figaro, repris par l'AFP, il était connu de la police pour une dizaine de faits mineurs, dont des outrages à agents. Franceinfo précise qu'il n'a fait l'objet d'aucune condamnation. Sur BFMTV, il a nié avoir réclamé de l'argent.",
-     "sources": [
-      "3f527d0f42ad",
-      "a677f0e6c41d",
-      "3e99d657d06b"
-     ]
-    },
-    {
-     "text": "Plusieurs candidats et responsables de droite et du RN ont critiqué l'Élysée. Jordan Bardella, président du RN, a écrit sur X : « Emmanuel Macron n'aura épargné à la fonction présidentielle aucun abaissement et à la France aucune humiliation ». Eric Ciotti a accusé la présidence de « promouvoir la délinquance ». David Lisnard, candidat de Nouvelle Énergie, a dénoncé une « prime à l'irrespect des règles ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Marion Maréchal a jugé que « des milliers de petits Français sages et travailleurs mériteraient un stage à l'Élysée ». La critique vient aussi de la gauche : le maire socialiste de Montpellier, Michaël Delafosse, a trouvé « absolument lamentable » qu'il soit en stage après s'être fait connaître par des incivilités.",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "François Bayrou, ancien Premier ministre, a pris la défense de l'adolescent. Il a déclaré qu'il aurait « pris Hamza en stage », en ajoutant que tous ses exploits n'étaient pas recommandables mais qu'il trouvait qu'il avait « quelque chose ».",
-     "sources": [
-      "a677f0e6c41d",
-      "4ff22cdef090"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si le rendez-vous de mardi aura lieu et débouchera sur un stage. Pour l'Élysée, ce « type d'échange se présente régulièrement » lors des déplacements du président.",
-     "sources": [
-      "d1bc076d04be",
-      "3f527d0f42ad"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Emmanuel_Macron_in_2026.jpg",
-    "source": "Vlada Republike Slovenije from Ljubljana, Slovenia (Public domain)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_in_2026.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Emmanuel_Macron_in_2026.jpg",
-     "auteur": "Vlada Republike Slovenije from Ljubljana, Slovenia",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_in_2026.jpg",
-     "focus_y": 0.25,
-     "nom": "Macron"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Bayrou_Matignon_%28cropped%29.jpg",
-     "auteur": "Service photographique de Matignon",
-     "licence": "Licence Ouverte",
-     "page": "https://commons.wikimedia.org/wiki/File:Bayrou_Matignon_(cropped).jpg",
-     "nom": "Bayrou"
-    }
-   ],
-   "id": 387,
-   "section": "institutions",
-   "reviewed_at": "2026-12-18T11:41:58+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.93,
-   "sources": [
-    {
-     "id": "3e99d657d06b",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "En promenade avec Brigitte Macron, le président sollicité par Hamza \"la Douane\", l'agitateur du canal Saint-Martin, pour lui trouver un stage",
-     "url": "https://www.ladepeche.fr/2026/12/17/en-promenade-avec-brigitte-macron-le-president-sollicite-par-hamza-la-douane-lagitateur-du-canal-saint-martin-pour-lui-trouver-un-stage-13708696.php",
-     "published_at": "2026-12-17T15:47:07+00:00",
-     "snippet": "Lors d'une promenade sur les Champs-Élysées, Emmanuel Macron a été abordé par Hamza F., un adolescent de 14 ans connu sur les réseaux sociaux. Le jeune, surnommé \"Hamza la Douane\", a demandé au président de l'aider à..."
-    },
-    {
-     "id": "3f527d0f42ad",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "L’adolescent Hamza \"la douane\" décroche un rendez-vous à l’Élysée en vue d’un stage en cuisine",
-     "url": "https://www.bfmtv.com/politique/elysee/l-adolescent-hamza-la-douane-decroche-un-rendez-vous-a-l-elysee-en-vue-d-un-stage-en-cuisine_AD-202612180164.html",
-     "published_at": "2026-12-18T06:34:56+00:00",
-     "snippet": "Invité sur le plateau de BFMTV jeudi soir, le jeune Hamza surnommé \"la douane\" a confirmé avoir obtenu un rendez-vous à l'Élysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "46e37c0cf727",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "VIDÉO Il a abordé le couple Macron et demandé un stage : à 14 ans, Hamza \"la douane\" contacté par l’Elysée pour intégrer ses cuisines",
-     "url": "https://www.midilibre.fr/2026/12/18/video-il-a-aborde-le-couple-macron-et-demande-un-stage-a-14-ans-hamza-la-douane-contacte-par-lelysee-pour-integrer-ses-cuisines-13709902.php",
-     "published_at": "2026-12-18T09:53:23+00:00",
-     "snippet": "Hamza, 14 ans, affirme avoir rendez-vous mardi à l’Elysée en vue d’un stage en cuisine après avoir abordé le couple Macron. L’entourage du président confirme l’avoir contacté pour \"évoquer sa situation\". Ses vidéos de..."
-    },
-    {
-     "id": "4ff22cdef090",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Hamza «La Douane» en stage à l'Elysée : la droite s'insurge, François Bayrou approuve le choix d'Emmanuel Macron",
-     "url": "https://www.cnews.fr/france/2026-12-18/hamza-la-douane-en-stage-lelysee-la-droite-sinsurge-francois-bayrou-approuve-le",
-     "published_at": "2026-12-18T08:43:07+00:00",
-     "snippet": "Connu pour ses vidéos provocatrices, Hamza «La Douane» a été invité à l’Elysée en vue d’un possible stage dans les cuisines du palais présidentiel. Une initiative qui n’a pas manqué de faire réagir les acteurs politiques de tous horizons. D’une rencontre sur les Champs-Élysées aux cuisines de l’Elysée. Visage estival devenu maintenant familier, le jeune Hamza dit «La Douane» pourrait bien obtenir un stage dans les cuisines du palais présidentiel. Selon l'entourage du chef d’Etat, le collégien de 14 ans a en effet été contacté par l'Elysée pour «évoquer sa situation» après avoir demandé au coup"
-    },
-    {
-     "id": "5189de696729",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "D’une rencontre sur les Champs-Élysées à une demande de stage, l’incroyable histoire d’Emmanuel Macron et « Hamza la Douane »",
-     "url": "https://www.lefigaro.fr/politique/d-une-rencontre-sur-les-champs-elysees-a-une-demande-de-stage-l-incroyable-histoire-d-emmanuel-macron-et-hamza-la-douane-20261217",
-     "published_at": "2026-12-17T14:26:02+00:00",
-     "snippet": "INFO LE FIGARO - Défavorablement connu des services de police, le collégien qui a défrayé la chronique estivale avec ses vidéos aux abords du canal Saint-Martin a croisé le chef de l’État dans Paris et a sollicité son aide pour du travail."
-    },
-    {
-     "id": "6bac1ec6e433",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Paris : Hamza « la douane » a eu une réponse de l’Élysée en vue d’un stage après avoir abordé les Macron",
-     "url": "https://www.20minutes.fr/politique/4270821-20261217-paris-hamza-douane-contacte-elysee-vue-stage-cuisine-apres-avoir-aborde-macron?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-17T19:49:17+00:00",
-     "snippet": "L’adolescent, qui s’est fait remarquer cet été pendant la canicule, a abordé le couple Macron aux abords du marché de Noël et a obtenu un rendez-vous avec une collaboratrice du palais présidentiel"
-    },
-    {
-     "id": "a677f0e6c41d",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "David Lisnard, Jordan Bardella et Eric Ciotti critiquent Emmanuel Macron après que l'Elysée a contacté Hamza \"La Douane\" pour sa demande de stage",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/david-lisnard-jordan-bardella-et-eric-ciotti-critiquent-emmanuel-macron-apres-que-l-elysee-a-contacte-hamza-la-douane-pour-sa-demande-de-stage_8334675.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-18T08:39:24+00:00",
-     "snippet": "L'adolescent, qui s'est fait connaître durant l'été pour avoir arrosé des passants pendant les canicules à Paris, affirme avoir obtenu un rendez-vous à l'Elysée en vue d'un stage dans ses cuisines."
-    },
-    {
-     "id": "b681d1f1d7e2",
-     "name": "Planet",
-     "kind": "media",
-     "title": "Le célèbre \"Hamza la Douane\" convié à faire un stage à l'Elysée par le couple Macron !",
-     "url": "https://www.planet.fr/le-celebre-hamza-la-douane-convie-a-faire-un-stage-a-lelysee-par-le-couple-macron.3000950.817021.html",
-     "published_at": "2026-12-18T08:13:03+00:00",
-     "snippet": "L'invitation d'un adolescent multirécidiviste pour un entretien en vue d'un stage aux cuisines de l'Élysée déclenche une vive tempête politique."
-    },
-    {
-     "id": "d1bc076d04be",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Croisé par hasard\" : l'Élysée confirme qu'Hamza \"la douane\" a rencontré le couple Macron, mais pas l'obtention d'un stage",
-     "url": "https://www.tf1info.fr/politique/hamza-la-douane-contacte-par-l-elysee-apres-avoir-aborde-le-couple-macron-et-demande-un-stage-en-cuisine-a-l-elysee-2483412.html",
-     "published_at": "2026-12-18T10:27:18+00:00",
-     "snippet": "Hamza \"la douane\", repéré sur les réseaux sociaux cet été pour ses vidéos au bord du canal Saint-Martin à Paris, refait parler de lui. Il raconte avoir abordé le couple Macron et avoir été contacté par l'Élysée pour discuter d'un stage en cuisine. L'entourage du chef de l'État précise à TF1-LCI que la demande est \"instruite techniquement et administrativement comme à chaque fois\", mais que rien n'a encore abouti."
-    }
-   ]
-  },
-  {
-   "headline": "Sondages présidentielle : Le Pen en tête, Mélenchon et Lisnard à égalité pour la 2e place, trois enquêtes en désaccord sur le second tour",
-   "chapo": "Trois sondages publiés du 15 au 17 décembre placent Marine Le Pen loin devant au premier tour, entre 31 % et 35,5 %. Derrière, Jean-Luc Mélenchon et David Lisnard se disputent la qualification. Au second tour face à Le Pen, Lisnard gagne dans un sondage et perd dans les deux autres.",
-   "points": [
-    {
-     "text": "Le sondage YouGov pour Le HuffPost, publié jeudi 17 décembre, donne Marine Le Pen à 31 % au premier tour. Jean-Luc Mélenchon et David Lisnard sont à égalité, à 15 % chacun. Raphaël Glucksmann suit avec 12 %. Lisnard gagne 6 points par rapport à la vague du 17 novembre, Mélenchon en perd 4.",
-     "sources": [
-      "21c4180d290b",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Le sondage Ifop-Fiducial pour LCI, Le Figaro et Sud Radio, publié mercredi 16 décembre, teste plusieurs listes de candidats. Marine Le Pen y obtient entre 31,5 % et 35,5 %, Jean-Luc Mélenchon entre 19 % et 21,5 %. David Lisnard ne passe devant Mélenchon que s'il est le seul candidat de la droite et du centre : 23 % contre 21,5 %.",
-     "sources": [
-      "facc2bb0069c",
-      "cad89506560f"
-     ]
-    },
-    {
-     "text": "Les médias lisent ce sondage Ifop différemment. Pour Valeurs actuelles et BFMTV, David Lisnard « marque le pas » ou « cale » après plusieurs semaines de hausse : il recule pour la première fois, à 18,5 % dans un des scénarios. Le HuffPost, à partir de son sondage YouGov, estime au contraire qu'il « continue de creuser l'écart » avec ses concurrents de droite.",
-     "sources": [
-      "facc2bb0069c",
-      "bb9c35b83887",
-      "21c4180d290b"
-     ]
-    },
-    {
-     "text": "Un troisième sondage, OpinionWay pour CNews publié le 15 décembre, place Jean-Luc Mélenchon à 19 % et David Lisnard à 18 %, selon Toute l'Europe. D'après l'agrégateur de ce site, qui fait la moyenne des enquêtes, Marine Le Pen est à 32,5 %, Mélenchon à 18,5 %, Lisnard à 15,8 %, Glucksmann à 11,9 % et Édouard Philippe à 9,1 %.",
-     "sources": [
-      "cad89506560f"
-     ]
-    },
-    {
-     "text": "Au second tour, les trois sondages ne disent pas la même chose pour un duel entre Le Pen et Lisnard. Ifop donne Marine Le Pen gagnante à 51 % contre 49 %, alors que les deux étaient à égalité une semaine plus tôt. YouGov la donne gagnante à 53 % contre 47 %. OpinionWay donne Lisnard gagnant à 51 % contre 49 %, un écart inférieur à la marge d'erreur.",
-     "sources": [
-      "cad89506560f",
-      "facc2bb0069c",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Face à Jean-Luc Mélenchon, Marine Le Pen l'emporterait largement : 66 % contre 34 % selon Ifop, 67 % contre 33 % selon YouGov. Face à Édouard Philippe, elle obtiendrait 57 % (Ifop) ou 58 % (YouGov).",
-     "sources": [
-      "facc2bb0069c",
-      "4a2fa43bf085"
-     ]
-    },
-    {
-     "text": "Plus bas, Édouard Philippe recule dans les deux enquêtes : il est à 5 % chez YouGov quand tous les candidats de droite et du centre se présentent. Gabriel Attal et Bruno Retailleau sont sous les 5 %. Pour l'éditorialiste de LCI Christophe Barbier, Raphaël Glucksmann peut encore progresser s'il gagne des voix dans les catégories populaires, où il est entre 5 et 7 %.",
-     "sources": [
-      "21c4180d290b",
-      "aae11d19a8ea"
-     ]
-    },
-    {
-     "text": "Un sondage est une photographie du moment, pas une prévision. La marge d'erreur va de 1,4 à 2,5 points pour l'Ifop (1 605 inscrits interrogés en ligne du 14 au 16 décembre). Dans OpinionWay, 36 % des personnes interrogées ne donnent pas de choix pour le duel Lisnard-Le Pen. Ce qu'on ne sait pas encore : si Marine Le Pen pourra se présenter, son éligibilité dépendant encore de la justice. Le premier tour est prévu le 18 avril 2027.",
-     "sources": [
-      "a5ef2ce9f449",
-      "cad89506560f"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Marine_Le_Pen_VIVA_24_%282%29_%28cropped%29.jpg/1280px-Marine_Le_Pen_VIVA_24_%282%29_%28cropped%29.jpg",
-    "source": "Vox España (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_VIVA_24_(2)_(cropped).jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Marine_Le_Pen_VIVA_24_%282%29_%28cropped%29.jpg/1280px-Marine_Le_Pen_VIVA_24_%282%29_%28cropped%29.jpg",
-     "auteur": "Vox España",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_VIVA_24_(2)_(cropped).jpg",
-     "nom": "Le Pen"
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/M%C3%A9lenchon_2027_-_55262255527_%28cropped_3-4%29.png",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262255527_(cropped_3-4).png",
-     "nom": "Mélenchon"
-    }
-   ],
-   "id": 389,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-18T11:42:11+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.23,
-   "sources": [
-    {
-     "id": "21c4180d290b",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Dans notre sondage pour la présidentielle, le match est toujours aussi serré pour la deuxième place",
-     "url": "https://www.huffingtonpost.fr/politique/article/dans-notre-sondage-pour-la-presidentielle-le-match-est-toujours-aussi-serre-pour-la-deuxieme-place_375077.html",
-     "published_at": "2026-12-17T09:48:07+00:00",
-     "snippet": "Avec la forte poussée de David Lisnard et le léger tassement de Jean-Luc Mélenchon, le jeu est très ouvert pour la qualification au second tour."
-    },
-    {
-     "id": "4a2fa43bf085",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "SONDAGE. Présidentielle 2027 : Lisnard recolle à Mélenchon, Glucksmann en embuscade",
-     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-lisnard-recolle-a-melenchon-glucksmann-en-embuscade-13708190.php",
-     "published_at": "2026-12-17T11:35:11+00:00",
-     "snippet": "Selon le dernier sondage YouGov du 15 décembre , Marine Le Pen fait toujours la cours een tête. Mais derrière, ça se reserre."
-    },
-    {
-     "id": "a5ef2ce9f449",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "SONDAGE. Présidentielle 2027 : Marine Le Pen toujours en tête avec une large victoire prévue face à Jean-Luc Mélenchon au second tour",
-     "url": "https://www.lindependant.fr/2026/12/17/sondage-presidentielle-2027-marine-le-pen-en-tete-toujours-en-tete-avec-une-large-victoire-prevue-face-a-jean-luc-melenchon-au-second-tour-13707826.php",
-     "published_at": "2026-12-17T08:47:53+00:00",
-     "snippet": "Marine Le Pen, candidate du RN, dominerait la course présidentielle avec 31,5 % à 35,5 % des intentions de vote, selon un sondage Ifop publié mercredi 16 décembre. Jean-Luc Mélenchon et David Lisnard se disputeraient,..."
-    },
-    {
-     "id": "aae11d19a8ea",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Rien n'est impossible\" : après le phénomène Lisnard, le phénomène Glucksmann ? L'analyse de Christophe Barbier",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-rien-n-est-impossible-apres-le-phenomene-lisnard-le-phenomene-glucksmann-l-analyse-de-christophe-barbier-2483153.html",
-     "published_at": "2026-12-17T10:21:40+00:00",
-     "snippet": "Marine Le Pen, Jean-Luc Mélenchon et David Lisnard restent les mieux placés dans la course à l'Élysée, selon le dernier sondage Ifop-Fiducial pour LCI, \"Le Figaro\" et Sud Radio. Mais Raphaël Glucksmann n'a pas dit son dernier mot. Christophe Barbier, éditorialiste politique LCI, analyse la trajectoire du candidat socio-démocrate."
-    },
-    {
-     "id": "bb9c35b83887",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "L'ÉDITO POLITIQUE - Présidentielle: David Lisnard cale dans un nouveau sondage, tandis que la gauche retrouve des couleurs",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-presidentielle-david-lisnard-cale-dans-un-nouveau-sondage-tandis-que-la-gauche-retrouve-des-couleurs_VN-202612170339.html",
-     "published_at": "2026-12-17T09:11:38+00:00",
-     "snippet": "David Lisnard cale dans un nouveau sondage Ifop pour LCI, Le Figaro et Sud Radio, en étant crédité de 17% d'intention de vote au premier tour. Dans le même temps, Marine Le Pen (31,5%) progresse d'un demi point, Jean-Luc Mélenchon d'un point (19%), tandis que Raphaël Glucksmann (11,5%) progresse d'un point et demi."
-    },
-    {
-     "id": "cad89506560f",
-     "name": "Toute l'Europe",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon",
-     "url": "https://www.touteleurope.eu/vie-politique-des-etats-membres/presidentielle-2027-marine-le-pen-toujours-en-tete-des-sondages-a-quatre-mois-du-premier-tour-david-lisnard-talonne-jean-luc-melenchon/",
-     "published_at": "2026-12-18T09:26:32+00:00",
-     "snippet": "Les écarts dans les intentions de vote se resserrent. Alors que le premier tour de l'élection présidentielle devrait avoir lieu le dimanche 18 avril 2027 si la date est maintenue, Jean-Luc Mélenchon et David Lisnard apparaissent désormais au coude-à-coude dans plusieurs enquêtes. Marine Le Pen, dont l'éligibilité dépend encore de la décision de la Cour […] L’article Présidentielle 2027 : Marine Le Pen toujours en tête des sondages à quatre mois du premier tour, David Lisnard talonne Jean-Luc Mélenchon est apparu en premier sur Touteleurope.eu ."
-    },
-    {
-     "id": "facc2bb0069c",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-david-lisnard-marque-le-pas-et-sinclinerait-face-a-marine-le-pen-au-second-tour-selon-un-sondage",
-     "published_at": "2026-12-17T08:30:48+00:00",
-     "snippet": "Après plusieurs semaines de progression, David Lisnard connaît son premier coup d’arrêt dans les intentions de vote pour la présidentielle de 2027, selon un sondage Ifop-Fiducial pour Le Figaro, LCI et Sud Radio. L’article Présidentielle 2027 : David Lisnard marque le pas et s’inclinerait face à Marine Le Pen au second tour, selon un sondage est apparu en premier sur Valeurs actuelles ."
     }
    ]
   }
