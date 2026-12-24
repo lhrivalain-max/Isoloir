@@ -1,6 +1,212 @@
 {
- "generated_at": "2026-12-24T13:12:52+00:00",
+ "generated_at": "2026-12-24T13:13:07+00:00",
  "posts": [
+  {
+   "headline": "Delphine Batho se dit « seule candidate » de l'écologie et assure que ses parrainages avancent",
+   "chapo": "La candidate de Génération Écologie était l'invitée de Sud Radio jeudi 24 décembre. Marine Tondelier, la cheffe des Écologistes, soutient désormais Jean-Luc Mélenchon. Delphine Batho veut donc porter seule ce thème à la présidentielle, à condition de réunir 500 signatures d'élus.",
+   "points": [
+    {
+     "text": "Delphine Batho affirme que sa récolte de parrainages « avance pas mal ». Elle ne donne pas de nombre. Elle dit avoir la confiance d'élus locaux et demande aux autres de la soutenir aussi.",
+     "sources": [
+      "2e743e863cbf",
+      "2ea890fc1f14"
+     ]
+    },
+    {
+     "text": "Pour se présenter, un candidat doit réunir 500 parrainages d'élus. La date limite était le 12 mars. Elle passe au 5 mars, car l'élection a été avancée d'une semaine, aux 11 et 25 avril.",
+     "sources": [
+      "9b4898e6e00e",
+      "a6f2d99ad547"
+     ]
+    },
+    {
+     "text": "D'autres candidats donnent leur compte. Natacha Polony revendique 324 promesses. Éric Zemmour n'en aurait que 350, selon Le JDD, qui ajoute que près d'un maire sur deux refuse de parrainer quelqu'un.",
+     "sources": [
+      "2f70600a02e8",
+      "5ef02d05d626"
+     ]
+    },
+    {
+     "text": "Le départ de Marine Tondelier vers Jean-Luc Mélenchon lui laisse le champ libre, estime-t-elle. Elle y voit « la dérive, depuis trop longtemps, des Verts vers l'extrême gauche ». En novembre, elle appelait déjà les militants écologistes à la rejoindre.",
+     "sources": [
+      "2ce5f14b2ff2",
+      "c91e47f74a1b"
+     ]
+    },
+    {
+     "text": "Elle refuse de choisir entre La France insoumise et Raphaël Glucksmann, le candidat social-démocrate. Elle leur reproche la même erreur : « un suicide politique de l'écologie ».",
+     "sources": [
+      "2e743e863cbf",
+      "87362c159306"
+     ]
+    },
+    {
+     "text": "Sa première mesure serait d'interdire les pesticides cancérogènes. Elle défend aussi une « décroissance différenciée » : le budget de l'État viserait des objectifs de santé, et non plus la croissance de la richesse produite.",
+     "sources": [
+      "ec7d88a53349",
+      "cb6fb4533bba"
+     ]
+    },
+    {
+     "text": "Elle relie l'écologie au pouvoir d'achat. Selon elle, la sécheresse de 2026 a fait perdre des récoltes et monter les prix de l'alimentation. Et les carburants coûtent plus cher parce que la France dépend du pétrole et du gaz.",
+     "sources": [
+      "2ea890fc1f14",
+      "ec7d88a53349"
+     ]
+    },
+    {
+     "text": "Delphine Batho est députée des Deux-Sèvres. Elle a été ministre de l'Écologie sous la présidence de François Hollande.",
+     "sources": [
+      "2e743e863cbf"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore qui sera sur la ligne de départ. TF1 et LCI comptaient 61 candidats déclarés au 22 décembre. La récolte officielle des parrainages s'ouvrira après la publication d'un décret, prévue fin janvier.",
+     "sources": [
+      "f621832e9ac5"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Delphine_Batho.png/1280px-Delphine_Batho.png",
+    "source": "DeuxSevres79 (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Delphine_Batho.png",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Delphine_Batho.png/1280px-Delphine_Batho.png",
+     "nom": "",
+     "auteur": "DeuxSevres79",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Delphine_Batho.png",
+     "date": "2018-09-08",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 414,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-24T13:13:06+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 32.0,
+   "sources": [
+    {
+     "id": "2ce5f14b2ff2",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Teddy Riner va organiser un premier meeting de campagne samedi en Guadeloupe",
+     "url": "https://www.ladepeche.fr/2026/12/24/direct-presidentielle-2027-le-changement-de-date-du-scrutin-satisfait-les-candidats-sauf-lfi-et-les-ecologistes-13717438.php",
+     "published_at": "2026-12-24T11:43:00+00:00",
+     "snippet": "Suivez la campagne de la présidentielle 2027, ce jeudi 24 décembre 2026, en direct toute la journée sur ladepeche.fr"
+    },
+    {
+     "id": "2e743e863cbf",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : «Seule candidate» écologiste, Delphine Batho assure que ses parrainages «avancent pas mal»",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-seule-candidate-ecologiste-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal-20261224",
+     "published_at": "2026-12-24T12:07:08+00:00",
+     "snippet": "Depuis le ralliement de Marine Tondelier à Jean-Luc Mélenchon, Delphine Batho se présente comme la «seule candidate» écologiste à la présidentielle de 2027. L’ancienne ministre a assuré ce jeudi 24 décembre que sa quête de parrainages «avance pas mal»."
+    },
+    {
+     "id": "2ea890fc1f14",
+     "name": "Le Dauphiné libéré",
+     "kind": "media",
+     "title": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
+     "url": "https://www.ledauphine.com/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
+     "published_at": "2026-12-24T09:59:00+00:00",
+     "snippet": "La candidate de Génération Écologie estime que le ralliement de Marine Tondelier à Jean-Luc Mélenchon lui laisse le champ libre pour défendre l'écologie dans la course à l'Élysée."
+    },
+    {
+     "id": "2f70600a02e8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+     "published_at": "2026-12-21T18:18:58+00:00",
+     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
+    },
+    {
+     "id": "5ef02d05d626",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+     "published_at": "2026-12-20T07:45:05+00:00",
+     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
+    },
+    {
+     "id": "87362c159306",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
+     "url": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-24T06:07:35+00:00",
+     "snippet": "Suivez avec nous l’actualité de la campagne présidentielle de ce jeudi 24 décembre, à 108 jours de l’élection"
+    },
+    {
+     "id": "9b4898e6e00e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
+     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
+     "published_at": "2026-12-23T15:20:00+00:00",
+     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
+    },
+    {
+     "id": "a6f2d99ad547",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Modification des dates de l’élection présidentielle 2027 : procurations, parrainages, listes électorales… tous les changements qui en découlent",
+     "url": "https://www.midilibre.fr/2026/12/24/presidentielle-2027-les-nouvelles-dates-de-lelection-changent-plusieurs-choses-pour-les-candidats-voici-lesquelles-13717982.php",
+     "published_at": "2026-12-24T07:20:42+00:00",
+     "snippet": "Les dates de l’élection présidentielle ont été modifiées et auront lieu les dimanches 11 et 25 avril, a annoncé l’Élysée ce mercredi 23 décembre. Ces nouvelles dates amènent plusieurs modifications pour les candidats..."
+    },
+    {
+     "id": "c91e47f74a1b",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Un acte d’abandon » : Delphine Batho appelle les militants écologistes à la rejoindre après la main tendue de Marine Tondelier aux Insoumis",
+     "url": "https://www.leparisien.fr/elections/presidentielle/un-acte-dabandon-delphine-batho-appelle-les-militants-ecologistes-a-la-rejoindre-apres-la-main-tendue-de-marine-tondelier-aux-insoumis-19-11-2026-WF7SMKB2WBDWDPK3OJMDO23XXQ.php",
+     "published_at": "2026-11-19T22:46:32+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "cb6fb4533bba",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe",
+     "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
+     "published_at": "2026-12-24T11:47:24+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "ec7d88a53349",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
+     "published_at": "2026-12-24T10:28:14+00:00",
+     "snippet": "Delphine Batho se considère \"la seule candidate\" écologiste en lice après le ralliement des Écologistes à la candidature de Jean-Luc Mélenchon."
+    },
+    {
+     "id": "f621832e9ac5",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Élection présidentielle : pas moins d'une soixantaine de candidats en lice à ce stade",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-pas-moins-d-une-soixantaine-de-candidats-en-lice-a-ce-stade-2484573.html",
+     "published_at": "2026-12-24T10:29:06+00:00",
+     "snippet": "À moins de quatre mois du premier tour de l'élection présidentielle, 61 candidats ont déclaré leur candidature, selon notre décompte au 22 décembre. Parmi eux, 34 candidatures sont issues de la société civile. Les prétendants devront encore, s'ils se maintiennent, passer le cap des 500 parrainages à recueillir."
+    }
+   ]
+  },
   {
    "headline": "Stage à l'Élysée : la demande d'un collégien de 14 ans est refusée, faute d'« exemplarité »",
    "chapo": "L'Élysée a refusé mardi 22 décembre le stage en cuisine demandé par un collégien de 14 ans. Depuis cinq jours, cette demande faite en croisant Emmanuel Macron dans la rue était critiquée par la droite, le RN et un maire socialiste.",
@@ -90,7 +296,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.71,
+   "score": 17.7,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -310,7 +516,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.0,
+   "score": 24.99,
    "sources": [
     {
      "id": "012e92401163",
@@ -392,196 +598,6 @@
      "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
      "published_at": "2026-12-23T13:01:49+00:00",
      "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
-    }
-   ]
-  },
-  {
-   "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
-   "chapo": "Jean-Luc Mélenchon l'a dit dans un entretien au Grand Continent publié lundi 21 décembre : élu président en 2027, il demanderait au gouverneur « de s'en aller ». Il lui reproche d'avoir commenté la campagne. Le mandat d'Emmanuel Moulin court jusqu'en 2032.",
-   "points": [
-    {
-     "text": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare le candidat de La France insoumise. Plusieurs médias titrent qu'il veut « limoger » le gouverneur ; ses mots exacts parlent d'une demande de départ.",
-     "sources": [
-      "fd229a129163",
-      "6977879afc33"
-     ]
-    },
-    {
-     "text": "La faute, selon lui : en parlant de la campagne électorale, Emmanuel Moulin serait sorti de son devoir de réserve, alors que l'État doit être impartial. Il vise aussi les préfets qui poursuivent des députés en justice. « Il faut arrêter la dérive », dit-il.",
-     "sources": [
-      "db0850b068e7",
-      "005ac372c82c"
-     ]
-    },
-    {
-     "text": "La Banque de France est la banque centrale du pays. Son gouverneur siège à la Banque centrale européenne, qui fixe les taux d'intérêt de la zone euro. Emmanuel Moulin, ancien secrétaire général de l'Élysée d'Emmanuel Macron, est en poste depuis juin 2026, pour six ans.",
-     "sources": [
-      "9c87712ebef8",
-      "d5615c6d38b9"
-     ]
-    },
-    {
-     "text": "Le conflit porte d'abord sur la dette. Jean-Luc Mélenchon veut annuler la part de la dette française détenue par la banque centrale. En septembre, sur RTL, le gouverneur a jugé cette idée illégale, car contraire aux traités, dangereuse, car source d'inflation, et inutile, car elle ne réduit pas le déficit.",
-     "sources": [
-      "6977879afc33",
-      "975b9d52d19c"
-     ]
-    },
-    {
-     "text": "En octobre, Emmanuel Moulin a dit au Financial Times que la France risquait d'être étranglée par la hausse des taux d'intérêt si elle ne redressait pas ses comptes. Jean-Luc Mélenchon y a vu « un acte de trahison » et promis des poursuites en 2027. L'article ne mentionnait ni lui ni son parti, précise 20 Minutes.",
-     "sources": [
-      "975b9d52d19c",
-      "fd229a129163"
-     ]
-    },
-    {
-     "text": "« Je ne me laisserai pas intimider », a répondu le gouverneur sur France Inter. Il a rappelé que son indépendance est inscrite dans la loi française et dans les traités. Il a comparé ces attaques à celles de Donald Trump contre l'ancien patron de la banque centrale américaine.",
-     "sources": [
-      "d5615c6d38b9",
-      "1646a8dd40f6"
-     ]
-    },
-    {
-     "text": "Le Rassemblement national a lui aussi demandé sa démission, le 15 octobre. Emmanuel Moulin venait de rappeler qu'un budget peut être adopté même sans majorité au Parlement. Le député RN Jean-Philippe Tanguy l'a accusé de se comporter « toujours comme un macroniste ».",
-     "sources": [
-      "6aee48ab4ae0",
-      "789be77d61a5"
-     ]
-    },
-    {
-     "text": "L'Opinion voit dans cette annonce une nouvelle attaque contre l'indépendance de la Banque de France. Le HuffPost note de son côté que le gouverneur « n'hésite pas à descendre dans l'arène politique ».",
-     "sources": [
-      "9c87712ebef8",
-      "fd229a129163"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon ne dit pas ce qu'il ferait si le gouverneur refusait de partir. En octobre, Emmanuel Moulin avait assuré qu'il se voyait diriger la Banque de France même avec lui à l'Élysée.",
-     "sources": [
-      "d5615c6d38b9",
-      "005ac372c82c"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
-    "source": "jlm2017.fr (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
-     "nom": "",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
-     "date": "2026-05-03",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 409,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-23T16:28:35+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 15.02,
-   "sources": [
-    {
-     "id": "005ac372c82c",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
-     "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
-     "published_at": "2026-12-22T17:29:19+00:00",
-     "snippet": "Jean-Luc Mélenchon entend faire respecter le devoir de réserve des hauts fonctionnaires. Dans un entretien accordé à la revue Le Grand Continent, le candidat insoumis annonce qu'il demandera le départ du gouverneur de..."
-    },
-    {
-     "id": "1646a8dd40f6",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
-     "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
-     "published_at": "2026-12-23T13:00:37+00:00",
-     "snippet": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il accuse le..."
-    },
-    {
-     "id": "6977879afc33",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
-     "published_at": "2026-12-22T11:22:03+00:00",
-     "snippet": "Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve»."
-    },
-    {
-     "id": "6aee48ab4ae0",
-     "name": "LCP",
-     "kind": "media",
-     "title": "\"Il faut qu'il parte\": le Rassemblement national demande la démission du gouverneur de la Banque de France",
-     "url": "https://lcp.fr/actualites/il-faut-qu-il-parte-le-rassemblement-national-demande-la-demission-du-gouverneur-de-la",
-     "published_at": "2026-10-15T22:32:11+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "789be77d61a5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Après celle de Ferrand, le RN demande la démission du gouverneur de la Banque de France",
-     "url": "https://www.lefigaro.fr/flash-eco/apres-celle-de-ferrand-le-rn-demande-la-demission-du-gouverneur-de-la-banque-de-france-20261015",
-     "published_at": "2026-10-15T07:07:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "975b9d52d19c",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Dette : Mélenchon veut poursuivre le gouverneur de la Banque de France, qui « refuse de se laisser intimider »",
-     "url": "https://www.20minutes.fr/politique/4252042-20261007-dette-melenchon-veut-poursuivre-gouverneur-banque-france-trahison?at_medium=display&at_campaign=149",
-     "published_at": "2026-10-07T07:00:03+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "9c87712ebef8",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
-     "url": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
-     "published_at": "2026-12-22T15:49:27+00:00",
-     "snippet": "Le leader insoumis maintient son appel à limoger le gouverneur Emmanuel Moulin, lui reprochant ses « commentaires sur la campagne électorale ». Une nouvelle attaque contre l’indépendance de l’institution"
-    },
-    {
-     "id": "d5615c6d38b9",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Je ne me laisserai pas intimider » : le gouverneur de la Banque de France répond à Mélenchon, qui veut le poursuivre pour « trahison »",
-     "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-me-laisserai-pas-intimider-le-gouverneur-de-la-banque-de-france-repond-a-melenchon-qui-veut-le-poursuivre-pour-trahison-07-10-2026-T4E6C2KNEFCLXBB2FIX7EBBMFE.php",
-     "published_at": "2026-10-07T15:58:34+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "db0850b068e7",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
-     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de",
-     "published_at": "2026-12-22T16:27:04+00:00",
-     "snippet": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon poursuit son offensive contre Emmanuel Moulin, gouverneur de la Banque de France. S'il accède à l'Elysée, le candidat insoumis à la présidentielle a assuré qu'il le démettra de ses fonctions. Le bras de fer se poursuit. En cas d'accession à l'Élysée en 2027, le chef de file des Insoumis Jean-Luc Mélenchon entend pousser Emmanuel Moulin, gouverneur de la Banque de France, vers la sortie. Dans un entretien accordé à la revue Le Grand Continent, publié ce lundi, il a clairement affiché ses intentions : «Si je suis élu, nous lui demanderons "
-    },
-    {
-     "id": "fd229a129163",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "S’il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
-     "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
-     "published_at": "2026-12-22T12:54:08+00:00",
-     "snippet": "Le candidat de La France insoumise estime que le proche d’Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle."
     }
    ]
   },
@@ -931,6 +947,196 @@
      "url": "https://www.leparisien.fr/societe/elections-professionnelles-un-trio-fo-unsa-fsu-en-tete-dans-la-fonction-publique-de-letat-la-participation-sous-les-50-11-12-2026-PHCQ7BLSCBFLNPAQCNXE3BKOOY.php",
      "published_at": "2026-12-11T02:47:18+00:00",
      "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
+   "chapo": "Jean-Luc Mélenchon l'a dit dans un entretien au Grand Continent publié lundi 21 décembre : élu président en 2027, il demanderait au gouverneur « de s'en aller ». Il lui reproche d'avoir commenté la campagne. Le mandat d'Emmanuel Moulin court jusqu'en 2032.",
+   "points": [
+    {
+     "text": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare le candidat de La France insoumise. Plusieurs médias titrent qu'il veut « limoger » le gouverneur ; ses mots exacts parlent d'une demande de départ.",
+     "sources": [
+      "fd229a129163",
+      "6977879afc33"
+     ]
+    },
+    {
+     "text": "La faute, selon lui : en parlant de la campagne électorale, Emmanuel Moulin serait sorti de son devoir de réserve, alors que l'État doit être impartial. Il vise aussi les préfets qui poursuivent des députés en justice. « Il faut arrêter la dérive », dit-il.",
+     "sources": [
+      "db0850b068e7",
+      "005ac372c82c"
+     ]
+    },
+    {
+     "text": "La Banque de France est la banque centrale du pays. Son gouverneur siège à la Banque centrale européenne, qui fixe les taux d'intérêt de la zone euro. Emmanuel Moulin, ancien secrétaire général de l'Élysée d'Emmanuel Macron, est en poste depuis juin 2026, pour six ans.",
+     "sources": [
+      "9c87712ebef8",
+      "d5615c6d38b9"
+     ]
+    },
+    {
+     "text": "Le conflit porte d'abord sur la dette. Jean-Luc Mélenchon veut annuler la part de la dette française détenue par la banque centrale. En septembre, sur RTL, le gouverneur a jugé cette idée illégale, car contraire aux traités, dangereuse, car source d'inflation, et inutile, car elle ne réduit pas le déficit.",
+     "sources": [
+      "6977879afc33",
+      "975b9d52d19c"
+     ]
+    },
+    {
+     "text": "En octobre, Emmanuel Moulin a dit au Financial Times que la France risquait d'être étranglée par la hausse des taux d'intérêt si elle ne redressait pas ses comptes. Jean-Luc Mélenchon y a vu « un acte de trahison » et promis des poursuites en 2027. L'article ne mentionnait ni lui ni son parti, précise 20 Minutes.",
+     "sources": [
+      "975b9d52d19c",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "« Je ne me laisserai pas intimider », a répondu le gouverneur sur France Inter. Il a rappelé que son indépendance est inscrite dans la loi française et dans les traités. Il a comparé ces attaques à celles de Donald Trump contre l'ancien patron de la banque centrale américaine.",
+     "sources": [
+      "d5615c6d38b9",
+      "1646a8dd40f6"
+     ]
+    },
+    {
+     "text": "Le Rassemblement national a lui aussi demandé sa démission, le 15 octobre. Emmanuel Moulin venait de rappeler qu'un budget peut être adopté même sans majorité au Parlement. Le député RN Jean-Philippe Tanguy l'a accusé de se comporter « toujours comme un macroniste ».",
+     "sources": [
+      "6aee48ab4ae0",
+      "789be77d61a5"
+     ]
+    },
+    {
+     "text": "L'Opinion voit dans cette annonce une nouvelle attaque contre l'indépendance de la Banque de France. Le HuffPost note de son côté que le gouverneur « n'hésite pas à descendre dans l'arène politique ».",
+     "sources": [
+      "9c87712ebef8",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon ne dit pas ce qu'il ferait si le gouverneur refusait de partir. En octobre, Emmanuel Moulin avait assuré qu'il se voyait diriger la Banque de France même avec lui à l'Élysée.",
+     "sources": [
+      "d5615c6d38b9",
+      "005ac372c82c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "source": "jlm2017.fr (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "nom": "",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "date": "2026-05-03",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 409,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-23T16:28:35+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.02,
+   "sources": [
+    {
+     "id": "005ac372c82c",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
+     "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
+     "published_at": "2026-12-22T17:29:19+00:00",
+     "snippet": "Jean-Luc Mélenchon entend faire respecter le devoir de réserve des hauts fonctionnaires. Dans un entretien accordé à la revue Le Grand Continent, le candidat insoumis annonce qu'il demandera le départ du gouverneur de..."
+    },
+    {
+     "id": "1646a8dd40f6",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
+     "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
+     "published_at": "2026-12-23T13:00:37+00:00",
+     "snippet": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il accuse le..."
+    },
+    {
+     "id": "6977879afc33",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
+     "published_at": "2026-12-22T11:22:03+00:00",
+     "snippet": "Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve»."
+    },
+    {
+     "id": "6aee48ab4ae0",
+     "name": "LCP",
+     "kind": "media",
+     "title": "\"Il faut qu'il parte\": le Rassemblement national demande la démission du gouverneur de la Banque de France",
+     "url": "https://lcp.fr/actualites/il-faut-qu-il-parte-le-rassemblement-national-demande-la-demission-du-gouverneur-de-la",
+     "published_at": "2026-10-15T22:32:11+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "789be77d61a5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Après celle de Ferrand, le RN demande la démission du gouverneur de la Banque de France",
+     "url": "https://www.lefigaro.fr/flash-eco/apres-celle-de-ferrand-le-rn-demande-la-demission-du-gouverneur-de-la-banque-de-france-20261015",
+     "published_at": "2026-10-15T07:07:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "975b9d52d19c",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Dette : Mélenchon veut poursuivre le gouverneur de la Banque de France, qui « refuse de se laisser intimider »",
+     "url": "https://www.20minutes.fr/politique/4252042-20261007-dette-melenchon-veut-poursuivre-gouverneur-banque-france-trahison?at_medium=display&at_campaign=149",
+     "published_at": "2026-10-07T07:00:03+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "9c87712ebef8",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
+     "url": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
+     "published_at": "2026-12-22T15:49:27+00:00",
+     "snippet": "Le leader insoumis maintient son appel à limoger le gouverneur Emmanuel Moulin, lui reprochant ses « commentaires sur la campagne électorale ». Une nouvelle attaque contre l’indépendance de l’institution"
+    },
+    {
+     "id": "d5615c6d38b9",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Je ne me laisserai pas intimider » : le gouverneur de la Banque de France répond à Mélenchon, qui veut le poursuivre pour « trahison »",
+     "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-me-laisserai-pas-intimider-le-gouverneur-de-la-banque-de-france-repond-a-melenchon-qui-veut-le-poursuivre-pour-trahison-07-10-2026-T4E6C2KNEFCLXBB2FIX7EBBMFE.php",
+     "published_at": "2026-10-07T15:58:34+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "db0850b068e7",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de",
+     "published_at": "2026-12-22T16:27:04+00:00",
+     "snippet": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon poursuit son offensive contre Emmanuel Moulin, gouverneur de la Banque de France. S'il accède à l'Elysée, le candidat insoumis à la présidentielle a assuré qu'il le démettra de ses fonctions. Le bras de fer se poursuit. En cas d'accession à l'Élysée en 2027, le chef de file des Insoumis Jean-Luc Mélenchon entend pousser Emmanuel Moulin, gouverneur de la Banque de France, vers la sortie. Dans un entretien accordé à la revue Le Grand Continent, publié ce lundi, il a clairement affiché ses intentions : «Si je suis élu, nous lui demanderons "
+    },
+    {
+     "id": "fd229a129163",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "S’il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
+     "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
+     "published_at": "2026-12-22T12:54:08+00:00",
+     "snippet": "Le candidat de La France insoumise estime que le proche d’Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle."
     }
    ]
   },
