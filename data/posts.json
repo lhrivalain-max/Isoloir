@@ -1,196 +1,6 @@
 {
- "generated_at": "2026-12-24T09:00:05+00:00",
+ "generated_at": "2026-12-24T13:12:23+00:00",
  "posts": [
-  {
-   "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
-   "chapo": "Jean-Luc Mélenchon l'a dit dans un entretien au Grand Continent publié lundi 21 décembre : élu président en 2027, il demanderait au gouverneur « de s'en aller ». Il lui reproche d'avoir commenté la campagne. Le mandat d'Emmanuel Moulin court jusqu'en 2032.",
-   "points": [
-    {
-     "text": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare le candidat de La France insoumise. Plusieurs médias titrent qu'il veut « limoger » le gouverneur ; ses mots exacts parlent d'une demande de départ.",
-     "sources": [
-      "fd229a129163",
-      "6977879afc33"
-     ]
-    },
-    {
-     "text": "La faute, selon lui : en parlant de la campagne électorale, Emmanuel Moulin serait sorti de son devoir de réserve, alors que l'État doit être impartial. Il vise aussi les préfets qui poursuivent des députés en justice. « Il faut arrêter la dérive », dit-il.",
-     "sources": [
-      "db0850b068e7",
-      "005ac372c82c"
-     ]
-    },
-    {
-     "text": "La Banque de France est la banque centrale du pays. Son gouverneur siège à la Banque centrale européenne, qui fixe les taux d'intérêt de la zone euro. Emmanuel Moulin, ancien secrétaire général de l'Élysée d'Emmanuel Macron, est en poste depuis juin 2026, pour six ans.",
-     "sources": [
-      "9c87712ebef8",
-      "d5615c6d38b9"
-     ]
-    },
-    {
-     "text": "Le conflit porte d'abord sur la dette. Jean-Luc Mélenchon veut annuler la part de la dette française détenue par la banque centrale. En septembre, sur RTL, le gouverneur a jugé cette idée illégale, car contraire aux traités, dangereuse, car source d'inflation, et inutile, car elle ne réduit pas le déficit.",
-     "sources": [
-      "6977879afc33",
-      "975b9d52d19c"
-     ]
-    },
-    {
-     "text": "En octobre, Emmanuel Moulin a dit au Financial Times que la France risquait d'être étranglée par la hausse des taux d'intérêt si elle ne redressait pas ses comptes. Jean-Luc Mélenchon y a vu « un acte de trahison » et promis des poursuites en 2027. L'article ne mentionnait ni lui ni son parti, précise 20 Minutes.",
-     "sources": [
-      "975b9d52d19c",
-      "fd229a129163"
-     ]
-    },
-    {
-     "text": "« Je ne me laisserai pas intimider », a répondu le gouverneur sur France Inter. Il a rappelé que son indépendance est inscrite dans la loi française et dans les traités. Il a comparé ces attaques à celles de Donald Trump contre l'ancien patron de la banque centrale américaine.",
-     "sources": [
-      "d5615c6d38b9",
-      "1646a8dd40f6"
-     ]
-    },
-    {
-     "text": "Le Rassemblement national a lui aussi demandé sa démission, le 15 octobre. Emmanuel Moulin venait de rappeler qu'un budget peut être adopté même sans majorité au Parlement. Le député RN Jean-Philippe Tanguy l'a accusé de se comporter « toujours comme un macroniste ».",
-     "sources": [
-      "6aee48ab4ae0",
-      "789be77d61a5"
-     ]
-    },
-    {
-     "text": "L'Opinion voit dans cette annonce une nouvelle attaque contre l'indépendance de la Banque de France. Le HuffPost note de son côté que le gouverneur « n'hésite pas à descendre dans l'arène politique ».",
-     "sources": [
-      "9c87712ebef8",
-      "fd229a129163"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon ne dit pas ce qu'il ferait si le gouverneur refusait de partir. En octobre, Emmanuel Moulin avait assuré qu'il se voyait diriger la Banque de France même avec lui à l'Élysée.",
-     "sources": [
-      "d5615c6d38b9",
-      "005ac372c82c"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
-    "source": "jlm2017.fr (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
-     "nom": "",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
-     "date": "2026-05-03",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 409,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-23T16:28:35+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 16.58,
-   "sources": [
-    {
-     "id": "005ac372c82c",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
-     "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
-     "published_at": "2026-12-22T17:29:19+00:00",
-     "snippet": "Jean-Luc Mélenchon entend faire respecter le devoir de réserve des hauts fonctionnaires. Dans un entretien accordé à la revue Le Grand Continent, le candidat insoumis annonce qu'il demandera le départ du gouverneur de..."
-    },
-    {
-     "id": "1646a8dd40f6",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
-     "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
-     "published_at": "2026-12-23T13:00:37+00:00",
-     "snippet": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il accuse le..."
-    },
-    {
-     "id": "6977879afc33",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
-     "published_at": "2026-12-22T11:22:03+00:00",
-     "snippet": "Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve»."
-    },
-    {
-     "id": "6aee48ab4ae0",
-     "name": "LCP",
-     "kind": "media",
-     "title": "\"Il faut qu'il parte\": le Rassemblement national demande la démission du gouverneur de la Banque de France",
-     "url": "https://lcp.fr/actualites/il-faut-qu-il-parte-le-rassemblement-national-demande-la-demission-du-gouverneur-de-la",
-     "published_at": "2026-10-15T22:32:11+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "789be77d61a5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Après celle de Ferrand, le RN demande la démission du gouverneur de la Banque de France",
-     "url": "https://www.lefigaro.fr/flash-eco/apres-celle-de-ferrand-le-rn-demande-la-demission-du-gouverneur-de-la-banque-de-france-20261015",
-     "published_at": "2026-10-15T07:07:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "975b9d52d19c",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Dette : Mélenchon veut poursuivre le gouverneur de la Banque de France, qui « refuse de se laisser intimider »",
-     "url": "https://www.20minutes.fr/politique/4252042-20261007-dette-melenchon-veut-poursuivre-gouverneur-banque-france-trahison?at_medium=display&at_campaign=149",
-     "published_at": "2026-10-07T07:00:03+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "9c87712ebef8",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
-     "url": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
-     "published_at": "2026-12-22T15:49:27+00:00",
-     "snippet": "Le leader insoumis maintient son appel à limoger le gouverneur Emmanuel Moulin, lui reprochant ses « commentaires sur la campagne électorale ». Une nouvelle attaque contre l’indépendance de l’institution"
-    },
-    {
-     "id": "d5615c6d38b9",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Je ne me laisserai pas intimider » : le gouverneur de la Banque de France répond à Mélenchon, qui veut le poursuivre pour « trahison »",
-     "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-me-laisserai-pas-intimider-le-gouverneur-de-la-banque-de-france-repond-a-melenchon-qui-veut-le-poursuivre-pour-trahison-07-10-2026-T4E6C2KNEFCLXBB2FIX7EBBMFE.php",
-     "published_at": "2026-10-07T15:58:34+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "db0850b068e7",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
-     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de",
-     "published_at": "2026-12-22T16:27:04+00:00",
-     "snippet": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon poursuit son offensive contre Emmanuel Moulin, gouverneur de la Banque de France. S'il accède à l'Elysée, le candidat insoumis à la présidentielle a assuré qu'il le démettra de ses fonctions. Le bras de fer se poursuit. En cas d'accession à l'Élysée en 2027, le chef de file des Insoumis Jean-Luc Mélenchon entend pousser Emmanuel Moulin, gouverneur de la Banque de France, vers la sortie. Dans un entretien accordé à la revue Le Grand Continent, publié ce lundi, il a clairement affiché ses intentions : «Si je suis élu, nous lui demanderons "
-    },
-    {
-     "id": "fd229a129163",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "S’il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
-     "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
-     "published_at": "2026-12-22T12:54:08+00:00",
-     "snippet": "Le candidat de La France insoumise estime que le proche d’Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle."
-    }
-   ]
-  },
   {
    "headline": "Stage à l'Élysée : la demande d'un collégien de 14 ans est refusée, faute d'« exemplarité »",
    "chapo": "L'Élysée a refusé mardi 22 décembre le stage en cuisine demandé par un collégien de 14 ans. Depuis cinq jours, cette demande faite en croisant Emmanuel Macron dans la rue était critiquée par la droite, le RN et un maire socialiste.",
@@ -280,7 +90,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.55,
+   "score": 17.71,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -402,6 +212,390 @@
    ]
   },
   {
+   "headline": "S'il est élu, Mélenchon veut le départ du gouverneur de la Banque de France, Emmanuel Moulin",
+   "chapo": "Jean-Luc Mélenchon l'a dit dans un entretien au Grand Continent publié lundi 21 décembre : élu président en 2027, il demanderait au gouverneur « de s'en aller ». Il lui reproche d'avoir commenté la campagne. Le mandat d'Emmanuel Moulin court jusqu'en 2032.",
+   "points": [
+    {
+     "text": "« Si je suis élu, nous lui demanderons de s'en aller, car il a commis une faute », déclare le candidat de La France insoumise. Plusieurs médias titrent qu'il veut « limoger » le gouverneur ; ses mots exacts parlent d'une demande de départ.",
+     "sources": [
+      "fd229a129163",
+      "6977879afc33"
+     ]
+    },
+    {
+     "text": "La faute, selon lui : en parlant de la campagne électorale, Emmanuel Moulin serait sorti de son devoir de réserve, alors que l'État doit être impartial. Il vise aussi les préfets qui poursuivent des députés en justice. « Il faut arrêter la dérive », dit-il.",
+     "sources": [
+      "db0850b068e7",
+      "005ac372c82c"
+     ]
+    },
+    {
+     "text": "La Banque de France est la banque centrale du pays. Son gouverneur siège à la Banque centrale européenne, qui fixe les taux d'intérêt de la zone euro. Emmanuel Moulin, ancien secrétaire général de l'Élysée d'Emmanuel Macron, est en poste depuis juin 2026, pour six ans.",
+     "sources": [
+      "9c87712ebef8",
+      "d5615c6d38b9"
+     ]
+    },
+    {
+     "text": "Le conflit porte d'abord sur la dette. Jean-Luc Mélenchon veut annuler la part de la dette française détenue par la banque centrale. En septembre, sur RTL, le gouverneur a jugé cette idée illégale, car contraire aux traités, dangereuse, car source d'inflation, et inutile, car elle ne réduit pas le déficit.",
+     "sources": [
+      "6977879afc33",
+      "975b9d52d19c"
+     ]
+    },
+    {
+     "text": "En octobre, Emmanuel Moulin a dit au Financial Times que la France risquait d'être étranglée par la hausse des taux d'intérêt si elle ne redressait pas ses comptes. Jean-Luc Mélenchon y a vu « un acte de trahison » et promis des poursuites en 2027. L'article ne mentionnait ni lui ni son parti, précise 20 Minutes.",
+     "sources": [
+      "975b9d52d19c",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "« Je ne me laisserai pas intimider », a répondu le gouverneur sur France Inter. Il a rappelé que son indépendance est inscrite dans la loi française et dans les traités. Il a comparé ces attaques à celles de Donald Trump contre l'ancien patron de la banque centrale américaine.",
+     "sources": [
+      "d5615c6d38b9",
+      "1646a8dd40f6"
+     ]
+    },
+    {
+     "text": "Le Rassemblement national a lui aussi demandé sa démission, le 15 octobre. Emmanuel Moulin venait de rappeler qu'un budget peut être adopté même sans majorité au Parlement. Le député RN Jean-Philippe Tanguy l'a accusé de se comporter « toujours comme un macroniste ».",
+     "sources": [
+      "6aee48ab4ae0",
+      "789be77d61a5"
+     ]
+    },
+    {
+     "text": "L'Opinion voit dans cette annonce une nouvelle attaque contre l'indépendance de la Banque de France. Le HuffPost note de son côté que le gouverneur « n'hésite pas à descendre dans l'arène politique ».",
+     "sources": [
+      "9c87712ebef8",
+      "fd229a129163"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon ne dit pas ce qu'il ferait si le gouverneur refusait de partir. En octobre, Emmanuel Moulin avait assuré qu'il se voyait diriger la Banque de France même avec lui à l'Élysée.",
+     "sources": [
+      "d5615c6d38b9",
+      "005ac372c82c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "source": "jlm2017.fr (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/M%C3%A9lenchon_2027_-_55262935578.jpg/1280px-M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "nom": "",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262935578.jpg",
+     "date": "2026-05-03",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 409,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-23T16:28:35+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.02,
+   "sources": [
+    {
+     "id": "005ac372c82c",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Nous lui demanderons de s'en aller\", Jean-Luc Mélenchon veut pousser le gouverneur de la Banque de France vers la sortie s'il est élu",
+     "url": "https://www.ladepeche.fr/2026/12/22/presidentielle-2027-nous-lui-demanderons-de-sen-aller-jean-luc-melenchon-veut-pousser-le-gouverneur-de-la-banque-de-france-vers-la-sortie-sil-est-elu-13716272.php",
+     "published_at": "2026-12-22T17:29:19+00:00",
+     "snippet": "Jean-Luc Mélenchon entend faire respecter le devoir de réserve des hauts fonctionnaires. Dans un entretien accordé à la revue Le Grand Continent, le candidat insoumis annonce qu'il demandera le départ du gouverneur de..."
+    },
+    {
+     "id": "1646a8dd40f6",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi Jean-Luc Mélenchon veut mettre le gouverneur de la Banque de France à la porte s’il est élu",
+     "url": "https://www.midilibre.fr/2026/12/23/presidentielle-2027-pourquoi-jean-luc-melenchon-veut-mettre-le-gouverneur-de-la-banque-de-france-a-la-porte-sil-est-elu-13717365.php",
+     "published_at": "2026-12-23T13:00:37+00:00",
+     "snippet": "Jean-Luc Mélenchon, candidat de La France insoumise, a déclaré dans une interview au Grand Continent qu’il demanderait le départ d’Emmanuel Moulin, gouverneur de la Banque de France, s’il est élu. Il accuse le..."
+    },
+    {
+     "id": "6977879afc33",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de-france-en-cas-de-victoire-20261222",
+     "published_at": "2026-12-22T11:22:03+00:00",
+     "snippet": "Le candidat insoumis poursuit son offensive contre Emmanuel Moulin, en poste depuis juin. Il accuse ce proche d’Emmanuel Macron de «sortir de son droit de réserve»."
+    },
+    {
+     "id": "6aee48ab4ae0",
+     "name": "LCP",
+     "kind": "media",
+     "title": "\"Il faut qu'il parte\": le Rassemblement national demande la démission du gouverneur de la Banque de France",
+     "url": "https://lcp.fr/actualites/il-faut-qu-il-parte-le-rassemblement-national-demande-la-demission-du-gouverneur-de-la",
+     "published_at": "2026-10-15T22:32:11+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "789be77d61a5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Après celle de Ferrand, le RN demande la démission du gouverneur de la Banque de France",
+     "url": "https://www.lefigaro.fr/flash-eco/apres-celle-de-ferrand-le-rn-demande-la-demission-du-gouverneur-de-la-banque-de-france-20261015",
+     "published_at": "2026-10-15T07:07:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "975b9d52d19c",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Dette : Mélenchon veut poursuivre le gouverneur de la Banque de France, qui « refuse de se laisser intimider »",
+     "url": "https://www.20minutes.fr/politique/4252042-20261007-dette-melenchon-veut-poursuivre-gouverneur-banque-france-trahison?at_medium=display&at_campaign=149",
+     "published_at": "2026-10-07T07:00:03+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "9c87712ebef8",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Jean-Luc Mélenchon renouvelle son offensive contre l’indépendance de la Banque de France",
+     "url": "https://www.lopinion.fr/economie/jean-luc-melenchon-renouvelle-son-offensive-contre-lindependance-de-la-banque-de-france",
+     "published_at": "2026-12-22T15:49:27+00:00",
+     "snippet": "Le leader insoumis maintient son appel à limoger le gouverneur Emmanuel Moulin, lui reprochant ses « commentaires sur la campagne électorale ». Une nouvelle attaque contre l’indépendance de l’institution"
+    },
+    {
+     "id": "d5615c6d38b9",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Je ne me laisserai pas intimider » : le gouverneur de la Banque de France répond à Mélenchon, qui veut le poursuivre pour « trahison »",
+     "url": "https://www.leparisien.fr/elections/presidentielle/je-ne-me-laisserai-pas-intimider-le-gouverneur-de-la-banque-de-france-repond-a-melenchon-qui-veut-le-poursuivre-pour-trahison-07-10-2026-T4E6C2KNEFCLXBB2FIX7EBBMFE.php",
+     "published_at": "2026-10-07T15:58:34+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "db0850b068e7",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut limoger le gouverneur de la Banque de France en cas de victoire",
+     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-jean-luc-melenchon-veut-limoger-le-gouverneur-de-la-banque-de",
+     "published_at": "2026-12-22T16:27:04+00:00",
+     "snippet": "Dans un entretien au Grand Continent, Jean-Luc Mélenchon poursuit son offensive contre Emmanuel Moulin, gouverneur de la Banque de France. S'il accède à l'Elysée, le candidat insoumis à la présidentielle a assuré qu'il le démettra de ses fonctions. Le bras de fer se poursuit. En cas d'accession à l'Élysée en 2027, le chef de file des Insoumis Jean-Luc Mélenchon entend pousser Emmanuel Moulin, gouverneur de la Banque de France, vers la sortie. Dans un entretien accordé à la revue Le Grand Continent, publié ce lundi, il a clairement affiché ses intentions : «Si je suis élu, nous lui demanderons "
+    },
+    {
+     "id": "fd229a129163",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "S’il est élu, Jean-Luc Mélenchon demandera au gouverneur de la Banque de France « de s’en aller »",
+     "url": "https://www.huffingtonpost.fr/politique/article/s-il-est-elu-jean-luc-melenchon-demandera-au-gouverneur-de-la-banque-de-france-de-s-en-aller_377235.html",
+     "published_at": "2026-12-22T12:54:08+00:00",
+     "snippet": "Le candidat de La France insoumise estime que le proche d’Emmanuel Macron est sorti « de son devoir de réserve » en commentant la campagne présidentielle."
+    }
+   ]
+  },
+  {
+   "headline": "Impôts : le RN accuse David Lisnard de vouloir les augmenter, que propose le candidat ?",
+   "chapo": "Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen, a attaqué David Lisnard sur TF1 jeudi 24 décembre. Il l'accuse de vouloir rétablir la taxe d'habitation et augmenter la taxe foncière. Le candidat libéral prévoit bien un nouvel impôt local, mais promet aussi de fortes baisses ailleurs.",
+   "points": [
+    {
+     "text": "Yoann Gillet reproche à David Lisnard de vouloir rétablir la taxe d'habitation et augmenter « de manière considérable » la taxe foncière. Il juge aussi son programme « mal chiffré ». Le RN, lui, promet 140 milliards d'euros d'économies sur les dépenses publiques.",
+     "sources": [
+      "66c42f1c83b8",
+      "2ce5f14b2ff2"
+     ]
+    },
+    {
+     "text": "Sur la taxe d'habitation, David Lisnard propose bien un impôt payé par les habitants, sous une autre forme. Il veut « un impôt résidentiel plus faible, mais payé par davantage de monde ». Il estime que supprimer l'ancienne taxe a été « un crime contre les finances publiques ».",
+     "sources": [
+      "16cdd1b8dea4"
+     ]
+    },
+    {
+     "text": "Sur la taxe foncière, payée par les propriétaires, l'accusation avait déjà été portée le 17 décembre par Jordan Bardella, le président du RN. Capital, qui rapporte ces propos, ne cite pas de proposition de David Lisnard sur cet impôt.",
+     "sources": [
+      "8e6fa389c008",
+      "66c42f1c83b8"
+     ]
+    },
+    {
+     "text": "Sur les retraités, le candidat a changé d'avis. Il voulait supprimer l'abattement de 10 %, qui réduit leur impôt sur le revenu. Le 10 décembre, sur France 2, il a dit ne plus vouloir y toucher, « parce que supprimer 10%, c'est un impôt en plus ».",
+     "sources": [
+      "1e70f5a0284a"
+     ]
+    },
+    {
+     "text": "David Lisnard promet aussi des baisses. Il veut rendre environ 120 milliards d'euros aux ménages et baisser de trois points la CSG sur les revenus du travail, soit quelque 35 milliards. La CSG est un prélèvement qui finance la Sécurité sociale. En face, il annonce 200 milliards d'euros d'économies.",
+     "sources": [
+      "a2fe1fbdfb97",
+      "f289d9498000"
+     ]
+    },
+    {
+     "text": "Éric Ciotti, maire de Nice et allié du RN, dit lui aussi être opposé à un nouvel impôt local. Il exclut toute alliance avec David Lisnard, qu'il avait soutenu aux municipales.",
+     "sources": [
+      "82303b737f02"
+     ]
+    },
+    {
+     "text": "Les économistes ne sont pas d'accord entre eux. Gabriel Zucman, partisan d'une taxe sur les très grandes fortunes, conteste ses économies et sa réforme de la santé. Pierre Bentata, essayiste libéral, juge ces critiques en grande partie injustifiées.",
+     "sources": [
+      "f289d9498000",
+      "07c4ac8337bd"
+     ]
+    },
+    {
+     "text": "Ces attaques suivent la montée du maire de Cannes dans les sondages. Il est régulièrement troisième, derrière Marine Le Pen et Jean-Luc Mélenchon.",
+     "sources": [
+      "7cfcedb92f1e"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore combien rapporterait le nouvel impôt local, ni qui le paierait exactement. David Lisnard annonce un budget détaillé pour janvier.",
+     "sources": [
+      "a2fe1fbdfb97"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David_Lisnard.jpg",
+    "source": "Marie tavares (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David_Lisnard.jpg",
+     "nom": "Lisnard",
+     "auteur": "Marie tavares",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard.jpg",
+     "date": "21/05/2026",
+     "focus_y": 0.3
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2024-03-23_10-16-39_Bardella-Belfort.jpg/1280px-2024-03-23_10-16-39_Bardella-Belfort.jpg",
+     "nom": "Bardella",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2024-03-23_10-16-39_Bardella-Belfort.jpg",
+     "date": "2024-03-23",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 417,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-24T13:12:22+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 22.0,
+   "sources": [
+    {
+     "id": "07c4ac8337bd",
+     "name": "L'Express",
+     "kind": "media",
+     "title": "David Lisnard a-t-il \"menti\" sur les dépenses publiques ou les retraites ? La réponse cinglante de l’économiste Pierre Bentata à Gabriel Zucman",
+     "url": "https://www.lexpress.fr/idees-et-debats/david-lisnard-a-t-il-menti-sur-les-depenses-publiques-ou-les-retraites-la-reponse-cinglante-de-LB74IUCA6ND6JPEFOENNZ37JIE/",
+     "published_at": "2026-12-16T10:45:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "16cdd1b8dea4",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Il est antisocial» : retraites, taxe d’habitation, heures sup… Laurent Jacobelli (RN) charge David Lisnard",
+     "url": "https://www.capital.fr/economie-politique/il-est-antisocial-retraites-taxe-dhabitation-heures-sup-laurent-jacobelli-rn-charge-david-lisnard-1532853",
+     "published_at": "2026-12-22T21:59:17+00:00",
+     "snippet": "Sur le plateau de France Inter , le député RN Laurent Jacobelli a vivement critiqué le programme de David Lisnard, qu’il juge défavorable aux Français. Il l’accuse notamment de vouloir toucher aux retraites ou de remettre un impôt sur les habitations."
+    },
+    {
+     "id": "1e70f5a0284a",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Un ultra-libéral qui souhaite augmenter les impôts des retraités» : Andréa Kotarac (RN) charge David Lisnard",
+     "url": "https://www.capital.fr/votre-retraite/un-ultra-liberal-qui-souhaite-augmenter-les-impots-des-retraites-andrea-kotarac-rn-charge-david-lisnard-1532847",
+     "published_at": "2026-12-22T11:30:46+00:00",
+     "snippet": "Favorable dans un premier temps à la suppression de l’abattement fiscal des retraités, David Lisnard est finalement revenu sur sa position. Mais pour le RN, qui voit peut-être la menace se rapprocher, le candidat Nouvelle Energie est un «ultra-libéral» qui veut frapper au porte-monnaie des retraités."
+    },
+    {
+     "id": "2ce5f14b2ff2",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Teddy Riner va organiser un premier meeting de campagne samedi en Guadeloupe",
+     "url": "https://www.ladepeche.fr/2026/12/24/direct-presidentielle-2027-le-changement-de-date-du-scrutin-satisfait-les-candidats-sauf-lfi-et-les-ecologistes-13717438.php",
+     "published_at": "2026-12-24T11:43:00+00:00",
+     "snippet": "Suivez la campagne de la présidentielle 2027, ce jeudi 24 décembre 2026, en direct toute la journée sur ladepeche.fr"
+    },
+    {
+     "id": "66c42f1c83b8",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Taxe foncière : David Lisnard veut l'augmenter «de manière considérable», accuse le camp de Marine Le Pen",
+     "url": "https://www.capital.fr/immobilier/taxe-fonciere-david-lisnard-veut-l-augmenter-de-maniere-considerable-accuse-le-camp-de-marine-le-pen-1532873",
+     "published_at": "2026-12-24T08:05:28+00:00",
+     "snippet": "Comme il le fait depuis plusieurs jours, le Rassemblement national attaque David Lisnard sur son projet, ou plutôt l’absence de projet qu’il dénonce. Le camp de Marine Le Pen l’accuse surtout de vouloir augmenter les impôts des Français, à commencer par la taxe foncière."
+    },
+    {
+     "id": "7cfcedb92f1e",
+     "name": "Linternaute",
+     "kind": "media",
+     "title": "Programme de David Lisnard : immigration, retraites, nucléaire... Ses grandes orientations pour la présidentielle 2027",
+     "url": "https://www.linternaute.com/actualite/politique/11316717-programme-de-david-lisnard-immigration-retraites-nucleaire-ses-grandes-orientations-pour-la-presidentielle-2027/",
+     "published_at": "2026-12-22T15:57:00+00:00",
+     "snippet": "David Lisnard accélère sa campagne présidentielle. Sécurité, immigration, retraites, pouvoir d'achat… Le maire de Cannes a déjà détaillé plusieurs mesures de son programme pour la présidentielle."
+    },
+    {
+     "id": "82303b737f02",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "« Quand on est libéral, on ne cherche pas à augmenter les impôts ! » : Eric Ciotti exclut tout rapprochement avec David Lisnard",
+     "url": "https://www.parismatch.com/eric-ciotti-david-lisnard-nest-quun-maillon-plus-service-pretendu-front-republicain-6u7hiT0WJcZQpE7mProA2F",
+     "published_at": "2026-12-23T06:00:18+00:00",
+     "snippet": "ENTRETIEN - Le maire de Nice n’envisage aucune alliance avec celui qu’il soutenait pourtant aux dernières municipales, ni à la présidentielle ni aux législatives."
+    },
+    {
+     "id": "8e6fa389c008",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Travailler autant pour gagner moins» : heures sup, retraites, taxe foncière, Jordan Bardella étrille le programme de David Lisnard",
+     "url": "https://www.capital.fr/economie-politique/travailler-autant-pour-gagner-moins-heures-sup-retraites-taxe-fonciere-jordan-bardella-etrille-le-programme-de-david-lisnard-1532774",
+     "published_at": "2026-12-18T12:36:19+00:00",
+     "snippet": "Sur CNews, Jordan Bardella a vertement critiqué le programme de David Lisnard, qu'il accuse de vouloir baisser les pensions et alourdir la fiscalité. Sur les heures supplémentaires, il dénonce notamment le principe du «travailler autant pour gagner moins»."
+    },
+    {
+     "id": "a2fe1fbdfb97",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Comptes publics : le plan à 270 milliards de Lisnard",
+     "url": "https://www.lopinion.fr/politique/comptes-publics-le-plan-a-270-milliards-de-lisnard",
+     "published_at": "2026-12-22T18:45:00+00:00",
+     "snippet": "La baisse massive des impôts et des dépenses promise par le candidat de Nouvelle Energie est-elle compatible avec une maîtrise des déficits ? L'Opinion évalue l'impact budgétaire du choc libéral"
+    },
+    {
+     "id": "f289d9498000",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Gabriel Zucman démonte le programme économique de David Lisnard",
+     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-zucman-demonte-le-programme-economique-de-david-lisnard-13712883.php",
+     "published_at": "2026-12-20T08:10:48+00:00",
+     "snippet": "Réduction massive des dépenses publiques, retraites, privatisation de l’assurance maladie, fiscalité des plus riches : l’économiste Gabriel Zucman conteste, chiffres à l’appui, quatre des principaux postulats..."
+    }
+   ]
+  },
+  {
    "headline": "Florange : Glucksmann dénonce trente ans de renoncement, Hollande défend son bilan",
    "chapo": "En visite à l'usine ArcelorMittal de Florange, en Moselle, le 17 décembre, Raphaël Glucksmann a critiqué la politique industrielle de la droite et de la gauche. François Hollande lui a répondu dimanche. Mardi, 20 Minutes a vérifié ses arguments : pas de plan social, mais des emplois en moins.",
    "points": [
@@ -503,7 +697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.62,
+   "score": 12.34,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -669,7 +863,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.25,
+   "score": 10.19,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -827,7 +1021,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.25,
+   "score": 10.19,
    "sources": [
     {
      "id": "135f1d726bf6",
@@ -990,7 +1184,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.45,
+   "score": 7.96,
    "sources": [
     {
      "id": "107003c67459",
@@ -1174,7 +1368,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.4,
+   "score": 6.97,
    "sources": [
     {
      "id": "2dec90d6a2a7",
@@ -1340,7 +1534,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.39,
+   "score": 6.96,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -1503,7 +1697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.35,
+   "score": 5.98,
    "sources": [
     {
      "id": "3ec1c7d4dd17",
@@ -1668,7 +1862,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.34,
+   "score": 5.97,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -1820,7 +2014,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.39,
+   "score": 8.95,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -2030,7 +2224,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.39,
+   "score": 8.95,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -2241,7 +2435,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.11,
+   "score": 8.69,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -2444,7 +2638,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.18,
+   "score": 6.84,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -2628,7 +2822,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.8,
+   "score": 5.53,
    "sources": [
     {
      "id": "0f2db1a1379f",
@@ -2780,7 +2974,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.97,
+   "score": 7.69,
    "sources": [
     {
      "id": "1a7f87289ec7",
@@ -3014,7 +3208,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.76,
+   "score": 7.48,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -3247,7 +3441,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.13,
+   "score": 6.88,
    "sources": [
     {
      "id": "0a22e6a4442b",
@@ -3456,7 +3650,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.29,
+   "score": 6.07,
    "sources": [
     {
      "id": "0c6d1f7157b8",
@@ -3619,7 +3813,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 1.26,
+   "score": 1.21,
    "sources": [
     {
      "id": "219575018ea8",
@@ -3755,7 +3949,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.51,
+   "score": 6.31,
    "sources": [
     {
      "id": "0d5897fba410",
@@ -3971,7 +4165,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.97,
+   "score": 5.79,
    "sources": [
     {
      "id": "1099f8fc40d0",
@@ -4156,7 +4350,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.89,
+   "score": 2.81,
    "sources": [
     {
      "id": "2170fcaf7935",
