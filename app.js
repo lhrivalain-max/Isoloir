@@ -7,7 +7,7 @@ const VIDE = {
 };
 const ENTETE = {
   institutions: ["La politique, pour tous.", "Les derniers récaps de l'actualité politique."],
-  presidentielle: ["La présidentielle, pour tous.", "Premier tour le 18\u00a0avril\u00a02027, second\u00a0tour le\u00a02\u00a0mai."],
+  presidentielle: ["La présidentielle, pour tous.", "Premier tour le 11\u00a0avril\u00a02027, second\u00a0tour le\u00a025\u00a0avril."],
 };
 const $ = (id) => document.getElementById(id);
 const feed = $("feed");
