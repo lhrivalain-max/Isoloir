@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:12:42+00:00",
+ "generated_at": "2026-12-24T13:12:52+00:00",
  "posts": [
   {
    "headline": "Stage à l'Élysée : la demande d'un collégien de 14 ans est refusée, faute d'« exemplarité »",
@@ -776,6 +776,161 @@
      "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-zucman-demonte-le-programme-economique-de-david-lisnard-13712883.php",
      "published_at": "2026-12-20T08:10:48+00:00",
      "snippet": "Réduction massive des dépenses publiques, retraites, privatisation de l’assurance maladie, fiscalité des plus riches : l’économiste Gabriel Zucman conteste, chiffres à l’appui, quatre des principaux postulats..."
+    }
+   ]
+  },
+  {
+   "headline": "Élections dans la fonction publique : la CGT reste première, la participation remonte à 45,8 %",
+   "chapo": "Les résultats définitifs ont été publiés mardi 22 décembre au soir. Du 3 au 10 décembre, les agents de l'État, des collectivités et des hôpitaux ont élu leurs représentants syndicaux. Plus de la moitié n'a pas voté, mais la participation progresse par rapport à 2022.",
+   "points": [
+    {
+     "text": "La CGT arrive en tête avec 20,7 % des voix, presque comme en 2022 (20,8 %). FO et la CFDT sont à égalité derrière elle, avec 18,1 % chacune.",
+     "sources": [
+      "97a9052dd80a",
+      "5907bdc86f2c"
+     ]
+    },
+    {
+     "text": "Sur 5,3 millions d'inscrits, 2,4 millions ont voté. Cela fait 45,8 % de participation, contre 43,7 % en 2022, soit 160 000 votants de plus. Le niveau de 2018 n'est pas retrouvé.",
+     "sources": [
+      "49076c07dc05",
+      "3949638813b6"
+     ]
+    },
+    {
+     "text": "L'Unsa obtient 12,3 % des voix, la FSU 9,1 % et Solidaires 5,9 %. L'Unsa progresse, tandis que FO et la CFDT reculent un peu : elles avaient 18,7 % et 18,5 % en 2022.",
+     "sources": [
+      "97a9052dd80a",
+      "3949638813b6"
+     ]
+    },
+    {
+     "text": "Ces élus peuvent négocier des accords avec les administrations et participent aux règles qui concernent les agents. Le vote a lieu tous les quatre ans. Les nouveaux élus siégeront jusqu'à la fin de 2030, donc pendant la majeure partie du prochain quinquennat.",
+     "sources": [
+      "97d9be1e934d"
+     ]
+    },
+    {
+     "text": "L'ordre change selon les employeurs. Chez les 2,5 millions d'agents de l'État, les résultats provisoires plaçaient FO première (17,2 %), devant l'Unsa (17,1 %) et la FSU (16,7 %). La CGT était déjà première dans les collectivités et les hôpitaux.",
+     "sources": [
+      "f03e37aa7dd9"
+     ]
+    },
+    {
+     "text": "Le vote suit plusieurs journées de grève pour les salaires. Les syndicats demandent une augmentation générale, que le gouvernement refuse. Ils soulignent que plus de 600 000 agents ont un salaire de base inférieur au Smic et touchent une indemnité pour l'atteindre.",
+     "sources": [
+      "f03e37aa7dd9",
+      "97a9052dd80a"
+     ]
+    },
+    {
+     "text": "Les journaux ne retiennent pas la même chose du vote. L'Opinion y voit un « message d'espoir » contre l'abstention avant la présidentielle. Le Monde y lit d'abord « une très forte colère ». L'Humanité cite un sociohistorien pour qui le vote électronique a été mieux maîtrisé.",
+     "sources": [
+      "49076c07dc05",
+      "400c01f2598e",
+      "3949638813b6"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore quand les discussions reprendront. Le Premier ministre, Sébastien Lecornu, avait donné rendez-vous aux syndicats le 11 décembre, notamment sur les grilles de salaires. La rencontre a été reportée sans nouvelle date.",
+     "sources": [
+      "97a9052dd80a",
+      "f03e37aa7dd9"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sens-FR-89-manif_17_11_2026-a3.jpg/1280px-Sens-FR-89-manif_17_11_2026-a3.jpg",
+    "source": "François GOGLINS (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Sens-FR-89-manif_17_11_2026-a3.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sens-FR-89-manif_17_11_2026-a3.jpg/1280px-Sens-FR-89-manif_17_11_2026-a3.jpg",
+     "nom": "",
+     "auteur": "François GOGLINS",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sens-FR-89-manif_17_11_2026-a3.jpg",
+     "date": "2026-11-17",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 415,
+   "section": "institutions",
+   "reviewed_at": "2026-12-24T13:12:50+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "3949638813b6",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
+     "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
+     "published_at": "2026-12-23T10:07:00+00:00",
+     "snippet": "2,4 millions de votants ont pris part aux élections professionnelles, entre le 3 et le 10 décembre, dans les trois fonctions publiques (Etat, territoriale, hospitalière). Si la CGT, la FSU et Solidaire parviennent à se maintenir, FO et la CFDT accusent le coup, au bénéfice de l’Unsa."
+    },
+    {
+     "id": "400c01f2598e",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
+     "published_at": "2026-12-23T18:00:04+00:00",
+     "snippet": "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place."
+    },
+    {
+     "id": "49076c07dc05",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Elections dans la fonction publique : un recul historique de l'abstention",
+     "url": "https://www.lopinion.fr/economie/elections-dans-la-fonction-publique-un-recul-historique-de-labstention",
+     "published_at": "2026-12-23T14:30:00+00:00",
+     "snippet": "Le scrutin 2026 marque un regain historique de participation, sans toutefois bousculer la hiérarchie syndicale : la CGT garde son leadership, suivie de FO et de la CFDT, ex aequo"
+    },
+    {
+     "id": "5907bdc86f2c",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Élections dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité, la participation remonte légèrement",
+     "url": "https://www.nicematin.com/societe/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite-la-participation-remonte-legerement-10779635",
+     "published_at": "2026-12-23T08:52:03+00:00",
+     "snippet": "La CGT conserve sa première place chez les agents publics avec 20,7 % des voix, selon les résultats des élections professionnelles publiés mardi 22 décembre 2026 au soir. La participation progresse pour la première fois depuis près de quinze ans."
+    },
+    {
+     "id": "97a9052dd80a",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "En plein bras de fer avec le gouvernement sur les salaires, la CGT reste en tête aux élections dans la fonction publique avec plus de 20% des voix, devant FO et la CFDT à égalité",
+     "url": "https://www.bfmtv.com/economie/economie-social/social/en-plein-bras-de-fer-avec-le-gouvernement-sur-les-salaires-la-cgt-reste-en-tete-aux-elections-dans-la-fonction-publique-avec-plus-de-20-des-voix-devant-fo-et-la-cfdt-a-egalite_AD-202612230265.html",
+     "published_at": "2026-12-23T09:13:59+00:00",
+     "snippet": "Les représentants élus siègeront au sein des quelque 20.000 instances supérieures du dialogue social dans la fonction publique, où sont notamment présentés et soumis pour avis certains projets de textes réglementaires ou d'accords."
+    },
+    {
+     "id": "97d9be1e934d",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Fonction publique : ce qui se joue à partir de ce jeudi lors des élections professionnelles",
+     "url": "https://www.cnews.fr/france/2026-12-03/fonction-publique-ce-qui-se-joue-partir-de-ce-jeudi-lors-des-elections",
+     "published_at": "2026-12-03T05:14:06+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "f03e37aa7dd9",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %",
+     "url": "https://www.leparisien.fr/societe/elections-professionnelles-un-trio-fo-unsa-fsu-en-tete-dans-la-fonction-publique-de-letat-la-participation-sous-les-50-11-12-2026-PHCQ7BLSCBFLNPAQCNXE3BKOOY.php",
+     "published_at": "2026-12-11T02:47:18+00:00",
+     "snippet": ""
     }
    ]
   },
