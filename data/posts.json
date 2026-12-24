@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:12:23+00:00",
+ "generated_at": "2026-12-24T13:12:42+00:00",
  "posts": [
   {
    "headline": "Stage à l'Élysée : la demande d'un collégien de 14 ans est refusée, faute d'« exemplarité »",
@@ -208,6 +208,190 @@
      "url": "https://www.europe1.fr/politique/hamza-la-douane-a-lelysee-la-candidature-de-ladolescent-refusee-1263056?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
      "published_at": "2026-12-23T07:12:00+00:00",
      "snippet": "Reçu ce mardi 22 décembre à l'Élysée, Hamza «La Douane», 14 ans, n'a pas obtenu le stage de trois semaines qu'il espérait effectuer dans les cuisines du palais présidentiel. L'adolescent affirme toutefois qu'une autre solution lui a été proposée, ce que dément la présidence de la République. Hamza «La Douane» a bien été reçu à l'Élysée, mais il n'y effectuera pas son stage. Ce mardi 22 décembre, l'adolescent de 14 ans, connu pour ses vidéos tournées aux abords du canal Saint-Martin à Paris, s'est entretenu pendant une heure avec deux membres du personnel du palais présidentiel. Sa candidature "
+    }
+   ]
+  },
+  {
+   "headline": "Budget 2027 : après la gauche et le Premier ministre, le RN saisit à son tour le Conseil constitutionnel",
+   "chapo": "Le Conseil constitutionnel a annoncé mercredi 23 décembre avoir reçu le recours des députés RN. Il vise les budgets de l'État et de la Sécurité sociale, adoptés le 18 décembre. Le Conseil peut annuler certaines mesures avant leur entrée en vigueur.",
+   "points": [
+    {
+     "text": "Les députés RN contestent des mesures qu'ils jugent contraires à la Constitution. C'est leur dernière possibilité de les faire tomber avant la promulgation, c'est-à-dire la signature des lois par le président.",
+     "sources": [
+      "fe7dcd4941c8",
+      "3d826887811c"
+     ]
+    },
+    {
+     "text": "Ils ne sont pas les seuls. Des élus socialistes, insoumis, écologistes et communistes ont aussi saisi le Conseil, tout comme 83 députés de plusieurs groupes, dont Gabriel Attal, LR, le MoDem et Horizons. Le Premier ministre Sébastien Lecornu l'a fait lui-même.",
+     "sources": [
+      "68a8a3873891",
+      "1e8fb4423950"
+     ]
+    },
+    {
+     "text": "La mesure la plus contestée touche les indemnités de licenciement et de rupture conventionnelle. La part exonérée d'impôt sur le revenu serait plafonnée à 48 060 euros pour 2026. La règle s'appliquerait donc à des sommes déjà versées, et ce caractère rétroactif est critiqué jusque chez les soutiens du gouvernement.",
+     "sources": [
+      "3d826887811c",
+      "012e92401163"
+     ]
+    },
+    {
+     "text": "La gauche a déposé trois recours le 21 décembre contre le budget de la Sécurité sociale. Elle vise surtout l'article qui restreint l'accès aux prestations familiales pour les étrangers venus de pays hors de l'Union européenne. Elle y voit un pas vers la « préférence nationale » défendue par le RN.",
+     "sources": [
+      "34060e66e08c",
+      "1e8fb4423950",
+      "66641609b9a4"
+     ]
+    },
+    {
+     "text": "D'autres mesures sont attaquées. La gauche conteste la « taxe lapin », payée par les patients qui ne viennent pas à un rendez-vous médical. La droite vise une taxe sur les loueurs de meublés. La fin anticipée de contrats de soutien à l'électricité solaire est aussi critiquée.",
+     "sources": [
+      "10fbcbe202f7",
+      "68a8a3873891"
+     ]
+    },
+    {
+     "text": "Les deux budgets sont passés avec le 49.3, un article de la Constitution qui permet d'adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. Le RN n'avait pas voté les motions déposées par la gauche.",
+     "sources": [
+      "012e92401163",
+      "fe7dcd4941c8"
+     ]
+    },
+    {
+     "text": "Une censure ne ferait pas tomber le gouvernement. Les recours portent sur des mesures précises, pas sur tout le budget.",
+     "sources": [
+      "ac77e7fce7fa",
+      "10fbcbe202f7"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore quelles mesures seront annulées. Le Conseil a un mois pour répondre, ou huit jours si le gouvernement invoque l'urgence. Pour un budget, il se prononce en général avant la fin de l'année.",
+     "sources": [
+      "fe7dcd4941c8",
+      "3d826887811c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+    "source": "Vox España (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+     "nom": "Le Pen",
+     "auteur": "Vox España",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+     "date": "2025-06-09",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg",
+     "nom": "Lecornu",
+     "auteur": "Polish presidency of the Council of the EU 2025",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
+     "date": "2025-04-03",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 416,
+   "section": "institutions",
+   "reviewed_at": "2026-12-24T13:12:40+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 25.0,
+   "sources": [
+    {
+     "id": "012e92401163",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
+     "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-23T12:25:38+00:00",
+     "snippet": "Après la gauche, la droite et Matignon, le Rassemblement national saisit à son tour le Conseil constitutionnel sur le budget 2027, adopté via le 49.3. Parmi les cibles : les indemnités de licenciement, au cœur de la contestation"
+    },
+    {
+     "id": "10fbcbe202f7",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Budget 2027: rupture conventionnelle, taxe lapin, plusieurs recours déposés devant le Conseil constitutionnel",
+     "url": "https://rmc.bfmtv.com/actualites/politique/budget-2027-rupture-conventionnelle-taxe-lapin-plusieurs-recours-deposes-devant-le-conseil-constitutionnel_AN-202612220084.html",
+     "published_at": "2026-12-22T06:19:27+00:00",
+     "snippet": "Adopté vendredi 18 décembre, le budget fait déjà l'objet de saisines de la gauche, de la droite, du bloc central et du Premier ministre lui-même. Au cœur des contestations: l'alourdissement rétroactif de la fiscalité sur les ruptures conventionnelles, la \"taxe lapin\" et la taxation des meublés."
+    },
+    {
+     "id": "1e8fb4423950",
+     "name": "Le Club des juristes",
+     "kind": "media",
+     "title": "Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche",
+     "url": "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
+     "published_at": "2026-12-22T11:35:38+00:00",
+     "snippet": "Ce lundi 21 décembre, les députés et sénateurs communistes, écologistes, insoumis et socialistes ont saisi le Conseil constitutionnel de trois recours contre la loi de financement de la Sécurité sociale pour 2027, une loi adoptée par le Parlement trois jours auparavant. Les requérants contestent plusieurs articles de cette loi, notamment celui qui restreint l’accès aux […] The post Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche appeared first on Le Club des Juristes ."
+    },
+    {
+     "id": "34060e66e08c",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+     "published_at": "2026-12-22T09:20:16+00:00",
+     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+    },
+    {
+     "id": "3d826887811c",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
+     "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
+     "published_at": "2026-12-23T13:07:32+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "66641609b9a4",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
+     "published_at": "2026-12-22T18:28:02+00:00",
+     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
+    },
+    {
+     "id": "68a8a3873891",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "\"Mauvais\", \"récessif\", \"un coup de rabot dans le dos\"… les saisines du Conseil constitutionnel se multiplient contre le budget 2027",
+     "url": "https://www.midilibre.fr/2026/12/24/mauvais-recessif-un-coup-de-rabot-dans-le-dos-les-saisines-du-conseil-constitutionnel-se-multiplient-contre-le-budget-2027-13717975.php",
+     "published_at": "2026-12-24T05:01:04+00:00",
+     "snippet": "Les coupes budgétaires suscitent de vives réactions."
+    },
+    {
+     "id": "ac77e7fce7fa",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Budget 2027 : ces textes adoptés à l’Assemblée et au Sénat que le RN espère faire annuler en saisissant le Conseil constitutionnel ?",
+     "url": "https://www.midilibre.fr/2026/12/23/budget-2027-ces-textes-adoptes-a-lassemblee-et-au-senat-que-le-rn-espere-faire-annuler-en-saisissant-le-conseil-constitutionnel-13717574.php",
+     "published_at": "2026-12-23T14:33:01+00:00",
+     "snippet": "Le Rassemblement national a saisi le Conseil constitutionnel sur les budgets de l’État et de la Sécurité sociale pour 2027 votés et adoptés récemment. Le parti conteste plusieurs mesures. Explications"
+    },
+    {
+     "id": "fe7dcd4941c8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
+     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
+     "published_at": "2026-12-23T13:01:49+00:00",
+     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
     }
    ]
   },
@@ -501,7 +685,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.0,
+   "score": 21.99,
    "sources": [
     {
      "id": "07c4ac8337bd",
