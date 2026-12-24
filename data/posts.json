@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:13:07+00:00",
+ "generated_at": "2026-12-24T13:13:23+00:00",
  "posts": [
   {
    "headline": "Delphine Batho se dit « seule candidate » de l'écologie et assure que ses parrainages avancent",
@@ -95,7 +95,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 32.0,
+   "score": 31.99,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -204,6 +204,189 @@
      "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-pas-moins-d-une-soixantaine-de-candidats-en-lice-a-ce-stade-2484573.html",
      "published_at": "2026-12-24T10:29:06+00:00",
      "snippet": "À moins de quatre mois du premier tour de l'élection présidentielle, 61 candidats ont déclaré leur candidature, selon notre décompte au 22 décembre. Parmi eux, 34 candidatures sont issues de la société civile. Les prétendants devront encore, s'ils se maintiennent, passer le cap des 500 parrainages à recueillir."
+    }
+   ]
+  },
+  {
+   "headline": "Teddy Riner tient samedi son premier meeting, en Guadeloupe, avec moins de 2 % dans les sondages",
+   "chapo": "Le judoka a annoncé dans la nuit du 23 au 24 décembre un meeting au Gosier, samedi 26 décembre. C'est le premier depuis qu'il s'est déclaré candidat à la présidentielle, le 9 novembre. Il essaie de relancer sa campagne sur son archipel d'origine.",
+   "points": [
+    {
+     "text": "Teddy Riner donne rendez-vous samedi 26 décembre à 14 heures à l'aéroport de Pointe-à-Pitre, pour un accueil public. Le meeting commence à 19 heures au Gosier, une ville du sud de la Guadeloupe. L'affiche publiée sur X invite à accueillir « l'enfant du pays ».",
+     "sources": [
+      "f2e0bae87d29",
+      "20a790f9f64b"
+     ]
+    },
+    {
+     "text": "Son équipe annonce un séjour du 26 au 31 décembre, sans détailler le programme. Outremers 360 est le seul média à donner la suite : la Martinique le 28 décembre, puis la Guyane le 30.",
+     "sources": [
+      "20a790f9f64b",
+      "cd102a4b721e"
+     ]
+    },
+    {
+     "text": "Un sondage Elabe pour BFMTV et La Tribune lui donne 1,5 % des intentions de vote au premier tour. Dans le baromètre Odoxa de décembre, 20 % des personnes interrogées disent adhérer à lui, sept points de moins en un mois. Et 42 % le rejettent.",
+     "sources": [
+      "f289718d83c3",
+      "ac9e23bd6bc7"
+     ]
+    },
+    {
+     "text": "Sa phrase sur l'Ukraine a marqué le début de campagne. Au Salon des maires, en novembre, il a estimé que ce conflit « n'est pas notre guerre ». Il a ensuite reconnu « un quiproquo » auprès d'une habitante d'Épernay.",
+     "sources": [
+      "f289718d83c3",
+      "4deec7d3ad8f"
+     ]
+    },
+    {
+     "text": "Une partie de son équipe l'a quitté : François Braun, ancien ministre de la Santé, puis son équipe de communication, puis Cédric Viot, chargé de récolter les parrainages. Teddy Riner a depuis recruté un chef de cabinet, Sylvestre Piriot, passé par l'équipe d'Anne Hidalgo, et une directrice de la communication.",
+     "sources": [
+      "ac9e23bd6bc7",
+      "f289718d83c3"
+     ]
+    },
+    {
+     "text": "Dans une lettre publiée le 15 décembre, il présente huit priorités, dont la jeunesse, la santé, la sécurité et la maîtrise des dépenses publiques. Aucun chiffre ne les accompagne. Il promet des propositions concrètes au fil de la campagne.",
+     "sources": [
+      "4deec7d3ad8f"
+     ]
+    },
+    {
+     "text": "À Toulouse, le 16 décembre, il a donné quelques pistes pour l'industrie : simplifier les normes, baisser les impôts de production et réduire les charges patronales et salariales. Il parle d'un « pacte jeunesse » pour attirer les jeunes vers ces métiers.",
+     "sources": [
+      "8d9a0e892c21",
+      "0483af785a69"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore combien d'élus sont prêts à le parrainer. Il faut 500 signatures pour se présenter, à réunir au plus tard le 5 mars, une semaine plus tôt que prévu. Teddy Riner assure qu'il maintiendra sa candidature.",
+     "sources": [
+      "a6f2d99ad547",
+      "9b4898e6e00e",
+      "f2e0bae87d29"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Teddy_Riner_2010.jpg/1280px-Teddy_Riner_2010.jpg",
+    "source": "Nicolas Richoffer (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_2010.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Teddy_Riner_2010.jpg/1280px-Teddy_Riner_2010.jpg",
+     "nom": "",
+     "auteur": "Nicolas Richoffer",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_2010.jpg",
+     "date": "2010-09-16",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 413,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-24T13:13:22+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 28.0,
+   "sources": [
+    {
+     "id": "0483af785a69",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Je ne me suis pas arrêté, j'ai travaillé mon programme...\" à Toulouse, le candidat Teddy Riner sort du silence pour défendre l'industrie et le Cachou Lajaunie",
+     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-je-ne-me-suis-pas-arrete-jai-travaille-mon-programme-a-toulouse-le-candidat-teddy-riner-sort-du-silence-pour-defendre-lindustrie-13706142.php",
+     "published_at": "2026-12-16T14:38:15+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "20a790f9f64b",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : «Accueillons l’enfant du pays», Teddy Riner organise son premier meeting en Guadeloupe samedi",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-accueillons-l-enfant-du-pays-teddy-riner-organise-son-premier-meeting-en-guadeloupe-samedi-20261224",
+     "published_at": "2026-12-24T11:44:25+00:00",
+     "snippet": "Crédité de moins de 2 % des intentions de vote à la présidentielle de 2027, le quintuple champion olympique de judo tentera de relancer sa campagne samedi 26 décembre au Gosier, en Guadeloupe, sa terre natale."
+    },
+    {
+     "id": "4deec7d3ad8f",
+     "name": "Linternaute",
+     "kind": "media",
+     "title": "\"C'est terminé\", \"Ça l'a touché\"... Pour contrer les rumeurs et bruits de couloir, Teddy Riner publie une nouvelle lettre pour s'adresser aux Français",
+     "url": "https://www.linternaute.com/actualite/politique/11319951-presidentielle-2027-teddy-riner-se-fait-discret-se-qui-se-prepare-en-coulisses/",
+     "published_at": "2026-12-16T14:39:13+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "8d9a0e892c21",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : à Toulouse, Teddy Riner mise sur le Made in France pour relancer sa campagne",
+     "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa",
+     "published_at": "2026-12-17T10:26:02+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "9b4898e6e00e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
+     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
+     "published_at": "2026-12-23T15:20:00+00:00",
+     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
+    },
+    {
+     "id": "a6f2d99ad547",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Modification des dates de l’élection présidentielle 2027 : procurations, parrainages, listes électorales… tous les changements qui en découlent",
+     "url": "https://www.midilibre.fr/2026/12/24/presidentielle-2027-les-nouvelles-dates-de-lelection-changent-plusieurs-choses-pour-les-candidats-voici-lesquelles-13717982.php",
+     "published_at": "2026-12-24T07:20:42+00:00",
+     "snippet": "Les dates de l’élection présidentielle ont été modifiées et auront lieu les dimanches 11 et 25 avril, a annoncé l’Élysée ce mercredi 23 décembre. Ces nouvelles dates amènent plusieurs modifications pour les candidats..."
+    },
+    {
+     "id": "ac9e23bd6bc7",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi Teddy Riner ne fait-il pas recette auprès des électeurs malgré son statut de champion ?",
+     "url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-pourquoi-teddy-riner-ne-fait-il-pas-recette-aupres-des-electeurs-malgre-son-statut-de-champion-13710773.php",
+     "published_at": "2026-12-18T19:05:02+00:00",
+     "snippet": "Sa popularité sur les tatamis ne lui garantit pas les faveurs des électeurs. Un peu plus d'un mois après son entrée en campagne, Teddy Riner voit sa cote d'adhésion chuter, tandis que les maladresses s'enchaînent et..."
+    },
+    {
+     "id": "cd102a4b721e",
+     "name": "Outremers 360",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, Martinique et Guyane à partir de samedi",
+     "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-teddy-riner-en-guadeloupe-martinique-et-guyane-a-partir-de-samedi",
+     "published_at": "2026-12-24T09:16:53+00:00",
+     "snippet": "Le candidat à la présidentielle arrive en Guadeloupe ce samedi 26 décembre. Un « grand meeting public » est organisé au Gosier à 19h le même jour. Selon nos informations, il doit aussi se rendre en Martinique et en Guyane.« Accueillons l'enfant du..."
+    },
+    {
+     "id": "f289718d83c3",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
+     "published_at": "2026-12-24T11:47:24+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "f2e0bae87d29",
+     "name": "La 1ère",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Teddy Riner attendu en Guadeloupe pour son premier meeting de campagne",
+     "url": "https://la1ere.franceinfo.fr/presidentielle-2027-teddy-riner-attendu-en-guadeloupe-pour-son-premier-meeting-de-campagne-1770344.html",
+     "published_at": "2026-12-24T10:38:15+00:00",
+     "snippet": "Le judoka, à la peine dans les sondages, sera en déplacement aux Antilles du 26 au 31 décembre."
     }
    ]
   },
@@ -701,7 +884,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.99,
+   "score": 21.98,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -883,7 +1066,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.99,
    "sources": [
     {
      "id": "3949638813b6",
@@ -1242,7 +1425,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.34,
+   "score": 12.33,
    "sources": [
     {
      "id": "036ca4af08c5",
