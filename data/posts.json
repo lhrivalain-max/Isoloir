@@ -1,135 +1,183 @@
 {
- "generated_at": "2026-12-25T18:51:45+00:00",
+ "generated_at": "2026-12-25T18:52:05+00:00",
  "posts": [
   {
-   "headline": "Popularité : Lisnard est le moins rejeté, Le Pen et Bardella les plus appréciés, selon Elabe",
-   "chapo": "Le baromètre Elabe pour Les Échos, publié jeudi 24 décembre, mesure l'image des personnalités politiques. Il ne dit pas pour qui les Français veulent voter. Toutes les personnalités testées ont plus d'opinions négatives que positives.",
+   "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
+   "chapo": "L'Élysée a annoncé mercredi 23 décembre que l'élection aurait lieu une semaine plus tôt que prévu. Les deux tours tomberont pendant les vacances de deux zones scolaires sur trois. La France insoumise (LFI) évalue le surcoût pour sa campagne entre 1,4 et 2 millions d'euros.",
    "points": [
     {
-     "text": "Marine Le Pen et Jordan Bardella ont le plus d'opinions positives : 34 % chacun. Mais 55 % des personnes interrogées ont une mauvaise image de la première, et 53 % du second.",
+     "text": "Le premier tour passe du 18 au 11 avril, le second du 2 mai au 25 avril. L'Élysée veut éviter un second tour au lendemain des défilés du 1er-Mai.",
      "sources": [
-      "ad9455eb9c68",
-      "9aef79348d0f"
+      "096d80ae6543",
+      "8313f0337ff6",
+      "d0322a75b374"
      ]
     },
     {
-     "text": "David Lisnard, maire de Cannes et candidat, prend la tête du classement avec 27 % d'avis positifs et 41 % d'avis négatifs. Elabe classe selon le rapport entre les deux : environ 1,5 avis négatif pour un avis positif, le meilleur résultat.",
+     "text": "Les zones A et C seront en vacances au premier tour, les zones A et B au second. Avec l'ancien calendrier, une seule zone l'aurait été le 2 mai.",
      "sources": [
-      "ad9455eb9c68",
-      "d7ccdd5560ce",
-      "9aef79348d0f"
+      "9f9619b34042",
+      "4781d3b87aff"
      ]
     },
     {
-     "text": "Sa bonne image a gagné 16 points entre janvier et décembre, la plus forte hausse de l'année. Sa mauvaise image a aussi monté, de 9 points. Et 32 % des Français n'ont toujours pas d'avis sur lui, selon Midi Libre.",
+     "text": "On ne peut pas voter sur son lieu de vacances : chaque électeur a un seul bureau de vote. En cas d'absence, il peut donner procuration à une autre personne, qui vote à sa place dans ce bureau. Celle-ci ne peut avoir qu'une procuration, rappelle BFMTV.",
      "sources": [
-      "efd4355d3408"
+      "8313f0337ff6"
      ]
     },
     {
-     "text": "Jean-Luc Mélenchon a 70 % d'opinions négatives, juste derrière Éric Zemmour (71 %). Son image s'améliore pourtant sur un an : 19 % d'avis positifs, soit 6 points de plus, et 6 points d'avis négatifs en moins.",
+     "text": "Le sénateur centriste Hervé Marseille prépare une proposition de loi pour voter depuis son lieu de vacances. Il juge lui-même les délais trop courts pour cette élection. À la place, il demande le retour de la double procuration, permise pendant le Covid.",
      "sources": [
-      "efd4355d3408",
-      "dca9fdf497b4"
+      "9f9619b34042",
+      "8313f0337ff6"
      ]
     },
     {
-     "text": "À gauche, il arrive premier. 52 % des sympathisants de gauche ont une bonne image de lui, 14 points de plus qu'en janvier. François Ruffin suit à 48 %, puis Raphaël Glucksmann et Fabien Roussel à 42 %.",
+     "text": "Les échéances avancent aussi. Il faut s'inscrire sur les listes électorales au plus tard le 5 mars, sauf cas particuliers. Les candidats ont jusqu'à cette même date pour réunir leurs 500 parrainages d'élus, au lieu du 12 mars.",
      "sources": [
-      "dca9fdf497b4",
-      "9aef79348d0f"
+      "096d80ae6543",
+      "c5ad7e287f7a"
      ]
     },
     {
-     "text": "Édouard Philippe perd 4 points en un mois et tombe à 23 % d'opinions positives, après une baisse de 3 points le mois précédent. Teddy Riner est sixième du classement, avec une mauvaise image chez la moitié des personnes interrogées.",
+     "text": "Le député LFI Hadrien Clouet accuse le président de vouloir « limiter la participation aux élections ». Le HuffPost nuance le risque : au second tour des législatives de 2024, le premier jour des vacances d'été, la participation avait atteint 66,7 %. Le politologue Roland Cayrol s'attend à une influence « légère ».",
      "sources": [
-      "ad9455eb9c68"
+      "4781d3b87aff",
+      "afe6b36a2d34"
+     ]
+    },
+    {
+     "text": "LFI dit avoir déjà imprimé 1,5 million d'affiches et 18 millions de tracts avec les anciennes dates, et devoir déplacer des meetings. Le parti demande de relever le plafond des dépenses, fixé à 16,8 millions d'euros par candidat au premier tour. Un porte-parole de Marine Le Pen souhaite que l'État prenne en charge les frais déjà engagés.",
+     "sources": [
+      "d0322a75b374",
+      "9f9619b34042"
+     ]
+    },
+    {
+     "text": "Des jeunes perdent leur vote, car ils auront 18 ans trop tard. 20 Minutes estime que 15 000 à 16 000 d'entre eux ne pourront pas voter du tout. À peu près autant ne pourront voter qu'au second tour.",
+     "sources": [
+      "6b8166a257db"
+     ]
+    },
+    {
+     "text": "Rien n'est encore publié au Journal officiel. Le décret qui convoque les électeurs doit paraître avant le 31 janvier. D'ici là, l'annonce n'a pas d'effet juridique, explique l'avocat Romain Ruiz sur BFMTV.",
+     "sources": [
+      "096d80ae6543",
+      "50d573825b78"
      ]
     }
    ],
    "coverage": {
-    "articles": 5,
-    "outlets": 5
+    "articles": 8,
+    "outlets": 8
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
-    "source": "Elekes Andor (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
-    "focus_y": 0.25,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
+    "focus_y": 0.6,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
-     "nom": "Le Pen",
-     "auteur": "Elekes Andor",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
      "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
-     "date": "2026-03-23",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/M%C3%A9lenchon_2027_-_55262934103.jpg/1280px-M%C3%A9lenchon_2027_-_55262934103.jpg",
-     "nom": "Mélenchon",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262934103.jpg",
-     "date": "2026-05-11",
-     "focus_y": 0.3
+     "page": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
+     "date": "2022-04-24",
+     "focus_y": 0.6
     }
    ],
-   "id": 421,
+   "id": 420,
    "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:51:43+00:00",
+   "reviewed_at": "2026-12-25T18:52:04+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.0,
+   "score": 24.0,
    "sources": [
     {
-     "id": "9aef79348d0f",
-     "name": "Le Parisien",
+     "id": "096d80ae6543",
+     "name": "Dernières Nouvelles d'Alsace",
      "kind": "media",
-     "title": "Sondage présidentielle 2027 : 70 % des Français ont une mauvaise opinion de Jean-Luc Mélenchon, selon cette nouvelle étude",
-     "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-70-des-francais-ont-une-mauvaise-opinion-de-jean-luc-melenchon-selon-cette-nouvelle-etude-24-12-2026-AUJCZCNL2BF67N7QYV44YJ2LYU.php",
-     "published_at": "2026-12-24T11:47:24+00:00",
-     "snippet": ""
+     "title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
+     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+     "published_at": "2026-12-24T07:45:00+00:00",
+     "snippet": "Les deux tours de l'élection présidentielle auront finalement lieu les 11 et 25 avril prochains. Convocation des électeurs, recueil des parrainages, inscription sur les listes électorales... voici tout ce que cela change pour la campagne électorale."
     },
     {
-     "id": "ad9455eb9c68",
-     "name": "Le JDD",
+     "id": "4781d3b87aff",
+     "name": "Le HuffPost",
      "kind": "media",
-     "title": "Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français",
-     "url": "https://www.lejdd.fr/politique/sondage-david-lisnard-gagne-en-popularite-melenchon-rejete-par-70-des-francais-192135",
-     "published_at": "2026-12-24T12:11:53+00:00",
-     "snippet": "Avec 27 % d’opinions favorables et 41 % de jugements négatifs, David Lisnard affiche un meilleur équilibre entre adhésion et rejet que ses principaux concurrents, selon le baromètre Elabe pour Les Échos. À l’inverse, Jean-Luc Mélenchon suscite une forte défiance."
+     "title": "Présidentielle 2027 : Avec un second tour pendant les vacances, l’abstention pèsera-t-elle sur le scrutin ?",
+     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-avec-un-second-tour-pendant-les-vacances-l-abstention-pesera-t-elle-sur-le-scrutin_377786.html",
+     "published_at": "2026-12-24T11:56:43+00:00",
+     "snippet": "Le second tour de la présidentielle se tiendra le 25 avril 2027, soit pendant les vacances scolaires des zones A et B."
     },
     {
-     "id": "d7ccdd5560ce",
+     "id": "50d573825b78",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Dates de l'élection présidentielle modifiées: \"Pour l'instant, cette annonce n'a pas d'effet juridique\", explique Romain Ruiz, avocat pénaliste",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-pour-l-instant-cette-annonce-n-a-pas-d-effet-juridique-explique-romain-ruiz-avocat-penaliste_VN-202612240423.html",
+     "published_at": "2026-12-24T16:18:19+00:00",
+     "snippet": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour."
+    },
+    {
+     "id": "6b8166a257db",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+     "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-24T15:10:42+00:00",
+     "snippet": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour"
+    },
+    {
+     "id": "8313f0337ff6",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Changement des dates de la présidentielle: peut-on voter depuis son lieu de vacances?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/changement-des-dates-de-la-presidentielle-peut-on-voter-depuis-son-lieu-de-vacances_AV-202612240438.html",
+     "published_at": "2026-12-24T16:49:55+00:00",
+     "snippet": "Les nouvelles dates de l'élection présidentielle, les 11 et 25 avril, chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai. Certaines personnalités politiques s'inquiètent du risque d'abstention d'électeurs qui seraient alors partis en vacances."
+    },
+    {
+     "id": "9f9619b34042",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Présidentielle avancée : dépenses de campagne, vacances, procurations… les questions en suspens",
+     "url": "https://www.lopinion.fr/politique/presidentielle-avancee-depenses-de-campagne-vacances-procurations-les-questions-en-suspens",
+     "published_at": "2026-12-24T12:34:35+00:00",
+     "snippet": "A moins de quatre mois du scrutin, ce revirement de l’Elysée laisse en effet plusieurs dossiers stratégiques en suspens, impliquant les finances de campagne et le taux de participation"
+    },
+    {
+     "id": "afe6b36a2d34",
      "name": "La Dépêche du Midi",
      "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
-     "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
-     "published_at": "2026-12-24T17:04:08+00:00",
-     "snippet": "Le maire de Cannes devance Jordan Bardella, Marine Le Pen et Édouard Philippe dans le dernier Observatoire politique Elabe pour Les Échos. David Lisnard affiche le meilleur rapport entre opinions positives et..."
+     "title": "DÉCRYPTAGE. Présidentielle 2027 : quels candidats pourraient être avantagés par le changement de dates ?",
+     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-quels-candidats-pourraient-etre-avantages-par-le-changement-de-dates-13718652.php",
+     "published_at": "2026-12-25T10:31:02+00:00",
+     "snippet": "L'avancée des dates de l'élection présidentielle (11 et 25 avril) officialisée mercredi 23 décembre n'est pas sans conséquence. La question est désormais de savoir si cela peut profiter à l'un des candidats. Tentative..."
     },
     {
-     "id": "dca9fdf497b4",
-     "name": "Valeurs actuelles",
+     "id": "c5ad7e287f7a",
+     "name": "Le Club des juristes",
      "kind": "media",
-     "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
-     "url": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
-     "published_at": "2026-12-25T11:00:00+00:00",
-     "snippet": "Un leadership incontesté qui contraste toutefois avec une défiance nationale persistante : 70 % des Français conservent une mauvaise image de lui. L’article Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche est apparu en premier sur Valeurs actuelles ."
+     "title": "Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé",
+     "url": "https://www.leclubdesjuristes.com/droit/presidentielle-2027-les-enjeux-juridiques-dun-scrutin-avance-19231/",
+     "published_at": "2026-12-24T13:42:45+00:00",
+     "snippet": "Le Président de la République a demandé, le 9 décembre, un nouvel examen des dates de l’élection présidentielle, annoncées par le gouvernement le 1er juillet pour les 18 avril et 2 mai 2027 . Selon un communiqué paru le 23 décembre, il a finalement « après une nouvelle consultation des forces politiques » décidé de retenir les dates des 11 avril et 25 avril 2027. Le même communiqué indique que le décret convoquant les électeurs « interviendra fin janvier 2027 » . The post Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé appeared first on Le Club des Juristes ."
     },
     {
-     "id": "efd4355d3408",
-     "name": "Midi Libre",
+     "id": "d0322a75b374",
+     "name": "Le Parisien",
      "kind": "media",
-     "title": "SONDAGE Présidentielle 2027 : Mélenchon a amélioré son image en 2026, Lisnard progresse encore… les enseignements de ce dernier baromètre",
-     "url": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-melenchon-a-ameliore-son-image-en-2026-lisnard-progresse-encore-les-enseignements-de-ce-dernier-barometre-13718754.php",
-     "published_at": "2026-12-24T12:31:02+00:00",
-     "snippet": "Selon le bilan de l’Observatoire politique Elabe pour Les Echos, daté du 24 décembre 2026, toutes les personnalités évaluées suscitent davantage d’opinions négatives que positives. David Lisnard enregistre toutefois..."
+     "title": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
+     "published_at": "2026-12-25T11:41:41+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -314,6 +362,138 @@
      "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
      "published_at": "2026-12-23T13:01:49+00:00",
      "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+    }
+   ]
+  },
+  {
+   "headline": "Popularité : Lisnard est le moins rejeté, Le Pen et Bardella les plus appréciés, selon Elabe",
+   "chapo": "Le baromètre Elabe pour Les Échos, publié jeudi 24 décembre, mesure l'image des personnalités politiques. Il ne dit pas pour qui les Français veulent voter. Toutes les personnalités testées ont plus d'opinions négatives que positives.",
+   "points": [
+    {
+     "text": "Marine Le Pen et Jordan Bardella ont le plus d'opinions positives : 34 % chacun. Mais 55 % des personnes interrogées ont une mauvaise image de la première, et 53 % du second.",
+     "sources": [
+      "ad9455eb9c68",
+      "9aef79348d0f"
+     ]
+    },
+    {
+     "text": "David Lisnard, maire de Cannes et candidat, prend la tête du classement avec 27 % d'avis positifs et 41 % d'avis négatifs. Elabe classe selon le rapport entre les deux : environ 1,5 avis négatif pour un avis positif, le meilleur résultat.",
+     "sources": [
+      "ad9455eb9c68",
+      "d7ccdd5560ce",
+      "9aef79348d0f"
+     ]
+    },
+    {
+     "text": "Sa bonne image a gagné 16 points entre janvier et décembre, la plus forte hausse de l'année. Sa mauvaise image a aussi monté, de 9 points. Et 32 % des Français n'ont toujours pas d'avis sur lui, selon Midi Libre.",
+     "sources": [
+      "efd4355d3408"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon a 70 % d'opinions négatives, juste derrière Éric Zemmour (71 %). Son image s'améliore pourtant sur un an : 19 % d'avis positifs, soit 6 points de plus, et 6 points d'avis négatifs en moins.",
+     "sources": [
+      "efd4355d3408",
+      "dca9fdf497b4"
+     ]
+    },
+    {
+     "text": "À gauche, il arrive premier. 52 % des sympathisants de gauche ont une bonne image de lui, 14 points de plus qu'en janvier. François Ruffin suit à 48 %, puis Raphaël Glucksmann et Fabien Roussel à 42 %.",
+     "sources": [
+      "dca9fdf497b4",
+      "9aef79348d0f"
+     ]
+    },
+    {
+     "text": "Édouard Philippe perd 4 points en un mois et tombe à 23 % d'opinions positives, après une baisse de 3 points le mois précédent. Teddy Riner est sixième du classement, avec une mauvaise image chez la moitié des personnes interrogées.",
+     "sources": [
+      "ad9455eb9c68"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 5,
+    "outlets": 5
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
+    "source": "Elekes Andor (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
+     "nom": "Le Pen",
+     "auteur": "Elekes Andor",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
+     "date": "2026-03-23",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/M%C3%A9lenchon_2027_-_55262934103.jpg/1280px-M%C3%A9lenchon_2027_-_55262934103.jpg",
+     "nom": "Mélenchon",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262934103.jpg",
+     "date": "2026-05-11",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 421,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-25T18:51:43+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.0,
+   "sources": [
+    {
+     "id": "9aef79348d0f",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Sondage présidentielle 2027 : 70 % des Français ont une mauvaise opinion de Jean-Luc Mélenchon, selon cette nouvelle étude",
+     "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-70-des-francais-ont-une-mauvaise-opinion-de-jean-luc-melenchon-selon-cette-nouvelle-etude-24-12-2026-AUJCZCNL2BF67N7QYV44YJ2LYU.php",
+     "published_at": "2026-12-24T11:47:24+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "ad9455eb9c68",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français",
+     "url": "https://www.lejdd.fr/politique/sondage-david-lisnard-gagne-en-popularite-melenchon-rejete-par-70-des-francais-192135",
+     "published_at": "2026-12-24T12:11:53+00:00",
+     "snippet": "Avec 27 % d’opinions favorables et 41 % de jugements négatifs, David Lisnard affiche un meilleur équilibre entre adhésion et rejet que ses principaux concurrents, selon le baromètre Elabe pour Les Échos. À l’inverse, Jean-Luc Mélenchon suscite une forte défiance."
+    },
+    {
+     "id": "d7ccdd5560ce",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
+     "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
+     "published_at": "2026-12-24T17:04:08+00:00",
+     "snippet": "Le maire de Cannes devance Jordan Bardella, Marine Le Pen et Édouard Philippe dans le dernier Observatoire politique Elabe pour Les Échos. David Lisnard affiche le meilleur rapport entre opinions positives et..."
+    },
+    {
+     "id": "dca9fdf497b4",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
+     "url": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
+     "published_at": "2026-12-25T11:00:00+00:00",
+     "snippet": "Un leadership incontesté qui contraste toutefois avec une défiance nationale persistante : 70 % des Français conservent une mauvaise image de lui. L’article Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche est apparu en premier sur Valeurs actuelles ."
+    },
+    {
+     "id": "efd4355d3408",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "SONDAGE Présidentielle 2027 : Mélenchon a amélioré son image en 2026, Lisnard progresse encore… les enseignements de ce dernier baromètre",
+     "url": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-melenchon-a-ameliore-son-image-en-2026-lisnard-progresse-encore-les-enseignements-de-ce-dernier-barometre-13718754.php",
+     "published_at": "2026-12-24T12:31:02+00:00",
+     "snippet": "Selon le bilan de l’Observatoire politique Elabe pour Les Echos, daté du 24 décembre 2026, toutes les personnalités évaluées suscitent davantage d’opinions négatives que positives. David Lisnard enregistre toutefois..."
     }
    ]
   },
@@ -2980,7 +3160,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.76,
+   "score": 6.75,
    "sources": [
     {
      "id": "0f39da2ae230",
