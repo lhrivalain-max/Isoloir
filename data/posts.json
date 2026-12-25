@@ -1,109 +1,135 @@
 {
- "generated_at": "2026-12-25T18:51:36+00:00",
+ "generated_at": "2026-12-25T18:51:45+00:00",
  "posts": [
   {
-   "headline": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
-   "chapo": "Le candidat des Républicains à la présidentielle l'a dit dans un entretien au Figaro publié mercredi 23 décembre. Il veut permettre des traditions comme les crèches de Noël dans l'espace public. Un porte-parole du Parti communiste juge l'idée ridicule.",
+   "headline": "Popularité : Lisnard est le moins rejeté, Le Pen et Bardella les plus appréciés, selon Elabe",
+   "chapo": "Le baromètre Elabe pour Les Échos, publié jeudi 24 décembre, mesure l'image des personnalités politiques. Il ne dit pas pour qui les Français veulent voter. Toutes les personnalités testées ont plus d'opinions négatives que positives.",
    "points": [
     {
-     "text": "Bruno Retailleau, président des Républicains et candidat, veut faire écrire dans la Constitution que la France est un pays de tradition judéo-chrétienne. La Constitution fixe les règles de fonctionnement du pays.",
+     "text": "Marine Le Pen et Jordan Bardella ont le plus d'opinions positives : 34 % chacun. Mais 55 % des personnes interrogées ont une mauvaise image de la première, et 53 % du second.",
      "sources": [
-      "196bef4097c8",
-      "4643b79d4229"
+      "ad9455eb9c68",
+      "9aef79348d0f"
      ]
     },
     {
-     "text": "Le but est de permettre dans l'espace public des « initiatives culturelles, artistiques ou festives » de « caractère traditionnel », comme les crèches de Noël. Leur installation dans des mairies fait polémique depuis plusieurs années, rappelle La Croix.",
+     "text": "David Lisnard, maire de Cannes et candidat, prend la tête du classement avec 27 % d'avis positifs et 41 % d'avis négatifs. Elabe classe selon le rapport entre les deux : environ 1,5 avis négatif pour un avis positif, le meilleur résultat.",
      "sources": [
-      "5842a257c2e1"
+      "ad9455eb9c68",
+      "d7ccdd5560ce",
+      "9aef79348d0f"
      ]
     },
     {
-     "text": "Il lie cette mesure à deux fractures qu'il dit vouloir réparer, l'une démocratique, l'autre culturelle. Il estime que « des minorités bruyantes imposent leurs choix à la majorité silencieuse » et accuse une « gauche woke ».",
+     "text": "Sa bonne image a gagné 16 points entre janvier et décembre, la plus forte hausse de l'année. Sa mauvaise image a aussi monté, de 9 points. Et 32 % des Français n'ont toujours pas d'avis sur lui, selon Midi Libre.",
      "sources": [
-      "196bef4097c8"
+      "efd4355d3408"
      ]
     },
     {
-     "text": "Les médias n'y voient pas la même chose. La Croix parle d'un vrai virage dans la conception de la laïcité. L'Humanité lui reproche de présenter la laïcité comme un héritage du christianisme, et d'aller « sur les terres de l'extrême droite ».",
+     "text": "Jean-Luc Mélenchon a 70 % d'opinions négatives, juste derrière Éric Zemmour (71 %). Son image s'améliore pourtant sur un an : 19 % d'avis positifs, soit 6 points de plus, et 6 points d'avis négatifs en moins.",
      "sources": [
-      "5842a257c2e1",
-      "ed70916fbea6"
+      "efd4355d3408",
+      "dca9fdf497b4"
      ]
     },
     {
-     "text": "Guillaume Roubaud-Quashie, porte-parole du Parti communiste, a répondu sur BFMTV : « C'est ridicule ». Pour L'Humanité, la proposition est une « vieille rengaine de la droite ».",
+     "text": "À gauche, il arrive premier. 52 % des sympathisants de gauche ont une bonne image de lui, 14 points de plus qu'en janvier. François Ruffin suit à 48 %, puis Raphaël Glucksmann et Fabien Roussel à 42 %.",
      "sources": [
-      "4643b79d4229",
-      "ed70916fbea6"
+      "dca9fdf497b4",
+      "9aef79348d0f"
+     ]
+    },
+    {
+     "text": "Édouard Philippe perd 4 points en un mois et tombe à 23 % d'opinions positives, après une baisse de 3 points le mois précédent. Teddy Riner est sixième du classement, avec une mauvaise image chez la moitié des personnes interrogées.",
+     "sources": [
+      "ad9455eb9c68"
      ]
     }
    ],
    "coverage": {
-    "articles": 4,
-    "outlets": 4
+    "articles": 5,
+    "outlets": 5
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-    "focus_y": 0.3,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
+    "source": "Elekes Andor (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
+    "focus_y": 0.25,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
+     "nom": "Le Pen",
+     "auteur": "Elekes Andor",
      "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-     "date": "2026-12-22",
+     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
+     "date": "2026-03-23",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/M%C3%A9lenchon_2027_-_55262934103.jpg/1280px-M%C3%A9lenchon_2027_-_55262934103.jpg",
+     "nom": "Mélenchon",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262934103.jpg",
+     "date": "2026-05-11",
      "focus_y": 0.3
     }
    ],
-   "id": 422,
+   "id": 421,
    "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:51:34+00:00",
+   "reviewed_at": "2026-12-25T18:51:43+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.0,
+   "score": 15.0,
    "sources": [
     {
-     "id": "196bef4097c8",
-     "name": "Le Figaro",
+     "id": "9aef79348d0f",
+     "name": "Le Parisien",
      "kind": "media",
-     "title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
-     "published_at": "2026-12-23T17:00:00+00:00",
-     "snippet": "ENTRETIEN - Le président des Républicains, qui veut « inscrire nos racines judéo-chrétiennes dans la Constitution », juge urgent de réparer une double fracture, démocratique et culturelle, entretenue par une « gauche woke »."
+     "title": "Sondage présidentielle 2027 : 70 % des Français ont une mauvaise opinion de Jean-Luc Mélenchon, selon cette nouvelle étude",
+     "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-70-des-francais-ont-une-mauvaise-opinion-de-jean-luc-melenchon-selon-cette-nouvelle-etude-24-12-2026-AUJCZCNL2BF67N7QYV44YJ2LYU.php",
+     "published_at": "2026-12-24T11:47:24+00:00",
+     "snippet": ""
     },
     {
-     "id": "4643b79d4229",
-     "name": "BFMTV",
+     "id": "ad9455eb9c68",
+     "name": "Le JDD",
      "kind": "media",
-     "title": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
-     "published_at": "2026-12-24T08:47:10+00:00",
-     "snippet": "Le président des Républicains et candidat à l'élection présidentielle de 2027, Bruno Retailleau, propose d'inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne"
+     "title": "Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français",
+     "url": "https://www.lejdd.fr/politique/sondage-david-lisnard-gagne-en-popularite-melenchon-rejete-par-70-des-francais-192135",
+     "published_at": "2026-12-24T12:11:53+00:00",
+     "snippet": "Avec 27 % d’opinions favorables et 41 % de jugements négatifs, David Lisnard affiche un meilleur équilibre entre adhésion et rejet que ses principaux concurrents, selon le baromètre Elabe pour Les Échos. À l’inverse, Jean-Luc Mélenchon suscite une forte défiance."
     },
     {
-     "id": "5842a257c2e1",
-     "name": "La Croix",
+     "id": "d7ccdd5560ce",
+     "name": "La Dépêche du Midi",
      "kind": "media",
-     "title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
-     "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
-     "published_at": "2026-12-24T17:00:32+00:00",
-     "snippet": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël. Ce faisant, son programme présidentiel engage un vrai virage dans la conception de la laïcité."
+     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
+     "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
+     "published_at": "2026-12-24T17:04:08+00:00",
+     "snippet": "Le maire de Cannes devance Jordan Bardella, Marine Le Pen et Édouard Philippe dans le dernier Observatoire politique Elabe pour Les Échos. David Lisnard affiche le meilleur rapport entre opinions positives et..."
     },
     {
-     "id": "ed70916fbea6",
-     "name": "L'Humanité",
+     "id": "dca9fdf497b4",
+     "name": "Valeurs actuelles",
      "kind": "media",
-     "title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
-     "url": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
-     "published_at": "2026-12-24T13:56:48+00:00",
-     "snippet": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme."
+     "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
+     "url": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
+     "published_at": "2026-12-25T11:00:00+00:00",
+     "snippet": "Un leadership incontesté qui contraste toutefois avec une défiance nationale persistante : 70 % des Français conservent une mauvaise image de lui. L’article Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche est apparu en premier sur Valeurs actuelles ."
+    },
+    {
+     "id": "efd4355d3408",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "SONDAGE Présidentielle 2027 : Mélenchon a amélioré son image en 2026, Lisnard progresse encore… les enseignements de ce dernier baromètre",
+     "url": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-melenchon-a-ameliore-son-image-en-2026-lisnard-progresse-encore-les-enseignements-de-ce-dernier-barometre-13718754.php",
+     "published_at": "2026-12-24T12:31:02+00:00",
+     "snippet": "Selon le bilan de l’Observatoire politique Elabe pour Les Echos, daté du 24 décembre 2026, toutes les personnalités évaluées suscitent davantage d’opinions négatives que positives. David Lisnard enregistre toutefois..."
     }
    ]
   },
@@ -288,6 +314,112 @@
      "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
      "published_at": "2026-12-23T13:01:49+00:00",
      "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+    }
+   ]
+  },
+  {
+   "headline": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
+   "chapo": "Le candidat des Républicains à la présidentielle l'a dit dans un entretien au Figaro publié mercredi 23 décembre. Il veut permettre des traditions comme les crèches de Noël dans l'espace public. Un porte-parole du Parti communiste juge l'idée ridicule.",
+   "points": [
+    {
+     "text": "Bruno Retailleau, président des Républicains et candidat, veut faire écrire dans la Constitution que la France est un pays de tradition judéo-chrétienne. La Constitution fixe les règles de fonctionnement du pays.",
+     "sources": [
+      "196bef4097c8",
+      "4643b79d4229"
+     ]
+    },
+    {
+     "text": "Le but est de permettre dans l'espace public des « initiatives culturelles, artistiques ou festives » de « caractère traditionnel », comme les crèches de Noël. Leur installation dans des mairies fait polémique depuis plusieurs années, rappelle La Croix.",
+     "sources": [
+      "5842a257c2e1"
+     ]
+    },
+    {
+     "text": "Il lie cette mesure à deux fractures qu'il dit vouloir réparer, l'une démocratique, l'autre culturelle. Il estime que « des minorités bruyantes imposent leurs choix à la majorité silencieuse » et accuse une « gauche woke ».",
+     "sources": [
+      "196bef4097c8"
+     ]
+    },
+    {
+     "text": "Les médias n'y voient pas la même chose. La Croix parle d'un vrai virage dans la conception de la laïcité. L'Humanité lui reproche de présenter la laïcité comme un héritage du christianisme, et d'aller « sur les terres de l'extrême droite ».",
+     "sources": [
+      "5842a257c2e1",
+      "ed70916fbea6"
+     ]
+    },
+    {
+     "text": "Guillaume Roubaud-Quashie, porte-parole du Parti communiste, a répondu sur BFMTV : « C'est ridicule ». Pour L'Humanité, la proposition est une « vieille rengaine de la droite ».",
+     "sources": [
+      "4643b79d4229",
+      "ed70916fbea6"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+     "date": "2026-12-22",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 422,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-25T18:51:34+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.0,
+   "sources": [
+    {
+     "id": "196bef4097c8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
+     "published_at": "2026-12-23T17:00:00+00:00",
+     "snippet": "ENTRETIEN - Le président des Républicains, qui veut « inscrire nos racines judéo-chrétiennes dans la Constitution », juge urgent de réparer une double fracture, démocratique et culturelle, entretenue par une « gauche woke »."
+    },
+    {
+     "id": "4643b79d4229",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
+     "published_at": "2026-12-24T08:47:10+00:00",
+     "snippet": "Le président des Républicains et candidat à l'élection présidentielle de 2027, Bruno Retailleau, propose d'inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne"
+    },
+    {
+     "id": "5842a257c2e1",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
+     "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
+     "published_at": "2026-12-24T17:00:32+00:00",
+     "snippet": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël. Ce faisant, son programme présidentiel engage un vrai virage dans la conception de la laïcité."
+    },
+    {
+     "id": "ed70916fbea6",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
+     "url": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
+     "published_at": "2026-12-24T13:56:48+00:00",
+     "snippet": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme."
     }
    ]
   },
@@ -3058,7 +3190,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.76,
+   "score": 6.75,
    "sources": [
     {
      "id": "1234f510bd66",
