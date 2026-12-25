@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:52:05+00:00",
+ "generated_at": "2026-12-25T18:52:23+00:00",
  "posts": [
   {
    "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
@@ -96,7 +96,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 23.99,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -182,186 +182,204 @@
    ]
   },
   {
-   "headline": "Budget 2027 : après la gauche et le Premier ministre, le RN saisit à son tour le Conseil constitutionnel",
-   "chapo": "Le Conseil constitutionnel a annoncé mercredi 23 décembre avoir reçu le recours des députés RN. Il vise les budgets de l'État et de la Sécurité sociale, adoptés le 18 décembre. Le Conseil peut annuler certaines mesures avant leur entrée en vigueur.",
+   "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
+   "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
    "points": [
     {
-     "text": "Les députés RN contestent des mesures qu'ils jugent contraires à la Constitution. C'est leur dernière possibilité de les faire tomber avant la promulgation, c'est-à-dire la signature des lois par le président.",
+     "text": "Emmanuel Macron a annoncé l'accord sur X, en s'adressant à Valérie Paecht. Le médicament doit encore recevoir l'avis de la Haute Autorité de santé, qui évalue les traitements. L'Assurance maladie pourra ensuite le payer. Le président espère une arrivée « dès janvier ».",
      "sources": [
-      "fe7dcd4941c8",
-      "3d826887811c"
+      "e1afa81cb9fb",
+      "aa44bd2476a1",
+      "884b24a0a621"
      ]
     },
     {
-     "text": "Ils ne sont pas les seuls. Des élus socialistes, insoumis, écologistes et communistes ont aussi saisi le Conseil, tout comme 83 députés de plusieurs groupes, dont Gabriel Attal, LR, le MoDem et Horizons. Le Premier ministre Sébastien Lecornu l'a fait lui-même.",
+     "text": "Le Rasonque ne guérit pas, il prolonge la vie. Dans un essai, la moitié des malades traités ont vécu plus de 12,4 mois, contre 6,7 mois avec une chimiothérapie, selon TF1 Info. Capital parle, lui, de 13,2 mois en moyenne. C'est un comprimé à prendre chaque jour. Il s'adresse aux adultes déjà traités une première fois et dont le cancer s'est étendu à d'autres organes.",
      "sources": [
-      "68a8a3873891",
-      "1e8fb4423950"
+      "d4d5729b65cc",
+      "7dd6fa7c19e1",
+      "e75605b6e43c"
      ]
     },
     {
-     "text": "La mesure la plus contestée touche les indemnités de licenciement et de rupture conventionnelle. La part exonérée d'impôt sur le revenu serait plafonnée à 48 060 euros pour 2026. La règle s'appliquerait donc à des sommes déjà versées, et ce caractère rétroactif est critiqué jusque chez les soutiens du gouvernement.",
+     "text": "Pourquoi cette attente ? En France, un médicament est d'abord évalué, puis son prix est négocié. Le laboratoire avait choisi cette voie classique et déposé son dossier le 20 novembre. Un « accès précoce » permet un remboursement immédiat à 100 %, mais seul le laboratoire peut le demander.",
      "sources": [
-      "3d826887811c",
-      "012e92401163"
+      "d4d5729b65cc",
+      "884b24a0a621",
+      "10808544ba1e"
      ]
     },
     {
-     "text": "La gauche a déposé trois recours le 21 décembre contre le budget de la Sécurité sociale. Elle vise surtout l'article qui restreint l'accès aux prestations familiales pour les étrangers venus de pays hors de l'Union européenne. Elle y voit un pas vers la « préférence nationale » défendue par le RN.",
+     "text": "Le comprimé est déjà vendu en Allemagne, en Autriche et en Italie, et aux États-Unis depuis fin août. Le Leem, qui défend les laboratoires pharmaceutiques, affirme que 60 % des nouveaux médicaments sont accessibles et remboursables en France, contre 93 % en Allemagne.",
      "sources": [
-      "34060e66e08c",
-      "1e8fb4423950",
-      "66641609b9a4"
+      "7dd6fa7c19e1",
+      "76711dfe177d"
      ]
     },
     {
-     "text": "D'autres mesures sont attaquées. La gauche conteste la « taxe lapin », payée par les patients qui ne viennent pas à un rendez-vous médical. La droite vise une taxe sur les loueurs de meublés. La fin anticipée de contrats de soutien à l'électricité solaire est aussi critiquée.",
+     "text": "Valérie Paecht, 65 ans, dirigeait les services de la métropole de Toulon. Sa pétition a dépassé 62 000 signatures. Celle de l'association Espoir Pancréas en compte plus de 70 000. Le 21 décembre, elle a porté plainte contre Sébastien Lecornu et la ministre de la Santé, Stéphanie Rist, pour « non-assistance à personne en péril ». Elle a saisi la Cour de justice de la République, la seule qui juge les ministres.",
      "sources": [
-      "10fbcbe202f7",
-      "68a8a3873891"
+      "b8419b58dbe3",
+      "7dd6fa7c19e1",
+      "064cd1906760",
+      "d4d5729b65cc"
      ]
     },
     {
-     "text": "Les deux budgets sont passés avec le 49.3, un article de la Constitution qui permet d'adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. Le RN n'avait pas voté les motions déposées par la gauche.",
+     "text": "Depuis l'annonce, elle dit retirer sa plainte. Elle raconte aussi que Jean-Louis Borloo lui a offert une première boîte, venue d'Allemagne.",
      "sources": [
-      "012e92401163",
-      "fe7dcd4941c8"
+      "064cd1906760",
+      "76711dfe177d"
      ]
     },
     {
-     "text": "Une censure ne ferait pas tomber le gouvernement. Les recours portent sur des mesures précises, pas sur tout le budget.",
+     "text": "Le prix varie selon les médias. Capital et France 3 parlent de 40 000 euros par mois. La Croix, La Dépêche du Midi et RFI écrivent environ 40 000 dollars, soit 37 300 € selon La Croix, sans préciser pour quelle durée. Le nombre de malades concernés varie aussi : 3 000 pour France 3, entre 5 000 et 8 000 selon Le Parisien, cité par Capital. En 2023, 13 375 personnes sont mortes de ce cancer en France métropolitaine.",
      "sources": [
-      "ac77e7fce7fa",
-      "10fbcbe202f7"
+      "e75605b6e43c",
+      "76711dfe177d",
+      "aa44bd2476a1",
+      "884b24a0a621",
+      "b8419b58dbe3",
+      "10808544ba1e"
      ]
     },
     {
-     "text": "On ne sait pas encore quelles mesures seront annulées. Le Conseil a un mois pour répondre, ou huit jours si le gouvernement invoque l'urgence. Pour un budget, il se prononce en général avant la fin de l'année.",
+     "text": "Ce qu'on ne sait pas encore : la date exacte d'arrivée. La Haute Autorité de santé a avancé son évaluation au 30 décembre. Emmanuel Macron n'a pas précisé quelle procédure rapide serait utilisée.",
      "sources": [
-      "fe7dcd4941c8",
-      "3d826887811c"
+      "884b24a0a621",
+      "f00ffcf063a1",
+      "7dd6fa7c19e1"
      ]
     }
    ],
    "coverage": {
-    "articles": 9,
-    "outlets": 8
+    "articles": 11,
+    "outlets": 11
    },
    "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-    "source": "Vox España (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-    "focus_y": 0.25,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
+    "focus_y": 0.5,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-     "nom": "Le Pen",
-     "auteur": "Vox España",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-     "date": "2025-06-09",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg",
-     "nom": "Lecornu",
-     "auteur": "Polish presidency of the Council of the EU 2025",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
-     "date": "2025-04-03",
-     "focus_y": 0.3
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
+     "nom": "",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.5
     }
    ],
-   "id": 416,
+   "id": 419,
    "section": "institutions",
-   "reviewed_at": "2026-12-24T13:12:40+00:00",
+   "reviewed_at": "2026-12-25T18:52:21+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.18,
+   "score": 33.0,
    "sources": [
     {
-     "id": "012e92401163",
-     "name": "20 Minutes",
+     "id": "064cd1906760",
+     "name": "ici (France Bleu)",
      "kind": "media",
-     "title": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
-     "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-23T12:25:38+00:00",
-     "snippet": "Après la gauche, la droite et Matignon, le Rassemblement national saisit à son tour le Conseil constitutionnel sur le budget 2027, adopté via le 49.3. Parmi les cibles : les indemnités de licenciement, au cœur de la contestation"
+     "title": "Cancer du pancréas : Emmanuel Macron annonce \"l’engagement pour un accès accéléré\" au nouveau traitement Rasonque",
+     "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/toulon/cancer-du-pancreas-emmanuel-macron-annonce-l-engagement-pour-un-acces-accelere-au-nouveau-traitement-rasonque-6763393?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-24T16:24:19+00:00",
+     "snippet": "Emmanuel Macron annonce ce jeudi sur X avoir obtenu du laboratoire américain qui développe le daraxonrasib (Rasonque) un \"engagement pour un accès accéléré\" en France à ce médicament, qui allonge la durée de vie des patients atteints d'un cancer du pancréas."
     },
     {
-     "id": "10fbcbe202f7",
-     "name": "RMC",
+     "id": "10808544ba1e",
+     "name": "RFI",
      "kind": "media",
-     "title": "Budget 2027: rupture conventionnelle, taxe lapin, plusieurs recours déposés devant le Conseil constitutionnel",
-     "url": "https://rmc.bfmtv.com/actualites/politique/budget-2027-rupture-conventionnelle-taxe-lapin-plusieurs-recours-deposes-devant-le-conseil-constitutionnel_AN-202612220084.html",
-     "published_at": "2026-12-22T06:19:27+00:00",
-     "snippet": "Adopté vendredi 18 décembre, le budget fait déjà l'objet de saisines de la gauche, de la droite, du bloc central et du Premier ministre lui-même. Au cœur des contestations: l'alourdissement rétroactif de la fiscalité sur les ruptures conventionnelles, la \"taxe lapin\" et la taxation des meublés."
+     "title": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "published_at": "2026-12-25T10:15:43+00:00",
+     "snippet": "Très attendu par les patients atteints d'un cancer du pancréas métastatique, le Rasonque pourrait être disponible en France dès janvier. Emmanuel Macron a annoncé jeudi 24 décembre avoir obtenu du laboratoire américain Revolution Medicines un engagement pour accélérer l'accès à ce médicament, autorisé depuis la mi-novembre dans l'Union européenne."
     },
     {
-     "id": "1e8fb4423950",
-     "name": "Le Club des juristes",
+     "id": "76711dfe177d",
+     "name": "France 3 Régions",
      "kind": "media",
-     "title": "Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche",
-     "url": "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
-     "published_at": "2026-12-22T11:35:38+00:00",
-     "snippet": "Ce lundi 21 décembre, les députés et sénateurs communistes, écologistes, insoumis et socialistes ont saisi le Conseil constitutionnel de trois recours contre la loi de financement de la Sécurité sociale pour 2027, une loi adoptée par le Parlement trois jours auparavant. Les requérants contestent plusieurs articles de cette loi, notamment celui qui restreint l’accès aux […] The post Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche appeared first on Le Club des Juristes ."
+     "title": "\"C'est le plus beau cadeau de Noël\" : atteinte du cancer du pancréas, Valérie Paecht va pouvoir commencer un nouveau traitement enfin commercialisé en France",
+     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/jean-louis-borloo-m-a-offert-ma-premiere-boite-atteinte-du-cancer-du-pancreas-la-varoise-valerie-paecht-va-pouvoir-commencer-un-nouveau-traitement-enfin-commercialise-en-france-3471545.html",
+     "published_at": "2026-12-25T15:21:21+00:00",
+     "snippet": "Invitée du ICI 12/13 Provence-Alpes-Côte d'Azur, Valérie Paecht a \"respectueusement\" remercié le président de la République Emmanuel Macron, après l'annonce d'un accord entre la France et un laboratoire américain pour commercialiser un nouveau médicament déjà disponible dans d'autres pays européens."
     },
     {
-     "id": "34060e66e08c",
+     "id": "7dd6fa7c19e1",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
+     "url": "https://www.bfmtv.com/economie/entreprises/il-est-disponible-en-allemagne-et-en-italie-mais-pas-en-france-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_AD-202612240418.html",
+     "published_at": "2026-12-24T16:10:56+00:00",
+     "snippet": "Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, un accord trouvé avec le laboratoire Revolution Medicines pour \"un accès accéléré\" en France au Rasonque, ce nouveau traitement prometteur contre le cancer du pancréas."
+    },
+    {
+     "id": "884b24a0a621",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France",
+     "url": "https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224",
+     "published_at": "2026-12-24T17:42:31+00:00",
+     "snippet": "Sous pression de l’exécutif, le laboratoire américain Revolution Medicines s’est engagé jeudi 24 décembre à ouvrir un accès accéléré au Rasonque, un traitement innovant contre le cancer du pancréas, en France dès janvier."
+    },
+    {
+     "id": "aa44bd2476a1",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://www.cnews.fr/france/2026-12-24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au",
+     "published_at": "2026-12-24T17:17:11+00:00",
+     "snippet": "Emmanuel Macron a annoncé que le laboratoire américain Revolution Medicines qui fabrique le Rasonque (daraxonrasib), s'est engagé à «un accès accéléré» à ce nouveau traitement contre le cancer du pancréas, jusqu'ici indisponible en France. Enfin une victoire face au cancer du pancréas ? Les malades devraient rapidement avoir accès au Rasonque - sous réserve de l'avis de la Haute Autorité de santé -, fabriqué par le laboratoire américain Revolution Medicines, qui s'est engagé à proposer un «accès accéléré» au traitement, a annoncé le président de la République. «L’engagement du laboratoire vien"
+    },
+    {
+     "id": "b8419b58dbe3",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
+     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
+     "published_at": "2026-12-25T07:27:48+00:00",
+     "snippet": "Emmanuel Macron a annoncé, à la veille de Noël, un accord avec le laboratoire américain Revolution Medicines pour un accès accéléré en France au Rasonque, traitement contre le cancer du pancréas. Valérie Paecht, 65..."
+    },
+    {
+     "id": "d4d5729b65cc",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron promet \"un accès accéléré\" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht",
+     "url": "https://www.tf1info.fr/sante/cancer-du-pancreas-emmanuel-macron-promet-un-acces-accelere-au-rasonque-traitement-prometteur-au-c-ur-du-combat-de-valerie-paecht-2484644.html",
+     "published_at": "2026-12-24T16:10:57+00:00",
+     "snippet": "Atteinte d'une récidive d'un cancer du pancréas, Valérie Paecht se bat pour le Rasonque, traitement prometteur autorisé en Europe mais toujours pas commercialisé en France. Sa pétition a dépassé les 60.000 signatures. Emmanuel Macron dit, ce jeudi 24 décembre, avoir obtenu du laboratoire \"un accès accéléré\"."
+    },
+    {
+     "id": "e1afa81cb9fb",
      "name": "Le Monde",
      "kind": "media",
-     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-     "published_at": "2026-12-22T09:20:16+00:00",
-     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+     "published_at": "2026-12-24T16:40:19+00:00",
+     "snippet": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
     },
     {
-     "id": "3d826887811c",
-     "name": "Le Parisien",
+     "id": "e75605b6e43c",
+     "name": "Capital",
      "kind": "media",
-     "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
-     "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
-     "published_at": "2026-12-23T13:07:32+00:00",
-     "snippet": ""
+     "title": "«Un scandale sanitaire» : son traitement coûte 40 000 euros par mois, elle porte plainte contre Sébastien Lecornu",
+     "url": "https://www.capital.fr/economie-politique/un-scandale-sanitaire-son-traitement-coute-40-000-euros-par-mois-elle-porte-plainte-contre-sebastien-lecornu-1532871",
+     "published_at": "2026-12-24T06:06:14+00:00",
+     "snippet": "Une patiente âgée de 65 ans a décidé de déposer plainte contre Sébastien Lecornu et la ministre de la Santé devant la Cour de justice de la République. Elle reproche à la France de ne pas autoriser un traitement contre le cancer du pancréas, pourtant disponible en Europe."
     },
     {
-     "id": "66641609b9a4",
-     "name": "L'Humanité",
+     "id": "f00ffcf063a1",
+     "name": "Europe 1",
      "kind": "media",
-     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
-     "published_at": "2026-12-22T18:28:02+00:00",
-     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
-    },
-    {
-     "id": "68a8a3873891",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "\"Mauvais\", \"récessif\", \"un coup de rabot dans le dos\"… les saisines du Conseil constitutionnel se multiplient contre le budget 2027",
-     "url": "https://www.midilibre.fr/2026/12/24/mauvais-recessif-un-coup-de-rabot-dans-le-dos-les-saisines-du-conseil-constitutionnel-se-multiplient-contre-le-budget-2027-13717975.php",
-     "published_at": "2026-12-24T05:01:04+00:00",
-     "snippet": "Les coupes budgétaires suscitent de vives réactions."
-    },
-    {
-     "id": "ac77e7fce7fa",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Budget 2027 : ces textes adoptés à l’Assemblée et au Sénat que le RN espère faire annuler en saisissant le Conseil constitutionnel ?",
-     "url": "https://www.midilibre.fr/2026/12/23/budget-2027-ces-textes-adoptes-a-lassemblee-et-au-senat-que-le-rn-espere-faire-annuler-en-saisissant-le-conseil-constitutionnel-13717574.php",
-     "published_at": "2026-12-23T14:33:01+00:00",
-     "snippet": "Le Rassemblement national a saisi le Conseil constitutionnel sur les budgets de l’État et de la Sécurité sociale pour 2027 votés et adoptés récemment. Le parti conteste plusieurs mesures. Explications"
-    },
-    {
-     "id": "fe7dcd4941c8",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
-     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
-     "published_at": "2026-12-23T13:01:49+00:00",
-     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-25T06:01:58+00:00",
+     "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
     }
    ]
   },
@@ -448,7 +466,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.0,
+   "score": 14.99,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -563,7 +581,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.0,
+   "score": 11.99,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -697,7 +715,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.32,
+   "score": 14.31,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -989,6 +1007,190 @@
      "url": "https://la1ere.franceinfo.fr/presidentielle-2027-teddy-riner-attendu-en-guadeloupe-pour-son-premier-meeting-de-campagne-1770344.html",
      "published_at": "2026-12-24T10:38:15+00:00",
      "snippet": "Le judoka, à la peine dans les sondages, sera en déplacement aux Antilles du 26 au 31 décembre."
+    }
+   ]
+  },
+  {
+   "headline": "Budget 2027 : après la gauche et le Premier ministre, le RN saisit à son tour le Conseil constitutionnel",
+   "chapo": "Le Conseil constitutionnel a annoncé mercredi 23 décembre avoir reçu le recours des députés RN. Il vise les budgets de l'État et de la Sécurité sociale, adoptés le 18 décembre. Le Conseil peut annuler certaines mesures avant leur entrée en vigueur.",
+   "points": [
+    {
+     "text": "Les députés RN contestent des mesures qu'ils jugent contraires à la Constitution. C'est leur dernière possibilité de les faire tomber avant la promulgation, c'est-à-dire la signature des lois par le président.",
+     "sources": [
+      "fe7dcd4941c8",
+      "3d826887811c"
+     ]
+    },
+    {
+     "text": "Ils ne sont pas les seuls. Des élus socialistes, insoumis, écologistes et communistes ont aussi saisi le Conseil, tout comme 83 députés de plusieurs groupes, dont Gabriel Attal, LR, le MoDem et Horizons. Le Premier ministre Sébastien Lecornu l'a fait lui-même.",
+     "sources": [
+      "68a8a3873891",
+      "1e8fb4423950"
+     ]
+    },
+    {
+     "text": "La mesure la plus contestée touche les indemnités de licenciement et de rupture conventionnelle. La part exonérée d'impôt sur le revenu serait plafonnée à 48 060 euros pour 2026. La règle s'appliquerait donc à des sommes déjà versées, et ce caractère rétroactif est critiqué jusque chez les soutiens du gouvernement.",
+     "sources": [
+      "3d826887811c",
+      "012e92401163"
+     ]
+    },
+    {
+     "text": "La gauche a déposé trois recours le 21 décembre contre le budget de la Sécurité sociale. Elle vise surtout l'article qui restreint l'accès aux prestations familiales pour les étrangers venus de pays hors de l'Union européenne. Elle y voit un pas vers la « préférence nationale » défendue par le RN.",
+     "sources": [
+      "34060e66e08c",
+      "1e8fb4423950",
+      "66641609b9a4"
+     ]
+    },
+    {
+     "text": "D'autres mesures sont attaquées. La gauche conteste la « taxe lapin », payée par les patients qui ne viennent pas à un rendez-vous médical. La droite vise une taxe sur les loueurs de meublés. La fin anticipée de contrats de soutien à l'électricité solaire est aussi critiquée.",
+     "sources": [
+      "10fbcbe202f7",
+      "68a8a3873891"
+     ]
+    },
+    {
+     "text": "Les deux budgets sont passés avec le 49.3, un article de la Constitution qui permet d'adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. Le RN n'avait pas voté les motions déposées par la gauche.",
+     "sources": [
+      "012e92401163",
+      "fe7dcd4941c8"
+     ]
+    },
+    {
+     "text": "Une censure ne ferait pas tomber le gouvernement. Les recours portent sur des mesures précises, pas sur tout le budget.",
+     "sources": [
+      "ac77e7fce7fa",
+      "10fbcbe202f7"
+     ]
+    },
+    {
+     "text": "On ne sait pas encore quelles mesures seront annulées. Le Conseil a un mois pour répondre, ou huit jours si le gouvernement invoque l'urgence. Pour un budget, il se prononce en général avant la fin de l'année.",
+     "sources": [
+      "fe7dcd4941c8",
+      "3d826887811c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+    "source": "Vox España (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+     "nom": "Le Pen",
+     "auteur": "Vox España",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
+     "date": "2025-06-09",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg",
+     "nom": "Lecornu",
+     "auteur": "Polish presidency of the Council of the EU 2025",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
+     "date": "2025-04-03",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 416,
+   "section": "institutions",
+   "reviewed_at": "2026-12-24T13:12:40+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 11.18,
+   "sources": [
+    {
+     "id": "012e92401163",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
+     "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-23T12:25:38+00:00",
+     "snippet": "Après la gauche, la droite et Matignon, le Rassemblement national saisit à son tour le Conseil constitutionnel sur le budget 2027, adopté via le 49.3. Parmi les cibles : les indemnités de licenciement, au cœur de la contestation"
+    },
+    {
+     "id": "10fbcbe202f7",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Budget 2027: rupture conventionnelle, taxe lapin, plusieurs recours déposés devant le Conseil constitutionnel",
+     "url": "https://rmc.bfmtv.com/actualites/politique/budget-2027-rupture-conventionnelle-taxe-lapin-plusieurs-recours-deposes-devant-le-conseil-constitutionnel_AN-202612220084.html",
+     "published_at": "2026-12-22T06:19:27+00:00",
+     "snippet": "Adopté vendredi 18 décembre, le budget fait déjà l'objet de saisines de la gauche, de la droite, du bloc central et du Premier ministre lui-même. Au cœur des contestations: l'alourdissement rétroactif de la fiscalité sur les ruptures conventionnelles, la \"taxe lapin\" et la taxation des meublés."
+    },
+    {
+     "id": "1e8fb4423950",
+     "name": "Le Club des juristes",
+     "kind": "media",
+     "title": "Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche",
+     "url": "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
+     "published_at": "2026-12-22T11:35:38+00:00",
+     "snippet": "Ce lundi 21 décembre, les députés et sénateurs communistes, écologistes, insoumis et socialistes ont saisi le Conseil constitutionnel de trois recours contre la loi de financement de la Sécurité sociale pour 2027, une loi adoptée par le Parlement trois jours auparavant. Les requérants contestent plusieurs articles de cette loi, notamment celui qui restreint l’accès aux […] The post Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche appeared first on Le Club des Juristes ."
+    },
+    {
+     "id": "34060e66e08c",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+     "published_at": "2026-12-22T09:20:16+00:00",
+     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+    },
+    {
+     "id": "3d826887811c",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
+     "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
+     "published_at": "2026-12-23T13:07:32+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "66641609b9a4",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
+     "published_at": "2026-12-22T18:28:02+00:00",
+     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
+    },
+    {
+     "id": "68a8a3873891",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "\"Mauvais\", \"récessif\", \"un coup de rabot dans le dos\"… les saisines du Conseil constitutionnel se multiplient contre le budget 2027",
+     "url": "https://www.midilibre.fr/2026/12/24/mauvais-recessif-un-coup-de-rabot-dans-le-dos-les-saisines-du-conseil-constitutionnel-se-multiplient-contre-le-budget-2027-13717975.php",
+     "published_at": "2026-12-24T05:01:04+00:00",
+     "snippet": "Les coupes budgétaires suscitent de vives réactions."
+    },
+    {
+     "id": "ac77e7fce7fa",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Budget 2027 : ces textes adoptés à l’Assemblée et au Sénat que le RN espère faire annuler en saisissant le Conseil constitutionnel ?",
+     "url": "https://www.midilibre.fr/2026/12/23/budget-2027-ces-textes-adoptes-a-lassemblee-et-au-senat-que-le-rn-espere-faire-annuler-en-saisissant-le-conseil-constitutionnel-13717574.php",
+     "published_at": "2026-12-23T14:33:01+00:00",
+     "snippet": "Le Rassemblement national a saisi le Conseil constitutionnel sur les budgets de l’État et de la Sécurité sociale pour 2027 votés et adoptés récemment. Le parti conteste plusieurs mesures. Explications"
+    },
+    {
+     "id": "fe7dcd4941c8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
+     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
+     "published_at": "2026-12-23T13:01:49+00:00",
+     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
     }
    ]
   },
