@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T18:52:23+00:00",
+ "generated_at": "2026-12-25T18:52:32+00:00",
  "posts": [
   {
    "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
@@ -380,6 +380,200 @@
      "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
      "published_at": "2026-12-25T06:01:58+00:00",
      "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
+    }
+   ]
+  },
+  {
+   "headline": "Cyberattaques : Macron demande à l'Iran de cesser ses « actions hostiles », Téhéran dément",
+   "chapo": "Jeudi 24 décembre, Emmanuel Macron a parlé au téléphone avec le président iranien, Massoud Pezeshkian. Il lui a demandé d'arrêter les « actions hostiles » contre la France. Paris accuse l'Iran d'avoir piraté en octobre les frigos d'environ 700 supermarchés. L'Iran nie.",
+   "points": [
+    {
+     "text": "Emmanuel Macron a raconté l'appel sur X. Il y condamne des actes qui, écrit-il, « contreviennent aux règles les plus élémentaires des relations entre États ». Il veut qu'ils cessent.",
+     "sources": [
+      "0ec4d45e8dc7",
+      "d4fc70502e18",
+      "32b3b1a71929"
+     ]
+    },
+    {
+     "text": "L'attaque remonte à la nuit du 11 au 12 octobre. Des pirates ont visé les appareils qui règlent le froid dans environ 700 sites de la grande distribution. La température a monté et beaucoup de marchandises ont été perdues. Plusieurs médias comptent une quinzaine de départs de feu ; la procureure de Paris, citée par L'Indépendant, parle d'une vingtaine.",
+     "sources": [
+      "0f5402e276be",
+      "2fe0beada5b8",
+      "835edb57c930"
+     ]
+    },
+    {
+     "text": "Les pirates commandaient les appareils à distance, par internet. Ils lançaient des dégivrages sans limite de durée et coupaient les alertes de température, détaille L'Indépendant.",
+     "sources": [
+      "835edb57c930"
+     ]
+    },
+    {
+     "text": "Paris a désigné un responsable : une unité de pirates informatiques liée aux Gardiens de la révolution, la puissante force armée iranienne. Le ministre des Affaires étrangères, Jean-Noël Barrot, l'a dit officiellement le 9 novembre. Les services français avancent un « faisceau d'indices », dont des traces de farsi dans les outils de l'attaque.",
+     "sources": [
+      "200631c4aa93",
+      "32b3b1a71929",
+      "835edb57c930"
+     ]
+    },
+    {
+     "text": "Massoud Pezeshkian a démenti pendant l'appel. Il juge les accusations « dénuées de tout fondement ». Il assure que son pays n'a jamais cherché à mener de telles attaques et ne le fera pas.",
+     "sources": [
+      "0f5402e276be",
+      "d4fc70502e18",
+      "17ddc92f1b6c"
+     ]
+    },
+    {
+     "text": "La France n'est pas seule touchée. Début novembre, des incidents du même type ont été signalés dans au moins onze autres pays européens, et la Belgique a elle aussi évoqué une piste iranienne. L'Indépendant parle de neuf pays et précise que la presse spécialisée y voit plutôt la main de groupes prorusses.",
+     "sources": [
+      "852edce8816c",
+      "2fe0beada5b8",
+      "835edb57c930"
+     ]
+    },
+    {
+     "text": "Le président iranien s'en est aussi pris à Jean-Noël Barrot, selon La Croix. Il lui reproche des déclarations qui compliquent le dialogue. Dimanche, à Jérusalem, le ministre avait refusé toute levée des sanctions tant que l'Iran n'aurait pas renoncé à l'arme nucléaire.",
+     "sources": [
+      "32b3b1a71929"
+     ]
+    },
+    {
+     "text": "La discussion continue malgré tout. Emmanuel Macron veut poursuivre les négociations sur le Moyen-Orient. Il demande que les bateaux circulent librement dans le détroit d'Ormuz et que les inspections de l'AIEA, l'agence internationale de l'énergie atomique, reprennent en Iran.",
+     "sources": [
+      "17ddc92f1b6c",
+      "852edce8816c",
+      "2fe0beada5b8"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : quels actes précis visait Emmanuel Macron. Son message parle d'« actions hostiles » sans les nommer.",
+     "sources": [
+      "0f5402e276be",
+      "d4fc70502e18"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Macron_October_2026.jpg/1280px-Macron_October_2026.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Macron_October_2026.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Macron_October_2026.jpg/1280px-Macron_October_2026.jpg",
+     "nom": "Macron",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:Macron_October_2026.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.3
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Masoud_Pezeshkian_Moscow_2026.jpg/1280px-Masoud_Pezeshkian_Moscow_2026.jpg",
+     "nom": "Pezeshkian",
+     "auteur": "Autor: Sergey Bobylev/RIA Novosti",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_Moscow_2026.jpg",
+     "date": "2026-10-26",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 418,
+   "section": "institutions",
+   "reviewed_at": "2026-12-25T18:52:30+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 27.0,
+   "sources": [
+    {
+     "id": "0ec4d45e8dc7",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France",
+     "url": "https://www.cnews.fr/monde/2026-12-24/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de",
+     "published_at": "2026-12-24T13:57:07+00:00",
+     "snippet": "Emmanuel Macron a indiqué ce jeudi après-midi, dans un post sur X, avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France. Le président français hausse le ton face à Téhéran. Emmanuel Macron a demandé jeudi à son homologue iranien, Massoud Pezeshkian, de mettre fin aux «actions hostiles» visant la France. «Je lui ai fait part de notre condamnation la plus ferme des actions hostiles de l'Iran à l'encontre de la France, qui contreviennent aux règles les plus élémentaires des relations entre États et doivent impérativement cesser», a écrit le chef "
+    },
+    {
+     "id": "0f5402e276be",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Macron affirme avoir demandé au président iranien de cesser les «actions hostiles» contre la France, Téhéran réfute «fermement» ses accusations",
+     "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224",
+     "published_at": "2026-12-24T17:47:28+00:00",
+     "snippet": "Le chef de l’État a également, dit-il, «rappelé notre attachement à la poursuite des négociations, sous l’égide des médiateurs régionaux, afin de trouver une solution durable à la crise au Moyen-Orient»."
+    },
+    {
+     "id": "17ddc92f1b6c",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
+     "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-24T18:29:28+00:00",
+     "snippet": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz."
+    },
+    {
+     "id": "200631c4aa93",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
+     "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
+     "published_at": "2026-12-24T14:45:55+00:00",
+     "snippet": "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés."
+    },
+    {
+     "id": "2fe0beada5b8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Emmanuel Macron a demandé au président iranien de cesser les \"actions hostiles\" contre la France",
+     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france_AD-202612240372.html",
+     "published_at": "2026-12-24T18:55:08+00:00",
+     "snippet": "Sur X, le chef de l'État a déclaré ce jeudi 24 décembre avoir demandé au président iranien, Massoud Pezeshkian, de cesser \"les actions hostiles contre la France\", mais aussi avoir rappelé \"notre attachement à la poursuite des négociations (…) afin de trouver une solution durable à la crise au Moyen-Orient\"."
+    },
+    {
+     "id": "32b3b1a71929",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément",
+     "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224",
+     "published_at": "2026-12-24T18:44:15+00:00",
+     "snippet": "Emmanuel Macron a haussé le ton jeudi 24 décembre face à l’Iran, réclamant à son président Massoud Pezeshkian la cessation d’« actions hostiles ». Lequel a dit avoir rejeté « fermement les allégations » des autorités françaises."
+    },
+    {
+     "id": "835edb57c930",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Guerre au Moyen-Orient : Emmanuel Macron demande à l'Iran de cesser ses \"actions hostiles\" contre la France après les cyberattaques ayant visé des frigos de supermarché",
+     "url": "https://www.lindependant.fr/2026/12/24/guerre-au-moyen-orient-emmanuel-macron-demande-a-liran-de-cesser-ses-actions-hostiles-contre-la-france-apres-les-cyberattaques-ayant-vise-des-frigos-13718941.php",
+     "published_at": "2026-12-24T14:30:03+00:00",
+     "snippet": "Emmanuel Macron a sommé Massoud Pezeshkian de mettre fin aux actions hostiles de Téhéran contre la France, un échange qui survient après la cyberattaque d'octobre contre des supermarchés et qui a aussi abordé le..."
+    },
+    {
+     "id": "852edce8816c",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Emmanuel Macron dit avoir demandé au président iranien de cesser les « actions hostiles » contre la France",
+     "url": "https://www.leparisien.fr/politique/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france-24-12-2026-LKQQR4MX5VDQDHWJE44TINOZIE.php",
+     "published_at": "2026-12-24T19:36:39+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d4fc70502e18",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Macron demande à l'Iran de faire cesser les \"actions hostiles\" contre la France, Téhéran dément",
+     "url": "https://www.tf1info.fr/international/macron-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-2484640.html",
+     "published_at": "2026-12-24T14:44:39+00:00",
+     "snippet": "Le chef d'État français a demandé à mettre fin \"impérativement\" aux \"actions hostiles de l'Iran à l'encontre de la France\". En octobre, un groupe iranien avait mené une importante cyberattaque contre des centaines de réfrigérateurs de supermarchés. De son côté, le président iranien a de nouveau nié toute implication de son pays dans de tels agissements."
     }
    ]
   },
@@ -916,7 +1110,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.53,
+   "score": 12.52,
    "sources": [
     {
      "id": "0483af785a69",
