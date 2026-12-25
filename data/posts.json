@@ -1,6 +1,112 @@
 {
- "generated_at": "2026-12-25T17:00:06+00:00",
+ "generated_at": "2026-12-25T18:51:36+00:00",
  "posts": [
+  {
+   "headline": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
+   "chapo": "Le candidat des Républicains à la présidentielle l'a dit dans un entretien au Figaro publié mercredi 23 décembre. Il veut permettre des traditions comme les crèches de Noël dans l'espace public. Un porte-parole du Parti communiste juge l'idée ridicule.",
+   "points": [
+    {
+     "text": "Bruno Retailleau, président des Républicains et candidat, veut faire écrire dans la Constitution que la France est un pays de tradition judéo-chrétienne. La Constitution fixe les règles de fonctionnement du pays.",
+     "sources": [
+      "196bef4097c8",
+      "4643b79d4229"
+     ]
+    },
+    {
+     "text": "Le but est de permettre dans l'espace public des « initiatives culturelles, artistiques ou festives » de « caractère traditionnel », comme les crèches de Noël. Leur installation dans des mairies fait polémique depuis plusieurs années, rappelle La Croix.",
+     "sources": [
+      "5842a257c2e1"
+     ]
+    },
+    {
+     "text": "Il lie cette mesure à deux fractures qu'il dit vouloir réparer, l'une démocratique, l'autre culturelle. Il estime que « des minorités bruyantes imposent leurs choix à la majorité silencieuse » et accuse une « gauche woke ».",
+     "sources": [
+      "196bef4097c8"
+     ]
+    },
+    {
+     "text": "Les médias n'y voient pas la même chose. La Croix parle d'un vrai virage dans la conception de la laïcité. L'Humanité lui reproche de présenter la laïcité comme un héritage du christianisme, et d'aller « sur les terres de l'extrême droite ».",
+     "sources": [
+      "5842a257c2e1",
+      "ed70916fbea6"
+     ]
+    },
+    {
+     "text": "Guillaume Roubaud-Quashie, porte-parole du Parti communiste, a répondu sur BFMTV : « C'est ridicule ». Pour L'Humanité, la proposition est une « vieille rengaine de la droite ».",
+     "sources": [
+      "4643b79d4229",
+      "ed70916fbea6"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
+     "date": "2026-12-22",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 422,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-25T18:51:34+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.0,
+   "sources": [
+    {
+     "id": "196bef4097c8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
+     "published_at": "2026-12-23T17:00:00+00:00",
+     "snippet": "ENTRETIEN - Le président des Républicains, qui veut « inscrire nos racines judéo-chrétiennes dans la Constitution », juge urgent de réparer une double fracture, démocratique et culturelle, entretenue par une « gauche woke »."
+    },
+    {
+     "id": "4643b79d4229",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
+     "published_at": "2026-12-24T08:47:10+00:00",
+     "snippet": "Le président des Républicains et candidat à l'élection présidentielle de 2027, Bruno Retailleau, propose d'inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne"
+    },
+    {
+     "id": "5842a257c2e1",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
+     "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
+     "published_at": "2026-12-24T17:00:32+00:00",
+     "snippet": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël. Ce faisant, son programme présidentiel engage un vrai virage dans la conception de la laïcité."
+    },
+    {
+     "id": "ed70916fbea6",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
+     "url": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
+     "published_at": "2026-12-24T13:56:48+00:00",
+     "snippet": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme."
+    }
+   ]
+  },
   {
    "headline": "Budget 2027 : après la gauche et le Premier ministre, le RN saisit à son tour le Conseil constitutionnel",
    "chapo": "Le Conseil constitutionnel a annoncé mercredi 23 décembre avoir reçu le recours des députés RN. Il vise les budgets de l'État et de la Sécurité sociale, adoptés le 18 décembre. Le Conseil peut annuler certaines mesures avant leur entrée en vigueur.",
@@ -100,7 +206,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.59,
+   "score": 11.18,
    "sources": [
     {
      "id": "012e92401163",
@@ -279,7 +385,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.83,
+   "score": 14.32,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -480,7 +586,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.98,
+   "score": 12.53,
    "sources": [
     {
      "id": "0483af785a69",
@@ -674,7 +780,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.19,
+   "score": 9.84,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -856,7 +962,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.73,
+   "score": 9.39,
    "sources": [
     {
      "id": "3949638813b6",
@@ -1012,7 +1118,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.92,
+   "score": 10.65,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -1229,7 +1335,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.27,
+   "score": 9.03,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -1425,7 +1531,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.61,
+   "score": 7.42,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -1591,7 +1697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.29,
+   "score": 6.13,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -1749,7 +1855,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.29,
+   "score": 6.13,
    "sources": [
     {
      "id": "135f1d726bf6",
@@ -1912,7 +2018,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.75,
+   "score": 5.65,
    "sources": [
     {
      "id": "107003c67459",
@@ -2096,7 +2202,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.04,
+   "score": 4.94,
    "sources": [
     {
      "id": "2dec90d6a2a7",
@@ -2262,7 +2368,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.03,
+   "score": 4.94,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -2425,7 +2531,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.32,
+   "score": 4.24,
    "sources": [
     {
      "id": "3ec1c7d4dd17",
@@ -2590,7 +2696,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.32,
+   "score": 4.24,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -2742,7 +2848,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.86,
+   "score": 6.76,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -2952,7 +3058,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.86,
+   "score": 6.76,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -3163,7 +3269,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.66,
+   "score": 6.56,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -3366,7 +3472,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.25,
+   "score": 5.16,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -3550,7 +3656,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.24,
+   "score": 4.17,
    "sources": [
     {
      "id": "0f2db1a1379f",
