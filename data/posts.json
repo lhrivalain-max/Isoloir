@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:23:53+00:00",
+ "generated_at": "2026-12-26T16:24:19+00:00",
  "posts": [
   {
    "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
@@ -182,6 +182,158 @@
    ]
   },
   {
+   "headline": "David Lisnard recule dans deux baromètres des réseaux sociaux, derrière Mélenchon et Le Pen",
+   "chapo": "Le maire de Cannes passe de la première à la troisième place du baromètre de BFMTV et Backbone publié vendredi 25 décembre. L'agence Jin mesure aussi une baisse de près de dix points des contenus qui lui sont favorables.",
+   "points": [
+    {
+     "text": "David Lisnard obtient 21,6 sur 100 dans l'indice de BFMTV et Backbone. Jean-Luc Mélenchon est premier avec 29,9, Marine Le Pen deuxième avec 23,3. La semaine précédente, le candidat de Nouvelle Énergie les devançait tous les deux.",
+     "sources": [
+      "69bebe1cb55b"
+     ]
+    },
+    {
+     "text": "En une semaine, les mentions de son nom baissent de 47 %, les réactions à ses contenus de 52 % et les vues de 50 %. Backbone parle d'une visibilité dominée par les attaques et les critiques.",
+     "sources": [
+      "69bebe1cb55b"
+     ]
+    },
+    {
+     "text": "L'agence Jin a étudié la période du 8 au 22 décembre. 33,4 % des contenus en ligne qui parlent de lui sont favorables, contre 43,3 % quinze jours plus tôt. Début novembre, il dépassait 62 %.",
+     "sources": [
+      "5bdc54d3d630",
+      "60b4d46f88b7"
+     ]
+    },
+    {
+     "text": "Dominique de Villepin a la part la plus élevée de contenus favorables, avec 59,37 %. Marine Le Pen est à 55 %, Raphaël Glucksmann à 48 %, Gabriel Attal à 38,2 %. Jean-Luc Mélenchon est proche de 50 %.",
+     "sources": [
+      "5bdc54d3d630",
+      "60b4d46f88b7"
+     ]
+    },
+    {
+     "text": "Sur un point, David Lisnard fait mieux que tous les autres : il a gagné 39 000 abonnés en une semaine, selon BFMTV.",
+     "sources": [
+      "69bebe1cb55b"
+     ]
+    },
+    {
+     "text": "Ces notes ne mesurent pas les intentions de vote. Celle de Jin additionne le nombre d'abonnés, les publications, les interactions, les citations dans la presse et sur X, et la présence dans les réponses des assistants d'IA.",
+     "sources": [
+      "60b4d46f88b7"
+     ]
+    },
+    {
+     "text": "Dans le sondage Toluna Harris Interactive, il est entre 17 et 18 %. C'est un point de plus, après des hausses de cinq à six points. Jean-Luc Mélenchon est entre 18 et 19 %, Marine Le Pen entre 31 et 32 %. L'enquête date du 15 au 17 décembre, avant la fin de la période étudiée par Jin.",
+     "sources": [
+      "067b92b70df0",
+      "e333f7d134ae"
+     ]
+    },
+    {
+     "text": "Pour sa campagne en ligne, une équipe de sept personnes a créé une application qui recense les mentions du candidat dans les médias. Elle a aussi conçu un robot conversationnel pour ses militants, raconte Le Canard enchaîné.",
+     "sources": [
+      "f58cdc73d2f4"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Lisnard_-_2013.jpg/1280px-David_Lisnard_-_2013.jpg",
+    "source": "Frantogian (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard_-_2013.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "social_requested": "2026-12-26T16:24:12+00:00",
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Lisnard_-_2013.jpg/1280px-David_Lisnard_-_2013.jpg",
+     "nom": "Lisnard",
+     "auteur": "Frantogian",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_-_2013.jpg",
+     "date": "2013-10-16",
+     "focus_y": 0.3
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/M%C3%A9lenchon_2027_-_55263196110.jpg/1280px-M%C3%A9lenchon_2027_-_55263196110.jpg",
+     "nom": "Mélenchon",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55263196110.jpg",
+     "date": "2025-12-04",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 426,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-26T16:24:17+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.0,
+   "sources": [
+    {
+     "id": "067b92b70df0",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard se talonnent pour accéder au second tour, selon un nouveau sondage",
+     "url": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
+     "published_at": "2026-12-20T10:24:53+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "5bdc54d3d630",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
+     "published_at": "2026-12-25T18:00:33+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "60b4d46f88b7",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber",
+     "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-apres-avoir-affole-les-compteurs-sur-les-reseaux-sociaux-david-lisnard-voit-sa-dynamique-retomber-13719865.php",
+     "published_at": "2026-12-25T16:41:48+00:00",
+     "snippet": "Après plusieurs semaines de forte exposition sur les réseaux sociaux, David Lisnard montre des signes de ralentissement. Selon un baromètre de l'agence Jin, la part des contenus positifs associés au maire de Cannes a..."
+    },
+    {
+     "id": "69bebe1cb55b",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
+     "published_at": "2026-12-25T07:30:00+00:00",
+     "snippet": "Alors qu'il avait pris la tête de notre classement, établi en partenariat avec Backbone, le maire de Cannes retrouve la troisième place, derrière Jean-Luc Mélenchon et Marine Le Pen. Il est, cette semaine, le seul candidat à enregistrer une baisse notable."
+    },
+    {
+     "id": "e333f7d134ae",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
+     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-derriere-marine-le-pen-selon-un-sondage",
+     "published_at": "2026-12-21T12:00:00+00:00",
+     "snippet": "Dans la dernière enquête Toluna Harris Interactive pour M6, RTL et L’Express, Jean-Luc Mélenchon et David Lisnard sont presque à égalité. L’article Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage est apparu en premier sur Valeurs actuelles ."
+    },
+    {
+     "id": "f58cdc73d2f4",
+     "name": "Le Canard enchaîné",
+     "kind": "media",
+     "title": "Présidentielle 2027 L’IA sauve la mise de candidats fauchés",
+     "url": "https://www.lecanardenchaine.fr/technologie-sciences/55710-l-ia-sauve-la-mise-de-candidats-fauches",
+     "published_at": "2026-12-25T10:55:00+00:00",
+     "snippet": "A l’approche de l'élection, l’IA devient l’arme secrète des ambitieux en manque de moyens. De David Lisnard à Eric Zemmour, en passant par Gabriel Attal, chacun veut son robot de campagne pour cibler les électeurs indécis."
+    }
+   ]
+  },
+  {
    "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
    "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
    "points": [
@@ -280,7 +432,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.4,
+   "score": 17.39,
    "sources": [
     {
      "id": "064cd1906760",
@@ -785,7 +937,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.91,
+   "score": 7.9,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -1034,7 +1186,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.22,
+   "score": 10.21,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
