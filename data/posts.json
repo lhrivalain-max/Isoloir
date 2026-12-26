@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:25:20+00:00",
+ "generated_at": "2026-12-26T16:29:06+00:00",
  "posts": [
   {
    "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
@@ -97,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 31.0,
+   "score": 30.92,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -285,7 +285,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.99,
+   "score": 23.92,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -460,7 +460,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.39,
+   "score": 17.36,
    "sources": [
     {
      "id": "064cd1906760",
@@ -649,7 +649,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.99,
+   "score": 17.95,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -783,7 +783,6 @@
     "focus_y": 0.3,
     "focus_x": 0.5
    },
-   "social_requested": "2026-12-26T16:24:12+00:00",
    "libre": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Lisnard_-_2013.jpg/1280px-David_Lisnard_-_2013.jpg",
@@ -810,7 +809,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.99,
+   "score": 17.94,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -935,7 +934,6 @@
     "focus_y": 0.35,
     "focus_x": 0.5
    },
-   "social_requested": "2026-12-26T16:23:43+00:00",
    "libre": [
     {
      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bally_Bagayoko_en_2026.png/1280px-Bally_Bagayoko_en_2026.png",
@@ -953,7 +951,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.99,
+   "score": 11.96,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -1102,7 +1100,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.23,
+   "score": 14.21,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1282,7 +1280,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.64,
+   "score": 12.63,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -1450,7 +1448,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.9,
+   "score": 7.89,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -1565,7 +1563,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.32,
+   "score": 6.31,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -1699,7 +1697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.21,
+   "score": 10.2,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -1900,7 +1898,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.94,
+   "score": 8.93,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2093,7 +2091,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.98,
+   "score": 7.97,
    "sources": [
     {
      "id": "012e92401163",
@@ -2278,7 +2276,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.02,
+   "score": 7.01,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -2616,7 +2614,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.26,
+   "score": 8.25,
    "sources": [
     {
      "id": "1c7cc29366de",
