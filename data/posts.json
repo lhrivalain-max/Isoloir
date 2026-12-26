@@ -1,186 +1,6 @@
 {
- "generated_at": "2026-12-25T18:52:32+00:00",
+ "generated_at": "2026-12-26T09:03:47+00:00",
  "posts": [
-  {
-   "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
-   "chapo": "L'Élysée a annoncé mercredi 23 décembre que l'élection aurait lieu une semaine plus tôt que prévu. Les deux tours tomberont pendant les vacances de deux zones scolaires sur trois. La France insoumise (LFI) évalue le surcoût pour sa campagne entre 1,4 et 2 millions d'euros.",
-   "points": [
-    {
-     "text": "Le premier tour passe du 18 au 11 avril, le second du 2 mai au 25 avril. L'Élysée veut éviter un second tour au lendemain des défilés du 1er-Mai.",
-     "sources": [
-      "096d80ae6543",
-      "8313f0337ff6",
-      "d0322a75b374"
-     ]
-    },
-    {
-     "text": "Les zones A et C seront en vacances au premier tour, les zones A et B au second. Avec l'ancien calendrier, une seule zone l'aurait été le 2 mai.",
-     "sources": [
-      "9f9619b34042",
-      "4781d3b87aff"
-     ]
-    },
-    {
-     "text": "On ne peut pas voter sur son lieu de vacances : chaque électeur a un seul bureau de vote. En cas d'absence, il peut donner procuration à une autre personne, qui vote à sa place dans ce bureau. Celle-ci ne peut avoir qu'une procuration, rappelle BFMTV.",
-     "sources": [
-      "8313f0337ff6"
-     ]
-    },
-    {
-     "text": "Le sénateur centriste Hervé Marseille prépare une proposition de loi pour voter depuis son lieu de vacances. Il juge lui-même les délais trop courts pour cette élection. À la place, il demande le retour de la double procuration, permise pendant le Covid.",
-     "sources": [
-      "9f9619b34042",
-      "8313f0337ff6"
-     ]
-    },
-    {
-     "text": "Les échéances avancent aussi. Il faut s'inscrire sur les listes électorales au plus tard le 5 mars, sauf cas particuliers. Les candidats ont jusqu'à cette même date pour réunir leurs 500 parrainages d'élus, au lieu du 12 mars.",
-     "sources": [
-      "096d80ae6543",
-      "c5ad7e287f7a"
-     ]
-    },
-    {
-     "text": "Le député LFI Hadrien Clouet accuse le président de vouloir « limiter la participation aux élections ». Le HuffPost nuance le risque : au second tour des législatives de 2024, le premier jour des vacances d'été, la participation avait atteint 66,7 %. Le politologue Roland Cayrol s'attend à une influence « légère ».",
-     "sources": [
-      "4781d3b87aff",
-      "afe6b36a2d34"
-     ]
-    },
-    {
-     "text": "LFI dit avoir déjà imprimé 1,5 million d'affiches et 18 millions de tracts avec les anciennes dates, et devoir déplacer des meetings. Le parti demande de relever le plafond des dépenses, fixé à 16,8 millions d'euros par candidat au premier tour. Un porte-parole de Marine Le Pen souhaite que l'État prenne en charge les frais déjà engagés.",
-     "sources": [
-      "d0322a75b374",
-      "9f9619b34042"
-     ]
-    },
-    {
-     "text": "Des jeunes perdent leur vote, car ils auront 18 ans trop tard. 20 Minutes estime que 15 000 à 16 000 d'entre eux ne pourront pas voter du tout. À peu près autant ne pourront voter qu'au second tour.",
-     "sources": [
-      "6b8166a257db"
-     ]
-    },
-    {
-     "text": "Rien n'est encore publié au Journal officiel. Le décret qui convoque les électeurs doit paraître avant le 31 janvier. D'ici là, l'annonce n'a pas d'effet juridique, explique l'avocat Romain Ruiz sur BFMTV.",
-     "sources": [
-      "096d80ae6543",
-      "50d573825b78"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 8,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
-    "focus_y": 0.6,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
-     "date": "2022-04-24",
-     "focus_y": 0.6
-    }
-   ],
-   "id": 420,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:52:04+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 23.99,
-   "sources": [
-    {
-     "id": "096d80ae6543",
-     "name": "Dernières Nouvelles d'Alsace",
-     "kind": "media",
-     "title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
-     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
-     "published_at": "2026-12-24T07:45:00+00:00",
-     "snippet": "Les deux tours de l'élection présidentielle auront finalement lieu les 11 et 25 avril prochains. Convocation des électeurs, recueil des parrainages, inscription sur les listes électorales... voici tout ce que cela change pour la campagne électorale."
-    },
-    {
-     "id": "4781d3b87aff",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Avec un second tour pendant les vacances, l’abstention pèsera-t-elle sur le scrutin ?",
-     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-avec-un-second-tour-pendant-les-vacances-l-abstention-pesera-t-elle-sur-le-scrutin_377786.html",
-     "published_at": "2026-12-24T11:56:43+00:00",
-     "snippet": "Le second tour de la présidentielle se tiendra le 25 avril 2027, soit pendant les vacances scolaires des zones A et B."
-    },
-    {
-     "id": "50d573825b78",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Dates de l'élection présidentielle modifiées: \"Pour l'instant, cette annonce n'a pas d'effet juridique\", explique Romain Ruiz, avocat pénaliste",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-pour-l-instant-cette-annonce-n-a-pas-d-effet-juridique-explique-romain-ruiz-avocat-penaliste_VN-202612240423.html",
-     "published_at": "2026-12-24T16:18:19+00:00",
-     "snippet": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour."
-    },
-    {
-     "id": "6b8166a257db",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
-     "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-24T15:10:42+00:00",
-     "snippet": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour"
-    },
-    {
-     "id": "8313f0337ff6",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Changement des dates de la présidentielle: peut-on voter depuis son lieu de vacances?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/changement-des-dates-de-la-presidentielle-peut-on-voter-depuis-son-lieu-de-vacances_AV-202612240438.html",
-     "published_at": "2026-12-24T16:49:55+00:00",
-     "snippet": "Les nouvelles dates de l'élection présidentielle, les 11 et 25 avril, chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai. Certaines personnalités politiques s'inquiètent du risque d'abstention d'électeurs qui seraient alors partis en vacances."
-    },
-    {
-     "id": "9f9619b34042",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Présidentielle avancée : dépenses de campagne, vacances, procurations… les questions en suspens",
-     "url": "https://www.lopinion.fr/politique/presidentielle-avancee-depenses-de-campagne-vacances-procurations-les-questions-en-suspens",
-     "published_at": "2026-12-24T12:34:35+00:00",
-     "snippet": "A moins de quatre mois du scrutin, ce revirement de l’Elysée laisse en effet plusieurs dossiers stratégiques en suspens, impliquant les finances de campagne et le taux de participation"
-    },
-    {
-     "id": "afe6b36a2d34",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DÉCRYPTAGE. Présidentielle 2027 : quels candidats pourraient être avantagés par le changement de dates ?",
-     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-quels-candidats-pourraient-etre-avantages-par-le-changement-de-dates-13718652.php",
-     "published_at": "2026-12-25T10:31:02+00:00",
-     "snippet": "L'avancée des dates de l'élection présidentielle (11 et 25 avril) officialisée mercredi 23 décembre n'est pas sans conséquence. La question est désormais de savoir si cela peut profiter à l'un des candidats. Tentative..."
-    },
-    {
-     "id": "c5ad7e287f7a",
-     "name": "Le Club des juristes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé",
-     "url": "https://www.leclubdesjuristes.com/droit/presidentielle-2027-les-enjeux-juridiques-dun-scrutin-avance-19231/",
-     "published_at": "2026-12-24T13:42:45+00:00",
-     "snippet": "Le Président de la République a demandé, le 9 décembre, un nouvel examen des dates de l’élection présidentielle, annoncées par le gouvernement le 1er juillet pour les 18 avril et 2 mai 2027 . Selon un communiqué paru le 23 décembre, il a finalement « après une nouvelle consultation des forces politiques » décidé de retenir les dates des 11 avril et 25 avril 2027. Le même communiqué indique que le décret convoquant les électeurs « interviendra fin janvier 2027 » . The post Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé appeared first on Le Club des Juristes ."
-    },
-    {
-     "id": "d0322a75b374",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
-     "published_at": "2026-12-25T11:41:41+00:00",
-     "snippet": ""
-    }
-   ]
-  },
   {
    "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
    "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
@@ -280,7 +100,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 33.0,
+   "score": 20.74,
    "sources": [
     {
      "id": "064cd1906760",
@@ -380,6 +200,186 @@
      "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
      "published_at": "2026-12-25T06:01:58+00:00",
      "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
+    }
+   ]
+  },
+  {
+   "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
+   "chapo": "L'Élysée a annoncé mercredi 23 décembre que l'élection aurait lieu une semaine plus tôt que prévu. Les deux tours tomberont pendant les vacances de deux zones scolaires sur trois. La France insoumise (LFI) évalue le surcoût pour sa campagne entre 1,4 et 2 millions d'euros.",
+   "points": [
+    {
+     "text": "Le premier tour passe du 18 au 11 avril, le second du 2 mai au 25 avril. L'Élysée veut éviter un second tour au lendemain des défilés du 1er-Mai.",
+     "sources": [
+      "096d80ae6543",
+      "8313f0337ff6",
+      "d0322a75b374"
+     ]
+    },
+    {
+     "text": "Les zones A et C seront en vacances au premier tour, les zones A et B au second. Avec l'ancien calendrier, une seule zone l'aurait été le 2 mai.",
+     "sources": [
+      "9f9619b34042",
+      "4781d3b87aff"
+     ]
+    },
+    {
+     "text": "On ne peut pas voter sur son lieu de vacances : chaque électeur a un seul bureau de vote. En cas d'absence, il peut donner procuration à une autre personne, qui vote à sa place dans ce bureau. Celle-ci ne peut avoir qu'une procuration, rappelle BFMTV.",
+     "sources": [
+      "8313f0337ff6"
+     ]
+    },
+    {
+     "text": "Le sénateur centriste Hervé Marseille prépare une proposition de loi pour voter depuis son lieu de vacances. Il juge lui-même les délais trop courts pour cette élection. À la place, il demande le retour de la double procuration, permise pendant le Covid.",
+     "sources": [
+      "9f9619b34042",
+      "8313f0337ff6"
+     ]
+    },
+    {
+     "text": "Les échéances avancent aussi. Il faut s'inscrire sur les listes électorales au plus tard le 5 mars, sauf cas particuliers. Les candidats ont jusqu'à cette même date pour réunir leurs 500 parrainages d'élus, au lieu du 12 mars.",
+     "sources": [
+      "096d80ae6543",
+      "c5ad7e287f7a"
+     ]
+    },
+    {
+     "text": "Le député LFI Hadrien Clouet accuse le président de vouloir « limiter la participation aux élections ». Le HuffPost nuance le risque : au second tour des législatives de 2024, le premier jour des vacances d'été, la participation avait atteint 66,7 %. Le politologue Roland Cayrol s'attend à une influence « légère ».",
+     "sources": [
+      "4781d3b87aff",
+      "afe6b36a2d34"
+     ]
+    },
+    {
+     "text": "LFI dit avoir déjà imprimé 1,5 million d'affiches et 18 millions de tracts avec les anciennes dates, et devoir déplacer des meetings. Le parti demande de relever le plafond des dépenses, fixé à 16,8 millions d'euros par candidat au premier tour. Un porte-parole de Marine Le Pen souhaite que l'État prenne en charge les frais déjà engagés.",
+     "sources": [
+      "d0322a75b374",
+      "9f9619b34042"
+     ]
+    },
+    {
+     "text": "Des jeunes perdent leur vote, car ils auront 18 ans trop tard. 20 Minutes estime que 15 000 à 16 000 d'entre eux ne pourront pas voter du tout. À peu près autant ne pourront voter qu'au second tour.",
+     "sources": [
+      "6b8166a257db"
+     ]
+    },
+    {
+     "text": "Rien n'est encore publié au Journal officiel. Le décret qui convoque les électeurs doit paraître avant le 31 janvier. D'ici là, l'annonce n'a pas d'effet juridique, explique l'avocat Romain Ruiz sur BFMTV.",
+     "sources": [
+      "096d80ae6543",
+      "50d573825b78"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
+    "focus_y": 0.6,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
+     "date": "2022-04-24",
+     "focus_y": 0.6
+    }
+   ],
+   "id": 420,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-25T18:52:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.08,
+   "sources": [
+    {
+     "id": "096d80ae6543",
+     "name": "Dernières Nouvelles d'Alsace",
+     "kind": "media",
+     "title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
+     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
+     "published_at": "2026-12-24T07:45:00+00:00",
+     "snippet": "Les deux tours de l'élection présidentielle auront finalement lieu les 11 et 25 avril prochains. Convocation des électeurs, recueil des parrainages, inscription sur les listes électorales... voici tout ce que cela change pour la campagne électorale."
+    },
+    {
+     "id": "4781d3b87aff",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Avec un second tour pendant les vacances, l’abstention pèsera-t-elle sur le scrutin ?",
+     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-avec-un-second-tour-pendant-les-vacances-l-abstention-pesera-t-elle-sur-le-scrutin_377786.html",
+     "published_at": "2026-12-24T11:56:43+00:00",
+     "snippet": "Le second tour de la présidentielle se tiendra le 25 avril 2027, soit pendant les vacances scolaires des zones A et B."
+    },
+    {
+     "id": "50d573825b78",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Dates de l'élection présidentielle modifiées: \"Pour l'instant, cette annonce n'a pas d'effet juridique\", explique Romain Ruiz, avocat pénaliste",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-pour-l-instant-cette-annonce-n-a-pas-d-effet-juridique-explique-romain-ruiz-avocat-penaliste_VN-202612240423.html",
+     "published_at": "2026-12-24T16:18:19+00:00",
+     "snippet": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour."
+    },
+    {
+     "id": "6b8166a257db",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
+     "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-24T15:10:42+00:00",
+     "snippet": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour"
+    },
+    {
+     "id": "8313f0337ff6",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Changement des dates de la présidentielle: peut-on voter depuis son lieu de vacances?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/changement-des-dates-de-la-presidentielle-peut-on-voter-depuis-son-lieu-de-vacances_AV-202612240438.html",
+     "published_at": "2026-12-24T16:49:55+00:00",
+     "snippet": "Les nouvelles dates de l'élection présidentielle, les 11 et 25 avril, chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai. Certaines personnalités politiques s'inquiètent du risque d'abstention d'électeurs qui seraient alors partis en vacances."
+    },
+    {
+     "id": "9f9619b34042",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Présidentielle avancée : dépenses de campagne, vacances, procurations… les questions en suspens",
+     "url": "https://www.lopinion.fr/politique/presidentielle-avancee-depenses-de-campagne-vacances-procurations-les-questions-en-suspens",
+     "published_at": "2026-12-24T12:34:35+00:00",
+     "snippet": "A moins de quatre mois du scrutin, ce revirement de l’Elysée laisse en effet plusieurs dossiers stratégiques en suspens, impliquant les finances de campagne et le taux de participation"
+    },
+    {
+     "id": "afe6b36a2d34",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DÉCRYPTAGE. Présidentielle 2027 : quels candidats pourraient être avantagés par le changement de dates ?",
+     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-quels-candidats-pourraient-etre-avantages-par-le-changement-de-dates-13718652.php",
+     "published_at": "2026-12-25T10:31:02+00:00",
+     "snippet": "L'avancée des dates de l'élection présidentielle (11 et 25 avril) officialisée mercredi 23 décembre n'est pas sans conséquence. La question est désormais de savoir si cela peut profiter à l'un des candidats. Tentative..."
+    },
+    {
+     "id": "c5ad7e287f7a",
+     "name": "Le Club des juristes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé",
+     "url": "https://www.leclubdesjuristes.com/droit/presidentielle-2027-les-enjeux-juridiques-dun-scrutin-avance-19231/",
+     "published_at": "2026-12-24T13:42:45+00:00",
+     "snippet": "Le Président de la République a demandé, le 9 décembre, un nouvel examen des dates de l’élection présidentielle, annoncées par le gouvernement le 1er juillet pour les 18 avril et 2 mai 2027 . Selon un communiqué paru le 23 décembre, il a finalement « après une nouvelle consultation des forces politiques » décidé de retenir les dates des 11 avril et 25 avril 2027. Le même communiqué indique que le décret convoquant les électeurs « interviendra fin janvier 2027 » . The post Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé appeared first on Le Club des Juristes ."
+    },
+    {
+     "id": "d0322a75b374",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
+     "published_at": "2026-12-25T11:41:41+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -492,7 +492,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 27.0,
+   "score": 16.97,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -660,7 +660,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.99,
+   "score": 9.42,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -775,7 +775,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.99,
+   "score": 7.54,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -909,7 +909,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.31,
+   "score": 11.32,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -1110,7 +1110,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.52,
+   "score": 9.91,
    "sources": [
     {
      "id": "0483af785a69",
@@ -1303,7 +1303,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.18,
+   "score": 8.84,
    "sources": [
     {
      "id": "012e92401163",
@@ -1488,7 +1488,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.84,
+   "score": 7.78,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -1670,7 +1670,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.39,
+   "score": 7.43,
    "sources": [
     {
      "id": "3949638813b6",
@@ -1826,7 +1826,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.65,
+   "score": 8.94,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -2043,7 +2043,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.03,
+   "score": 7.59,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -2239,7 +2239,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.42,
+   "score": 6.23,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -2405,7 +2405,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.13,
+   "score": 5.15,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -2563,7 +2563,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.13,
+   "score": 5.15,
    "sources": [
     {
      "id": "135f1d726bf6",
@@ -2726,7 +2726,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.65,
+   "score": 4.96,
    "sources": [
     {
      "id": "107003c67459",
@@ -2910,7 +2910,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.94,
+   "score": 4.34,
    "sources": [
     {
      "id": "2dec90d6a2a7",
@@ -3076,7 +3076,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.94,
+   "score": 4.34,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -3239,7 +3239,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.24,
+   "score": 3.72,
    "sources": [
     {
      "id": "3ec1c7d4dd17",
@@ -3404,7 +3404,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.24,
+   "score": 3.72,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -3556,7 +3556,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.75,
+   "score": 6.04,
    "sources": [
     {
      "id": "0f39da2ae230",
@@ -3766,7 +3766,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.75,
+   "score": 6.04,
    "sources": [
     {
      "id": "1234f510bd66",
@@ -3977,7 +3977,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.56,
+   "score": 5.87,
    "sources": [
     {
      "id": "506ab4310d8c",
@@ -4180,7 +4180,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.16,
+   "score": 4.62,
    "sources": [
     {
      "id": "02eb1e603f6f",
@@ -4364,7 +4364,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.17,
+   "score": 3.73,
    "sources": [
     {
      "id": "0f2db1a1379f",
