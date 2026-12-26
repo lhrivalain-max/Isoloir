@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T16:25:11+00:00",
+ "generated_at": "2026-12-26T16:25:20+00:00",
  "posts": [
   {
    "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
@@ -74,21 +74,21 @@
     "outlets": 10
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
-    "source": "Port!mimi!able (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
-    "focus_y": 0.35,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg/1280px-Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
+    "source": "Lukasz Kobus / European Union, 2024 / EC - Audiovisual Servi (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
+    "focus_y": 0.3,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg/1280px-Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
      "nom": "",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.35
+     "auteur": "Lukasz Kobus / European Union, 2024 / EC - Audiovisual Servi",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
+     "date": "2024-01-31",
+     "focus_y": 0.3
     }
    ],
    "id": 423,
@@ -649,7 +649,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.0,
+   "score": 17.99,
    "sources": [
     {
      "id": "424b7a0be59b",
