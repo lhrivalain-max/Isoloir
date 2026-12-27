@@ -1,6 +1,159 @@
 {
- "generated_at": "2026-12-26T17:00:05+00:00",
+ "generated_at": "2026-12-27T09:01:25+00:00",
  "posts": [
+  {
+   "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
+   "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
+   "points": [
+    {
+     "text": "La plainte vise une injure publique et une provocation à la haine, en raison de l'origine et de la religion. L'Arcom, l'autorité qui surveille les télévisions, a aussi été saisie. Libération mentionne en plus le cyberharcèlement. Fadella Ouidef a 41 ans.",
+     "sources": [
+      "be5fd826f25f",
+      "78dc04f9b6ee"
+     ]
+    },
+    {
+     "text": "Pendant l'émission « 100 % Politique », on entend une insulte en arrière-plan. Les médias ne sont pas d'accord sur la possibilité d'identifier qui parle : selon Le Parisien, on ne le sait pas à l'image.",
+     "sources": [
+      "be5fd826f25f",
+      "78dc04f9b6ee"
+     ]
+    },
+    {
+     "text": "CNews réfute toute injure liée à l'origine ou à la religion. La chaîne évoque une erreur technique, un micro resté ouvert. L'émission n'est plus disponible en ligne.",
+     "sources": [
+      "be5fd826f25f"
+     ]
+    },
+    {
+     "text": "Fadella Ouidef dit recevoir depuis des menaces, des insultes et des appels à la haine sur Instagram et X. Elle a restreint l'accès à ses comptes.",
+     "sources": [
+      "be5fd826f25f"
+     ]
+    },
+    {
+     "text": "Le repas a été diffusé sur YouTube dans « Devine qui vient dîner ». Dans cette émission, des Français reçoivent un candidat à la présidentielle sans connaître son nom à l'avance.",
+     "sources": [
+      "93dc3c8d85de",
+      "eebd2c698bee",
+      "60f92d776931"
+     ]
+    },
+    {
+     "text": "À table, elle a interrogé Bruno Retailleau sur ses déclarations concernant l'Algérie. Il a répondu avoir « toujours séparé le peuple algérien, l'Algérie, du régime algérien ». Il a aussi redit vouloir interdire le voile à l'université.",
+     "sources": [
+      "93dc3c8d85de"
+     ]
+    },
+    {
+     "text": "L'émission n'avait pas précisé que Fadella Ouidef est conseillère d'arrondissement à Marseille, dans la majorité de gauche. David Pujadas dit l'avoir appris après le tournage et reconnaît un « défaut de transparence ».",
+     "sources": [
+      "424b7a0be59b",
+      "eb03c994a322"
+     ]
+    },
+    {
+     "text": "L'équipe de Bruno Retailleau affirme qu'elle ne savait rien de ses engagements au moment du tournage, selon Boulevard Voltaire.",
+     "sources": [
+      "eb03c994a322"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+     "date": "2026-12-22",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 424,
+   "section": "institutions",
+   "reviewed_at": "2026-12-26T16:24:55+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 10.64,
+   "sources": [
+    {
+     "id": "424b7a0be59b",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
+     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
+     "published_at": "2026-12-23T15:05:01+00:00",
+     "snippet": "Présentée comme une mère de famille marseillaise engagée à gauche dans l’émission «Devine qui vient dîner», Fadela Ouidef est également conseillère d’arrondissement. David Pujadas affirme l’avoir découvert après le tournage et reconnaît un « défaut de transparence »."
+    },
+    {
+     "id": "60f92d776931",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
+     "published_at": "2026-12-21T13:36:18+00:00",
+     "snippet": "Le président LR et candidat à la présidentielle Bruno Retailleau a partagé un repas avec une famille musulmane à Marseille. Il était l'invité de l'émission politique de David Pujadas \"Devine qui vient dîner\". Christophe Barbier, éditorialiste politique LCI, fait le point."
+    },
+    {
+     "id": "78dc04f9b6ee",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
+     "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
+     "published_at": "2026-12-26T13:24:13+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "93dc3c8d85de",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
+     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pas-lui-bruno-retailleau-invite-surprise-dune-famille-musulmane-a-marseille",
+     "published_at": "2026-12-20T12:00:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "be5fd826f25f",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
+     "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
+     "published_at": "2026-12-25T18:00:33+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "eb03c994a322",
+     "name": "Boulevard Voltaire",
+     "kind": "media",
+     "title": "Retailleau sur LCI : une élue de gauche derrière la mère de famille algérienne",
+     "url": "https://www.bvoltaire.fr/retailleau-sur-lci-une-elue-de-gauche-derriere-la-mere-de-famille-algerienne/",
+     "published_at": "2026-12-23T17:40:12+00:00",
+     "snippet": "Sur les écrans, les militants de gauche se présentent parfois sous les traits de simples citoyens..."
+    },
+    {
+     "id": "eebd2c698bee",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
+     "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-19T13:34:17+00:00",
+     "snippet": ""
+    }
+   ]
+  },
   {
    "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
    "chapo": "L'ancien président a partagé vendredi 25 décembre un clip inspiré du film « Retour vers le futur ». Il y remonte le temps pour sauver la France. Il n'a pas annoncé de candidature pour 2027.",
@@ -97,7 +250,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 30.27,
+   "score": 18.32,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -285,7 +438,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.42,
+   "score": 14.18,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -358,361 +511,6 @@
      "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-derriere-marine-le-pen-selon-un-sondage",
      "published_at": "2026-12-21T12:00:00+00:00",
      "snippet": "Dans la dernière enquête Toluna Harris Interactive pour M6, RTL et L’Express, Jean-Luc Mélenchon et David Lisnard sont presque à égalité. L’article Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage est apparu en premier sur Valeurs actuelles ."
-    }
-   ]
-  },
-  {
-   "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
-   "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
-   "points": [
-    {
-     "text": "Emmanuel Macron a annoncé l'accord sur X, en s'adressant à Valérie Paecht. Le médicament doit encore recevoir l'avis de la Haute Autorité de santé, qui évalue les traitements. L'Assurance maladie pourra ensuite le payer. Le président espère une arrivée « dès janvier ».",
-     "sources": [
-      "e1afa81cb9fb",
-      "aa44bd2476a1",
-      "884b24a0a621"
-     ]
-    },
-    {
-     "text": "Le Rasonque ne guérit pas, il prolonge la vie. Dans un essai, la moitié des malades traités ont vécu plus de 12,4 mois, contre 6,7 mois avec une chimiothérapie, selon TF1 Info. Capital parle, lui, de 13,2 mois en moyenne. C'est un comprimé à prendre chaque jour. Il s'adresse aux adultes déjà traités une première fois et dont le cancer s'est étendu à d'autres organes.",
-     "sources": [
-      "d4d5729b65cc",
-      "7dd6fa7c19e1",
-      "e75605b6e43c"
-     ]
-    },
-    {
-     "text": "Pourquoi cette attente ? En France, un médicament est d'abord évalué, puis son prix est négocié. Le laboratoire avait choisi cette voie classique et déposé son dossier le 20 novembre. Un « accès précoce » permet un remboursement immédiat à 100 %, mais seul le laboratoire peut le demander.",
-     "sources": [
-      "d4d5729b65cc",
-      "884b24a0a621",
-      "10808544ba1e"
-     ]
-    },
-    {
-     "text": "Le comprimé est déjà vendu en Allemagne, en Autriche et en Italie, et aux États-Unis depuis fin août. Le Leem, qui défend les laboratoires pharmaceutiques, affirme que 60 % des nouveaux médicaments sont accessibles et remboursables en France, contre 93 % en Allemagne.",
-     "sources": [
-      "7dd6fa7c19e1",
-      "76711dfe177d"
-     ]
-    },
-    {
-     "text": "Valérie Paecht, 65 ans, dirigeait les services de la métropole de Toulon. Sa pétition a dépassé 62 000 signatures. Celle de l'association Espoir Pancréas en compte plus de 70 000. Le 21 décembre, elle a porté plainte contre Sébastien Lecornu et la ministre de la Santé, Stéphanie Rist, pour « non-assistance à personne en péril ». Elle a saisi la Cour de justice de la République, la seule qui juge les ministres.",
-     "sources": [
-      "b8419b58dbe3",
-      "7dd6fa7c19e1",
-      "064cd1906760",
-      "d4d5729b65cc"
-     ]
-    },
-    {
-     "text": "Depuis l'annonce, elle dit retirer sa plainte. Elle raconte aussi que Jean-Louis Borloo lui a offert une première boîte, venue d'Allemagne.",
-     "sources": [
-      "064cd1906760",
-      "76711dfe177d"
-     ]
-    },
-    {
-     "text": "Le prix varie selon les médias. Capital et France 3 parlent de 40 000 euros par mois. La Croix, La Dépêche du Midi et RFI écrivent environ 40 000 dollars, soit 37 300 € selon La Croix, sans préciser pour quelle durée. Le nombre de malades concernés varie aussi : 3 000 pour France 3, entre 5 000 et 8 000 selon Le Parisien, cité par Capital. En 2023, 13 375 personnes sont mortes de ce cancer en France métropolitaine.",
-     "sources": [
-      "e75605b6e43c",
-      "76711dfe177d",
-      "aa44bd2476a1",
-      "884b24a0a621",
-      "b8419b58dbe3",
-      "10808544ba1e"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : la date exacte d'arrivée. La Haute Autorité de santé a avancé son évaluation au 30 décembre. Emmanuel Macron n'a pas précisé quelle procédure rapide serait utilisée.",
-     "sources": [
-      "884b24a0a621",
-      "f00ffcf063a1",
-      "7dd6fa7c19e1"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 419,
-   "section": "institutions",
-   "reviewed_at": "2026-12-25T18:52:21+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 17.17,
-   "sources": [
-    {
-     "id": "064cd1906760",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce \"l’engagement pour un accès accéléré\" au nouveau traitement Rasonque",
-     "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/toulon/cancer-du-pancreas-emmanuel-macron-annonce-l-engagement-pour-un-acces-accelere-au-nouveau-traitement-rasonque-6763393?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-24T16:24:19+00:00",
-     "snippet": "Emmanuel Macron annonce ce jeudi sur X avoir obtenu du laboratoire américain qui développe le daraxonrasib (Rasonque) un \"engagement pour un accès accéléré\" en France à ce médicament, qui allonge la durée de vie des patients atteints d'un cancer du pancréas."
-    },
-    {
-     "id": "10808544ba1e",
-     "name": "RFI",
-     "kind": "media",
-     "title": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
-     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
-     "published_at": "2026-12-25T10:15:43+00:00",
-     "snippet": "Très attendu par les patients atteints d'un cancer du pancréas métastatique, le Rasonque pourrait être disponible en France dès janvier. Emmanuel Macron a annoncé jeudi 24 décembre avoir obtenu du laboratoire américain Revolution Medicines un engagement pour accélérer l'accès à ce médicament, autorisé depuis la mi-novembre dans l'Union européenne."
-    },
-    {
-     "id": "76711dfe177d",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "\"C'est le plus beau cadeau de Noël\" : atteinte du cancer du pancréas, Valérie Paecht va pouvoir commencer un nouveau traitement enfin commercialisé en France",
-     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/jean-louis-borloo-m-a-offert-ma-premiere-boite-atteinte-du-cancer-du-pancreas-la-varoise-valerie-paecht-va-pouvoir-commencer-un-nouveau-traitement-enfin-commercialise-en-france-3471545.html",
-     "published_at": "2026-12-25T15:21:21+00:00",
-     "snippet": "Invitée du ICI 12/13 Provence-Alpes-Côte d'Azur, Valérie Paecht a \"respectueusement\" remercié le président de la République Emmanuel Macron, après l'annonce d'un accord entre la France et un laboratoire américain pour commercialiser un nouveau médicament déjà disponible dans d'autres pays européens."
-    },
-    {
-     "id": "7dd6fa7c19e1",
-     "name": "BFM Business",
-     "kind": "media",
-     "title": "Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
-     "url": "https://www.bfmtv.com/economie/entreprises/il-est-disponible-en-allemagne-et-en-italie-mais-pas-en-france-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_AD-202612240418.html",
-     "published_at": "2026-12-24T16:10:56+00:00",
-     "snippet": "Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, un accord trouvé avec le laboratoire Revolution Medicines pour \"un accès accéléré\" en France au Rasonque, ce nouveau traitement prometteur contre le cancer du pancréas."
-    },
-    {
-     "id": "884b24a0a621",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France",
-     "url": "https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224",
-     "published_at": "2026-12-24T17:42:31+00:00",
-     "snippet": "Sous pression de l’exécutif, le laboratoire américain Revolution Medicines s’est engagé jeudi 24 décembre à ouvrir un accès accéléré au Rasonque, un traitement innovant contre le cancer du pancréas, en France dès janvier."
-    },
-    {
-     "id": "aa44bd2476a1",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
-     "url": "https://www.cnews.fr/france/2026-12-24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au",
-     "published_at": "2026-12-24T17:17:11+00:00",
-     "snippet": "Emmanuel Macron a annoncé que le laboratoire américain Revolution Medicines qui fabrique le Rasonque (daraxonrasib), s'est engagé à «un accès accéléré» à ce nouveau traitement contre le cancer du pancréas, jusqu'ici indisponible en France. Enfin une victoire face au cancer du pancréas ? Les malades devraient rapidement avoir accès au Rasonque - sous réserve de l'avis de la Haute Autorité de santé -, fabriqué par le laboratoire américain Revolution Medicines, qui s'est engagé à proposer un «accès accéléré» au traitement, a annoncé le président de la République. «L’engagement du laboratoire vien"
-    },
-    {
-     "id": "b8419b58dbe3",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
-     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
-     "published_at": "2026-12-25T07:27:48+00:00",
-     "snippet": "Emmanuel Macron a annoncé, à la veille de Noël, un accord avec le laboratoire américain Revolution Medicines pour un accès accéléré en France au Rasonque, traitement contre le cancer du pancréas. Valérie Paecht, 65..."
-    },
-    {
-     "id": "d4d5729b65cc",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron promet \"un accès accéléré\" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht",
-     "url": "https://www.tf1info.fr/sante/cancer-du-pancreas-emmanuel-macron-promet-un-acces-accelere-au-rasonque-traitement-prometteur-au-c-ur-du-combat-de-valerie-paecht-2484644.html",
-     "published_at": "2026-12-24T16:10:57+00:00",
-     "snippet": "Atteinte d'une récidive d'un cancer du pancréas, Valérie Paecht se bat pour le Rasonque, traitement prometteur autorisé en Europe mais toujours pas commercialisé en France. Sa pétition a dépassé les 60.000 signatures. Emmanuel Macron dit, ce jeudi 24 décembre, avoir obtenu du laboratoire \"un accès accéléré\"."
-    },
-    {
-     "id": "e1afa81cb9fb",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-     "published_at": "2026-12-24T16:40:19+00:00",
-     "snippet": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
-    },
-    {
-     "id": "e75605b6e43c",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Un scandale sanitaire» : son traitement coûte 40 000 euros par mois, elle porte plainte contre Sébastien Lecornu",
-     "url": "https://www.capital.fr/economie-politique/un-scandale-sanitaire-son-traitement-coute-40-000-euros-par-mois-elle-porte-plainte-contre-sebastien-lecornu-1532871",
-     "published_at": "2026-12-24T06:06:14+00:00",
-     "snippet": "Une patiente âgée de 65 ans a décidé de déposer plainte contre Sébastien Lecornu et la ministre de la Santé devant la Cour de justice de la République. Elle reproche à la France de ne pas autoriser un traitement contre le cancer du pancréas, pourtant disponible en Europe."
-    },
-    {
-     "id": "f00ffcf063a1",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
-     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-25T06:01:58+00:00",
-     "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
-    }
-   ]
-  },
-  {
-   "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
-   "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
-   "points": [
-    {
-     "text": "La plainte vise une injure publique et une provocation à la haine, en raison de l'origine et de la religion. L'Arcom, l'autorité qui surveille les télévisions, a aussi été saisie. Libération mentionne en plus le cyberharcèlement. Fadella Ouidef a 41 ans.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "Pendant l'émission « 100 % Politique », on entend une insulte en arrière-plan. Les médias ne sont pas d'accord sur la possibilité d'identifier qui parle : selon Le Parisien, on ne le sait pas à l'image.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "CNews réfute toute injure liée à l'origine ou à la religion. La chaîne évoque une erreur technique, un micro resté ouvert. L'émission n'est plus disponible en ligne.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Fadella Ouidef dit recevoir depuis des menaces, des insultes et des appels à la haine sur Instagram et X. Elle a restreint l'accès à ses comptes.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Le repas a été diffusé sur YouTube dans « Devine qui vient dîner ». Dans cette émission, des Français reçoivent un candidat à la présidentielle sans connaître son nom à l'avance.",
-     "sources": [
-      "93dc3c8d85de",
-      "eebd2c698bee",
-      "60f92d776931"
-     ]
-    },
-    {
-     "text": "À table, elle a interrogé Bruno Retailleau sur ses déclarations concernant l'Algérie. Il a répondu avoir « toujours séparé le peuple algérien, l'Algérie, du régime algérien ». Il a aussi redit vouloir interdire le voile à l'université.",
-     "sources": [
-      "93dc3c8d85de"
-     ]
-    },
-    {
-     "text": "L'émission n'avait pas précisé que Fadella Ouidef est conseillère d'arrondissement à Marseille, dans la majorité de gauche. David Pujadas dit l'avoir appris après le tournage et reconnaît un « défaut de transparence ».",
-     "sources": [
-      "424b7a0be59b",
-      "eb03c994a322"
-     ]
-    },
-    {
-     "text": "L'équipe de Bruno Retailleau affirme qu'elle ne savait rien de ses engagements au moment du tournage, selon Boulevard Voltaire.",
-     "sources": [
-      "eb03c994a322"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "date": "2026-12-22",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 424,
-   "section": "institutions",
-   "reviewed_at": "2026-12-26T16:24:55+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 17.57,
-   "sources": [
-    {
-     "id": "424b7a0be59b",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
-     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
-     "published_at": "2026-12-23T15:05:01+00:00",
-     "snippet": "Présentée comme une mère de famille marseillaise engagée à gauche dans l’émission «Devine qui vient dîner», Fadela Ouidef est également conseillère d’arrondissement. David Pujadas affirme l’avoir découvert après le tournage et reconnaît un « défaut de transparence »."
-    },
-    {
-     "id": "60f92d776931",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
-     "published_at": "2026-12-21T13:36:18+00:00",
-     "snippet": "Le président LR et candidat à la présidentielle Bruno Retailleau a partagé un repas avec une famille musulmane à Marseille. Il était l'invité de l'émission politique de David Pujadas \"Devine qui vient dîner\". Christophe Barbier, éditorialiste politique LCI, fait le point."
-    },
-    {
-     "id": "78dc04f9b6ee",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
-     "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
-     "published_at": "2026-12-26T13:24:13+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "93dc3c8d85de",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pas-lui-bruno-retailleau-invite-surprise-dune-famille-musulmane-a-marseille",
-     "published_at": "2026-12-20T12:00:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "be5fd826f25f",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
-     "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
-     "published_at": "2026-12-25T18:00:33+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "eb03c994a322",
-     "name": "Boulevard Voltaire",
-     "kind": "media",
-     "title": "Retailleau sur LCI : une élue de gauche derrière la mère de famille algérienne",
-     "url": "https://www.bvoltaire.fr/retailleau-sur-lci-une-elue-de-gauche-derriere-la-mere-de-famille-algerienne/",
-     "published_at": "2026-12-23T17:40:12+00:00",
-     "snippet": "Sur les écrans, les militants de gauche se présentent parfois sous les traits de simples citoyens..."
-    },
-    {
-     "id": "eebd2c698bee",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
-     "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-19T13:34:17+00:00",
-     "snippet": ""
     }
    ]
   },
@@ -809,7 +607,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.56,
+   "score": 10.64,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -951,7 +749,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.71,
+   "score": 7.09,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -988,6 +786,208 @@
      "url": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
      "published_at": "2026-12-25T10:47:18+00:00",
      "snippet": "Le 17 décembre, l’édile à la tête d’une majorité LFI-PCF a notamment demandé à plusieurs reprises à l’élue Révolution permanente Elsa Marcel de couper son micro. «Je ne suis pas votre élève», a-t-elle rétorqué."
+    }
+   ]
+  },
+  {
+   "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
+   "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
+   "points": [
+    {
+     "text": "Emmanuel Macron a annoncé l'accord sur X, en s'adressant à Valérie Paecht. Le médicament doit encore recevoir l'avis de la Haute Autorité de santé, qui évalue les traitements. L'Assurance maladie pourra ensuite le payer. Le président espère une arrivée « dès janvier ».",
+     "sources": [
+      "e1afa81cb9fb",
+      "aa44bd2476a1",
+      "884b24a0a621"
+     ]
+    },
+    {
+     "text": "Le Rasonque ne guérit pas, il prolonge la vie. Dans un essai, la moitié des malades traités ont vécu plus de 12,4 mois, contre 6,7 mois avec une chimiothérapie, selon TF1 Info. Capital parle, lui, de 13,2 mois en moyenne. C'est un comprimé à prendre chaque jour. Il s'adresse aux adultes déjà traités une première fois et dont le cancer s'est étendu à d'autres organes.",
+     "sources": [
+      "d4d5729b65cc",
+      "7dd6fa7c19e1",
+      "e75605b6e43c"
+     ]
+    },
+    {
+     "text": "Pourquoi cette attente ? En France, un médicament est d'abord évalué, puis son prix est négocié. Le laboratoire avait choisi cette voie classique et déposé son dossier le 20 novembre. Un « accès précoce » permet un remboursement immédiat à 100 %, mais seul le laboratoire peut le demander.",
+     "sources": [
+      "d4d5729b65cc",
+      "884b24a0a621",
+      "10808544ba1e"
+     ]
+    },
+    {
+     "text": "Le comprimé est déjà vendu en Allemagne, en Autriche et en Italie, et aux États-Unis depuis fin août. Le Leem, qui défend les laboratoires pharmaceutiques, affirme que 60 % des nouveaux médicaments sont accessibles et remboursables en France, contre 93 % en Allemagne.",
+     "sources": [
+      "7dd6fa7c19e1",
+      "76711dfe177d"
+     ]
+    },
+    {
+     "text": "Valérie Paecht, 65 ans, dirigeait les services de la métropole de Toulon. Sa pétition a dépassé 62 000 signatures. Celle de l'association Espoir Pancréas en compte plus de 70 000. Le 21 décembre, elle a porté plainte contre Sébastien Lecornu et la ministre de la Santé, Stéphanie Rist, pour « non-assistance à personne en péril ». Elle a saisi la Cour de justice de la République, la seule qui juge les ministres.",
+     "sources": [
+      "b8419b58dbe3",
+      "7dd6fa7c19e1",
+      "064cd1906760",
+      "d4d5729b65cc"
+     ]
+    },
+    {
+     "text": "Depuis l'annonce, elle dit retirer sa plainte. Elle raconte aussi que Jean-Louis Borloo lui a offert une première boîte, venue d'Allemagne.",
+     "sources": [
+      "064cd1906760",
+      "76711dfe177d"
+     ]
+    },
+    {
+     "text": "Le prix varie selon les médias. Capital et France 3 parlent de 40 000 euros par mois. La Croix, La Dépêche du Midi et RFI écrivent environ 40 000 dollars, soit 37 300 € selon La Croix, sans préciser pour quelle durée. Le nombre de malades concernés varie aussi : 3 000 pour France 3, entre 5 000 et 8 000 selon Le Parisien, cité par Capital. En 2023, 13 375 personnes sont mortes de ce cancer en France métropolitaine.",
+     "sources": [
+      "e75605b6e43c",
+      "76711dfe177d",
+      "aa44bd2476a1",
+      "884b24a0a621",
+      "b8419b58dbe3",
+      "10808544ba1e"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : la date exacte d'arrivée. La Haute Autorité de santé a avancé son évaluation au 30 décembre. Emmanuel Macron n'a pas précisé quelle procédure rapide serait utilisée.",
+     "sources": [
+      "884b24a0a621",
+      "f00ffcf063a1",
+      "7dd6fa7c19e1"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
+    "source": "Sophie Hugon / European Council (Attribution)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
+     "nom": "",
+     "auteur": "Sophie Hugon / European Council",
+     "licence": "Attribution",
+     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
+     "date": "2026-10-16",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 419,
+   "section": "institutions",
+   "reviewed_at": "2026-12-25T18:52:21+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.74,
+   "sources": [
+    {
+     "id": "064cd1906760",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce \"l’engagement pour un accès accéléré\" au nouveau traitement Rasonque",
+     "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/toulon/cancer-du-pancreas-emmanuel-macron-annonce-l-engagement-pour-un-acces-accelere-au-nouveau-traitement-rasonque-6763393?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-24T16:24:19+00:00",
+     "snippet": "Emmanuel Macron annonce ce jeudi sur X avoir obtenu du laboratoire américain qui développe le daraxonrasib (Rasonque) un \"engagement pour un accès accéléré\" en France à ce médicament, qui allonge la durée de vie des patients atteints d'un cancer du pancréas."
+    },
+    {
+     "id": "10808544ba1e",
+     "name": "RFI",
+     "kind": "media",
+     "title": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
+     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
+     "published_at": "2026-12-25T10:15:43+00:00",
+     "snippet": "Très attendu par les patients atteints d'un cancer du pancréas métastatique, le Rasonque pourrait être disponible en France dès janvier. Emmanuel Macron a annoncé jeudi 24 décembre avoir obtenu du laboratoire américain Revolution Medicines un engagement pour accélérer l'accès à ce médicament, autorisé depuis la mi-novembre dans l'Union européenne."
+    },
+    {
+     "id": "76711dfe177d",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"C'est le plus beau cadeau de Noël\" : atteinte du cancer du pancréas, Valérie Paecht va pouvoir commencer un nouveau traitement enfin commercialisé en France",
+     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/jean-louis-borloo-m-a-offert-ma-premiere-boite-atteinte-du-cancer-du-pancreas-la-varoise-valerie-paecht-va-pouvoir-commencer-un-nouveau-traitement-enfin-commercialise-en-france-3471545.html",
+     "published_at": "2026-12-25T15:21:21+00:00",
+     "snippet": "Invitée du ICI 12/13 Provence-Alpes-Côte d'Azur, Valérie Paecht a \"respectueusement\" remercié le président de la République Emmanuel Macron, après l'annonce d'un accord entre la France et un laboratoire américain pour commercialiser un nouveau médicament déjà disponible dans d'autres pays européens."
+    },
+    {
+     "id": "7dd6fa7c19e1",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
+     "url": "https://www.bfmtv.com/economie/entreprises/il-est-disponible-en-allemagne-et-en-italie-mais-pas-en-france-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_AD-202612240418.html",
+     "published_at": "2026-12-24T16:10:56+00:00",
+     "snippet": "Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, un accord trouvé avec le laboratoire Revolution Medicines pour \"un accès accéléré\" en France au Rasonque, ce nouveau traitement prometteur contre le cancer du pancréas."
+    },
+    {
+     "id": "884b24a0a621",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France",
+     "url": "https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224",
+     "published_at": "2026-12-24T17:42:31+00:00",
+     "snippet": "Sous pression de l’exécutif, le laboratoire américain Revolution Medicines s’est engagé jeudi 24 décembre à ouvrir un accès accéléré au Rasonque, un traitement innovant contre le cancer du pancréas, en France dès janvier."
+    },
+    {
+     "id": "aa44bd2476a1",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://www.cnews.fr/france/2026-12-24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au",
+     "published_at": "2026-12-24T17:17:11+00:00",
+     "snippet": "Emmanuel Macron a annoncé que le laboratoire américain Revolution Medicines qui fabrique le Rasonque (daraxonrasib), s'est engagé à «un accès accéléré» à ce nouveau traitement contre le cancer du pancréas, jusqu'ici indisponible en France. Enfin une victoire face au cancer du pancréas ? Les malades devraient rapidement avoir accès au Rasonque - sous réserve de l'avis de la Haute Autorité de santé -, fabriqué par le laboratoire américain Revolution Medicines, qui s'est engagé à proposer un «accès accéléré» au traitement, a annoncé le président de la République. «L’engagement du laboratoire vien"
+    },
+    {
+     "id": "b8419b58dbe3",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
+     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
+     "published_at": "2026-12-25T07:27:48+00:00",
+     "snippet": "Emmanuel Macron a annoncé, à la veille de Noël, un accord avec le laboratoire américain Revolution Medicines pour un accès accéléré en France au Rasonque, traitement contre le cancer du pancréas. Valérie Paecht, 65..."
+    },
+    {
+     "id": "d4d5729b65cc",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron promet \"un accès accéléré\" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht",
+     "url": "https://www.tf1info.fr/sante/cancer-du-pancreas-emmanuel-macron-promet-un-acces-accelere-au-rasonque-traitement-prometteur-au-c-ur-du-combat-de-valerie-paecht-2484644.html",
+     "published_at": "2026-12-24T16:10:57+00:00",
+     "snippet": "Atteinte d'une récidive d'un cancer du pancréas, Valérie Paecht se bat pour le Rasonque, traitement prometteur autorisé en Europe mais toujours pas commercialisé en France. Sa pétition a dépassé les 60.000 signatures. Emmanuel Macron dit, ce jeudi 24 décembre, avoir obtenu du laboratoire \"un accès accéléré\"."
+    },
+    {
+     "id": "e1afa81cb9fb",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
+     "published_at": "2026-12-24T16:40:19+00:00",
+     "snippet": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
+    },
+    {
+     "id": "e75605b6e43c",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Un scandale sanitaire» : son traitement coûte 40 000 euros par mois, elle porte plainte contre Sébastien Lecornu",
+     "url": "https://www.capital.fr/economie-politique/un-scandale-sanitaire-son-traitement-coute-40-000-euros-par-mois-elle-porte-plainte-contre-sebastien-lecornu-1532871",
+     "published_at": "2026-12-24T06:06:14+00:00",
+     "snippet": "Une patiente âgée de 65 ans a décidé de déposer plainte contre Sébastien Lecornu et la ministre de la Santé devant la Cour de justice de la République. Elle reproche à la France de ne pas autoriser un traitement contre le cancer du pancréas, pourtant disponible en Europe."
+    },
+    {
+     "id": "f00ffcf063a1",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
+     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-25T06:01:58+00:00",
+     "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
     }
    ]
   },
@@ -1100,7 +1100,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.05,
+   "score": 10.43,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1280,7 +1280,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.49,
+   "score": 9.27,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -1448,7 +1448,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.8,
+   "score": 5.79,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -1563,7 +1563,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.24,
+   "score": 4.63,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -1697,7 +1697,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.13,
+   "score": 8.37,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -1898,7 +1898,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.87,
+   "score": 7.32,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2091,7 +2091,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.92,
+   "score": 6.54,
    "sources": [
     {
      "id": "012e92401163",
@@ -2276,7 +2276,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.97,
+   "score": 5.75,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -2458,7 +2458,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.65,
+   "score": 5.49,
    "sources": [
     {
      "id": "3949638813b6",
@@ -2614,7 +2614,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.21,
+   "score": 7.04,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -2831,7 +2831,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.96,
+   "score": 5.97,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -3027,7 +3027,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.72,
+   "score": 4.9,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -3193,7 +3193,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.72,
+   "score": 4.05,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -3351,7 +3351,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.72,
+   "score": 4.05,
    "sources": [
     {
      "id": "135f1d726bf6",
@@ -3514,7 +3514,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.64,
+   "score": 4.11,
    "sources": [
     {
      "id": "107003c67459",
@@ -3698,7 +3698,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.06,
+   "score": 3.6,
    "sources": [
     {
      "id": "2dec90d6a2a7",
@@ -3864,7 +3864,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.06,
+   "score": 3.6,
    "sources": [
     {
      "id": "082c23ff883b",
@@ -4027,7 +4027,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.48,
+   "score": 3.08,
    "sources": [
     {
      "id": "3ec1c7d4dd17",
@@ -4192,7 +4192,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.48,
+   "score": 3.08,
    "sources": [
     {
      "id": "18dca3cdb01d",
@@ -4247,975 +4247,6 @@
      "url": "https://www.europe1.fr/politique/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-1262696?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
      "published_at": "2026-12-22T09:16:00+00:00",
      "snippet": "L'ancien ministre des Finances Bruno Le Maire ne sera finalement pas candidat à la présidentielle et s'est félicité mardi de la candidature de David Lisnard dont il partage le diagnostic. L'ancien ministre des Finances Bruno Le Maire ne sera finalement pas candidat à la présidentielle et s'est félicité mardi de la candidature de David Lisnard dont il partage le diagnostic qu'il faut \"changer de modèle\", tout en formulant des critiques. \"Je ne suis pas candidat, je ne veux pas ajouter de la confusion à la confusion\", déclare dans le Figaro celui qui a dirigé Bercy pendant les sept premières ann"
-    }
-   ]
-  },
-  {
-   "headline": "Dates de la présidentielle : Macron va choisir entre un second tour le 25 avril ou le 2 mai",
-   "chapo": "La décision « sera prise dans les jours qui viennent », a annoncé dimanche 20 décembre le ministre de l'Intérieur, Laurent Nuñez. Le second tour est prévu le 2 mai 2027, au lendemain du 1er-Mai. La plupart des candidats demandent de voter une semaine plus tôt.",
-   "points": [
-    {
-     "text": "Laurent Nuñez a reçu les partis mardi 15 décembre, à la demande d'Emmanuel Macron. Il lui a ensuite transmis leurs réponses. Selon le ministre, une majorité demande d'avancer le vote. C'est le président qui tranche.",
-     "sources": [
-      "0f39da2ae230",
-      "118576b75c5b",
-      "cf6fe274a204"
-     ]
-    },
-    {
-     "text": "Il n'y a que deux calendriers possibles : les 18 avril et 2 mai, prévus aujourd'hui, ou les 11 et 25 avril. La Constitution impose de voter entre 20 et 35 jours avant la fin du mandat du président en place.",
-     "sources": [
-      "db5832e6d5d8",
-      "85c2774b9c9b"
-     ]
-    },
-    {
-     "text": "Le 2 mai pose problème parce qu'il suit les défilés du 1er-Mai. Des candidats craignent des violences, après les pillages du 17 octobre. Avec le décalage horaire, certains territoires d'outre-mer voteraient même le samedi 1er mai.",
-     "sources": [
-      "ce2c2e522d5b",
-      "db5832e6d5d8"
-     ]
-    },
-    {
-     "text": "Marine Le Pen, Bruno Retailleau, Édouard Philippe, Gabriel Attal, David Lisnard et Raphaël Glucksmann veulent changer de date. Bruno Retailleau a même saisi le Conseil constitutionnel. La CFDT est du même avis.",
-     "sources": [
-      "4c8877971735",
-      "ce2c2e522d5b",
-      "4e5b73465b8e"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon et le communiste Fabien Roussel veulent garder le 2 mai, comme François Asselineau et Nicolas Dupont-Aignan. La France insoumise (LFI) dit qu'elle devrait refaire son matériel de campagne. « Qui a peur du 1er mai ? », demande Sophie Binet, de la CGT.",
-     "sources": [
-      "db5832e6d5d8",
-      "ce2c2e522d5b",
-      "4c8877971735"
-     ]
-    },
-    {
-     "text": "Le 25 avril a aussi un défaut : deux zones scolaires sur trois seraient en vacances, contre une seule le 2 mai. Le gouvernement craint que davantage d'électeurs ne votent pas.",
-     "sources": [
-      "2f33a6ab7b3a",
-      "54ea9a1ef484",
-      "ce2c2e522d5b"
-     ]
-    },
-    {
-     "text": "Autre difficulté : l'élu attendrait 19 jours avant d'entrer à l'Élysée, le 14 mai. Laurent Nuñez affirme que ce délai n'a jamais dépassé dix jours lors des trois derniers scrutins. L'Indépendant conteste ce calcul : en 2022, il y avait eu 20 jours entre le second tour et le nouveau mandat.",
-     "sources": [
-      "54ea9a1ef484",
-      "88af2547df82"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : le jour de l'annonce. Le décret qui fixe la date doit paraître dix semaines avant le premier tour. Emmanuel Macron a donc jusqu'à fin janvier, selon BFMTV, ou début février au plus tard, selon L'Indépendant.",
-     "sources": [
-      "54ea9a1ef484",
-      "7a25b8aaafd8",
-      "db5832e6d5d8"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/EuCo_October_2026_Macron_national_briefing_03.jpg/1280px-EuCo_October_2026_Macron_national_briefing_03.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_03.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 398,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:04:01+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.71,
-   "sources": [
-    {
-     "id": "0f39da2ae230",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : la décision sur les dates du scrutin « sera prise dans les jours qui viennent », selon Laurent Nuñez",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/20/presidentielle-2027-la-decision-sur-les-dates-du-scrutin-sera-prise-dans-les-jours-qui-viennent-selon-laurent-nunez_6823751_823448.html",
-     "published_at": "2026-12-20T14:07:55+00:00",
-     "snippet": "Le ministre de l’intérieur a reçu les formations politiques, mardi, pour discuter du calendrier de l’élection présidentielle de 2027. Plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril, pour éviter un deuxième tour au lendemain du 1ᵉʳ-Mai."
-    },
-    {
-     "id": "118576b75c5b",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Dates de la présidentielle : «La décision sera prise dans les jours qui viennent», affirme Laurent Nuñez",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/modalites/dates-de-la-presidentielle-la-decision-sera-prise-dans-les-jours-qui-viennent-affirme-laurent-nunez-20261220",
-     "published_at": "2026-12-20T13:36:53+00:00",
-     "snippet": "Le ministre de l’Intérieur a reçu mardi les formations politiques pour discuter du calendrier de l’élection présidentielle."
-    },
-    {
-     "id": "2f33a6ab7b3a",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Dates de la présidentielle : le casse-tête pourrait être résolu «dans les jours qui viennent», selon Laurent Nuñez",
-     "url": "https://www.cnews.fr/france/2026-12-20/dates-de-la-presidentielle-le-casse-tete-pourrait-etre-resolu-dans-les-jours-qui",
-     "published_at": "2026-12-20T15:19:21+00:00",
-     "snippet": "Le gouvernement réfléchit actuellement à déplacer les dates de la présidentielle, qui coïncident avec celles des vacances scolaires et sont rapprochées du 1er mai, journée chômée à la connotation politique. La décision sera prise dans les prochains jours. Le calendrier de l'élection présidentielle donne du fil à retordre. Le premier tour des élections est prévu le 18 avril et le second le 2 mai, soit en pleine période des vacances scolaires. La seconde date est également très rapprochée de la fête du travail, jour chômé à la connotation politique. Face aux nombreuses critiques, le gouvernement"
-    },
-    {
-     "id": "4c8877971735",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 25 avril ou 2 mai ? La date du second tour toujours en suspens",
-     "url": "https://www.humanite.fr/politique/election-presidentielle/presidentielle-2027-25-avril-ou-2-mai-la-date-du-second-tour-toujours-en-suspens",
-     "published_at": "2026-12-15T17:58:17+00:00",
-     "snippet": "Les dates de l’élection présidentielle sont toujours en débat, le ministre de l’Intérieur reçoit pour la seconde fois les partis politiques sur le sujet ce mardi 15 décembre."
-    },
-    {
-     "id": "4e5b73465b8e",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Dates de l’élection présidentielle : une majorité de candidats veut avancer le scrutin, pas LFI",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/dates-de-l-election-presidentielle-une-majorite-de-candidats-veut-avancer-le-scrutin-mais-pas-lfi-20261215",
-     "published_at": "2026-12-16T15:57:52+00:00",
-     "snippet": "DÉCRYPTAGE - Laurent Nuñez mène ce mardi en fin d’après-midi une «consultation» des partis politiques au sujet du calendrier. La plupart des prétendants à l’Élysée ne souhaitent pas que le second tour se tienne le 2 mai, lendemain du très politique défilé du 1er mai."
-    },
-    {
-     "id": "54ea9a1ef484",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 11 et 25 avril ou 18 avril et 2 mai, Emmanuel Macron tranchera sur les dates de l'élection \"dans les jours qui viennent\"",
-     "url": "https://www.lindependant.fr/2026/12/20/presidentielle-2027-11-et-25-avril-ou-18-avril-et-2-mai-emmanuel-macron-tranchera-sur-les-dates-de-lelection-dans-les-jours-qui-viennent-13713161.php",
-     "published_at": "2026-12-20T15:31:15+00:00",
-     "snippet": "Le ministre de l'Intérieur Laurent Nuñez annonce que la date de la présidentielle d'avril 2027 sera fixée \"dans les jours qui viennent\". Deux calendriers restent en lice, 18 avril et 2 mai ou 11 et 25 avril, et..."
-    },
-    {
-     "id": "7a25b8aaafd8",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : une décision sur la date du scrutin « sera prise dans les jours qui viennent », promet Laurent Nuñez",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-une-decision-sur-la-date-du-scrutin-sera-prise-dans-les-jours-qui-viennent-promet-laurent-nunez-20-12-2026-VWQZILFK65AMXKQ42QG3P2QQSY.php",
-     "published_at": "2026-12-20T17:52:15+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "85c2774b9c9b",
-     "name": "Centre Presse Aveyron",
-     "kind": "media",
-     "title": "Présidentielle 2027 : les discussions concernant un changement de dates sont en cours, la décision sera bientôt annoncée",
-     "url": "https://www.centrepresseaveyron.fr/2026/12/21/presidentielle-2027-les-discussions-concernant-un-changement-de-dates-sont-en-cours-la-decision-sera-bientot-annoncee-13714060.php",
-     "published_at": "2026-12-21T09:23:25+00:00",
-     "snippet": "Le ministre de l’Intérieur, Laurent Nuñez, s’est exprimé, dimanche 20 décembre 2026, au sujet des dates qui vont animer la prochaine présidentielle. Vont-elles être avancées ?"
-    },
-    {
-     "id": "88af2547df82",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Présidentielle 2027 : à quelles dates l'élection aura-t-elle lieu ? La décision prise \"dans les jours qui viennent\"",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-a-quelles-dates-l-election-aura-t-elle-lieu-la-decision-prise-dans-les-jours-qui-viennent-2483775.html",
-     "published_at": "2026-12-20T16:29:19+00:00",
-     "snippet": "Les dates de l'élection présidentielle 2027, dont le dossier vient d'être rouvert, s'apprêtent à être fixées. Le président de la République Emmanuel Macron va prendre sa décision \"dans les jours qui viennent\", a annoncé le ministre de l'Intérieur Laurent Nuñez."
-    },
-    {
-     "id": "ce2c2e522d5b",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "« Il faut choisir au plus vite » : les candidats pressent l’exécutif de fixer les dates de la présidentielle",
-     "url": "https://www.lopinion.fr/politique/il-faut-choisir-au-plus-vite-les-candidats-pressent-lexecutif-de-fixer-les-dates-de-la-presidentielle",
-     "published_at": "2026-12-15T18:48:41+00:00",
-     "snippet": "L’écrasante majorité des candidats à l’élection présidentielle a plaidé mardi auprès de Laurent Nuñez pour décaler les dates du scrutin. La décision finale peut être prise jusqu’à la fin du mois de janvier."
-    },
-    {
-     "id": "cf6fe274a204",
-     "name": "Marianne",
-     "kind": "media",
-     "title": "Les dates de la présidentielle seront connues \"dans les jours qui viennent\", révèle Laurent Nuñez",
-     "url": "https://www.marianne.net/politique/les-dates-de-la-presidentielle-seront-connues-dans-les-jours-qui-viennent-revele-laurent-nunez#utm_source=RSS-MARIANNE&utm_medium=Flux-Rss&utm_campaign=RSS_general",
-     "published_at": "2026-12-20T15:18:11+00:00",
-     "snippet": "Le premier tour est prévu le 18 avril et le second tour le 2 mai, au lendemain des défilés très politiques du 1er-Mai. Mais plusieurs candidats souhaitent avancer les dates du scrutin aux 11 et 25 avril."
-    },
-    {
-     "id": "db5832e6d5d8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Voter pour le second tour de l'élection présidentielle le 25 avril au lieu du 2 mai: qui est pour et qui est contre parmi les candidats?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/voter-pour-le-second-tour-de-l-election-presidentielle-le-18-avril-au-lieu-du-2-mai-qui-est-pour-et-qui-est-contre-parmi-les-candidats_AN-202612210541.html",
-     "published_at": "2026-12-21T17:01:42+00:00",
-     "snippet": "Une partie des candidats à la présidentielle s'inquiètent d'un second tour le 2 mai, au lendemain d'éventuels débordements liés au 1er-Mai. Seuls Jean-Luc Mélenchon et Fabien Roussel y sont favorables. Mais, entre le calendrier des vacances scolaires et le délai entre l'élection du nouveau président et le départ d'Emmanuel Macron, un second tour au 25 avril pose également question."
-    }
-   ]
-  },
-  {
-   "headline": "Macron au Liban pour son dernier Noël avec les soldats français, avant le départ des Casques bleus",
-   "chapo": "Emmanuel Macron est arrivé lundi 21 décembre au Liban, pour deux jours. Il fête Noël avec les 700 Casques bleus français, des soldats de l'ONU chargés du maintien de la paix. Leur force doit commencer à se retirer, alors que le Hezbollah refuse de rendre ses armes.",
-   "points": [
-    {
-     "text": "Le président s'est rendu sur la base de Deir Kifa, dans le sud du pays. En veste de treillis, il a suivi des exercices et est monté dans un blindé. Il devait dîner avec les soldats lundi soir. Il passe un Noël avec des troupes chaque année depuis 2017 ; c'est le dernier de son mandat.",
-     "sources": [
-      "5ef33805294f",
-      "c78ff8b7dcc6",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "La Force intérimaire des Nations unies au Liban (Finul) est déployée depuis 1978 pour surveiller les hostilités avec Israël. Elle compte environ 7 500 membres, venus de près de 50 pays. 39 Casques bleus français y ont perdu la vie, dont deux en avril.",
-     "sources": [
-      "f9f8f49b27e2",
-      "5ef33805294f"
-     ]
-    },
-    {
-     "text": "Son mandat se termine le 31 décembre. Les États-Unis et Israël voulaient son départ. Vendredi, l'ONU l'a autorisée à poursuivre certaines missions jusqu'à fin 2027, pendant son retrait. La France défendait cette solution.",
-     "sources": [
-      "f9f8f49b27e2",
-      "ca9579085fa3",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Israël reproche à la Finul de ne pas avoir désarmé le Hezbollah, un mouvement libanais pro-iranien. « Pour nous, la Finul est complice du Hezbollah », a déclaré le ministre israélien de la Défense, Avigdor Liberman.",
-     "sources": [
-      "c78ff8b7dcc6"
-     ]
-    },
-    {
-     "text": "Le Hezbollah, à la fois parti et groupe armé, manifeste depuis le 1er décembre contre son désarmement. Dimanche, il a réuni environ 200 000 personnes à Beyrouth, au moins 150 000 selon franceinfo. Un de ses partisans a été tué par des tirs après le rassemblement.",
-     "sources": [
-      "c3003a542c07",
-      "26b8cf6de3ea",
-      "ca9579085fa3"
-     ]
-    },
-    {
-     "text": "En mars, le Hezbollah a attaqué Israël pour soutenir l'Iran. Les frappes israéliennes ont fait plus de 4 300 morts au Liban, et l'armée israélienne occupe une partie du sud. Un accord signé en juin prévoit son retrait si le Hezbollah est désarmé. Il n'avance pas.",
-     "sources": [
-      "1fad7a71f606",
-      "1234f510bd66"
-     ]
-    },
-    {
-     "text": "L'Élysée voit dans ce voyage un symbole de l'engagement français, rapporte CNews. L'Humanité juge au contraire qu'Emmanuel Macron « n'a jamais réussi à s'imposer comme un véritable acteur » au Liban, malgré la priorité donnée au pays depuis 2017.",
-     "sources": [
-      "785aaa28428d",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Mardi, il doit rendre hommage aux soldats français morts au Liban et rencontrer des maires de villages voisins. Il sera ensuite reçu à Beyrouth par le président libanais, Joseph Aoun.",
-     "sources": [
-      "7b1031afac4c",
-      "8a7a475a6b19"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : qui prendra le relais des Casques bleus. L'ONU doit en discuter fin mars. Les États-Unis proposent un groupe de vérificateurs aux missions plus limitées. Les Européens défendent une coalition militaire, dont le financement reste à définir.",
-     "sources": [
-      "1234f510bd66",
-      "27800b85a8b7"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/EuCo_October_2026_Macron_national_briefing_05.jpg/1280px-EuCo_October_2026_Macron_national_briefing_05.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_05.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 399,
-   "section": "institutions",
-   "reviewed_at": "2026-12-21T18:03:42+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.71,
-   "sources": [
-    {
-     "id": "1234f510bd66",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Pour son dernier Noël de Président de la République, Emmanuel Macron sera aux côtés des troupes françaises au Liban",
-     "url": "https://www.lindependant.fr/2026/12/21/pour-son-dernier-noel-de-president-de-la-republique-emmanuel-macron-sera-aux-cotes-des-troupes-francaises-au-liban-13714018.php",
-     "published_at": "2026-12-21T07:07:43+00:00",
-     "snippet": "Emmanuel Macron célèbre chaque année Noël avec les troupes déployées à l'étranger. Cette visite intervient alors que le mandat de la Finul, qui compte 700 soldats français, arrive à son terme le 31 décembre et que les..."
-    },
-    {
-     "id": "1fad7a71f606",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Liban. Emmanuel Macron auprès des troupes françaises de la Finul lundi pour sa dernière visite de Noël",
-     "url": "https://www.republicain-lorrain.fr/defense-guerre-conflit/2026/12/20/emmanuel-macron-aupres-des-troupes-francaises-de-la-finul-lundi-pour-sa-derniere-visite-de-noel",
-     "published_at": "2026-12-20T18:50:00+00:00",
-     "snippet": "Le président Emmanuel Macron est attendu lundi au Liban pour sa traditionnelle visite aux troupes armées pour Noël."
-    },
-    {
-     "id": "26b8cf6de3ea",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Emmanuel Macron attendu lundi au Liban pour une visite officielle",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/emmanuel-macron-attendu-lundi-au-liban-pour-une-visite-officielle_8337612.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-20T17:00:04+00:00",
-     "snippet": "Le président français avait salué vendredi le vote d'une résolution autorisant la Force intérimaire des Nations unies au Liban (Finul) à poursuivre certaines missions au-delà de 2026."
-    },
-    {
-     "id": "27800b85a8b7",
-     "name": "RMC",
-     "kind": "media",
-     "title": "Noël avec les troupes: Macron au Liban auprès des Casques bleus français avant le retrait annoncé de la Finul",
-     "url": "https://rmc.bfmtv.com/actualites/politique/noel-avec-les-troupes-macron-au-liban-aupres-des-casques-bleus-francais-avant-le-retrait-annonce-de-la-finul_AD-202612210465.html",
-     "published_at": "2026-12-21T14:42:54+00:00",
-     "snippet": "Emmanuel Macron est arrivé ce lundi 21 décembre au Liban pour célébrer Noël avec les Casques bleus français de la Finul, dans un contexte de tensions dans le pays entre les autorités et le Hezbollah pro-iranien qui refuse de déposer les armes."
-    },
-    {
-     "id": "5ef33805294f",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Emmanuel Macron à bord d'un blindé au Liban avec les Casques bleus français",
-     "url": "https://www.tf1info.fr/politique/videos/video-emmanuel-macron-a-bord-d-un-blinde-au-liban-avec-les-casques-bleus-francais-99940-2484000.html",
-     "published_at": "2026-12-21T16:35:08+00:00",
-     "snippet": "En treillis, Emmanuel Macron a embarqué dans un blindé au Liban aux côtés des Casques bleus français. Le président est en visite sur la base de Deir Kifa, à quelques jours de la fin de la mission de l'ONU, présente dans le pays depuis 1978. Depuis cette date, 39 Casques bleus français y ont perdu la vie, dont deux en avril dernier."
-    },
-    {
-     "id": "785aaa28428d",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.cnews.fr/monde/2026-12-21/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus",
-     "published_at": "2026-12-21T14:38:07+00:00",
-     "snippet": "Emmanuel Macron est arrivé aujourd'hui au Liban pour son dernier Noël avec les troupes, auprès des soldats français de la Force intérimaire des Nations unies (Finul). Un dernier Noël avec les troupes. Emmanuel Macron est arrivé ce lundi 21 décembre au Liban, pour son dernier Noël auprès des soldats français de la Finul. Le président de la République et sa délégation ont été accueillis en début d'après-midi à l'aéroport de Beyrouth par le ministre des Affaires étrangères libanais Youssef Raggi. Ce déplacement, d'une durée de deux jours, est «un symbole très fort» de l'engagement français pour l"
-    },
-    {
-     "id": "7b1031afac4c",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Emmanuel Macron est arrivé au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_AD-202612210402.html",
-     "published_at": "2026-12-21T12:49:54+00:00",
-     "snippet": "Le chef de l'État est attendu sur la base de Deir Kifa, où il assistera à des démonstrations militaires et participera au traditionnel repas de Noël avec les troupes."
-    },
-    {
-     "id": "8a7a475a6b19",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Accord de paix, Finul, rencontre avec le président… Les enjeux du déplacement d’Emmanuel Macron au Liban",
-     "url": "https://www.humanite.fr/monde/emmanuel-macron/accord-de-paix-finul-rencontre-avec-le-president-les-enjeux-du-deplacement-demmanuel-macron-au-liban",
-     "published_at": "2026-12-21T16:46:37+00:00",
-     "snippet": "Le président français a rencontré, ce lundi 21 décembre, les casques bleus français de la Finul pour le traditionnel repas de Noël. Avec cette visite, il entend à nouveau peser sur la scène diplomatique régionale alors que l’accord de paix, signé en juin entre Tel-Aviv, Washington et Beyrouth patine."
-    },
-    {
-     "id": "c3003a542c07",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Emmanuel Macron atterrit au Liban pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.europe1.fr/politique/emmanuel-macron-atterrit-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul-1262396?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-21T12:44:18+00:00",
-     "snippet": "Emmanuel Macron est arrivé ce lundi au Liban pour célébrer Noël avec les Casques bleus français déployés au sein de la Finul alors que les tensions font rage dans le pays. Le président français est arrivé ce lundi au Liban pour célébrer Noël avec des Casques bleus français dans un climat de haute tension entre le mouvement pro-iranien Hezbollah et les autorités déterminées à le désarmer. Le Hezbollah fait monter la pression depuis le début du mois et s'est livré dimanche à une démonstration de force en massant à Beyrouth environ 200.000 de ses partisans, dont un a été tué par balles à l'issue "
-    },
-    {
-     "id": "c78ff8b7dcc6",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "DIRECT. Emmanuel Macron visite la base militaire de Deir Kifa, au Liban, pour fêter Noël avec les Casques bleus français de la Finul",
-     "url": "https://www.franceinfo.fr/politique/emmanuel-macron/direct-emmanuel-macron-est-arrive-au-liban-pour-feter-noel-avec-les-casques-bleus-francais-de-la-finul_8338544.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T17:06:49+00:00",
-     "snippet": "Si les Etats-Unis et Israël voulaient le départ de cette force de l'ONU, Paris s'est battu pour obtenir un prolongement de certaines de ses missions jusqu'à la fin 2027."
-    },
-    {
-     "id": "ca9579085fa3",
-     "name": "Toute l'Europe",
-     "kind": "media",
-     "title": "Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël",
-     "url": "https://www.touteleurope.eu/l-ue-dans-le-monde/emmanuel-macron-en-deplacement-au-liban-pour-sa-derniere-visite-aux-troupes-armees-a-noel/",
-     "published_at": "2026-12-21T08:22:44+00:00",
-     "snippet": "Un choix symbolique. Pour sa traditionnelle (et dernière) visite aux troupes armées pour Noël, Emmanuel Macron est attendu ce lundi auprès du contingent français de la Force intérimaire des Nations unies (Finul) au Liban, qui prépare son retrait. Le président de la République doit notamment assister à des démonstrations militaires et partager un dîner avec […] L’article Emmanuel Macron en déplacement au Liban pour sa dernière visite aux troupes armées à Noël est apparu en premier sur Touteleurope.eu ."
-    },
-    {
-     "id": "f9f8f49b27e2",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Emmanuel Macron passera son dernier Noël de président auprès des troupes au Liban",
-     "url": "https://www.20minutes.fr/politique/4271196-20261220-emmanuel-macron-passera-dernier-noel-president-aupres-troupes-liban?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-20T21:12:54+00:00",
-     "snippet": "Emmanuel Macron est attendu au Liban pour son dernier Noël avec les troupes"
-    }
-   ]
-  },
-  {
-   "headline": "Amine Kessaci démissionne : le porte-parole des Écologistes refuse l'alliance avec Mélenchon",
-   "chapo": "Le militant marseillais a quitté son poste de porte-parole lundi 21 décembre. Huit jours plus tôt, son parti avait voté pour soutenir Jean-Luc Mélenchon à la présidentielle. Mardi, il doit rencontrer à Marseille Raphaël Glucksmann, candidat du Parti socialiste et de Place publique.",
-   "points": [
-    {
-     "text": "Amine Kessaci l'a annoncé dans une lettre aux adhérents et sur ses réseaux sociaux. Il dit respecter la décision du parti, mais ne pas pouvoir la défendre. « Je préfère renoncer à une fonction que de renoncer à mes convictions », écrit-il.",
-     "sources": [
-      "5459e48500d7",
-      "ad69b44fd399"
-     ]
-    },
-    {
-     "text": "Il a 23 ans et a été élu à Marseille aux municipales de mars. Il est connu pour son combat contre le trafic de drogue. Deux de ses frères ont été assassinés. Il vit sous protection policière renforcée.",
-     "sources": [
-      "506ab4310d8c",
-      "8e2817c6b6a8",
-      "615ed2e2315c"
-     ]
-    },
-    {
-     "text": "Il n'était porte-parole que depuis le 26 octobre. Les Écologistes l'avaient élu avec 79 % des voix.",
-     "sources": [
-      "506ab4310d8c"
-     ]
-    },
-    {
-     "text": "L'accord avec La France insoumise (LFI) a été validé dimanche 13 décembre. 67 % des votants ont dit oui, et 75 % des adhérents ont participé. Marine Tondelier a donc retiré sa candidature pour soutenir Jean-Luc Mélenchon.",
-     "sources": [
-      "948f986b98fe",
-      "cd2ac0200e8e"
-     ]
-    },
-    {
-     "text": "Amine Kessaci dit croire en « une Europe fédérale, forte et écologiste ». Il refuse aussi que la lutte contre le trafic de drogue passe au second plan. France 3 note qu'il ne détaille pas ses désaccords avec le programme commun.",
-     "sources": [
-      "615ed2e2315c"
-     ]
-    },
-    {
-     "text": "Il n'est pas le seul à partir. La trésorière du parti, Samia Lakehal, a annoncé son départ, selon franceinfo. La semaine dernière, environ 70 élus et militants avaient rejoint le parti créé par Yannick Jadot. L'ancien maire de Bordeaux, Pierre Hurmic, a lui aussi quitté les Écologistes.",
-     "sources": [
-      "81bd364fa711",
-      "8c7ee37945e8",
-      "a1722c90f3c8"
-     ]
-    },
-    {
-     "text": "Pour Libération, il pourrait rejoindre la campagne de Raphaël Glucksmann. Le Monde écrit qu'il se rapproche du candidat, qui sera à Marseille mardi 22 décembre.",
-     "sources": [
-      "ad69b44fd399",
-      "8e2817c6b6a8",
-      "5459e48500d7"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : s'il soutiendra officiellement Raphaël Glucksmann. Il n'a pas non plus annoncé qu'il quittait le parti. Il se dit toujours écologiste et de gauche.",
-     "sources": [
-      "615ed2e2315c",
-      "fa42ba102084"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
-    "source": "FavierMathieu (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
-    "focus_y": 0.42,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/3/38/Amine_Kessaci_2024-rev1.jpg",
-     "nom": "Kessaci",
-     "auteur": "FavierMathieu",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Amine_Kessaci_2024-rev1.jpg",
-     "date": "04/11/2024",
-     "focus_y": 0.42
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/Glucksmann_2026_cropped.jpg",
-     "nom": "Glucksmann",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Glucksmann_2026_cropped.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 400,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:03:19+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.54,
-   "sources": [
-    {
-     "id": "506ab4310d8c",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Présidentielle 2027. Après l'accord avec LFI, Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
-     "url": "https://www.republicain-lorrain.fr/elections/2026/12/21/apres-l-accord-avec-lfi-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes",
-     "published_at": "2026-12-21T16:32:00+00:00",
-     "snippet": "Dans une communication sur ses réseaux sociaux ce lundi, Amine Kessaci, militant associatif engagé contre le narcotrafic, annonce démissionner de son poste de porte-parole du parti des Écologistes. Il dénonce l'accord scellé avec Jean-Luc Mélenchon, à la veille d'une rencontre avec Raphaël Glucksmann (PS-Place Publique) à Marseille."
-    },
-    {
-     "id": "5459e48500d7",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Pourquoi Amine Kessaci quitte ses fonctions de porte-parole des Écologistes",
-     "url": "https://www.lefigaro.fr/politique/amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-conclu-avec-lfi-20261221",
-     "published_at": "2026-12-21T17:00:55+00:00",
-     "snippet": "Le militant marseillais explique ne pas pouvoir «partager» ni «incarner» le rapprochement avec le mouvement de Jean-Luc Mélenchon. Il entend rester fidèle à ses convictions, a-t-il indiqué sur X."
-    },
-    {
-     "id": "615ed2e2315c",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte son poste de porte-parole des Écologistes",
-     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/je-prefere-renoncer-a-une-fonction-que-de-renoncer-a-mes-convictions-amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-3469907.html",
-     "published_at": "2026-12-21T16:50:57+00:00",
-     "snippet": "Le militant marseillais de 23 ans a annoncé sa démission ce lundi 21 décembre. En désaccord avec le choix de son parti de rejoindre la coalition menée par Jean-Luc Mélenchon et La France insoumise (LFI) pour la présidentielle de 2027, il estime ne pas pouvoir \"partager ni incarner\" cette stratégie."
-    },
-    {
-     "id": "81bd364fa711",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "\"Je préfère renoncer à une fonction qu'à mes convictions\" : Amine Kessaci quitte ses fonctions de porte-parole des Ecologistes après l'accord avec La France insoumise",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/je-prefere-renoncer-a-une-fonction-qu-a-mes-convictions-amine-kessaci-quitte-ses-fonctions-de-porte-parole-des-ecologistes-apres-l-accord-avec-la-france-insoumise_8338907.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T16:44:09+00:00",
-     "snippet": "\"Notre parti a fait le choix de rejoindre une coalition politique avec Jean-Luc Mélenchon et LFI. Je respecte cette décision collective, mais je ne peux ni la partager ni l'incarner\", explique le militant antinarcotrafic."
-    },
-    {
-     "id": "8c7ee37945e8",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Accord avec Mélenchon : 70 élus et militants écologistes annoncent leur départ du parti",
-     "url": "https://www.lejdd.fr/politique/accord-avec-melenchon-70-elus-et-militants-ecologistes-annoncent-leur-depart-du-parti-191422",
-     "published_at": "2026-12-15T14:58:10+00:00",
-     "snippet": "Approuvé dimanche par 67 % des adhérents écologistes ayant participé au vote, le ralliement à Jean-Luc Mélenchon provoque une vague de départs au sein du parti de Marine Tondelier. Quelque 70 élus et militants annoncent rejoindre la formation politique créée par Yannick Jadot."
-    },
-    {
-     "id": "8e2817c6b6a8",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Amine Kessaci se rapproche de Raphaël Glucksmann",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/21/presidentielle-2027-amine-kessaci-se-rapproche-de-raphael-glucksmann_6824095_6205049.html",
-     "published_at": "2026-12-21T15:30:07+00:00",
-     "snippet": "L’élu écologiste marseillais, connu pour son combat contre les ravages du trafic de drogue, était très critique envers l’accord conclu entre La France insoumise et Les Ecologistes."
-    },
-    {
-     "id": "948f986b98fe",
-     "name": "Reporterre",
-     "kind": "media",
-     "title": "Un « choix historique » : pourquoi Les Écologistes rallient Jean-Luc Mélenchon",
-     "url": "https://reporterre.net/Un-choix-historique-pourquoi-Les-Ecologistes-rallient-Jean-Luc-Melenchon",
-     "published_at": "2026-12-16T15:46:37+00:00",
-     "snippet": "Les Écologistes ont approuvé à 67 %, le 13 décembre, l'accord de coalition avec La France insoumise, entérinant le retrait de la candidature de Marine Tondelier au profit de celle de Jean-Luc Mélenchon. Elle a toutefois insisté sur le fait que la « coalition n'est pas une fusion ». Pour la deuxième fois de leur histoire, Les Écologistes ne présenteront pas de candidat à l'élection présidentielle. Après quatre jours de vote, les adhérents du parti au tournesol ont validé, dimanche 13 (…) Lire la suite - Entretien / Politique , Présidentielle"
-    },
-    {
-     "id": "a1722c90f3c8",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : L’ex-maire de Bordeaux Pierre Hurmic claque la porte des Écologistes",
-     "url": "https://www.20minutes.fr/politique/4269957-20261214-presidentielle-2027-ex-maire-bordeaux-pierre-hurmic-claque-porte-ecologistes?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-14T11:36:58+00:00",
-     "snippet": "L’ancien maire de Bordeaux Pierre Hurmic, adhérent depuis 1998, quitte les Écologistes après le ralliement du parti à Jean-Luc Mélenchon pour la présidentielle 2027"
-    },
-    {
-     "id": "ad69b44fd399",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Amine Kessaci quitte son poste de porte-parole des Ecologistes",
-     "url": "https://www.liberation.fr/politique/elections/amine-kessaci-quitte-son-poste-de-porte-parole-des-ecologistes-20261221_YBYHEF6CMZG3VA76NUYWZXZ3AM/",
-     "published_at": "2026-12-21T16:23:46+00:00",
-     "snippet": "Le militant anti-narcotrafic a annoncé dans une lettre aux adhérents de son parti ce lundi 21 décembre qu’il renonce à la fonction qu’il occupait depuis deux mois. Il pourrait rejoindre la campagne de Raphaël Glucksmann."
-    },
-    {
-     "id": "cd2ac0200e8e",
-     "name": "Le Média",
-     "kind": "media",
-     "title": "Union Écologistes-Mélenchon : les vérités de la porte-parole de Tondelier",
-     "url": "https://www.lemediatv.fr/emissions/2026/union-ecologistes-melenchon-les-verites-de-la-porte-parole-de-tondelier-MnmsZRoxQFy6UuUV-IF6SA",
-     "published_at": "2026-12-16T07:51:00+00:00",
-     "snippet": "« Une responsabilité envers notre génération » : c’est ainsi que Rania Kissi voit l’union avec les Insoumis."
-    },
-    {
-     "id": "fa42ba102084",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Amine Kessaci claque la porte des Écologistes après leur rapprochement avec LFI",
-     "url": "https://www.europe1.fr/politique/presidentielle-2027-amine-kessaci-claque-la-porte-des-ecologistes-apres-leur-rapprochement-avec-lfi-1262465?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-21T16:34:43+00:00",
-     "snippet": "Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole des Écologistes. Le militant marseillais, engagé dans la lutte contre le narcotrafic, conteste le rapprochement conclu entre Marine Tondelier et La France insoumise en vue de la présidentielle. Désaccord avec la stratégie politique de son parti. Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé lundi quitter ses fonctions de porte-parole du parti Les Ecologistes, en raison de l'accord conclu entre Marine Tondelier et La France insoumise pour la présidentielle. « Notre parti a fait le choix de rejoindr"
-    }
-   ]
-  },
-  {
-   "headline": "Jeux, application, cartes : comment les candidats veulent s'inviter aux repas de Noël",
-   "chapo": "À quatre mois de la présidentielle, plusieurs candidats donnent à leurs militants des outils pour convaincre leur famille pendant les fêtes. Selon un sondage de Harris publié lundi 21 décembre, 53 % des Français comptent parler de la campagne à cette occasion.",
-   "points": [
-    {
-     "text": "La France insoumise (LFI) a publié jeudi 17 décembre un livret de 48 pages, « Convainquez vos parents ». C'est un jeu des sept familles. Il répond, par exemple, à la grand-mère qui trouve que LFI attise la violence.",
-     "sources": [
-      "02eb1e603f6f",
-      "3deaf46bff15"
-     ]
-    },
-    {
-     "text": "Ce jeu suit une polémique. Début décembre, la députée Mathilde Panot avait été accusée d'inciter les jeunes à ne plus aller voir leurs grands-parents s'ils ne votaient pas Mélenchon. « Je racontais une anecdote », a-t-elle répondu. Le HuffPost juge que ses propos ont été interprétés trop vite.",
-     "sources": [
-      "030a8ab438ad",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Édouard Philippe (Horizons) a lancé une application avec un jeu, « A table ». Onze personnages représentent des proches, comme une sœur étudiante ou un parrain notaire. Le jeu donne des arguments tirés du programme du candidat pour leur répondre.",
-     "sources": [
-      "d72773ba47d5",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Gabriel Attal (Renaissance) prévoit 500 000 courriers à des professionnels et trois millions de cartes présentant ses engagements. Il propose aussi un jeu vidéo et « Joël », une intelligence artificielle qui souffle des réponses à table. Il filme enfin des repas avec des électeurs d'autres bords.",
-     "sources": [
-      "02eb1e603f6f",
-      "d72773ba47d5",
-      "3deaf46bff15"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann, candidat du Parti socialiste et de Place publique, propose un cahier de Noël avec des mots croisés et un bingo des phrases entendues à table. Son équipe dit vouloir favoriser le dialogue avec humour.",
-     "sources": [
-      "b6a197247322",
-      "66b0cefb86a1"
-     ]
-    },
-    {
-     "text": "Bruno Retailleau (LR) propose le jeu « Ferme ta bûche », avec des réponses à la nièce insoumise et au tonton RN. David Lisnard a son jeu vidéo rétro, de Cannes jusqu'à l'Élysée. Marine Le Pen, elle, avait prévu un grand banquet de Noël à Colmar, vendredi 18 décembre.",
-     "sources": [
-      "b6a197247322",
-      "02eb1e603f6f"
-     ]
-    },
-    {
-     "text": "Les équipes misent sur la « théorie de la dinde » : des électeurs fixeraient leur choix pendant les discussions de Noël. TF1 précise que ces outils servent surtout aux militants.",
-     "sources": [
-      "892583ea031d",
-      "b6a197247322",
-      "0d307a760fb5"
-     ]
-    },
-    {
-     "text": "30 % des personnes interrogées par Harris disent qu'elles vont essayer de convaincre leurs proches de voter pour un candidat. Fabien Roussel, le candidat communiste, souhaite que ces débats en famille se passent avec bienveillance.",
-     "sources": [
-      "a391c895ea2b",
-      "d027d41b739f"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
-    "source": "Ismail Aissoub (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Gabriel_Attal_2025_redressed_and_cropped.jpg/1280px-Gabriel_Attal_2025_redressed_and_cropped.jpg",
-     "nom": "Attal",
-     "auteur": "Ismail Aissoub",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Gabriel_Attal_2025_redressed_and_cropped.jpg",
-     "date": "2025-03-03",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg/1280px-2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
-     "nom": "Glucksmann",
-     "auteur": "Mathieu Delmestre",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:2024-03-03_-_Congr%C3%A8s_du_PSE-_105_-_Raphael_Glucksmann.jpg",
-     "date": "2024-03-03",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 402,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-21T18:02:20+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.36,
-   "sources": [
-    {
-     "id": "02eb1e603f6f",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Gabriel Attal, Édouard Philippe, Jean-Luc Mélenchon... La stratégie des candidats pour s'inviter au réveillon de Noël",
-     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-attal-edouard-philippe-jean-luc-melenchon-la-strategie-des-candidats-pour-sinviter-au-reveillon-de-noel-13710016.php",
-     "published_at": "2026-12-20T05:15:03+00:00",
-     "snippet": "Gabriel Attal lance une vaste campagne de communication pour Noël, avec 500 000 courriers et 3 millions de \"pledge cards\" envoyés aux professionnels. D'autres candidats, comme Jean-Luc Mélenchon et Raphaël Glucksmann,..."
-    },
-    {
-     "id": "030a8ab438ad",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pour tenter d'éteindre la polémique lancée par Mathilde Panot, LFI lance un jeu de 7 familles pour convaincre ses proches à Noël",
-     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-pour-tenter-deteindre-la-polemique-lancee-par-mathilde-panot",
-     "published_at": "2026-12-18T11:50:38+00:00",
-     "snippet": "Mathilde Panot avait fait scandale en déclarant qu’il fallait menacer ses proches de ne plus venir les voir s’ils ne votaient pas pour la France insoumise à la prochaine présidentielle. Pour essayer d'éteindre la polémique, le parti a décidé de miser sur le ludisme en lançant un jeu de 7 familles pour convaincre ses proches à Noël. Plus de menaces mais des jeux de société. Après avoir été au cœur d’ une polémique sur le chantage affectif pour voter insoumis, la France insoumise a décidé de lancer «le jeu des 7 familles pour convaincre tes proches de voter pour nous», une approche moins agressi"
-    },
-    {
-     "id": "0d307a760fb5",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Jeu des 7 familles, cahier de vacances ou jeux vidéo : quand les candidats à la présidentielle appliquent la \"stratégie de la dinde\"",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-tf1-jeu-des-7-familles-cahier-de-vacances-ou-jeux-video-les-candidats-a-la-presidentielle-en-pleine-strategie-de-la-dinde-2483701.html",
-     "published_at": "2026-12-20T11:12:44+00:00",
-     "snippet": "Les fêtes de Noël sont devenues un enjeu de la campagne présidentielle. Certains candidats parient sur des débats familiaux passionnés, d'autres proposent des surprises à déposer au pied du sapin. Tour d'horizon dans ce reportage de TF1."
-    },
-    {
-     "id": "3deaf46bff15",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Un chatbot \"Joël\", un cahier de Noël, un \"jeu des 7 familles\"... Comment les candidats à la présidentielle tentent de s'inviter à votre table de fêtes",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/un-chatbot-joel-un-cahier-de-noel-un-jeu-des-7-familles-comment-les-candidats-a-la-presidentielle-tentent-de-s-inviter-a-votre-table-de-fetes-2483502.html",
-     "published_at": "2026-12-18T16:30:41+00:00",
-     "snippet": "À l'approche des fêtes de fin d'année, les candidats à la présidentielle dévoilent des initiatives pour s'inviter aux repas de famille. Ils sont plusieurs à sortir des jeux ou des applications à leur effigie et mettant en avant leur programme. Avec comme objectif de convaincre et d'élargir leur socle électoral."
-    },
-    {
-     "id": "66b0cefb86a1",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Pour Noël, les candidats à la présidentielle comptent bien s’inviter chez vous, voici comment",
-     "url": "https://www.huffingtonpost.fr/politique/article/pour-noel-les-candidats-a-la-presidentielle-comptent-bien-s-inviter-chez-vous-voici-comment_375378.html",
-     "published_at": "2026-12-20T06:40:12+00:00",
-     "snippet": "De Jean-Luc Mélenchon à Gabriel Attal en passant par Édouard Philippe et Raphaël Glucksmann, les équipes des candidats veulent s’assurer qu’ils figurent au menu du repas de Noël."
-    },
-    {
-     "id": "892583ea031d",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Calendrier de l’Avent, carnet de Noël, jeux… Comment les candidats à la présidentielle comptent s’immiscer dans les dîners des Fêtes",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/calendrier-de-l-avent-carnet-de-noel-jeux-comment-les-candidats-a-la-presidentielle-comptent-s-immiscer-dans-les-diners-des-fetes-20261218",
-     "published_at": "2026-12-18T06:00:00+00:00",
-     "snippet": "DÉCRYPTAGE - Les équipes des candidats à l’élection présidentielle redoublent d’imagination afin d’être au cœur des discussions des fêtes de fin d’année. Elles espèrent ainsi profiter de la théorie de « la dinde de Noël » et capter l’attention de potentiels électeurs."
-    },
-    {
-     "id": "a391c895ea2b",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "53% des Français comptent parler de la campagne électorale lors des fêtes de fin d'année",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-53-des-francais-comptent-parler-de-la-campagne-electorale-lors-des-fetes-de-fin-d-annee_VN-202612210240.html",
-     "published_at": "2026-12-21T09:02:09+00:00",
-     "snippet": "Selon un sondage de Harris Interractive, une très courte majorité de Français compte parler de la campagne électorale lors des fêtes de fin d'année. 30% des personnes interrogées confient qu'elles vont tenter de convaincre leurs proches de voter pour un candidat en particulier."
-    },
-    {
-     "id": "b6a197247322",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Comment les candidats à l'Élysée espèrent profiter des fêtes de Noël pour convaincre des électeurs",
-     "url": "https://www.franceinfo.fr/replay-radio/le-brief-politique/comment-les-candidats-a-l-elysee-esperent-profiter-des-fetes-de-noel-pour-convaincre-des-electeurs_8315559.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-19T07:02:41+00:00",
-     "snippet": "Les fêtes approchent, l'occasion de se retrouver en famille et peut-être de parler politique pendant les longues heures passées à table. Les candidats misent sur \"la théorie de la dinde\" selon laquelle les votes à la présidentielle pourraient se cristalliser à Noël. Beaucoup proposent des jeux"
-    },
-    {
-     "id": "d027d41b739f",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Fabien Roussel, candidat PCF à la présidentielle, appelle à ce que \"les débats politiques en famille à Noël se passent avec bienveillance\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-fabien-roussel-candidat-pcf-a-la-presidentielle-appelle-a-ce-que-les-debats-politiques-en-famille-a-noel-se-passent-avec-bienveillance_VN-202612200205.html",
-     "published_at": "2026-12-20T12:13:26+00:00",
-     "snippet": "Fabien Roussel, candidat à l’élection présidentielle et secrétaire national du PCF, est l’invité de BFM Politique ce dimanche 20 décembre."
-    },
-    {
-     "id": "d72773ba47d5",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Attal, Philippe, Glucksmann, Mélenchon: comment ils veulent faire parler d'eux aux repas de Noël",
-     "url": "https://lcp.fr/actualites/attal-philippe-glucksmann-melenchon-comment-ils-veulent-faire-parler-d-eux-aux-repas-de",
-     "published_at": "2026-12-18T18:14:31+00:00",
-     "snippet": "Par Anne-Charlotte Dusseaulx , le Vendredi 18 décembre 2026 à 18:01 Les fêtes de fin d'année approchent, et avec elles les retrouvailles familiales et leurs lots de discussions politiques. A quatre mois de l'élection présidentielle, les équipes de plusieurs candidats ont développé des outils pour tenter d'en être parties prenantes. Avec un objectif : qu'on parle de leur champion et de son programme. Surtout ne pas passer – complètement – sous les radars pendant la trêve de Noël. Pour faire partie des discussions des repas de famille, plusieurs candidats à l'élection présidentielle ont imaginé "
-    }
-   ]
-  },
-  {
-   "headline": "Chansons à l'école : une enquête à Orléans après un titre contre Bardella, un maire RN saisit le ministre dans la Sarthe",
-   "chapo": "À Orléans, une chanson qui se moque de Jordan Bardella a été diffusée jeudi 17 décembre à la fête d'une école. La mairie a ouvert une enquête. À La Flèche (Sarthe), le maire du Rassemblement national (RN) conteste une chanson de Noël qui aurait été apprise en maternelle.",
-   "points": [
-    {
-     "text": "À Orléans, la chanson « On fait caca sur Bardella » est passée sous le préau d'une école du centre-ville. L'association des parents d'élèves organisait la fête, en dehors du temps scolaire. Ce chant est souvent repris dans les manifestations contre le RN.",
-     "sources": [
-      "ee4acc05b829",
-      "d42e6d59ee94"
-     ]
-    },
-    {
-     "text": "Des parents se sont dits indignés. La présidente de l'association a d'abord répondu que les enfants avaient demandé ce morceau. Le porte-parole de l'association reconnaît maintenant un titre « inadapté par sa teneur politique ». Il dit qu'aucun parent n'a protesté sur le moment.",
-     "sources": [
-      "ee4acc05b829",
-      "d42e6d59ee94"
-     ]
-    },
-    {
-     "text": "Tiffanie Rabault, représentante du RN à Orléans, parle de « propagande électorale » et veut exclure l'association des fêtes de l'école. Le maire, Serge Grouard (divers droite), juge les faits choquants s'ils sont confirmés. Selon la directrice académique, aucun enseignant n'est impliqué.",
-     "sources": [
-      "ee4acc05b829",
-      "d42e6d59ee94"
-     ]
-    },
-    {
-     "text": "À La Flèche, le maire RN Romain Lemoigne a écrit au ministre de l'Éducation nationale, Édouard Geffray. Il vise « On en a marre de Noël », une chanson humoristique d'Aldebert sortie en 2015. Il juge ses paroles brutales pour des enfants de maternelle.",
-     "sources": [
-      "ad904eb9d9cf",
-      "498b8e1b7282",
-      "d7f2bb664b06"
-     ]
-    },
-    {
-     "text": "La chanson se moque de la dinde, des cadeaux mal choisis et des décorations. Un passage sur un petit chanteur et sa croix est le plus contesté.",
-     "sources": [
-      "498b8e1b7282",
-      "0f2db1a1379f"
-     ]
-    },
-    {
-     "text": "Le syndicat enseignant FSU-SNUipp de la Sarthe dénonce une « non-affaire » et accuse le maire de s'en prendre à l'école publique. L'opposition de gauche le critique aussi. Des enseignants défendent leur liberté pédagogique et l'humour de la chanson.",
-     "sources": [
-      "f7df27c48ff6",
-      "ad904eb9d9cf"
-     ]
-    },
-    {
-     "text": "La même chanson avait déjà été contestée par le maire RN de Rivesaltes (Pyrénées-Orientales). Elle a été retirée du spectacle de l'école. La directrice a reçu des menaces de mort, et l'académie de Montpellier a porté plainte.",
-     "sources": [
-      "d7f2bb664b06",
-      "ad904eb9d9cf"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : ce que donnera l'enquête de la mairie d'Orléans. Le RN n'y a pas porté plainte. Un rappel à l'ordre est envisagé en janvier. À La Flèche, actu.fr précise que la diffusion de la chanson reste supposée.",
-     "sources": [
-      "ee4acc05b829",
-      "f7df27c48ff6"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Salle_de_classe_avec_vid%C3%A9oprojection.jpg/1280px-Salle_de_classe_avec_vid%C3%A9oprojection.jpg",
-    "source": "Guillaume Bonzoms (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Salle_de_classe_avec_vid%C3%A9oprojection.jpg",
-    "focus_y": 0.55,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Salle_de_classe_avec_vid%C3%A9oprojection.jpg/1280px-Salle_de_classe_avec_vid%C3%A9oprojection.jpg",
-     "nom": "",
-     "auteur": "Guillaume Bonzoms",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Salle_de_classe_avec_vid%C3%A9oprojection.jpg",
-     "date": "Taken on 1",
-     "focus_y": 0.55
-    }
-   ],
-   "id": 401,
-   "section": "institutions",
-   "reviewed_at": "2026-12-21T18:02:45+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.53,
-   "sources": [
-    {
-     "id": "0f2db1a1379f",
-     "name": "RMC",
-     "kind": "media",
-     "title": "Une chanson de Noël à l'école irrite des maires RN: \"C'est ce que pourrait être l'extrême-droite au pouvoir\", s'inquiète un prof",
-     "url": "https://rmc.bfmtv.com/actualites/societe/education/une-chanson-de-noel-a-l-ecole-irrite-des-maires-rn-c-est-ce-que-pourrait-etre-l-extreme-droite-au-pouvoir-s-inquiete-un-prof_AV-202612210378.html",
-     "published_at": "2026-12-21T12:03:34+00:00",
-     "snippet": "Deux maires RN dénoncent la diffusion et l'apprentissage d'une chanson de Noël parodique dans des écoles de leurs communes respectives. Un sujet qui divise les Grandes Gueules où l'agriculteur Didier Giraud juge les paroles inappropriées pour des enfants en bas âge. L'avocat Charles Consigny dénonce lui le puritanisme du parti d'extrême-droite."
-    },
-    {
-     "id": "498b8e1b7282",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Dans la Sarthe, un maire RN dénonce l’apprentissage de la chanson humoristique «On en a marre de Noël» à la maternelle",
-     "url": "https://www.lefigaro.fr/actualite-france/dans-la-sarthe-un-maire-rn-denonce-l-apprentissage-de-la-chanson-humoristique-on-en-a-marre-de-noel-a-la-maternelle-20261219",
-     "published_at": "2026-12-19T13:30:12+00:00",
-     "snippet": "Romain Lemoigne, maire de La Flèche, a envoyé un courrier au ministère de l’Éducation nationale après que le morceau d’Aldebert a été diffusé dans une école publique."
-    },
-    {
-     "id": "ad904eb9d9cf",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Une chanson de Noël fait polémique dans une école maternelle : le maire RN alerte le ministère, les enseignants défendent le second degré",
-     "url": "https://www.ladepeche.fr/2026/12/20/une-chanson-de-noel-fait-polemique-dans-une-ecole-maternelle-le-maire-rn-alerte-le-ministere-les-enseignants-defendent-le-second-degre-13713037.php",
-     "published_at": "2026-12-20T12:50:33+00:00",
-     "snippet": "Une chanson humoristique d'Aldebert sur Noël fait polémique dans une école maternelle de La Flèche, dans la Sarthe. Alerté par des parents, le maire Rassemblement national Romain Lemoigne a écrit au ministre de..."
-    },
-    {
-     "id": "d42e6d59ee94",
-     "name": "Paris Match",
-     "kind": "media",
-     "title": "Une chanson contre Jordan Bardella diffusée à la fête d'une école d'Orléans, le maire veut une enquête",
-     "url": "https://www.parismatch.com/chanson-contre-jordan-bardella-diffusee-fete-dune-ecole-dorleans-maire-veut-enquete-1aOayTmvG9plEn9NeQFVVS",
-     "published_at": "2026-12-20T20:48:46+00:00",
-     "snippet": "La diffusion d'une chanson hostile à Jordan Bardella (RN), devenue virale dans les manifestations, a scandalisé des parents d'élèves et prend, localement, un tour politique."
-    },
-    {
-     "id": "d7f2bb664b06",
-     "name": "CNews",
-     "kind": "media",
-     "title": "«On en a marre de noël» : le maire RN de La Flèche interpelle le ministère de l'Education sur une chanson apprise en maternelle",
-     "url": "https://www.cnews.fr/france/2026-12-19/en-marre-de-noel-le-maire-rn-de-la-fleche-interpelle-le-ministere-de-leducation",
-     "published_at": "2026-12-19T14:54:42+00:00",
-     "snippet": "Le maire de La Flèche Romain Lemoigne a annoncé ce vendredi sur Facebook avoir écrit au ministère de l’Éducation nationale après que des enfants d’une école maternelle ont appris la chanson «On en a marre de Noël» d’Aldebert. Des «faits particulièrement préoccupants». Ce vendredi sur Facebook, Romain Lemoigne, maire RN de La Flèche (Sarthe), a annoncé avoir écrit au ministère de l'Éducation après l'apprentissage par des enfants d'une école maternelle publique d'une chanson humoristique sur Noël du chanteur Aldebert. Il explique que les élèves «auraient écouté voire appris» la chanson «On en a "
-    },
-    {
-     "id": "ee4acc05b829",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "\"Inacceptable\" : la chanson \"On fait caca sur Bardella\" diffusée à une fête de fin d'année dans une école d'Orléans",
-     "url": "https://www.ici.fr/centre-val-de-loire/loiret-45/orleans/inacceptable-la-chanson-on-fait-caca-sur-bardella-diffusee-a-une-fete-de-fin-d-annee-dans-une-ecole-d-orleans-1693070?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-21T16:13:57+00:00",
-     "snippet": "Après la diffusion ce jeudi 17 décembre d'une chanson contre le Rassemblement national dans une école à Orléans (Loiret), les réactions sont nombreuses. L'association de parents d'élèves reconnait un morceau \"inadapté\". Le RN demande l'exclusion de cette association, et la mairie ouvre une enquête."
-    },
-    {
-     "id": "f7df27c48ff6",
-     "name": "actu.fr",
-     "kind": "media",
-     "title": "\"Une non-affaire\" : syndicat et opposition taclent le maire après une polémique sur une chanson d'Aldebert à La Flèche",
-     "url": "https://actu.fr/pays-de-la-loire/la-fleche_72154/une-non-affaire-syndicat-et-opposition-taclent-le-maire-apres-une-polemique-sur-une-chanson-daldebert-a-la-fleche_65205922.html",
-     "published_at": "2026-12-21T10:25:38+00:00",
-     "snippet": "Après la supposée reprise d'une chanson de Noël d'Aldebert, dans une école de La Flèche (Sarthe), plusieurs opposants se sont dressés contre l'action du maire RN, Romain Lemoigne."
     }
    ]
   }
