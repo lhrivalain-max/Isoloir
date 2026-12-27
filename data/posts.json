@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:44:05+00:00",
+ "generated_at": "2026-12-27T15:54:57+00:00",
  "posts": [
   {
    "headline": "Sébastien Lecornu passera le 31 décembre en Guyane, avec les militaires qui luttent contre l'orpaillage illégal",
@@ -83,7 +83,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.89,
+   "score": 17.75,
    "sources": [
     {
      "id": "0c997f987037",
@@ -237,7 +237,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.72,
+   "score": 15.66,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -427,7 +427,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.87,
+   "score": 20.71,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -584,7 +584,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.0,
+   "score": 18.86,
    "sources": [
     {
      "id": "3438404275a9",
@@ -648,6 +648,133 @@
      "url": "https://www.ladepeche.fr/2026/12/19/presidentielle-2027-devance-dans-les-sondages-par-david-lisnard-bruno-retailleau-nexclut-pas-de-retirer-sa-candidature-13711821.php",
      "published_at": "2026-12-19T12:21:59+00:00",
      "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Mélenchon et Le Pen mis sur le même plan : 140 militants socialistes critiquent Raphaël Glucksmann",
+   "chapo": "Leur tribune est parue samedi 26 décembre dans Libération. Ils reprochent à leur candidat une phrase de son meeting du 6 décembre, à Paris. Ils y voient une « erreur stratégique » et une « faute morale ».",
+   "points": [
+    {
+     "text": "Le 6 décembre, Raphaël Glucksmann a refusé un « second tour suicidaire » entre Jean-Luc Mélenchon et Marine Le Pen. Il avait ajouté : « C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. »",
+     "sources": [
+      "7e06bfb4f2c3",
+      "1d20183a4d81"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann, eurodéputé, est le candidat du PS et de Place publique. Les 140 signataires sont donc de son propre camp. On y trouve des conseillers municipaux, départementaux et régionaux, et d'anciens maires.",
+     "sources": [
+      "2684a6d15d81",
+      "a192fc7ac9d7"
+     ]
+    },
+    {
+     "text": "Ils estiment que cette comparaison peut plaire aux électeurs du centre, mais qu'elle blesse ceux de La France insoumise. Ils rappellent que des électeurs de gauche ont plusieurs fois voté pour faire barrage à l'extrême droite.",
+     "sources": [
+      "1d20183a4d81"
+     ]
+    },
+    {
+     "text": "Ils craignent aussi que la gauche se divise encore plus. Selon eux, les élus des différents partis de gauche votent la plupart du temps de la même façon.",
+     "sources": [
+      "2684a6d15d81",
+      "93861beb38fe"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann s'était expliqué après les premières critiques. Il avait dit que la menace principale était l'arrivée au pouvoir de l'extrême droite. Il n'était pas revenu sur son parallèle.",
+     "sources": [
+      "2684a6d15d81"
+     ]
+    },
+    {
+     "text": "Manuel Bompard, coordinateur de La France insoumise, a salué la tribune sur X. Le député Génération.s Benjamin Lucas, qui soutient Jean-Luc Mélenchon, l'a jugée « salutaire et nécessaire ».",
+     "sources": [
+      "1d20183a4d81"
+     ]
+    },
+    {
+     "text": "Dimanche 27 décembre, Raphaël Glucksmann a mis en garde contre des candidats qui voudraient soumettre la France à Vladimir Poutine. La Dépêche du Midi y voit une allusion à Marine Le Pen et à Jean-Luc Mélenchon.",
+     "sources": [
+      "7e06bfb4f2c3"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 5
+   },
+   "image": {
+    "url": "https://live.staticflickr.com/65535/53654869427_7ef58441f4_b.jpg",
+    "source": "Mathieu Delmestre / Parti socialiste (Public domain)",
+    "article_url": "https://www.flickr.com/photos/partisocialiste/53654869427/",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://live.staticflickr.com/65535/53654869427_7ef58441f4_b.jpg",
+     "nom": "",
+     "auteur": "Mathieu Delmestre / Parti socialiste",
+     "licence": "Public domain",
+     "page": "https://www.flickr.com/photos/partisocialiste/53654869427/",
+     "date": "2024-04-13",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 431,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-27T15:54:55+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 16.0,
+   "sources": [
+    {
+     "id": "1d20183a4d81",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « un signe égal entre LFI et l’extrême droite »",
+     "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php",
+     "published_at": "2026-12-26T18:14:52+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "2684a6d15d81",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann",
+     "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
+     "published_at": "2026-12-26T17:32:28+00:00",
+     "snippet": "En mettant sur le même plan Jean-Luc Mélenchon et Marine Le Pen lors de son meeting, le candidat du PS et de Place publique à la présidentielle a déclenché l’indignation dans son propre camp."
+    },
+    {
+     "id": "7e06bfb4f2c3",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
+     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
+     "published_at": "2026-12-27T11:12:02+00:00",
+     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
+    },
+    {
+     "id": "93861beb38fe",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
+     "url": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/",
+     "published_at": "2026-12-26T06:20:00+00:00",
+     "snippet": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fracturer davantage un camp déjà divisé et de préparer, au nom de la conquête du centre, un renoncement au rassemblement du bloc de gauche sur le temps long, dénoncent 140 militant·e·s socialistes."
+    },
+    {
+     "id": "a192fc7ac9d7",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "«Faute morale» : Glucksmann ulcère 140 militants socialistes en renvoyant dos à dos Mélenchon et Le Pen",
+     "url": "https://www.lejdd.fr/politique/faute-morale-glucksmann-ulcere-140-militants-socialistes-en-renvoyant-dos-a-dos-melenchon-et-le-pen-192360",
+     "published_at": "2026-12-27T13:53:59+00:00",
+     "snippet": "En fustigeant tout à la fois La France insoumise et le Rassemblement national lors de son meeting parisien du 6 décembre, Raphaël Glucksmann s’est attiré les critiques de 140 militants du PS. Dans une tribune, ils dénoncent une « erreur stratégique » et une « faute morale »."
     }
    ]
   },
@@ -743,7 +870,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.93,
+   "score": 8.86,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -904,7 +1031,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.17,
+   "score": 12.12,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -1066,7 +1193,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.13,
+   "score": 9.09,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -1226,7 +1353,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.13,
+   "score": 9.09,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1368,7 +1495,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.08,
+   "score": 6.06,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -1507,7 +1634,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.5,
+   "score": 11.47,
    "sources": [
     {
      "id": "064cd1906760",
@@ -1719,7 +1846,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.41,
+   "score": 9.39,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1899,7 +2026,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.36,
+   "score": 8.34,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -2067,7 +2194,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.23,
+   "score": 5.21,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -2182,7 +2309,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.18,
+   "score": 4.17,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -2316,7 +2443,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.8,
+   "score": 7.78,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -2517,7 +2644,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.82,
+   "score": 6.81,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2710,7 +2837,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.09,
+   "score": 6.08,
    "sources": [
     {
      "id": "012e92401163",
@@ -2895,7 +3022,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.36,
+   "score": 5.35,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -3077,7 +3204,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.12,
+   "score": 5.11,
    "sources": [
     {
      "id": "3949638813b6",
@@ -3233,7 +3360,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.63,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -3646,7 +3773,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.63,
+   "score": 4.62,
    "sources": [
     {
      "id": "036ca4af08c5",
