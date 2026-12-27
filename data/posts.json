@@ -1,159 +1,6 @@
 {
- "generated_at": "2026-12-27T09:01:25+00:00",
+ "generated_at": "2026-12-27T15:32:21+00:00",
  "posts": [
-  {
-   "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
-   "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
-   "points": [
-    {
-     "text": "La plainte vise une injure publique et une provocation à la haine, en raison de l'origine et de la religion. L'Arcom, l'autorité qui surveille les télévisions, a aussi été saisie. Libération mentionne en plus le cyberharcèlement. Fadella Ouidef a 41 ans.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "Pendant l'émission « 100 % Politique », on entend une insulte en arrière-plan. Les médias ne sont pas d'accord sur la possibilité d'identifier qui parle : selon Le Parisien, on ne le sait pas à l'image.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "CNews réfute toute injure liée à l'origine ou à la religion. La chaîne évoque une erreur technique, un micro resté ouvert. L'émission n'est plus disponible en ligne.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Fadella Ouidef dit recevoir depuis des menaces, des insultes et des appels à la haine sur Instagram et X. Elle a restreint l'accès à ses comptes.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Le repas a été diffusé sur YouTube dans « Devine qui vient dîner ». Dans cette émission, des Français reçoivent un candidat à la présidentielle sans connaître son nom à l'avance.",
-     "sources": [
-      "93dc3c8d85de",
-      "eebd2c698bee",
-      "60f92d776931"
-     ]
-    },
-    {
-     "text": "À table, elle a interrogé Bruno Retailleau sur ses déclarations concernant l'Algérie. Il a répondu avoir « toujours séparé le peuple algérien, l'Algérie, du régime algérien ». Il a aussi redit vouloir interdire le voile à l'université.",
-     "sources": [
-      "93dc3c8d85de"
-     ]
-    },
-    {
-     "text": "L'émission n'avait pas précisé que Fadella Ouidef est conseillère d'arrondissement à Marseille, dans la majorité de gauche. David Pujadas dit l'avoir appris après le tournage et reconnaît un « défaut de transparence ».",
-     "sources": [
-      "424b7a0be59b",
-      "eb03c994a322"
-     ]
-    },
-    {
-     "text": "L'équipe de Bruno Retailleau affirme qu'elle ne savait rien de ses engagements au moment du tournage, selon Boulevard Voltaire.",
-     "sources": [
-      "eb03c994a322"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "date": "2026-12-22",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 424,
-   "section": "institutions",
-   "reviewed_at": "2026-12-26T16:24:55+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 10.64,
-   "sources": [
-    {
-     "id": "424b7a0be59b",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
-     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
-     "published_at": "2026-12-23T15:05:01+00:00",
-     "snippet": "Présentée comme une mère de famille marseillaise engagée à gauche dans l’émission «Devine qui vient dîner», Fadela Ouidef est également conseillère d’arrondissement. David Pujadas affirme l’avoir découvert après le tournage et reconnaît un « défaut de transparence »."
-    },
-    {
-     "id": "60f92d776931",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
-     "published_at": "2026-12-21T13:36:18+00:00",
-     "snippet": "Le président LR et candidat à la présidentielle Bruno Retailleau a partagé un repas avec une famille musulmane à Marseille. Il était l'invité de l'émission politique de David Pujadas \"Devine qui vient dîner\". Christophe Barbier, éditorialiste politique LCI, fait le point."
-    },
-    {
-     "id": "78dc04f9b6ee",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
-     "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
-     "published_at": "2026-12-26T13:24:13+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "93dc3c8d85de",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pas-lui-bruno-retailleau-invite-surprise-dune-famille-musulmane-a-marseille",
-     "published_at": "2026-12-20T12:00:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "be5fd826f25f",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
-     "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
-     "published_at": "2026-12-25T18:00:33+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "eb03c994a322",
-     "name": "Boulevard Voltaire",
-     "kind": "media",
-     "title": "Retailleau sur LCI : une élue de gauche derrière la mère de famille algérienne",
-     "url": "https://www.bvoltaire.fr/retailleau-sur-lci-une-elue-de-gauche-derriere-la-mere-de-famille-algerienne/",
-     "published_at": "2026-12-23T17:40:12+00:00",
-     "snippet": "Sur les écrans, les militants de gauche se présentent parfois sous les traits de simples citoyens..."
-    },
-    {
-     "id": "eebd2c698bee",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
-     "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-19T13:34:17+00:00",
-     "snippet": ""
-    }
-   ]
-  },
   {
    "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
    "chapo": "L'ancien président a partagé vendredi 25 décembre un clip inspiré du film « Retour vers le futur ». Il y remonte le temps pour sauver la France. Il n'a pas annoncé de candidature pour 2027.",
@@ -250,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.32,
+   "score": 15.79,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -354,6 +201,327 @@
    ]
   },
   {
+   "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
+   "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
+   "points": [
+    {
+     "text": "La plainte vise une injure publique et une provocation à la haine, en raison de l'origine et de la religion. L'Arcom, l'autorité qui surveille les télévisions, a aussi été saisie. Libération mentionne en plus le cyberharcèlement. Fadella Ouidef a 41 ans.",
+     "sources": [
+      "be5fd826f25f",
+      "78dc04f9b6ee"
+     ]
+    },
+    {
+     "text": "Pendant l'émission « 100 % Politique », on entend une insulte en arrière-plan. Les médias ne sont pas d'accord sur la possibilité d'identifier qui parle : selon Le Parisien, on ne le sait pas à l'image.",
+     "sources": [
+      "be5fd826f25f",
+      "78dc04f9b6ee"
+     ]
+    },
+    {
+     "text": "CNews réfute toute injure liée à l'origine ou à la religion. La chaîne évoque une erreur technique, un micro resté ouvert. L'émission n'est plus disponible en ligne.",
+     "sources": [
+      "be5fd826f25f"
+     ]
+    },
+    {
+     "text": "Fadella Ouidef dit recevoir depuis des menaces, des insultes et des appels à la haine sur Instagram et X. Elle a restreint l'accès à ses comptes.",
+     "sources": [
+      "be5fd826f25f"
+     ]
+    },
+    {
+     "text": "Le repas a été diffusé sur YouTube dans « Devine qui vient dîner ». Dans cette émission, des Français reçoivent un candidat à la présidentielle sans connaître son nom à l'avance.",
+     "sources": [
+      "93dc3c8d85de",
+      "eebd2c698bee",
+      "60f92d776931"
+     ]
+    },
+    {
+     "text": "À table, elle a interrogé Bruno Retailleau sur ses déclarations concernant l'Algérie. Il a répondu avoir « toujours séparé le peuple algérien, l'Algérie, du régime algérien ». Il a aussi redit vouloir interdire le voile à l'université.",
+     "sources": [
+      "93dc3c8d85de"
+     ]
+    },
+    {
+     "text": "L'émission n'avait pas précisé que Fadella Ouidef est conseillère d'arrondissement à Marseille, dans la majorité de gauche. David Pujadas dit l'avoir appris après le tournage et reconnaît un « défaut de transparence ».",
+     "sources": [
+      "424b7a0be59b",
+      "eb03c994a322"
+     ]
+    },
+    {
+     "text": "L'équipe de Bruno Retailleau affirme qu'elle ne savait rien de ses engagements au moment du tournage, selon Boulevard Voltaire.",
+     "sources": [
+      "eb03c994a322"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+    "source": "Thomas Bresson (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+     "nom": "",
+     "auteur": "Thomas Bresson",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
+     "date": "2026-12-22",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 424,
+   "section": "institutions",
+   "reviewed_at": "2026-12-26T16:24:55+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 9.17,
+   "sources": [
+    {
+     "id": "424b7a0be59b",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
+     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
+     "published_at": "2026-12-23T15:05:01+00:00",
+     "snippet": "Présentée comme une mère de famille marseillaise engagée à gauche dans l’émission «Devine qui vient dîner», Fadela Ouidef est également conseillère d’arrondissement. David Pujadas affirme l’avoir découvert après le tournage et reconnaît un « défaut de transparence »."
+    },
+    {
+     "id": "60f92d776931",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
+     "published_at": "2026-12-21T13:36:18+00:00",
+     "snippet": "Le président LR et candidat à la présidentielle Bruno Retailleau a partagé un repas avec une famille musulmane à Marseille. Il était l'invité de l'émission politique de David Pujadas \"Devine qui vient dîner\". Christophe Barbier, éditorialiste politique LCI, fait le point."
+    },
+    {
+     "id": "78dc04f9b6ee",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
+     "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
+     "published_at": "2026-12-26T13:24:13+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "93dc3c8d85de",
+     "name": "Valeurs actuelles",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
+     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pas-lui-bruno-retailleau-invite-surprise-dune-famille-musulmane-a-marseille",
+     "published_at": "2026-12-20T12:00:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "be5fd826f25f",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
+     "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
+     "published_at": "2026-12-25T18:00:33+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "eb03c994a322",
+     "name": "Boulevard Voltaire",
+     "kind": "media",
+     "title": "Retailleau sur LCI : une élue de gauche derrière la mère de famille algérienne",
+     "url": "https://www.bvoltaire.fr/retailleau-sur-lci-une-elue-de-gauche-derriere-la-mere-de-famille-algerienne/",
+     "published_at": "2026-12-23T17:40:12+00:00",
+     "snippet": "Sur les écrans, les militants de gauche se présentent parfois sous les traits de simples citoyens..."
+    },
+    {
+     "id": "eebd2c698bee",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
+     "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-19T13:34:17+00:00",
+     "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Camembert, brie, munster : une loi américaine vise 53 noms de produits européens, Paris veut une réponse",
+   "chapo": "Donald Trump a promulgué cette loi agricole mercredi 23 décembre. Elle soutient les producteurs américains qui utilisent des noms protégés en Europe. Dimanche 27 décembre, le gouvernement français a demandé une réponse européenne.",
+   "points": [
+    {
+     "text": "Le texte est une grande loi d'aide à l'agriculture, la « Farm Bill ». Une de ses clauses liste 53 noms de produits, dont camembert, brie, parmesan et feta. Washington les considère comme des noms communs, que tout le monde peut utiliser.",
+     "sources": [
+      "48368aefd97a",
+      "12ed382ae8ae",
+      "8a2424749d99"
+     ]
+    },
+    {
+     "text": "En Europe, une appellation d'origine protégée, ou AOP, réserve un nom à un produit fabriqué dans une zone précise. Il faut aussi suivre un cahier des charges. Treize appellations européennes sont reprises telles quelles dans la loi, dont le munster et le neufchâtel.",
+     "sources": [
+      "48368aefd97a",
+      "fc8fb42a2b44",
+      "983db8160b26"
+     ]
+    },
+    {
+     "text": "L'enjeu se joue surtout hors d'Europe. Un fromage américain pourrait être vendu sous le nom d'un fromage français au Pérou, en Australie ou en Asie. L'Union européenne, elle, continue de protéger ses appellations sur son territoire.",
+     "sources": [
+      "48368aefd97a",
+      "fd1bc1fe9dd3",
+      "fc8fb42a2b44"
+     ]
+    },
+    {
+     "text": "Aux États-Unis, ces copies existent déjà. La marque française Président, du groupe Lactalis, y vend un camembert et des bries fabriqués sur place. Pour Libération et La Tribune, qui reprennent la même analyse, la loi confirme ici une situation ancienne.",
+     "sources": [
+      "fc8fb42a2b44",
+      "983db8160b26"
+     ]
+    },
+    {
+     "text": "Environ 30 % de la production de brie de Meaux part aux États-Unis, selon Yohann Barbe, président de la Fédération française des producteurs de lait. Il craint des copies moins chères, faites avec moins de règles.",
+     "sources": [
+      "fd1bc1fe9dd3",
+      "12ed382ae8ae"
+     ]
+    },
+    {
+     "text": "Il demande à la Commission européenne de surtaxer les produits américains. Il accuse les États-Unis de « nous voler notre gastronomie ».",
+     "sources": [
+      "8a2424749d99",
+      "2a0373d97524"
+     ]
+    },
+    {
+     "text": "Éléonore Caroit, ministre déléguée aux Affaires étrangères, a appelé dimanche sur CNews à une réplique européenne. L'Italie avait écrit dès début novembre au commissaire européen à l'Agriculture pour demander des mesures.",
+     "sources": [
+      "12ed382ae8ae",
+      "e31d41b231c7",
+      "8a2424749d99"
+     ]
+    },
+    {
+     "text": "Les exportateurs américains de produits laitiers saluent la loi. Ils reprochent à l'Union européenne de se servir de ses appellations pour bloquer leurs produits.",
+     "sources": [
+      "fd1bc1fe9dd3"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 3,
+    "outlets": 3
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Camembert_%283736082228%29.jpg/1280px-Camembert_%283736082228%29.jpg",
+    "source": "Maurizio Pesce from Milan, Italia (CC BY 2.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Camembert_(3736082228).jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Camembert_%283736082228%29.jpg/1280px-Camembert_%283736082228%29.jpg",
+     "nom": "",
+     "auteur": "Maurizio Pesce from Milan, Italia",
+     "licence": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Camembert_(3736082228).jpg",
+     "date": "2009-05-17",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 432,
+   "section": "institutions",
+   "reviewed_at": "2026-12-27T15:32:20+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 9.0,
+   "sources": [
+    {
+     "id": "12ed382ae8ae",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes)",
+     "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
+     "published_at": "2026-12-27T13:52:37+00:00",
+     "snippet": "Une loi américaine sur l'agriculture autorise depuis le 23 décembre les agriculteurs locaux à utiliser des noms pourtant protégés par des AOP. Sont notamment concernés des fromages français et italiens, le chorizo espagnol ou le jambon allemand, de quoi pousser le gouvernement à réclamer une réponse européenne."
+    },
+    {
+     "id": "2a0373d97524",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "AOP : la nouvelle loi agricole de Donald Trump inquiète les producteurs français",
+     "url": "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
+     "published_at": "2026-12-25T18:01:15+00:00",
+     "snippet": "Une loi américaine souhaite permettre l’utilisation de plusieurs dizaines de dénominations alimentaires, dont le camembert, le Munster et le parmesan, par les producteurs américains à l’export. Une offensive qui inquiète les filières européennes et pousse les producteurs français à réclamer une riposte de Bruxelles."
+    },
+    {
+     "id": "48368aefd97a",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Ils porteraient nos noms, sans être nos fromages\" : les AOP d'Auvergne bientôt copiés par les Américains et vendus à l'étranger ?",
+     "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/ils-porteraient-nos-noms-sans-etre-nos-fromages-les-aop-d-auvergne-bientot-copies-par-les-americains-et-vendus-a-l-etranger-3471785.html",
+     "published_at": "2026-12-26T16:43:56+00:00",
+     "snippet": "Nos fromages AOP bientôt concurrencés par des copies « made in USA » ? C'est le scénario redouté après la signature du nouveau « Farm Bill » par Donald Trump. Le texte incite Washington à contester les protections de 53 appellations européennes. Parmi elles, les AOP à pâte persillée comme le Bleu d'Auvergne. Le syndicat monte au créneau."
+    },
+    {
+     "id": "8a2424749d99",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "Loi américaine sur les appellations européennes protégées : la guerre du fromage entre la France et les États-Unis",
+     "url": "https://www.parismatch.com/loi-americaine-sur-appellations-europeennes-protegees-guerre-fromage-entre-france-etats-unis-5Kb4CdWA66lwac1v0Yoh4V",
+     "published_at": "2026-12-25T11:05:11+00:00",
+     "snippet": "Le président de la Fédération française des producteurs de lait enjoint à la Commission européenne de riposter en surtaxant les produits américains après une loi sur les appellations européennes protégées."
+    },
+    {
+     "id": "983db8160b26",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "Brie de Meaux, jambon de la Forêt-Noire... Pourquoi les AOP européennes sont visées par une loi américaine ?",
+     "url": "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine",
+     "published_at": "2026-12-27T11:20:19+00:00",
+     "snippet": "Promulguée par le président américain mercredi 23 décembre, une loi sur l'agriculture autorise les producteurs américains à utiliser des dénominations alimentaires, comme le camembert, et menace la protection internationale des appellations traditionnelles européennes."
+    },
+    {
+     "id": "e31d41b231c7",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Hamza la Douane à l'Élysée : «Il ne méritait pas de stage et ne l'a pas eu», tempère Éléonore Caroit",
+     "url": "https://www.europe1.fr/societe/hamza-la-douane-a-lelysee-il-ne-meritait-pas-de-stage-et-ne-la-pas-eu-tempere-eleonore-caroit-1264231?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-27T10:59:47+00:00",
+     "snippet": "Invitée du Grand Rendez-vous Europe 1-CNews-Les Échos, Éléonore Caroit relativise la polémique autour de la réception à l'Élysée d'Hamza la Douane. La ministre déléguée aux Affaires étrangères regrette l'ampleur médiatique prise par cette affaire et rappelle que l'adolescent n'a obtenu aucun stage. Une polémique dont Éléonore Caroit regrette l'ampleur. Reçu à l' Élysée à la demande d' Emmanuel Macron, qui l'avait rencontré quelques jours auparavant sur les Champs-Élysées, Hamza la Douane souhaitait obtenir un stage au palais présidentiel. Interrogée dans le Grand Rendez-vous Europe 1-CNews-Les"
+    },
+    {
+     "id": "fc8fb42a2b44",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Brie, camembert, jambon de la Forêt-Noire… Comment les appellations d’origine protégée sont visées par une loi américaine",
+     "url": "https://www.liberation.fr/environnement/agriculture/brie-camembert-jambon-de-la-foret-noire-comment-les-appellations-dorigine-protegee-sont-visees-par-une-loi-americaine-20261227_Q5IOT43WTBBBJDF4WMR4I7QSP4/",
+     "published_at": "2026-12-27T11:18:43+00:00",
+     "snippet": "Des producteurs dans toute l’Europe s’alarment d’une loi américaine promulguée par Donald Trump le 23 décembre. Ils craignent que ces derniers leur fassent concurrence, sans pour autant se plier au même cahier des charges."
+    },
+    {
+     "id": "fd1bc1fe9dd3",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Bientôt un camembert 100% américain ? Une loi menace les appellations d'origine protégées européennes",
+     "url": "https://www.tf1info.fr/international/bientot-un-camembert-100-americain-une-loi-promulguee-par-trump-menace-les-appellations-d-origine-protegees-europeennes-2484661.html",
+     "published_at": "2026-12-24T18:58:29+00:00",
+     "snippet": "Cette loi permet de faire de nos AOP des appellations génériques. Le secteur laitier américain a dénoncé leur \"utilisation abusive\" par l'Union européenne \"pour bloquer les produits américains\". Un brie de Meaux pourrait ainsi côtoyer un brie américain sur les étalages."
+    }
+   ]
+  },
+  {
    "headline": "Édouard Philippe se dit prêt à se retirer s'il n'a « pas de chance de gagner » fin février",
    "chapo": "Le candidat Horizons l'a déclaré dans un entretien avec Gaspard G, relayé cette semaine par TF1 Info. Il est entre 6 et 8 % dans le dernier sondage Toluna Harris Interactive.",
    "points": [
@@ -438,7 +606,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.18,
+   "score": 12.22,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -607,7 +775,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.64,
+   "score": 9.17,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -749,7 +917,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.09,
+   "score": 6.11,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -888,7 +1056,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.74,
+   "score": 11.53,
    "sources": [
     {
      "id": "064cd1906760",
@@ -1100,7 +1268,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.43,
+   "score": 9.44,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1280,7 +1448,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.27,
+   "score": 8.39,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -1448,7 +1616,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.79,
+   "score": 5.24,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -1563,7 +1731,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.63,
+   "score": 4.19,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -1697,7 +1865,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.37,
+   "score": 7.81,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -1898,7 +2066,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.32,
+   "score": 6.84,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2091,7 +2259,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.54,
+   "score": 6.1,
    "sources": [
     {
      "id": "012e92401163",
@@ -2276,7 +2444,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.75,
+   "score": 5.37,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -2458,7 +2626,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.49,
+   "score": 5.13,
    "sources": [
     {
      "id": "3949638813b6",
@@ -2614,7 +2782,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.04,
+   "score": 6.65,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -2831,7 +2999,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.97,
+   "score": 5.64,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -3027,7 +3195,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.9,
+   "score": 4.64,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -3193,7 +3361,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.05,
+   "score": 3.83,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -3351,7 +3519,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.05,
+   "score": 3.83,
    "sources": [
     {
      "id": "135f1d726bf6",
@@ -3415,838 +3583,6 @@
      "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/rendre-des-comptes-bien-tenus-le-gouvernement-renforce-le-gel-de-credits-pour-laisser-des-marges-de-manoeuvre-budgetaires-au-vainqueur-de-la-presidentielle_AD-202612230349.html",
      "published_at": "2026-12-23T11:39:28+00:00",
      "snippet": "Au total, les crédits mis en réserve atteindraient 10,9 milliards d'euros, contre environ 9 milliards en 2026, afin de permettre au prochain gouvernement de faire face aux imprévus."
-    }
-   ]
-  },
-  {
-   "headline": "Mettre la Sécu en concurrence : ce que propose Lisnard, et ce qu'on lui reproche",
-   "chapo": "Le candidat veut laisser les Français choisir entre l'Assurance maladie et un assureur privé, comme aux Pays-Bas. Lundi 21 et mardi 22 décembre, un soutien de Gabriel Attal puis Bruno Le Maire ont critiqué cette idée.",
-   "points": [
-    {
-     "text": "David Lisnard, candidat de Nouvelle Énergie, propose deux options. On pourrait garder la caisse nationale et ajouter une complémentaire. Ou prendre une assurance privée qui rembourse tout, « dès le premier euro ».",
-     "sources": [
-      "107003c67459",
-      "28049ba78809"
-     ]
-    },
-    {
-     "text": "Tous les organismes devraient couvrir les mêmes soins de base et ne pourraient refuser personne. Le candidat promet de « mieux couvrir pour moins cher ». Il dit que gérer deux remboursements, celui de la Sécu et celui de la mutuelle, coûte trop cher.",
-     "sources": [
-      "28049ba78809",
-      "24b06a06c5ed"
-     ]
-    },
-    {
-     "text": "Aux Pays-Bas, chacun doit s'assurer auprès d'un organisme privé depuis 2006. Cela coûte en moyenne 157 euros par mois. Il faut aussi payer soi-même les 385 premiers euros de soins de l'année, sauf chez le généraliste. Les plus modestes reçoivent une aide.",
-     "sources": [
-      "107003c67459",
-      "28049ba78809"
-     ]
-    },
-    {
-     "text": "Les dépenses de santé y pèsent 10 % de la richesse nationale, contre 11,5 % en France. Selon CNews, les comptes du système néerlandais sont à l'équilibre. Mais les hôpitaux ont un plafond annuel : une fois atteint, certains suspendent les nouvelles admissions.",
-     "sources": [
-      "28049ba78809",
-      "24b06a06c5ed"
-     ]
-    },
-    {
-     "text": "Les lunettes, la kinésithérapie et une partie des soins dentaires des adultes ne sont pas dans la couverture de base. Un Néerlandais de 77 ans dit à franceinfo payer environ 4 000 euros par an avec sa femme. Il juge que le système « fonctionne bien ».",
-     "sources": [
-      "6a06a5dd71a1",
-      "107003c67459"
-     ]
-    },
-    {
-     "text": "L'économiste Brigitte Dormont doute des économies promises. En France, dit-elle, les frais de gestion représentent 21 % des prestations pour les complémentaires, contre 3 % pour la Sécu. Dans Libération, elle craint « de gros dégâts » si l'État ne contrôle pas strictement les assureurs.",
-     "sources": [
-      "107003c67459",
-      "ac851690545b"
-     ]
-    },
-    {
-     "text": "L'ancien ministre Marc Ferracci craint que les personnes en bonne santé partent dans le privé. La Sécu garderait alors les soins les plus coûteux. Le sénateur Vincent Delahaye, soutien de David Lisnard, répond que le candidat veut « sauver la Sécurité sociale » et parle d'une expérimentation.",
-     "sources": [
-      "295e696fff2d"
-     ]
-    },
-    {
-     "text": "Lundi sur BFMTV, Xavier Iacovelli, soutien de Gabriel Attal, a dit craindre pour l'accès à la Sécu. Bruno Le Maire juge l'idée « baroque ». Marine Le Pen s'y oppose aussi, selon CNews : pour elle, la Sécu, « c'est vraiment très français ».",
-     "sources": [
-      "1ca82fdba056",
-      "7d42f9601c2e",
-      "c80aea1a5ee6"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si ce modèle peut fonctionner en France. Des experts interrogés par L'Obs le jugent inapplicable.",
-     "sources": [
-      "70fcb3cfcd4b"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg/1280px-Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
-    "source": "Gaulliste12224456I9 (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
-    "focus_y": 0.4,
-    "focus_x": 0.5
-   },
-   "social_requested": "2026-12-22T12:50:16+00:00",
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg/1280px-Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
-     "nom": "",
-     "auteur": "Gaulliste12224456I9",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Remise_du_Prix_de_l%27Enracinement-Simone_Weil_%C3%A0_David_Lisnard_par_Ferr%C3%A9ol_Delmas_au_S%C3%A9nat.jpg",
-     "date": "2024-03-26",
-     "focus_y": 0.4
-    }
-   ],
-   "id": 406,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-22T12:51:56+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.11,
-   "sources": [
-    {
-     "id": "107003c67459",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : On vous explique le système de soins aux Pays-Bas dont veut s’inspirer David Lisnard",
-     "url": "https://www.20minutes.fr/politique/4270936-20261218-presidentielle-2027-explique-systeme-soins-pays-bas-dont-veut-inspirer-lisnard?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-18T12:32:22+00:00",
-     "snippet": "L’idée est de laisser les assurés choisir leur compagnie d’assurances, laquelle doit proposer un panier de soin minimum encadré et mettre en concurrence la Sécurité sociale, ou du moins l’assurance maladie"
-    },
-    {
-     "id": "1ca82fdba056",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "\"Les propositions de David Lisnard risquent de mettre à mal l'accessibilité à la Sécurité sociale\", estime Xavier Iacovelli, soutien de Gabriel Attal",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-les-propositions-de-david-lisnard-risquent-de-mettre-a-mal-l-accessibilite-a-la-securite-sociale-estime-xavier-iacovelli-soutien-de-gabriel-attal_VN-202612220240.html",
-     "published_at": "2026-12-22T08:54:55+00:00",
-     "snippet": "David Lisnard répondait aux questions des internautes ce lundi 21 décembre. Xavier Iacovelli, soutien de Gabriel Attal, était en direct sur BFMTV pour réagir aux propositions de David Lisnard sur la Sécurité sociale."
-    },
-    {
-     "id": "24b06a06c5ed",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : comment fonctionne le système d'Assurance maladie des Pays-Bas dont veut s'inspirer David Lisnard ?",
-     "url": "https://www.cnews.fr/france/2026-12-18/presidentielle-2027-comment-fonctionne-le-systeme-dassurance-maladie-des-pays-bas",
-     "published_at": "2026-12-18T11:49:40+00:00",
-     "snippet": "Le candidat Nouvelle Énergie à la présidentielle David Lisnard souhaite réformer l'assurance maladie française en s'inspirant du modèle néerlandais. Un système fondé sur la concurrence entre assureurs privés, sous le contrôle de l'État. Mais comment fonctionne-t-il réellement ? Faire jouer la concurrence pour soigner mieux et dépenser moins. Voilà, en substance, l'ambition de David Lisnard pour le système de santé français. Le candidat Nouvelle Énergie à l'élection présidentielle de 2027 entend bousculer le fonctionnement de la Sécurité sociale en prenant exemple sur les Pays-Bas, où l'assuran"
-    },
-    {
-     "id": "28049ba78809",
-     "name": "Challenges",
-     "kind": "media",
-     "title": "10 % du PIB contre 11,5 % en France : l’assurance-maladie des Pays-Bas couvre-t-elle « mieux pour moins cher » comme l’affirme David Lisnard ?",
-     "url": "https://www.challenges.fr/economie/10-du-pib-contre-115-en-france-lassurance-maladie-des-pays-bas-couvre-t-elle-mieux-pour-moins-cher-comme-laffirme-david-lisnard_647708",
-     "published_at": "2026-12-18T18:03:00+00:00",
-     "snippet": "Le candidat de la droite libérale à la présidentielle David Lisnard (Nouvelle Énergie) veut s’inspirer du modèle néerlandais pour réformer l'assurance-maladie. Comment fonctionne-t-elle dans ce pays d’Europe du Nord ?"
-    },
-    {
-     "id": "295e696fff2d",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "\"David Lisnard veut sauver la Sécurité sociale\", défend Vincent Delahaye, sénateur UDI de l’Essonne",
-     "url": "https://www.franceinfo.fr/replay-magazine/franceinfo/avant-le-20h/david-lisnard-veut-sauver-la-securite-sociale-defend-vincent-delahaye-senateur-udi-de-l-essonne_8335725.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-18T20:10:02+00:00",
-     "snippet": "Vincent Delahaye, sénateur UDI de l’Essonne et soutien de David Lisnard, et Marc Ferracci, député EPR des Français établis hors de France et ancien ministre de l’Industrie, étaient les invités du Duel de franceinfo, vendredi 18 décembre. Ils sont notamment revenus sur le projet de réforme de la Sécurité sociale défendu par le candidat à l’élection présidentielle de 2027."
-    },
-    {
-     "id": "6a06a5dd71a1",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "REPORTAGE. \"C'est cher mais ça fonctionne bien\" : à la découverte du système néerlandais de sécurité sociale, vanté par David Lisnard",
-     "url": "https://www.franceinfo.fr/replay-radio/le-choix-franceinfo/reportage-c-est-cher-mais-ca-fonctionne-bien-a-la-decouverte-du-systeme-neerlandais-de-securite-sociale-vante-par-david-lisnard_8314608.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T06:08:20+00:00",
-     "snippet": "Entre assurance obligatoire et complémentaires, les patients néerlandais consacrent un budget important à leur santé, avec des cotisations et des franchises parfois élevées. En contrepartie, ils se disent globalement satisfaits du fonctionnement du système."
-    },
-    {
-     "id": "70fcb3cfcd4b",
-     "name": "L'Obs",
-     "kind": "media",
-     "title": "Lisnard veut mettre la Sécu en concurrence : un système « anti-républicain » inapplicable en France, selon des experts",
-     "url": "https://www.nouvelobs.com/politique/20261221.OBS276918/lisnard-veut-mettre-la-secu-en-concurrence-un-systeme-anti-republicain-inapplicable-en-france-selon-des-experts.html",
-     "published_at": "2026-12-21T07:00:15+00:00",
-     "snippet": "Le candidat à la présidentielle, héraut de la droite ultralibérale, entend laisser aux Français la possibilité d’avoir une couverture santé entièrement privée. Un projet qui s’inspire du modèle existant aux Pays-Bas. Mais est-il vraiment transposable en France ?"
-    },
-    {
-     "id": "7d42f9601c2e",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-     "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-22T09:17:24+00:00",
-     "snippet": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\"."
-    },
-    {
-     "id": "ac851690545b",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Mettre en concurrence l’Assurance maladie avec le privé, comme le propose Lisnard ? «Sans régulation, ça ne peut que créer de gros dégâts»",
-     "url": "https://www.liberation.fr/societe/sante/mettre-en-concurrence-lassurance-maladie-avec-le-prive-comme-le-propose-lisnard-sans-regulation-ca-ne-peut-que-creer-de-gros-degats-20261221_47NVVBMXANFQREHRWISPPFPC7E/",
-     "published_at": "2026-12-21T10:40:27+00:00",
-     "snippet": "Un modèle de couverture santé calqué sur le principe du libre marché conduit à une fragilisation des plus vulnérables et à la faillite des assureurs, explique l’économiste Brigitte Dormont. A moins que l’Etat ne l’encadre strictement, soit l’inverse de l’ultralibéralisme affiché par le candidat à la présidentielle."
-    },
-    {
-     "id": "c80aea1a5ee6",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Marine Le Pen et David Lisnard ?",
-     "url": "https://www.cnews.fr/france/2026-12-22/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-marine-le",
-     "published_at": "2026-12-22T05:01:38+00:00",
-     "snippet": "Donnés au coude-à-coude dans les sondages dans un second tour à l’issue toujours très incertaine, Marine Le Pen et David Lisnard s’imposent de plus en plus comme les favoris de cette élection présidentielle. Mais quelles sont les principales différences entre eux ? Des profils qui diffèrent. Si Jean-Luc Mélenchon est toujours dans la course pour se qualifier au second tour de l’élection présidentielle, David Lisnard gagne du terrain et pourrait lui aussi accéder au duel pressenti face à Marine Le Pen. Si le maire de Cannes appartient à la droite du spectre politique, il présente tout de même d"
-    }
-   ]
-  },
-  {
-   "headline": "Barrot dit être entré à Gaza, Israël répond qu'il n'a pas quitté le poste-frontière",
-   "chapo": "Le ministre des Affaires étrangères a accompagné sept camions d'aide lundi 21 décembre. Il parle d'une première pour un ministre des Affaires étrangères depuis le début de la guerre. Un responsable israélien conteste ce récit.",
-   "points": [
-    {
-     "text": "Jean-Noël Barrot s'est rendu lundi à Kerem Shalom, un point de passage entre Israël, l'Égypte et la bande de Gaza. « Je viens d'entrer à Gaza, en territoire palestinien, entrer symboliquement, mais entrer néanmoins », a-t-il déclaré. Des responsables français disent qu'il y est resté quelques minutes.",
-     "sources": [
-      "7ce19f557255",
-      "2dec90d6a2a7",
-      "808b123ec1a0"
-     ]
-    },
-    {
-     "text": "Israël donne une autre version. Un responsable de son ministère des Affaires étrangères affirme que Jean-Noël Barrot est arrivé à un endroit « situé à l'intérieur du point de passage ». Des sources israéliennes disent au Jerusalem Post qu'il n'a jamais franchi la frontière.",
-     "sources": [
-      "d06708e637ba",
-      "2f1861665e6a"
-     ]
-    },
-    {
-     "text": "La France maintient sa position. Une source diplomatique affirme au Jerusalem Post que les autorités israéliennes ont confirmé l'entrée par écrit. Une source israélienne parle d'un accès limité à une zone qui faisait autrefois partie de la bande de Gaza. Les journalistes, eux, n'ont pas pu suivre le ministre.",
-     "sources": [
-      "2f1861665e6a",
-      "7ce19f557255"
-     ]
-    },
-    {
-     "text": "Les deux pays s'opposent aussi sur le mot « blocus ». Jean-Noël Barrot dit que celui imposé par le gouvernement de Benyamin Netanyahou est levé pour la première fois depuis trois ans. Le responsable israélien répond qu'« il n'y avait pas de blocus » et que l'aide entre sans entrave.",
-     "sources": [
-      "4dc9396fbcb5",
-      "d06708e637ba"
-     ]
-    },
-    {
-     "text": "Les sept camions transportaient des tentes achetées par la France pour des familles palestiniennes. Le ministre annonce 90 tonnes d'aide et des ambulances dans les prochains jours. Une partie était bloquée depuis deux ans, selon lui.",
-     "sources": [
-      "bef3b6629697",
-      "4dc9396fbcb5"
-     ]
-    },
-    {
-     "text": "Presque tous les habitants de Gaza ont été déplacés par la guerre, et les pluies ont inondé les abris. Un cessez-le-feu a été conclu en octobre 2025, mais les frappes continuent. Huit personnes ont été tuées lundi, selon les secours du territoire, qui dépendent du Hamas.",
-     "sources": [
-      "7ce19f557255",
-      "eaf451ff8149"
-     ]
-    },
-    {
-     "text": "Cette visite arrive juste après un changement de pouvoir en Israël. Gadi Eisenkot est Premier ministre depuis le 10 décembre. Il veut restaurer l'image du pays à l'étranger, mais il a prévenu que l'armée ne quitterait pas Gaza dans un « avenir proche ».",
-     "sources": [
-      "7ce19f557255",
-      "2dec90d6a2a7"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si l'accès à Gaza va vraiment s'ouvrir. Le ministre demande que la porte reste ouverte à l'aide, aux journalistes et aux diplomates. Israël interdit toujours l'entrée aux journalistes internationaux.",
-     "sources": [
-      "bef3b6629697",
-      "2dec90d6a2a7"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-    "source": "FinnishGovernment (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg/1280px-European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi%2C_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-     "nom": "",
-     "auteur": "FinnishGovernment",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:European_Arctic_Summit_of_European_Union_leaders_in_Rovaniemi,_Finland_on_13%E2%80%9314_September_2026_-_137.jpg",
-     "date": "2026-09-14",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 404,
-   "section": "institutions",
-   "reviewed_at": "2026-12-22T12:55:30+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.6,
-   "sources": [
-    {
-     "id": "2dec90d6a2a7",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "\"Absolument catastrophique\" : le ministre des Affaires Étrangères Jean-Noël Barrot est entré brièvement à Gaza avec sept camions d’aides",
-     "url": "https://www.midilibre.fr/2026/12/21/absolument-catastrophique-jean-noel-barrot-entre-a-gaza-avec-sept-camions-daide-pour-une-visite-de-quelques-minutes-13714343.php",
-     "published_at": "2026-12-21T11:48:17+00:00",
-     "snippet": "Jean-Noël Barrot a annoncé être brièvement entré lundi dans la bande de Gaza pour y acheminer de l’aide. Le ministre français a accompagné sept camions, notamment chargés de tentes. Une première pour un chef de la..."
-    },
-    {
-     "id": "2f1861665e6a",
-     "name": "The Jerusalem Post",
-     "kind": "media",
-     "title": "Israel, France clash over whether French FM Barrot entered Gaza during visit",
-     "url": "https://www.jpost.com/israel-news/politics-and-diplomacy/article-918891",
-     "published_at": "2026-12-21T14:17:00+00:00",
-     "snippet": "French Foreign Minister Jean-Noël Barrot demanded to enter the Gaza Strip during a visit to the Kerem Shalom crossing on Monday, where humanitarian aid shipments entering Gaza are inspected, according to several sources familiar with the incident. A heated exchange ensued between Israeli and French "
-    },
-    {
-     "id": "4dc9396fbcb5",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.franceinfo.fr/monde/palestine/gaza/jean-noel-barrot-est-brievement-entre-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre_8338296.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-21T08:19:48+00:00",
-     "snippet": "\"C'est la première fois depuis trois ans qu'est levé le blocus qu'avait imposé le gouvernement Nétanyahou\", a salué le chef de la diplomatie française, qui a annoncé l'entrée d'aide humanitaire dans l'enclave palestinienne dévastée par la guerre."
-    },
-    {
-     "id": "7ce19f557255",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Jean-Noël Barrot est brièvement entré dans Gaza, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.lefigaro.fr/international/jean-noel-barrot-entre-brievement-dans-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-20261221",
-     "published_at": "2026-12-21T09:36:15+00:00",
-     "snippet": "Le chef de la diplomatie française s’est brièvement rendu lundi dans le territoire palestinien. Une visite inédite depuis le début de la guerre, alors que la France dénonce depuis plusieurs années le blocus imposé par le gouvernement israélien."
-    },
-    {
-     "id": "808b123ec1a0",
-     "name": "Nice-Matin",
-     "kind": "media",
-     "title": "« La porte de Gaza s'est entrouverte » : Jean-Noël Barrot entre brièvement dans l'enclave, une première pour un ministre des Affaires étrangères depuis le début de la guerre",
-     "url": "https://www.nicematin.com/societe/conflits/la-porte-de-gaza-s-est-entrouverte-jean-noel-barrot-entre-brievement-dans-l-enclave-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-le-debut-de-la-guerre-10778669",
-     "published_at": "2026-12-21T09:22:03+00:00",
-     "snippet": "Le chef de la diplomatie française a franchi lundi le poste-frontière de Kerem Shalom pour accompagner sept camions d'aide humanitaire, un « geste symbolique » qui intervient alors que la situation des Gazaouis, frappés par les pluies d'hiver, inquiète de plus en plus."
-    },
-    {
-     "id": "bef3b6629697",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "\"La porte ne doit plus jamais se refermer\" : Jean-Noël Barrot pénètre brièvement à Gaza, une première pour un ministre des Affaires étrangères depuis trois ans",
-     "url": "https://www.ladepeche.fr/2026/12/21/la-porte-ne-doit-plus-jamais-se-refermer-jean-noel-barrot-penetre-brievement-a-gaza-une-premiere-pour-un-ministre-des-affaires-etrangeres-depuis-trois-13714080.php",
-     "published_at": "2026-12-21T08:55:02+00:00",
-     "snippet": "Jean-Noël Barrot s'est rendu brièvement dans la bande de Gaza ce lundi 21 décembre, une première pour un ministre des Affaires étrangères depuis le début de la guerre. Le chef de la diplomatie française y a acheminé..."
-    },
-    {
-     "id": "d06708e637ba",
-     "name": "The Times of Israël",
-     "kind": "media",
-     "title": "Israël répond à Jean-Noël Barrot : le ministre français n'a levé aucun blocus ni quitté Kerem Shalom",
-     "url": "https://fr.timesofisrael.com/liveblog_entry/israel-repond-a-jean-noel-barrot-il-na-leve-aucun-blocus-ni-quitte-kerem-shalom/",
-     "published_at": "2026-12-21T11:13:00+00:00",
-     "snippet": "Israël réfute l'affirmation du ministre français des Affaires étrangères, Jean-Noël Barrot, selon laquelle il serait entré à Gaza et aurait levé le « blocus » imposé au territoire. « Aucun blocus n'a été brisé parce qu'il n'y avait pas de blocus », a déclaré un responsable du ministère des Affaires "
-    },
-    {
-     "id": "eaf451ff8149",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Guerre au Moyen-Orient : Barrot entre « symboliquement » à Gaza ; Macron en déplacement au Liban",
-     "url": "https://www.la-croix.com/international/direct-guerre-iran-israel-usa-jour-296-moyen-orient-bilan-resume-aujourdhui-20261221",
-     "published_at": "2026-12-21T10:50:47+00:00",
-     "snippet": "Emmanuel Macron se rend auprès des Casques bleus français déployés au Liban pour célébrer les fêtes de fin d’année. Deux navires ont été touchés dans le détroit d’Ormuz. Suivez l’actualité de la guerre au Moyen-Orient ce lundi 21 décembre."
-    }
-   ]
-  },
-  {
-   "headline": "Sébastien Delogu de plus en plus isolé au sein de LFI, selon Le Monde et Le JDD",
-   "chapo": "Le Monde et Le JDD décrivent, lundi 21 décembre, un député de plus en plus isolé dans La France insoumise (LFI), à quatre mois de la présidentielle. Lui dit rester un « insoumis » et parle d'un choix personnel.",
-   "points": [
-    {
-     "text": "Sébastien Delogu a longtemps été le visage de LFI à Marseille. Jean-Luc Mélenchon l'avait surnommé le « député du peuple ». Selon Le Monde, son mouvement l'écarte peu à peu depuis son échec aux élections municipales de mars.",
-     "sources": [
-      "082c23ff883b"
-     ]
-    },
-    {
-     "text": "Le 11 décembre, il a été condamné à deux ans de prison avec sursis, un an d'inéligibilité et 10 000 euros d'amende. Aucun militant LFI n'était présent au tribunal, selon Le Monde. Il a fait appel.",
-     "sources": [
-      "082c23ff883b",
-      "34292bed571c",
-      "c9100cac7a35"
-     ]
-    },
-    {
-     "text": "En 2024, il avait publié sur Instagram des documents volés à un chef d'entreprise marseillais, pendant une grève. Ils parlaient d'un voyage en Israël. Le tribunal a jugé les faits « d'extrêmement graves ». Au procès, le député a présenté des excuses.",
-     "sources": [
-      "c9100cac7a35",
-      "43e3e071ea63",
-      "c3a34b2021ce"
-     ]
-    },
-    {
-     "text": "L'inéligibilité ne s'applique pas tout de suite. Il peut donc encore se présenter à une élection en attendant l'appel. La procureure avait demandé cinq ans d'inéligibilité, avec effet immédiat. Il avait déjà été condamné en 2025 pour des violences sur deux cadres de l'Éducation nationale.",
-     "sources": [
-      "c9100cac7a35",
-      "4a2b83ceef9f",
-      "c3a34b2021ce"
-     ]
-    },
-    {
-     "text": "Aux municipales, il avait obtenu 11,94 % des voix, puis s'était retiré entre les deux tours. Selon Le JDD, des militants lui reprochent un manque d'investissement en fin de campagne. D'anciens collaborateurs ont rejoint l'équipe présidentielle de Jean-Luc Mélenchon.",
-     "sources": [
-      "d1ac220fb70a",
-      "082c23ff883b"
-     ]
-    },
-    {
-     "text": "À Marseille, LFI met désormais en avant Manuel Bompard, Marina Mesure ou Alma Dufour. Sébastien Delogu n'était pas non plus sur la photo de groupe de la rentrée du parti. Il dit avoir manqué ce rendez-vous « volontairement », pour rester sur le terrain.",
-     "sources": [
-      "d1ac220fb70a"
-     ]
-    },
-    {
-     "text": "Il refuse de parler de rupture : « Je n'ai pas de problème particulier avec mon mouvement. » Il dit avoir choisi de s'éloigner des médias et des réseaux sociaux.",
-     "sources": [
-      "d1ac220fb70a"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : la date du procès en appel. Deux autres procès sont prévus en 2027. L'un, en avril, porte sur la phrase « La police tue », prononcée en meeting. L'autre, en juin, sur une altercation avec des policiers.",
-     "sources": [
-      "d1ac220fb70a",
-      "c9100cac7a35",
-      "c3a34b2021ce"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/S%C3%A9bastien_Delogu_Manifestation.jpg/1280px-S%C3%A9bastien_Delogu_Manifestation.jpg",
-    "source": "SachaLintignat (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Delogu_Manifestation.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/S%C3%A9bastien_Delogu_Manifestation.jpg/1280px-S%C3%A9bastien_Delogu_Manifestation.jpg",
-     "nom": "",
-     "auteur": "SachaLintignat",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Delogu_Manifestation.jpg",
-     "date": "2025-03-18",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 407,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-22T12:49:53+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.6,
-   "sources": [
-    {
-     "id": "082c23ff883b",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "A Marseille, la longue mise au ban de l’« insoumis » Sébastien Delogu, « député du peuple »",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/21/a-marseille-la-longue-mise-au-ban-de-l-insoumis-sebastien-delogu-depute-du-peuple_6823976_823448.html",
-     "published_at": "2026-12-21T05:00:02+00:00",
-     "snippet": "L’élu des Bouches-du-Rhône a fait appel de sa condamnation à deux ans de prison avec sursis et un an d’inéligibilité. Mais il n’est plus la tête de gondole de LFI dans la cité phocéenne."
-    },
-    {
-     "id": "34292bed571c",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Marseille : Le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis et un an d’inéligibilité",
-     "url": "https://www.20minutes.fr/justice/4269450-20261211-marseille-depute-lfi-sebastien-delogu-condamne-deux-ans-prison-sursis-an-ineligibilite?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-11T13:35:08+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "43e3e071ea63",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Procès de Sébastien Delogu : le député LFI condamné pour recel et publication de documents privés",
-     "url": "https://www.la-croix.com/politique/proces-de-sebastien-delogu-le-depute-lfi-condamne-pour-recel-et-publication-de-documents-prives-20261211",
-     "published_at": "2026-12-11T14:24:16+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "4a2b83ceef9f",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Affaire des documents volés : le député LFI Sébastien Delogu condamné à deux ans de prison avec sursis",
-     "url": "https://www.humanite.fr/politique/crif/affaire-des-documents-voles-le-depute-lfi-sebastien-delogu-condamne-a-deux-ans-de-prison-avec-sursis",
-     "published_at": "2026-12-11T14:30:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "c3a34b2021ce",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Sébastien Delogu et l'affaire des documents cachés : le député LFI condamné à deux ans de prison avec sursis et une inéligibilité d'un an sans exécution immédiate",
-     "url": "https://www.cnews.fr/france/2026-12-11/sebastien-delogu-et-laffaire-des-documents-caches-le-depute-lfi-condamne-deux-ans",
-     "published_at": "2026-12-11T13:23:50+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "c9100cac7a35",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Le député LFI Sébastien Delogu condamné à 1 an d'inéligibilité pour avoir divulgué des documents dérobés à un chef d'entreprise lors d'un conflit social",
-     "url": "https://www.ladepeche.fr/2026/12/11/le-depute-lfi-sebastien-delogu-condamne-a-1-an-dineligibilite-pour-avoir-divulgue-des-documents-derobes-a-un-chef-dentreprise-juif-lors-dun-conflit-13698262.php",
-     "published_at": "2026-12-11T14:39:33+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d1ac220fb70a",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : la disgrâce de Sébastien Delogu au sein de La France insoumise",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-la-disgrace-de-sebastien-delogu-au-sein-de-la-france-insoumise-191856",
-     "published_at": "2026-12-21T08:33:23+00:00",
-     "snippet": "Longtemps mis en avant par Jean-Luc Mélenchon, le député marseillais voit son influence s’éroder au sein du mouvement. Échec aux municipales, condamnations judiciaires et tensions avec ses anciens collaborateurs : à quatre mois de la présidentielle, l’élu insoumis apparaît de plus en plus isolé."
-    }
-   ]
-  },
-  {
-   "headline": "Soldes d'hiver : le gouvernement ajoute une semaine, jusqu'au 9 février",
-   "chapo": "Sébastien Lecornu l'a annoncé lundi 21 décembre sur X. Les soldes dureront cinq semaines au lieu de quatre, à partir du 6 janvier. Le Premier ministre veut aider les commerçants, touchés par les manifestations et les pillages de l'automne.",
-   "points": [
-    {
-     "text": "Les soldes d'hiver commenceront bien le mercredi 6 janvier. Ils devaient finir le mardi 2 février. Ils iront finalement jusqu'au mardi 9 février.",
-     "sources": [
-      "913bd5ddce37",
-      "3ec1c7d4dd17"
-     ]
-    },
-    {
-     "text": "Le ministre du Commerce, Serge Papin, doit signer un arrêté avant Noël. Il faut une dérogation, car le Code de commerce limite d'habitude les soldes à quatre semaines.",
-     "sources": [
-      "9e0959eefe86",
-      "3ec1c7d4dd17"
-     ]
-    },
-    {
-     "text": "Le gouvernement dit vouloir soutenir les commerces de centre-ville « après un automne difficile ». Selon ICI, il y a eu sept week-ends de suite de manifestations contre la vie chère, avec des violences et des dégradations en marge de certains cortèges.",
-     "sources": [
-      "913bd5ddce37",
-      "be27aa825142",
-      "ebf2e97126a9"
-     ]
-    },
-    {
-     "text": "Samedi 19 décembre, le chiffre d'affaires des commerçants a chuté de 40 % par rapport au dernier samedi avant Noël de l'an dernier. Ce calcul vient de CCI France, le réseau des chambres de commerce.",
-     "sources": [
-      "9e0959eefe86",
-      "be27aa825142"
-     ]
-    },
-    {
-     "text": "En octobre, plus de 2 500 boutiques ont été dégradées en marge des manifestations, écrit Numerama. Près de la moitié ont été pillées, saccagées ou incendiées.",
-     "sources": [
-      "a0e29b835cd6"
-     ]
-    },
-    {
-     "text": "L'arrêté complète deux circulaires, c'est-à-dire des consignes envoyées aux services de l'État. L'une facilite l'ouverture des magasins le dimanche. L'autre renforce l'aide aux commerçants touchés par les troubles.",
-     "sources": [
-      "9e0959eefe86",
-      "913bd5ddce37",
-      "62ff832396df"
-     ]
-    },
-    {
-     "text": "Tous les commerçants ne sont pas convaincus. À Marseille, leur représentante Nicole Verspieren estime que « ce qui est perdu ne se rattrapera pas ». La Confédération des commerçants de France demandait plutôt de repousser de trois semaines le début des soldes, selon Numerama, qui cite franceinfo.",
-     "sources": [
-      "be27aa825142",
-      "a0e29b835cd6"
-     ]
-    },
-    {
-     "text": "La mesure devrait valoir aussi pour les sites de vente en ligne. Ce n'est pas une première : cette année, les soldes d'été avaient déjà gagné une semaine à cause de la canicule.",
-     "sources": [
-      "3ec1c7d4dd17",
-      "f6afe0c09458"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si la Lorraine et la Guadeloupe, où les soldes commencent dès le 2 janvier, auront aussi une semaine de plus. Il faut attendre la publication de l'arrêté.",
-     "sources": [
-      "a0e29b835cd6"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg/1280px-Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg",
-    "source": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Serv (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Visit_of_Serge_Papin,_French_Minister_for_Small_and_Medium-sized_Enterprises,_Trade,_Crafts,_Tourism_and_Purchasing_Power,_to_the_EC_-_2025_(03).jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg/1280px-Visit_of_Serge_Papin%2C_French_Minister_for_Small_and_Medium-sized_Enterprises%2C_Trade%2C_Crafts%2C_Tourism_and_Purchasing_Power%2C_to_the_EC_-_2025_%2803%29.jpg",
-     "nom": "",
-     "auteur": "Bogdan Hoyaux / European Union, 2025 / EC - Audiovisual Serv",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Visit_of_Serge_Papin,_French_Minister_for_Small_and_Medium-sized_Enterprises,_Trade,_Crafts,_Tourism_and_Purchasing_Power,_to_the_EC_-_2025_(03).jpg",
-     "date": "2025-12-08",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 403,
-   "section": "institutions",
-   "reviewed_at": "2026-12-22T12:56:11+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.08,
-   "sources": [
-    {
-     "id": "3ec1c7d4dd17",
-     "name": "Planet",
-     "kind": "media",
-     "title": "Soldes d'hiver 2027 : le gouvernement annonce une prolongation d'une semaine en soutien aux commerçants",
-     "url": "https://www.planet.fr/soldes-dhiver-2027-le-gouvernement-annonce-une-prolongation-dune-semaine-en-soutien-aux-commercants.3000990.817030.html",
-     "published_at": "2026-12-22T10:01:23+00:00",
-     "snippet": "Les soldes d'hiver 2027 dureront exceptionnellement cinq semaines jusqu'au mardi 9 février afin d'aider les commerçants affectés par les récentes mobilisations sociales."
-    },
-    {
-     "id": "62ff832396df",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Les soldes d'hiver prolongés à la demande du Premier ministre pour \"soutenir les commerçants\"",
-     "url": "https://www.tf1info.fr/conso/les-soldes-d-hiver-prolonges-d-une-semaine-a-la-demande-du-premier-ministre-pour-soutenir-les-commercants-6-janvier-9-fevrier-2027-2484015.html",
-     "published_at": "2026-12-21T19:13:38+00:00",
-     "snippet": "Sébastien Lecornu a demandé à prolonger les soldes d'hiver qui s'ouvrent le 6 janvier 2027. Cette mesure vise à soutenir les commerçants \"après un automne difficile\". Un arrêté doit être signé par le gouvernement pour formaliser ce changement."
-    },
-    {
-     "id": "913bd5ddce37",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Le gouvernement annonce des soldes d’hiver plus longues pour soutenir les commerçants",
-     "url": "https://www.huffingtonpost.fr/france/article/le-gouvernement-annonce-des-soldes-d-hiver-plus-longues-pour-soutenir-les-commercants_377126.html",
-     "published_at": "2026-12-21T19:58:03+00:00",
-     "snippet": "Les soldes d’hiver, qui durent habituellement un mois, seront allongées d’une semaine en 2027. Elles débuteront le 6 janvier, et se termineront le 9 février."
-    },
-    {
-     "id": "9e0959eefe86",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Après les pillages, manifestations et violences, les soldes d'hiver seront prolongés d'une semaine, annonce Sébastien Lecornu",
-     "url": "https://www.lefigaro.fr/conso/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-sebastien-lecornu-20261221",
-     "published_at": "2026-12-21T20:19:06+00:00",
-     "snippet": "Le ministre du Commerce, Serge Papin, «signera avant Noël un arrêté prolongeant d’une semaine les soldes d’hiver», qui démarrent le 6 janvier, a indiqué le premier ministre sur X."
-    },
-    {
-     "id": "a0e29b835cd6",
-     "name": "Numerama",
-     "kind": "media",
-     "title": "Les soldes d’hiver vont durer plus longtemps, voici les nouvelles dates à noter dans votre agenda",
-     "url": "https://www.numerama.com/politique/2405973-les-soldes-dhiver-vont-durer-plus-longtemps-voici-les-nouvelles-dates-a-noter-dans-votre-agenda.html",
-     "published_at": "2026-12-22T08:35:16+00:00",
-     "snippet": "Après un automne marqué par des pillages, le gouvernement a revu le calendrier des soldes d'hiver pour soutenir les commerçants. De quoi ressortir votre agenda pour noter les nouvelles dates, si vous comptiez en profiter."
-    },
-    {
-     "id": "be27aa825142",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Mobilisation sociale : les soldes d'hiver prolongés d'une semaine en soutien aux commerçants, annonce le gouvernement",
-     "url": "https://www.ici.fr/infos/economie-social/soutien-aux-commercants-les-soldes-d-hiver-seront-prolonges-d-une-semaine-annonce-le-gouvernement-2879792?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-21T18:41:35+00:00",
-     "snippet": "Alors que plusieurs représentants des commerçantes et commerçants déplorent des pertes financières à cause des journées de mobilisations sociales, le Premier ministre affirme ce lundi que les soldes d'hiver, prévue du 6 janvier au 2 février, seront prolongés d'une semaine."
-    },
-    {
-     "id": "ebf2e97126a9",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Soldes d'hiver 2027 : le Premier ministre Sébastien Lecornu annonce une prolongation d'une semaine",
-     "url": "https://www.europe1.fr/economie/soldes-dhiver-2027-le-premier-ministre-sebastien-lecornu-annonce-une-prolongation-dune-semaine-1262546?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-21T18:30:19+00:00",
-     "snippet": "Le Premier ministre Sébastien Lecornu a annoncé lundi sur X que les soldes d'hiver allaient être prolongés d'une semaine en soutien aux commerçants touchés par les dégradations cet automne. L'annonce du gouvernement survient alors que les professionnels du secteur signalent d'importantes pertes d'activité liées aux manifestations. Les soldes d'hiver, qui démarrent le 6 janvier, seront prolongés d'une semaine en soutien aux commerçants touchés par les dégradations cet automne, a annoncé lundi le Premier ministre Sébastien Lecornu. Le ministre du Commerce « signera avant Noël un arrêté prolongea"
-    },
-    {
-     "id": "f6afe0c09458",
-     "name": "BFM Business",
-     "kind": "media",
-     "title": "Sébastien Lecornu annonce que les soldes d'hiver seront prolongés d'une semaine afin de \"soutenir les commerçants après un automne difficile\"",
-     "url": "https://www.bfmtv.com/economie/consommation/sebastien-lecornu-annonce-que-les-soldes-d-hiver-seront-prolongees-d-une-semaine-afin-de-soutenir-les-commercants-apres-un-automne-difficile_AV-202612210595.html",
-     "published_at": "2026-12-21T18:13:25+00:00",
-     "snippet": "Le chef du gouvernement a indiqué sur X que le ministre du Commerce Serge Papin allait signer \"avant Noël un arrêté prolongeant d'une semaine les soldes d'hiver, qui s'ouvrent le 6 janvier\"."
-    }
-   ]
-  },
-  {
-   "headline": "Bruno Le Maire ne sera pas candidat et salue Lisnard, sans le soutenir officiellement",
-   "chapo": "L'ancien ministre de l'Économie l'a annoncé dans Le Figaro lundi 21 décembre, puis sur LCI mardi. Il partage le constat du maire de Cannes, mais critique son projet pour la Sécu et son silence sur l'Europe.",
-   "points": [
-    {
-     "text": "« Je ne suis pas candidat. Je ne veux pas ajouter de la confusion à la confusion », dit Bruno Le Maire au Figaro. Il avait un temps laissé planer le doute. Cinq semaines plus tôt, il avait présenté un programme. Il défend toujours ses 50 propositions.",
-     "sources": [
-      "56d2dcbafac1",
-      "18dca3cdb01d"
-     ]
-    },
-    {
-     "text": "Bruno Le Maire a dirigé le ministère de l'Économie de 2017 à 2024, sous Emmanuel Macron. Le Figaro rappelle que les chiffres du déficit public lui sont encore reprochés. Il vient des Républicains (LR), comme David Lisnard.",
-     "sources": [
-      "56d2dcbafac1",
-      "4252c3385552"
-     ]
-    },
-    {
-     "text": "Il se réjouit de la montée du maire de Cannes dans les sondages : « Tant mieux qu'il y ait une figure qui émerge. » Il partage son constat : il faut « changer de modèle », y compris dans les institutions.",
-     "sources": [
-      "4252c3385552",
-      "c98e05b5f961"
-     ]
-    },
-    {
-     "text": "Il ne lui apporte pas de soutien officiel. « Je soutiens des projets, je ne soutiens pas des personnes », dit-il sur LCI. Il veut un État concentré sur la sécurité, la justice ou la défense, et des entreprises plus libres.",
-     "sources": [
-      "74cdc0284136",
-      "7d42f9601c2e"
-     ]
-    },
-    {
-     "text": "Il est en désaccord avec David Lisnard sur la Sécu. Le candidat veut la mettre en concurrence avec des assureurs privés. Bruno Le Maire juge l'idée « baroque ». Pour lui, les plus grands risques doivent rester pris en charge par la solidarité.",
-     "sources": [
-      "7d42f9601c2e",
-      "74cdc0284136"
-     ]
-    },
-    {
-     "text": "Il critique aussi l'absence de l'Europe dans ce programme, face à la Chine et aux États-Unis. Il demande enfin « aucune ambiguïté » vis-à-vis de l'extrême droite, y compris avec Sarah Knafo, de Reconquête, que David Lisnard cherche à rallier.",
-     "sources": [
-      "7d42f9601c2e",
-      "4252c3385552"
-     ]
-    },
-    {
-     "text": "Il prend ses distances avec Édouard Philippe, son Premier ministre de 2017 à 2020. Il trouve qu'il ne se mobilise pas assez pour changer les institutions. Lui propose moins de ministres et de députés, et la fin du 49.3, qui permet d'adopter une loi sans vote.",
-     "sources": [
-      "74cdc0284136",
-      "4252c3385552"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : s'il finira par soutenir un candidat. Il appelle David Lisnard à « recentrer » son projet et à préciser plusieurs propositions.",
-     "sources": [
-      "74cdc0284136",
-      "56d2dcbafac1"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_%2853546759936%29.jpg/1280px-EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_%2853546759936%29.jpg",
-    "source": "Belgian Presidency of the Council of the EU 2024 from Belgiu (CC BY 2.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_(53546759936).jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_%2853546759936%29.jpg/1280px-EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_%2853546759936%29.jpg",
-     "nom": "",
-     "auteur": "Belgian Presidency of the Council of the EU 2024 from Belgiu",
-     "licence": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:EU2024BE_240223_Informal_meeting_of_economic_and_financial_affairs_ministers_Gent_JNZT_0044_(53546759936).jpg",
-     "date": "2024-02-23",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 405,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-22T12:53:10+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.08,
-   "sources": [
-    {
-     "id": "18dca3cdb01d",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Présidentielle : finalement pas candidat, Bruno Le Maire approuve «le diagnostic» de David Lisnard",
-     "url": "https://www.liberation.fr/politique/elections/presidentielle-finalement-pas-candidat-bruno-le-maire-approuve-le-diagnostic-de-david-lisnard-20261222_QCLA3OC4FJEX3JNBMDTH7ADWPI/",
-     "published_at": "2026-12-22T09:51:12+00:00",
-     "snippet": "L’ancien ministre de l’Economie, titulaire du poste de 2017 à 2024, avait un temps laissé planer le doute sur sa volonté de viser la présidence l’an prochain. Ce sera sans lui, mais peut-être pas sans l’entendre, a-t-il annoncé dans «le Figaro» et sur LCI ce mardi matin."
-    },
-    {
-     "id": "4252c3385552",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Présidentielle: Bruno Le Maire renonce à sa candidature et dit partager les \"diagnostics\" de David Lisnard",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-bruno-le-maire-renonce-a-sa-candidature-et-dit-partager-les-diagnostics-de-david-lisnard_AP-202612220275.html",
-     "published_at": "2026-12-22T09:50:31+00:00",
-     "snippet": "L'ancien ministre des Finances salue la démarche de candidature de David Lisnard mais reste critique sur son programme."
-    },
-    {
-     "id": "56d2dcbafac1",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Aucun projet doctrinaire ne fonctionnera » : l’encouragement sous conditions de Bruno Le Maire à David Lisnard",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/aucun-projet-doctrinaire-ne-fonctionnera-l-encouragement-sous-conditions-de-bruno-le-maire-a-david-lisnard-20261221",
-     "published_at": "2026-12-21T17:30:00+00:00",
-     "snippet": "DÉCRYPTAGE - L’ancien ministre d’Emmanuel Macron observe avec bienveillance la percée sondagière « positive » du maire de Cannes. Mais il l’invite à mieux définir son projet."
-    },
-    {
-     "id": "74cdc0284136",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Une bonne chose\" : sur LCI, Bruno Le Maire salue la candidature de David Lisnard... mais émet des réserves",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/interview-lci-une-bonne-chose-sur-lci-bruno-le-maire-salue-la-candidature-de-david-lisnard-mais-emet-des-reserves-2484118.html",
-     "published_at": "2026-12-22T10:05:59+00:00",
-     "snippet": "Invité sur LCI ce mardi, l'ancien ministre de l'Économie Bruno Le Maire s'est montré séduit par le projet de David Lisnard, candidat de la droite libérale à la présidentielle. Saluant sa \"philosophie globale\", il a estimé que sa montée en puissance dans la campagne est \"une bonne chose\". Pour autant, il l'a aussi appelé à \"recentrer\" son projet et a fustigé les critiques contre ceux qui, comme lui, ont travaillé avec Emmanuel Macron."
-    },
-    {
-     "id": "7d42f9601c2e",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Bruno Le Maire renonce à se présenter à la présidentielle et salue certaines positions de David Lisnard",
-     "url": "https://www.franceinfo.fr/elections/bruno-le-maire-renonce-a-la-presidentielle-et-defend-les-positions-de-david-lisnard_8339750.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-22T09:17:24+00:00",
-     "snippet": "L'ancien ministre de l'Economie n'a pas pour autant apporté son soutien au candidat de Nouvelle Energie et lui adresse quelques critiques, estimant notamment qu'il ne peut y avoir \"aucune ambiguïté par rapport à l'extrême droite\"."
-    },
-    {
-     "id": "c98e05b5f961",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Présidentielle : Bruno Le Maire renonce et défend les positions de Lisnard",
-     "url": "https://www.europe1.fr/politique/presidentielle-bruno-le-maire-renonce-et-defend-les-positions-de-lisnard-1262696?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-22T09:16:00+00:00",
-     "snippet": "L'ancien ministre des Finances Bruno Le Maire ne sera finalement pas candidat à la présidentielle et s'est félicité mardi de la candidature de David Lisnard dont il partage le diagnostic. L'ancien ministre des Finances Bruno Le Maire ne sera finalement pas candidat à la présidentielle et s'est félicité mardi de la candidature de David Lisnard dont il partage le diagnostic qu'il faut \"changer de modèle\", tout en formulant des critiques. \"Je ne suis pas candidat, je ne veux pas ajouter de la confusion à la confusion\", déclare dans le Figaro celui qui a dirigé Bercy pendant les sept premières ann"
     }
    ]
   }
