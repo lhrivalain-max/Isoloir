@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:32:21+00:00",
+ "generated_at": "2026-12-27T15:34:49+00:00",
  "posts": [
   {
    "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
@@ -97,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.79,
+   "score": 15.78,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -201,6 +201,160 @@
    ]
   },
   {
+   "headline": "120 élus et personnalités soutiennent Dominique de Villepin et demandent aux maires de le parrainer",
+   "chapo": "Leur tribune est parue dimanche 27 décembre dans La Tribune Dimanche. L'ancien Premier ministre est crédité de 2 % dans un sondage du 20 décembre. Il lui faut 500 parrainages d'élus pour être candidat.",
+   "points": [
+    {
+     "text": "La liste réunit 63 élus et responsables politiques et 57 membres de la société civile. 20 Minutes y compte 29 maires en exercice, Le Parisien 31.",
+     "sources": [
+      "b5dc0d61f61a",
+      "d598db3e5e46",
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Parmi les signataires figurent Pascal Gentil, double médaillé olympique de taekwondo, l'historien Michel Fourcade et l'actrice Awa Sagna. Laurent de Gaulle, petit-neveu du général et maire de Valmondois, dans le Val-d'Oise, a aussi signé.",
+     "sources": [
+      "b5dc0d61f61a",
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Pour eux, Dominique de Villepin est « le seul à pouvoir incarner cette alternative » face à des candidats qui divisent les Français. Ils veulent un président arbitre. Ils citent cinq priorités : la justice sociale, la réussite pour tous, l'écologie, la démocratie et le service public.",
+     "sources": [
+      "b5dc0d61f61a",
+      "7e06bfb4f2c3",
+      "ce2a5d1549ac"
+     ]
+    },
+    {
+     "text": "Le texte vise trois « radicalités » sans nommer de parti. La première ne parlerait que de liberté, la deuxième que d'égalité, la troisième que d'identité.",
+     "sources": [
+      "ce2a5d1549ac",
+      "d598db3e5e46"
+     ]
+    },
+    {
+     "text": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Dominique de Villepin a jusqu'au 5 mars pour en réunir 500. Il disait il y a quelques semaines avoir dépassé les 300 promesses. En 2012, il n'avait pas atteint le seuil.",
+     "sources": [
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Il n'est pas le seul à chercher des signatures. Le JDD écrivait le 20 décembre qu'Éric Zemmour n'aurait que 350 promesses. Près d'un maire sur deux déclare ne vouloir parrainer personne.",
+     "sources": [
+      "5ef02d05d626"
+     ]
+    },
+    {
+     "text": "La famille de Gaulle, elle, ne parle pas d'une seule voix. Selon Le Figaro, des descendants du général soutiennent Dominique de Villepin, d'autres Bruno Retailleau, et d'autres ont rejoint le RN.",
+     "sources": [
+      "2580c2d2d297"
+     ]
+    },
+    {
+     "text": "Dominique de Villepin est candidat depuis le 20 novembre, sous l'étiquette de son parti, La France humaniste. Il a été Premier ministre de Jacques Chirac.",
+     "sources": [
+      "b5dc0d61f61a"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+    "source": "Georges Seguin (Okki) (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+     "nom": "",
+     "auteur": "Georges Seguin (Okki)",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+     "date": "2010-03-30",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 429,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-27T15:34:48+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "2580c2d2d297",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général éparpillés",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227",
+     "published_at": "2026-12-27T07:00:00+00:00",
+     "snippet": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand d’autres ont adhéré au RN."
+    },
+    {
+     "id": "5ef02d05d626",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+     "published_at": "2026-12-20T07:45:05+00:00",
+     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
+    },
+    {
+     "id": "7e06bfb4f2c3",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
+     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
+     "published_at": "2026-12-27T11:12:02+00:00",
+     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
+    },
+    {
+     "id": "b5dc0d61f61a",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+     "published_at": "2026-12-27T09:05:31+00:00",
+     "snippet": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle. Ils défendent \"le seul à pouvoir incarner\" une \"alternative\" face à des candidats qui \"opposent les Français entre eux\"."
+    },
+    {
+     "id": "ce2a5d1549ac",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
+     "published_at": "2026-12-26T18:15:59+00:00",
+     "snippet": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle."
+    },
+    {
+     "id": "d598db3e5e46",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+     "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-27T13:06:52+00:00",
+     "snippet": "À quelques mois de l’élection présidentielle, 63 élus et 57 membres de la société civile appellent à soutenir l’ancien Premier ministre et invitent les maires à le parrainer dans « La Tribune »"
+    },
+    {
+     "id": "e5cce097a0b5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
+     "published_at": "2026-12-27T15:12:10+00:00",
+     "snippet": ""
+    }
+   ]
+  },
+  {
    "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
    "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
    "points": [
@@ -286,7 +440,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.17,
+   "score": 9.16,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -445,7 +599,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.0,
+   "score": 8.98,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -606,7 +760,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.22,
+   "score": 12.21,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -775,7 +929,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.17,
+   "score": 9.16,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -917,7 +1071,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.11,
+   "score": 6.1,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -1268,7 +1422,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.44,
+   "score": 9.43,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1448,7 +1602,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.39,
+   "score": 8.38,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -2066,7 +2220,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.84,
+   "score": 6.83,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2626,7 +2780,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.13,
+   "score": 5.12,
    "sources": [
     {
      "id": "3949638813b6",
@@ -3195,7 +3349,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.64,
+   "score": 4.63,
    "sources": [
     {
      "id": "036ca4af08c5",
