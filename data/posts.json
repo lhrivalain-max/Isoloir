@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T15:35:07+00:00",
+ "generated_at": "2026-12-27T15:44:05+00:00",
  "posts": [
   {
    "headline": "Sébastien Lecornu passera le 31 décembre en Guyane, avec les militaires qui luttent contre l'orpaillage illégal",
@@ -83,7 +83,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.0,
+   "score": 17.89,
    "sources": [
     {
      "id": "0c997f987037",
@@ -237,7 +237,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.77,
+   "score": 15.72,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -427,7 +427,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.87,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -490,6 +490,163 @@
      "title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
      "published_at": "2026-12-27T15:12:10+00:00",
+     "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Distancé par David Lisnard, Bruno Retailleau reste candidat et se donne quelques semaines pour décider",
+   "chapo": "Le candidat LR est loin derrière le maire de Cannes dans les sondages. Dimanche 27 décembre, Le Parisien explique pourquoi il ne s'est pas encore rallié. Ses proches parlent d'une décision fin janvier ou en février.",
+   "points": [
+    {
+     "text": "Bruno Retailleau ne renonce pas pour l'instant. Le 24 décembre, dans Le Figaro, il a annoncé « une nouvelle séquence » pour la nouvelle année. Il a ajouté qu'il défendrait son projet.",
+     "sources": [
+      "96e0b060e898",
+      "a6799db236ab"
+     ]
+    },
+    {
+     "text": "Le 17 décembre, à Valence, il s'est donné un mois et demi pour trancher. Selon 20 Minutes, son entourage n'attend rien avant la fin de janvier, ou février.",
+     "sources": [
+      "c23d85722fa1",
+      "b900cd9d5eab"
+     ]
+    },
+    {
+     "text": "Il veut un seul candidat pour la droite et le centre. « Je ne serai pas l'homme de la division », a-t-il promis. Il attend la même chose de ses rivaux s'il repasse devant eux.",
+     "sources": [
+      "c23d85722fa1",
+      "9b9c7f57920e"
+     ]
+    },
+    {
+     "text": "Dans le baromètre Ifop, il oscille entre 2 et 4 % cet automne, contre 8 à 17 % pour David Lisnard. Or il faut 5 % des voix pour être bien remboursé de ses frais de campagne.",
+     "sources": [
+      "9b9c7f57920e",
+      "b900cd9d5eab"
+     ]
+    },
+    {
+     "text": "Ses proches veulent d'abord vérifier que David Lisnard ne s'effondre pas dans les sondages. Bruno Retailleau aimerait aussi que son rival précise son projet et reprenne des points du sien.",
+     "sources": [
+      "a6799db236ab",
+      "96e0b060e898"
+     ]
+    },
+    {
+     "text": "Les places aux élections législatives comptent aussi : LR craint de disparaître. Dans le camp Lisnard, un proche répond « Pas question de négocier ». Pour lui, un ralliement se fait sans conditions.",
+     "sources": [
+      "a6799db236ab"
+     ]
+    },
+    {
+     "text": "Les deux hommes étaient dans le même parti jusqu'en mars, et Bruno Retailleau dit être resté son ami. En avril, il pensait que c'était David Lisnard qui le rejoindrait.",
+     "sources": [
+      "a6799db236ab",
+      "c23d85722fa1",
+      "96e0b060e898"
+     ]
+    },
+    {
+     "text": "D'autres décisions sont attendues à droite et au centre. Édouard Philippe se donne jusqu'à fin février. Le JDD juge le mois de janvier décisif, le politologue Roland Cayrol attend plutôt les vrais choix en février.",
+     "sources": [
+      "3438404275a9",
+      "5f170f91ebf2",
+      "b900cd9d5eab"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg/1280px-2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg",
+    "source": "More pictures and videos: connect@epp.eu (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:2026_European_People%27s_Party_(EPP)_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia,_30-31_January_-_124.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg/1280px-2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg",
+     "nom": "",
+     "auteur": "More pictures and videos: connect@epp.eu",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:2026_European_People%27s_Party_(EPP)_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia,_30-31_January_-_124.jpg",
+     "date": "2026-01-30",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 433,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-27T15:44:03+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "3438404275a9",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle : face à l’ascension de Lisnard, le bloc central joue sa survie",
+     "url": "https://www.lejdd.fr/politique/presidentielle-face-a-lascension-de-lisnard-le-bloc-central-joue-sa-survie-192324",
+     "published_at": "2026-12-27T07:37:03+00:00",
+     "snippet": "COULISSES. David Lisnard creuse l’écart dans les sondages, Édouard Philippe se donne trois mois pour revenir dans la course, Bruno Retailleau piétine et Xavier Bertrand comme François Hollande guettent une ouverture. Pour les prétendants de la droite et du centre, janvier s’annonce décisif."
+    },
+    {
+     "id": "5f170f91ebf2",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates ?",
+     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-ralliement-ou-desistement-de-gabriel-attal-et-bruno-retailleau-candidature-de-francois-hollande-contrariee-que-peuvent-13718743.php",
+     "published_at": "2026-12-25T09:10:25+00:00",
+     "snippet": "Alors que tout le monde s'interroge sur les conséquences du changement de dates du scrutin présidentiel, le politologue Roland Cayrol estime que ce calendrier ne modifie pas les équilibres politiques. Il confirme,..."
+    },
+    {
+     "id": "96e0b060e898",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
+     "published_at": "2026-12-27T11:19:32+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "9b9c7f57920e",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "En Vendée, Bruno Retailleau y croit, malgré des intentions de vote au plus bas… Mais il n'écarte pas une alliance avec David Lisnard",
+     "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/en-vendee-bruno-retailleau-y-croit-malgre-des-intentions-de-vote-au-plus-bas-mais-il-n-ecarte-pas-une-alliance-avec-david-lisnard-3469133.html",
+     "published_at": "2026-12-19T19:46:42+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a6799db236ab",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Présidentielle: Bruno Retailleau va-t-il se rallier à David Lisnard dès le début de l'année 2027?",
+     "url": "https://rmc.bfmtv.com/actualites/politique/presidentielle-bruno-retailleau-va-t-il-se-rallier-a-david-lisnard-des-le-debut-de-l-annee-2027_AV-202612240102.html",
+     "published_at": "2026-12-24T06:45:55+00:00",
+     "snippet": "Alors que l'élection présidentielle approche et que le maire de Cannes prend l'ascendant à droite selon les enquêtes d'opinion, l'ancien ministre de l'Intérieur déclare au Figaro vouloir éviter \"un second tour RN-LFI\". Chez LR, la question d'une alliance se pose désormais pour le début d'année 2027."
+    },
+    {
+     "id": "b900cd9d5eab",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ?",
+     "url": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-27T07:32:38+00:00",
+     "snippet": "Les candidats de la droite et du centre sont en plein doute, fortement affaiblis par la dynamique autour de David Lisnard dans les sondages"
+    },
+    {
+     "id": "c23d85722fa1",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : devancé dans les sondages par David Lisnard, Bruno Retailleau n'exclut pas de retirer sa candidature",
+     "url": "https://www.ladepeche.fr/2026/12/19/presidentielle-2027-devance-dans-les-sondages-par-david-lisnard-bruno-retailleau-nexclut-pas-de-retirer-sa-candidature-13711821.php",
+     "published_at": "2026-12-19T12:21:59+00:00",
      "snippet": ""
     }
    ]
@@ -586,7 +743,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.98,
+   "score": 8.93,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -747,7 +904,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.21,
+   "score": 12.17,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -909,7 +1066,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.16,
+   "score": 9.13,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -1069,7 +1226,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.16,
+   "score": 9.13,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1211,7 +1368,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.1,
+   "score": 6.08,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -1350,7 +1507,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.53,
+   "score": 11.5,
    "sources": [
     {
      "id": "064cd1906760",
@@ -1562,7 +1719,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.43,
+   "score": 9.41,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -1742,7 +1899,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.38,
+   "score": 8.36,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -1910,7 +2067,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.24,
+   "score": 5.23,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -2025,7 +2182,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.19,
+   "score": 4.18,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -2159,7 +2316,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.81,
+   "score": 7.8,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -2360,7 +2517,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.83,
+   "score": 6.82,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2553,7 +2710,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.1,
+   "score": 6.09,
    "sources": [
     {
      "id": "012e92401163",
@@ -2738,7 +2895,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.37,
+   "score": 5.36,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -3076,7 +3233,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.65,
+   "score": 6.64,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -3293,7 +3450,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.64,
+   "score": 5.63,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -3655,7 +3812,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.83,
+   "score": 3.82,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -3813,7 +3970,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.83,
+   "score": 3.82,
    "sources": [
     {
      "id": "135f1d726bf6",
