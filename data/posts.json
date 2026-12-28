@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:36:18+00:00",
+ "generated_at": "2026-12-28T15:39:14+00:00",
  "posts": [
   {
    "headline": "Septennat, ordonnances, référendum : comment David Lisnard veut gouverner s'il est élu",
@@ -89,7 +89,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 23.95,
    "sources": [
     {
      "id": "073a7da29117",
@@ -166,118 +166,192 @@
    ]
   },
   {
-   "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
-   "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
+   "headline": "Frappe américaine à Cuba : Macron dénonce une violation du droit international, les candidats aussi",
+   "chapo": "Les États-Unis ont bombardé lundi 28 décembre un site militaire du port de La Havane. En France, Emmanuel Macron appelle Washington à la retenue. De Jean-Luc Mélenchon à Marine Le Pen, les principaux candidats à la présidentielle condamnent l'attaque.",
    "points": [
     {
-     "text": "La « garantie émeutes » s'ajoutera aux contrats qui couvrent les dommages aux biens. Elle couvrira les conséquences des émeutes à partir du 1er janvier 2027.",
+     "text": "La frappe a visé une installation militaire et un chantier naval. Donald Trump affirme que Cuba y fabriquait et y testait des drones d'attaque. Il parle de 32 bombes larguées par des avions de combat.",
      "sources": [
-      "1b87a6ed6e9d"
+      "117ca051e3d2",
+      "e2029a23d490"
      ]
     },
     {
-     "text": "Une commission dira s'il y a eu émeute. Il faudra que plus de 150 personnes aient participé aux violences et que les dégâts dépassent un certain montant. Elle aura un mois pour répondre. L'assurance habitation des particuliers est concernée, comme celle des entreprises.",
+     "text": "Cuba dément avoir acheté ou développé des armes pour attaquer les États-Unis. Le pays a annoncé la rupture de ses relations diplomatiques avec Washington. Selon son gouvernement, le bombardement a mis en danger environ 6 000 personnes.",
      "sources": [
-      "1d9cc262e8a8"
+      "b45588d19f29",
+      "785fd784d71e"
      ]
     },
     {
-     "text": "Les assureurs alimenteront un fonds commun. L'argent viendra d'une contribution prise sur les cotisations d'assurance de dommages. Elle ne pourra pas dépasser 1,5 % de ces cotisations.",
+     "text": "Emmanuel Macron « déplore » une action « menée en violation du droit international ». Il demande aussi au régime cubain de répondre aux aspirations de son peuple à la liberté.",
      "sources": [
-      "df4cb73870b9"
+      "d63e9efac69a",
+      "966b5ed5cd40"
      ]
     },
     {
-     "text": "La ministre déléguée Éléonore Caroit prévoit une hausse des tarifs, mais pas d'« explosion ». Le patron de la Macif avait prévenu en novembre que le coût serait répercuté sur les clients.",
+     "text": "À gauche, Raphaël Glucksmann juge l'attaque « inacceptable ». Jean-Luc Mélenchon veut que la France aille à l'ONU pour isoler Donald Trump. Le communiste Fabien Roussel et l'écologiste Marine Tondelier demandent aussi à la France d'agir.",
      "sources": [
-      "1b87a6ed6e9d",
-      "1d9cc262e8a8"
+      "7ca60a87e7b2",
+      "14cad2c6bf18"
      ]
     },
     {
-     "text": "L'idée vient des émeutes de 2023, après la mort de Nahel Merzouk, tué par un policier, et de celles de 2024 en Nouvelle-Calédonie. Les pillages du 17 octobre 2026, en marge d'une mobilisation lancée par les lycéens, l'ont rendue plus attendue.",
+     "text": "Marine Le Pen demande à la France de condamner les frappes et de protéger ses territoires des Caraïbes : la Guadeloupe, la Martinique, Saint-Martin et Saint-Barthélemy. Elle précise que cela « n'absout en rien la dictature communiste ».",
      "sources": [
-      "1d9cc262e8a8"
+      "966b5ed5cd40",
+      "fdac313b9e9e"
      ]
     },
     {
-     "text": "Une commission d'enquête de l'Assemblée travaille sur ces violences d'octobre. Selon L'Opinion, elle avance peu et des participants doutent de son utilité. Ses conclusions sont espérées en février.",
+     "text": "Édouard Philippe veut que la France saisisse le Conseil de sécurité de l'ONU, dont elle est membre permanent. Dominique de Villepin réclame des sanctions contre Washington. David Lisnard propose une médiation internationale.",
      "sources": [
-      "ac8a52a5a09e"
+      "fdac313b9e9e",
+      "b45588d19f29"
      ]
     },
     {
-     "text": "Ce qu'on ne sait pas encore : de combien les contrats vont augmenter. Selon la ministre, cela dépendra du type de contrat.",
+     "text": "La France insoumise et le Parti communiste ont appelé à des rassemblements dès lundi soir, à Paris et dans plusieurs villes.",
      "sources": [
-      "1b87a6ed6e9d"
+      "b04dbf5990da",
+      "b45588d19f29"
+     ]
+    },
+    {
+     "text": "Depuis le début de 2026, les États-Unis imposent à Cuba un blocus pétrolier presque total et de nouvelles sanctions. En janvier, ils avaient déjà capturé au Venezuela le président Nicolás Maduro.",
+     "sources": [
+      "e2029a23d490",
+      "966b5ed5cd40"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : s'il y aura d'autres frappes. Donald Trump dit ne pas en prévoir, mais il menace Cuba d'une attaque bien plus puissante en cas de riposte.",
+     "sources": [
+      "e2029a23d490",
+      "117ca051e3d2"
      ]
     }
    ],
    "coverage": {
-    "articles": 4,
-    "outlets": 4
+    "articles": 10,
+    "outlets": 8
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "source": "Benoît Prieur (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "focus_y": 0.4,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
+    "source": "The White House (Public domain)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
+    "focus_y": 0.35,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
      "nom": "",
-     "auteur": "Benoît Prieur",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-     "date": "2023-07-02",
-     "focus_y": 0.4
+     "auteur": "The White House",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
+     "date": "2026-06-15",
+     "focus_y": 0.35
     }
    ],
-   "id": 438,
+   "id": 434,
    "section": "institutions",
-   "reviewed_at": "2026-12-28T15:35:34+00:00",
+   "reviewed_at": "2026-12-28T15:39:13+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.99,
+   "score": 26.0,
    "sources": [
     {
-     "id": "1b87a6ed6e9d",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Emeutes : pas d’«explosion des primes d’assurance», promet la ministre Eléonore Caroit, sans exclure une hausse",
-     "url": "https://www.capital.fr/economie-politique/emeutes-pas-dexplosion-des-primes-dassurance-promet-la-ministre-eleonore-caroit-sans-exclure-une-hausse-1532915",
-     "published_at": "2026-12-27T17:23:37+00:00",
-     "snippet": "Alors qu’une garantie émeutes sera incorporée aux contrats d’assurance couvrant les dommages aux biens, les assureurs pourraient augmenter leurs tarifs. Une conséquence confirmée, ce dimanche 27 décembre sur CNews et Europe 1 , par la ministre déléguée aux Affaires étrangères Eléonore Caroit, même si elle estime que ce sera contrôlé."
-    },
-    {
-     "id": "1d9cc262e8a8",
+     "id": "117ca051e3d2",
      "name": "LCP",
      "kind": "media",
-     "title": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
-     "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
-     "published_at": "2026-12-23T19:39:20+00:00",
-     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 16:52 La \"garantie émeutes\", prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations, sera effective au 1er janvier 2027, selon un décret d'application publié ce mercredi. Une entrée en vigueur particulièrement attendue par les commerçants qui avaient été touchés par les dégradations et pillages en marge des manifestations du 17 octobre dernier. Le régime assurantiel au secours de l’État. C'est ce que concrétise la mise en place de la \"garantie émeutes\", dont le fonds doi"
+     "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
+     "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+     "published_at": "2026-12-28T13:31:46+00:00",
+     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 09:09 Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. La Russie dénonce des \"actes irresponsables\". Les États-Unis ont mené une frappe militaire contre Cuba, a annoncé ce lundi le président Donald Trump. \"Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque\", a annoncé le président américain dans une publication sur so"
     },
     {
-     "id": "ac8a52a5a09e",
-     "name": "L'Opinion",
+     "id": "14cad2c6bf18",
+     "name": "BFMTV",
      "kind": "media",
-     "title": "« On est arrivés à la limite de l'exercice » : la commission d'enquête sur le 17 octobre, ultime miroir des fractures de l'Assemblée",
-     "url": "https://www.lopinion.fr/politique/on-est-arrives-a-la-limite-de-lexercice-la-commission-denquete-sur-le-17-octobre-ultime-miroir-des-fractures-de-lassemblee",
-     "published_at": "2026-12-27T15:30:00+00:00",
-     "snippet": "Censée faire la lumière sur les violences du mois d'octobre, elle accumule surtout les tensions, les suspicions de partialité et les règlements de comptes. Au point que ses participants doutent de sa capacité à produire des conclusions utiles"
+     "title": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+     "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+     "published_at": "2026-12-28T11:04:11+00:00",
+     "snippet": "La gauche française a rapidement dénoncé les frappes américaines de Donald Trump contre Cuba, appelant d'une voix la France et l'Europe à prendre position et à demander d'urgence une réunion du conseil de sécurité de l'ONU."
     },
     {
-     "id": "df4cb73870b9",
-     "name": "Le Monde",
+     "id": "785fd784d71e",
+     "name": "L'Humanité",
      "kind": "media",
-     "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
-     "published_at": "2026-12-23T14:51:27+00:00",
-     "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
+     "title": "Emmanuel Macron déplore une « violation du droit international » après les frappes américaines à Cuba",
+     "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba",
+     "published_at": "2026-12-28T11:58:02+00:00",
+     "snippet": "La diplomatie française a réagi à la mi-journée à l'agression militaire menée par les États-Unis contre Cuba, appelant Washington à la retenue tout en interpellant le régime de La Havane. Sur le réseau social X, Emmanuel Macron a condamné l'intervention américaine : « L’action militaire des États-Unis contre Cuba a été menée en violation du droit…"
+    },
+    {
+     "id": "7ca60a87e7b2",
+     "name": "LCP",
+     "kind": "media",
+     "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+     "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+     "published_at": "2026-12-28T13:31:46+00:00",
+     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 11:15 Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen, Dominique de Villepin ou encore Édouard Philippe condamnent sans ambiguïté les frappes annoncées ce lundi matin. Il s'agit, selon Raphaël Glucksmann, d'une attaque \"inacceptable\", tandis que Jean-Luc Mélenchon dénonce une \"nouvelle agression militaire\" qui constitue un \"crime\". A droite, Edouard Phil"
+    },
+    {
+     "id": "966b5ed5cd40",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "L’attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
+     "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
+     "published_at": "2026-12-28T14:34:21+00:00",
+     "snippet": "Malgré de profondes divergences sur les questions internationales, tous les candidats ont reconnu dans les frappes américaines une « violation du droit international »."
+    },
+    {
+     "id": "b04dbf5990da",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris",
+     "url": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228",
+     "published_at": "2026-12-28T11:46:21+00:00",
+     "snippet": "Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris."
+    },
+    {
+     "id": "b45588d19f29",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Conflit. Frappes américaines sur Cuba : LFI et le PCF appellent à des rassemblements dans de nombreuses villes de France ce lundi soir",
+     "url": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+     "published_at": "2026-12-28T13:26:00+00:00",
+     "snippet": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct."
+    },
+    {
+     "id": "d63e9efac69a",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
+     "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
+     "published_at": "2026-12-28T12:28:58+00:00",
+     "snippet": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire»."
+    },
+    {
+     "id": "e2029a23d490",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "Les États-Unis lancent une frappe « de précision » contre Cuba, Emmanuel Macron appelle à « la retenue »",
+     "url": "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
+     "published_at": "2026-12-28T09:08:38+00:00",
+     "snippet": "L'armée américaine a mené ce lundi une frappe de précision à Cuba, visant des installations militaires et des entrepôts de drones dans le port de La Havane. Dans la foulée, Donald Trump a affirmé ne pas prévoir d'autres bombardements."
+    },
+    {
+     "id": "fdac313b9e9e",
+     "name": "Euronews",
+     "kind": "media",
+     "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
+     "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+     "published_at": "2026-12-28T09:17:35+00:00",
+     "snippet": "Donald Trump a annoncé lundi matin que l'armée américaine avait lancé \"une frappe de précision contre Cuba\". Le président français et plusieurs candidats à la présidentielle française ont condamné cette action militaire."
     }
    ]
   },
@@ -375,7 +449,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.99,
+   "score": 20.95,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -439,6 +513,122 @@
      "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
      "published_at": "2026-12-27T19:58:14+00:00",
      "snippet": "Dans une vidéo relayée sur X, ce dimanche 27 décembre, David Lisnard a annoncé vouloir mettre en place l’âge de départ à la retraite à 65 ans avec 43 années et demie de cotisations. Cela permettra de transitionner vers un nouveau système qui donnera droit à partir quand on veut, selon les dires du candidat Nouvelle Energie."
+    }
+   ]
+  },
+  {
+   "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
+   "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
+   "points": [
+    {
+     "text": "La « garantie émeutes » s'ajoutera aux contrats qui couvrent les dommages aux biens. Elle couvrira les conséquences des émeutes à partir du 1er janvier 2027.",
+     "sources": [
+      "1b87a6ed6e9d"
+     ]
+    },
+    {
+     "text": "Une commission dira s'il y a eu émeute. Il faudra que plus de 150 personnes aient participé aux violences et que les dégâts dépassent un certain montant. Elle aura un mois pour répondre. L'assurance habitation des particuliers est concernée, comme celle des entreprises.",
+     "sources": [
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "Les assureurs alimenteront un fonds commun. L'argent viendra d'une contribution prise sur les cotisations d'assurance de dommages. Elle ne pourra pas dépasser 1,5 % de ces cotisations.",
+     "sources": [
+      "df4cb73870b9"
+     ]
+    },
+    {
+     "text": "La ministre déléguée Éléonore Caroit prévoit une hausse des tarifs, mais pas d'« explosion ». Le patron de la Macif avait prévenu en novembre que le coût serait répercuté sur les clients.",
+     "sources": [
+      "1b87a6ed6e9d",
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "L'idée vient des émeutes de 2023, après la mort de Nahel Merzouk, tué par un policier, et de celles de 2024 en Nouvelle-Calédonie. Les pillages du 17 octobre 2026, en marge d'une mobilisation lancée par les lycéens, l'ont rendue plus attendue.",
+     "sources": [
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "Une commission d'enquête de l'Assemblée travaille sur ces violences d'octobre. Selon L'Opinion, elle avance peu et des participants doutent de son utilité. Ses conclusions sont espérées en février.",
+     "sources": [
+      "ac8a52a5a09e"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : de combien les contrats vont augmenter. Selon la ministre, cela dépendra du type de contrat.",
+     "sources": [
+      "1b87a6ed6e9d"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+    "source": "Benoît Prieur (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+    "focus_y": 0.4,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+     "nom": "",
+     "auteur": "Benoît Prieur",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+     "date": "2023-07-02",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 438,
+   "section": "institutions",
+   "reviewed_at": "2026-12-28T15:35:34+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 11.97,
+   "sources": [
+    {
+     "id": "1b87a6ed6e9d",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Emeutes : pas d’«explosion des primes d’assurance», promet la ministre Eléonore Caroit, sans exclure une hausse",
+     "url": "https://www.capital.fr/economie-politique/emeutes-pas-dexplosion-des-primes-dassurance-promet-la-ministre-eleonore-caroit-sans-exclure-une-hausse-1532915",
+     "published_at": "2026-12-27T17:23:37+00:00",
+     "snippet": "Alors qu’une garantie émeutes sera incorporée aux contrats d’assurance couvrant les dommages aux biens, les assureurs pourraient augmenter leurs tarifs. Une conséquence confirmée, ce dimanche 27 décembre sur CNews et Europe 1 , par la ministre déléguée aux Affaires étrangères Eléonore Caroit, même si elle estime que ce sera contrôlé."
+    },
+    {
+     "id": "1d9cc262e8a8",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+     "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
+     "published_at": "2026-12-23T19:39:20+00:00",
+     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 16:52 La \"garantie émeutes\", prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations, sera effective au 1er janvier 2027, selon un décret d'application publié ce mercredi. Une entrée en vigueur particulièrement attendue par les commerçants qui avaient été touchés par les dégradations et pillages en marge des manifestations du 17 octobre dernier. Le régime assurantiel au secours de l’État. C'est ce que concrétise la mise en place de la \"garantie émeutes\", dont le fonds doi"
+    },
+    {
+     "id": "ac8a52a5a09e",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "« On est arrivés à la limite de l'exercice » : la commission d'enquête sur le 17 octobre, ultime miroir des fractures de l'Assemblée",
+     "url": "https://www.lopinion.fr/politique/on-est-arrives-a-la-limite-de-lexercice-la-commission-denquete-sur-le-17-octobre-ultime-miroir-des-fractures-de-lassemblee",
+     "published_at": "2026-12-27T15:30:00+00:00",
+     "snippet": "Censée faire la lumière sur les violences du mois d'octobre, elle accumule surtout les tensions, les suspicions de partialité et les règlements de comptes. Au point que ses participants doutent de sa capacité à produire des conclusions utiles"
+    },
+    {
+     "id": "df4cb73870b9",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+     "published_at": "2026-12-23T14:51:27+00:00",
+     "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
     }
    ]
   },
@@ -529,7 +719,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.49,
+   "score": 10.48,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -686,7 +876,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.53,
+   "score": 9.52,
    "sources": [
     {
      "id": "3438404275a9",
@@ -835,7 +1025,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.0,
+   "score": 8.99,
    "sources": [
     {
      "id": "0c997f987037",
@@ -971,7 +1161,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.05,
+   "score": 8.04,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -1284,7 +1474,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.45,
+   "score": 10.44,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -1472,7 +1662,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.09,
+   "score": 8.08,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -1634,7 +1824,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.07,
+   "score": 6.06,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -1794,7 +1984,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.07,
+   "score": 6.06,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -2287,7 +2477,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.99,
+   "score": 6.98,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -2750,7 +2940,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.11,
+   "score": 3.1,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -2884,7 +3074,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.28,
+   "score": 6.27,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -4018,7 +4208,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.7,
+   "score": 4.69,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -4380,7 +4570,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.19,
+   "score": 3.18,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -4538,7 +4728,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.19,
+   "score": 3.18,
    "sources": [
     {
      "id": "135f1d726bf6",
