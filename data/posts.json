@@ -1,146 +1,6 @@
 {
- "generated_at": "2026-12-27T17:00:07+00:00",
+ "generated_at": "2026-12-28T09:00:47+00:00",
  "posts": [
-  {
-   "headline": "Sébastien Lecornu passera le 31 décembre en Guyane, avec les militaires qui luttent contre l'orpaillage illégal",
-   "chapo": "Matignon a annoncé ce déplacement dimanche 27 décembre. Le Premier ministre ira à Camopi, à Cayenne puis à Maripasoula. Il y rencontrera les forces de l'opération Harpie, qui traque les chercheurs d'or clandestins.",
-   "points": [
-    {
-     "text": "La journée commencera à Camopi, une commune isolée à la frontière avec le Brésil. Sébastien Lecornu y verra des légionnaires du 3e régiment étranger d'infanterie et des gendarmes. Une présentation de la lutte contre l'orpaillage est prévue sur un poste avancé.",
-     "sources": [
-      "cf2884ca7844",
-      "127f56993f7c"
-     ]
-    },
-    {
-     "text": "Il dînera à Maripasoula, sur le fleuve Maroni, face au Suriname. Il y sera avec le 9e régiment d'infanterie de marine. Un discours et une remise de décorations sont au programme.",
-     "sources": [
-      "6df95c0e2b01",
-      "127f56993f7c"
-     ]
-    },
-    {
-     "text": "L'orpaillage illégal, c'est l'extraction d'or sans autorisation. L'opération Harpie le combat depuis 2008. Elle coûte 70 millions d'euros par an et mobilise chaque jour environ 300 gendarmes et militaires en forêt.",
-     "sources": [
-      "764fdf7370f4",
-      "6df95c0e2b01"
-     ]
-    },
-    {
-     "text": "Le prix de l'or attire les clandestins. Le gramme valait 35 euros en 2017, il en vaut 120 en 2026.",
-     "sources": [
-      "764fdf7370f4",
-      "932abcfab614"
-     ]
-    },
-    {
-     "text": "Chaque année, cette activité détruit 150 hectares de forêt et 100 kilomètres de cours d'eau en Guyane. Les orpailleurs utilisent du mercure, un métal très toxique, pour séparer l'or de la terre.",
-     "sources": [
-      "6df95c0e2b01",
-      "932abcfab614"
-     ]
-    },
-    {
-     "text": "À Cayenne, il ira voir ceux qui travaillent la nuit du réveillon : les pompiers, les soignants de l'hôpital Andrée-Rosemon, les policiers et les gendarmes.",
-     "sources": [
-      "0c997f987037",
-      "cf2884ca7844"
-     ]
-    },
-    {
-     "text": "Il doit aussi échanger avec des élus guyanais, au siège des pompiers du département. Les sujets de cette rencontre n'ont pas été détaillés.",
-     "sources": [
-      "cf2884ca7844",
-      "127f56993f7c"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-    "source": "Polish presidency of the Council of the EU 2025 (Public domain)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-    "focus_y": 0.45,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-     "nom": "",
-     "auteur": "Polish presidency of the Council of the EU 2025",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-     "date": "2025-04-03",
-     "focus_y": 0.45
-    }
-   ],
-   "id": 428,
-   "section": "institutions",
-   "reviewed_at": "2026-12-27T15:35:05+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 17.0,
-   "sources": [
-    {
-     "id": "0c997f987037",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-     "published_at": "2026-12-27T12:04:39+00:00",
-     "snippet": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon."
-    },
-    {
-     "id": "127f56993f7c",
-     "name": "Outremers 360",
-     "kind": "media",
-     "title": "Le Premier ministre Sébastien Lecornu passera le réveillon de la Saint-Sylvestre en Guyane auprès des troupes engagées contre l'orpaillage illégal",
-     "url": "https://outremers360.com/bassin-atlantique-appli/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-de-la-saint-sylvestre-en-guyane-aupres-des-troupes-engagees-contre-lorpaillage-illegal",
-     "published_at": "2026-12-27T10:00:34+00:00",
-     "snippet": "Sébastien Lecornu effectuera un déplacement en Guyane le jeudi 31 décembre 2026. Au programme de cette journée dédiée aux forces de l'ordre, aux services de secours et aux soignants de la nuit de Saint-Sylvestre : visite de la base opérationnelle avancée du 3e régiment..."
-    },
-    {
-     "id": "6df95c0e2b01",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Réveillon du Nouvel An : Sébastien Lecornu en Guyane auprès des militaires engagés contre l’orpaillage illégal",
-     "url": "https://www.20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-27T11:28:37+00:00",
-     "snippet": "Le Premier ministre passera la nuit du 31 décembre auprès des forces armées et des services de secours en Guyane. Un déplacement placé sous le signe de la lutte contre l’orpaillage illégal, alors que la flambée des cours de l’or aggrave ce fléau"
-    },
-    {
-     "id": "764fdf7370f4",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal",
-     "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-     "published_at": "2026-12-27T11:00:22+00:00",
-     "snippet": "Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt."
-    },
-    {
-     "id": "932abcfab614",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Politique. Sébastien Lecornu réveillonnera en Guyane avec les militaires engagés contre l'orpaillage illégal",
-     "url": "https://www.republicain-lorrain.fr/politique/2026/12/27/sebastien-lecornu-reveillonnera-en-guyane-avec-les-militaires-engages-contre-l-orpaillage-illegal",
-     "published_at": "2026-12-27T10:47:00+00:00",
-     "snippet": "Le Premier ministre passera le réveillon avec les forces engagées dans l'opération Harpie, alors que la flambée du cours de l'or accentue la pression sur les forêts et les cours d'eau guyanais."
-    },
-    {
-     "id": "cf2884ca7844",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Sébastien Lecornu passera le réveillon du 31 décembre en Guyane auprès des militaires mobilisés contre l'extraction illégale d'or",
-     "url": "https://www.tf1info.fr/politique/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-du-31-decembre-en-guyane-aupres-des-militaires-mobilises-contre-l-extraction-illegale-d-or-2485042.html",
-     "published_at": "2026-12-27T13:15:16+00:00",
-     "snippet": "Le Premier ministre se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal dans le cadre de l'opération Harpie. Une rencontre avec des soignants, des pompiers et des forces de l'ordre mobilisés pour le Nouvel An est également prévue."
-    }
-   ]
-  },
   {
    "headline": "120 élus et personnalités soutiennent Dominique de Villepin et demandent aux maires de le parrainer",
    "chapo": "Leur tribune est parue dimanche 27 décembre dans La Tribune Dimanche. L'ancien Premier ministre est crédité de 2 % dans un sondage du 20 décembre. Il lui faut 500 parrainages d'élus pour être candidat.",
@@ -228,7 +88,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.83,
+   "score": 12.16,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -292,6 +152,146 @@
      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
      "published_at": "2026-12-27T15:12:10+00:00",
      "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Sébastien Lecornu passera le 31 décembre en Guyane, avec les militaires qui luttent contre l'orpaillage illégal",
+   "chapo": "Matignon a annoncé ce déplacement dimanche 27 décembre. Le Premier ministre ira à Camopi, à Cayenne puis à Maripasoula. Il y rencontrera les forces de l'opération Harpie, qui traque les chercheurs d'or clandestins.",
+   "points": [
+    {
+     "text": "La journée commencera à Camopi, une commune isolée à la frontière avec le Brésil. Sébastien Lecornu y verra des légionnaires du 3e régiment étranger d'infanterie et des gendarmes. Une présentation de la lutte contre l'orpaillage est prévue sur un poste avancé.",
+     "sources": [
+      "cf2884ca7844",
+      "127f56993f7c"
+     ]
+    },
+    {
+     "text": "Il dînera à Maripasoula, sur le fleuve Maroni, face au Suriname. Il y sera avec le 9e régiment d'infanterie de marine. Un discours et une remise de décorations sont au programme.",
+     "sources": [
+      "6df95c0e2b01",
+      "127f56993f7c"
+     ]
+    },
+    {
+     "text": "L'orpaillage illégal, c'est l'extraction d'or sans autorisation. L'opération Harpie le combat depuis 2008. Elle coûte 70 millions d'euros par an et mobilise chaque jour environ 300 gendarmes et militaires en forêt.",
+     "sources": [
+      "764fdf7370f4",
+      "6df95c0e2b01"
+     ]
+    },
+    {
+     "text": "Le prix de l'or attire les clandestins. Le gramme valait 35 euros en 2017, il en vaut 120 en 2026.",
+     "sources": [
+      "764fdf7370f4",
+      "932abcfab614"
+     ]
+    },
+    {
+     "text": "Chaque année, cette activité détruit 150 hectares de forêt et 100 kilomètres de cours d'eau en Guyane. Les orpailleurs utilisent du mercure, un métal très toxique, pour séparer l'or de la terre.",
+     "sources": [
+      "6df95c0e2b01",
+      "932abcfab614"
+     ]
+    },
+    {
+     "text": "À Cayenne, il ira voir ceux qui travaillent la nuit du réveillon : les pompiers, les soignants de l'hôpital Andrée-Rosemon, les policiers et les gendarmes.",
+     "sources": [
+      "0c997f987037",
+      "cf2884ca7844"
+     ]
+    },
+    {
+     "text": "Il doit aussi échanger avec des élus guyanais, au siège des pompiers du département. Les sujets de cette rencontre n'ont pas été détaillés.",
+     "sources": [
+      "cf2884ca7844",
+      "127f56993f7c"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
+    "source": "Polish presidency of the Council of the EU 2025 (Public domain)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
+     "nom": "",
+     "auteur": "Polish presidency of the Council of the EU 2025",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
+     "date": "2025-04-03",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 428,
+   "section": "institutions",
+   "reviewed_at": "2026-12-27T15:35:05+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 10.43,
+   "sources": [
+    {
+     "id": "0c997f987037",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
+     "published_at": "2026-12-27T12:04:39+00:00",
+     "snippet": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon."
+    },
+    {
+     "id": "127f56993f7c",
+     "name": "Outremers 360",
+     "kind": "media",
+     "title": "Le Premier ministre Sébastien Lecornu passera le réveillon de la Saint-Sylvestre en Guyane auprès des troupes engagées contre l'orpaillage illégal",
+     "url": "https://outremers360.com/bassin-atlantique-appli/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-de-la-saint-sylvestre-en-guyane-aupres-des-troupes-engagees-contre-lorpaillage-illegal",
+     "published_at": "2026-12-27T10:00:34+00:00",
+     "snippet": "Sébastien Lecornu effectuera un déplacement en Guyane le jeudi 31 décembre 2026. Au programme de cette journée dédiée aux forces de l'ordre, aux services de secours et aux soignants de la nuit de Saint-Sylvestre : visite de la base opérationnelle avancée du 3e régiment..."
+    },
+    {
+     "id": "6df95c0e2b01",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Réveillon du Nouvel An : Sébastien Lecornu en Guyane auprès des militaires engagés contre l’orpaillage illégal",
+     "url": "https://www.20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-27T11:28:37+00:00",
+     "snippet": "Le Premier ministre passera la nuit du 31 décembre auprès des forces armées et des services de secours en Guyane. Un déplacement placé sous le signe de la lutte contre l’orpaillage illégal, alors que la flambée des cours de l’or aggrave ce fléau"
+    },
+    {
+     "id": "764fdf7370f4",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal",
+     "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
+     "published_at": "2026-12-27T11:00:22+00:00",
+     "snippet": "Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt."
+    },
+    {
+     "id": "932abcfab614",
+     "name": "Le Républicain lorrain",
+     "kind": "media",
+     "title": "Politique. Sébastien Lecornu réveillonnera en Guyane avec les militaires engagés contre l'orpaillage illégal",
+     "url": "https://www.republicain-lorrain.fr/politique/2026/12/27/sebastien-lecornu-reveillonnera-en-guyane-avec-les-militaires-engages-contre-l-orpaillage-illegal",
+     "published_at": "2026-12-27T10:47:00+00:00",
+     "snippet": "Le Premier ministre passera le réveillon avec les forces engagées dans l'opération Harpie, alors que la flambée du cours de l'or accentue la pression sur les forêts et les cours d'eau guyanais."
+    },
+    {
+     "id": "cf2884ca7844",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Sébastien Lecornu passera le réveillon du 31 décembre en Guyane auprès des militaires mobilisés contre l'extraction illégale d'or",
+     "url": "https://www.tf1info.fr/politique/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-du-31-decembre-en-guyane-aupres-des-militaires-mobilises-contre-l-extraction-illegale-d-or-2485042.html",
+     "published_at": "2026-12-27T13:15:16+00:00",
+     "snippet": "Le Premier ministre se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal dans le cadre de l'opération Harpie. Une rencontre avec des soignants, des pompiers et des forces de l'ordre mobilisés pour le Nouvel An est également prévue."
     }
    ]
   },
@@ -385,7 +385,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.05,
+   "score": 11.05,
    "sources": [
     {
      "id": "3438404275a9",
@@ -530,7 +530,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.31,
+   "score": 9.34,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -671,7 +671,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.48,
+   "score": 5.21,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -843,7 +843,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.31,
+   "score": 11.52,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -1031,7 +1031,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.85,
+   "score": 8.92,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -1193,7 +1193,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.89,
+   "score": 6.69,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -1353,7 +1353,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.89,
+   "score": 6.69,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -1495,7 +1495,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.93,
+   "score": 4.46,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -1634,7 +1634,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.29,
+   "score": 9.19,
    "sources": [
     {
      "id": "064cd1906760",
@@ -1846,7 +1846,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.24,
+   "score": 7.52,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -2026,7 +2026,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.21,
+   "score": 6.69,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -2194,7 +2194,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.13,
+   "score": 4.18,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -2309,7 +2309,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.11,
+   "score": 3.34,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -2443,7 +2443,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.7,
+   "score": 6.63,
    "sources": [
     {
      "id": "2ce5f14b2ff2",
@@ -2644,7 +2644,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.73,
+   "score": 5.8,
    "sources": [
     {
      "id": "0483af785a69",
@@ -2837,7 +2837,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.01,
+   "score": 5.18,
    "sources": [
     {
      "id": "012e92401163",
@@ -3022,7 +3022,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.29,
+   "score": 4.56,
    "sources": [
     {
      "id": "07c4ac8337bd",
@@ -3204,7 +3204,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.05,
+   "score": 4.35,
    "sources": [
     {
      "id": "3949638813b6",
@@ -3360,7 +3360,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.57,
+   "score": 5.8,
    "sources": [
     {
      "id": "1c7cc29366de",
@@ -3577,7 +3577,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.58,
+   "score": 4.92,
    "sources": [
     {
      "id": "005ac372c82c",
@@ -3773,7 +3773,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.58,
+   "score": 4.04,
    "sources": [
     {
      "id": "036ca4af08c5",
@@ -3939,7 +3939,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.78,
+   "score": 3.34,
    "sources": [
     {
      "id": "1f501a5bc09d",
@@ -4097,7 +4097,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.78,
+   "score": 3.34,
    "sources": [
     {
      "id": "135f1d726bf6",
