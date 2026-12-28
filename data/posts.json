@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T15:39:14+00:00",
+ "generated_at": "2026-12-28T15:39:23+00:00",
  "posts": [
   {
    "headline": "Septennat, ordonnances, référendum : comment David Lisnard veut gouverner s'il est élu",
@@ -513,6 +513,141 @@
      "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
      "published_at": "2026-12-27T19:58:14+00:00",
      "snippet": "Dans une vidéo relayée sur X, ce dimanche 27 décembre, David Lisnard a annoncé vouloir mettre en place l’âge de départ à la retraite à 65 ans avec 43 années et demie de cotisations. Cela permettra de transitionner vers un nouveau système qui donnera droit à partir quand on veut, selon les dires du candidat Nouvelle Energie."
+    }
+   ]
+  },
+  {
+   "headline": "Emmanuel Macron présentera ses derniers vœux de président jeudi 31 décembre à 20 heures",
+   "chapo": "Il quittera l'Élysée dans moins de cinq mois, après deux mandats. Le contenu de son allocution n'est pas connu, mais plusieurs thèmes sont attendus : son bilan, ses derniers chantiers et la campagne présidentielle.",
+   "points": [
+    {
+     "text": "L'allocution sera diffusée sur TF1, France 2, M6, les chaînes d'info et à la radio. L'Élysée l'aurait annoncée « courte » et « sobre », selon CNews.",
+     "sources": [
+      "11b931d062ae",
+      "edbf95811be4"
+     ]
+    },
+    {
+     "text": "La Constitution interdit plus de deux mandats de suite : il ne peut pas se présenter en 2027. Il partira le 14 mai, à 49 ans. Il sera le plus jeune ancien président de la Ve République.",
+     "sources": [
+      "11b931d062ae",
+      "8b7f85b7418f"
+     ]
+    },
+    {
+     "text": "Il devrait défendre son bilan. Aucun candidat ne se réclame de lui, pas même ses anciens Premiers ministres. En novembre, il disait avoir fait de son mieux, en reconnaissant « parfois des erreurs ».",
+     "sources": [
+      "8b7f85b7418f",
+      "9d950f263111"
+     ]
+    },
+    {
+     "text": "Il pourrait rappeler ses derniers chantiers. Il veut interdire les réseaux sociaux aux moins de 15 ans à partir du 1er avril. Il souhaite aussi conclure en janvier la négociation sur le prochain budget européen, ce que Marine Le Pen conteste.",
+     "sources": [
+      "8b7f85b7418f",
+      "9d950f263111"
+     ]
+    },
+    {
+     "text": "Parlera-t-il de la campagne ? Selon Le JDD, cité par CNews, il pourrait évoquer un duel entre le RN et La France insoumise. Il se présente comme le « garant » du bon déroulement de l'élection.",
+     "sources": [
+      "edbf95811be4",
+      "d59e5a01c7c5"
+     ]
+    },
+    {
+     "text": "L'an dernier, il avait promis d'être au travail « jusqu'à la dernière seconde ». Il avait aussi promis de protéger l'élection des ingérences étrangères.",
+     "sources": [
+      "8b7f85b7418f"
+     ]
+    },
+    {
+     "text": "Un retour en 2032 ? Interrogé par Politico début décembre, il avait répondu qu'il était « trop tôt pour savoir ».",
+     "sources": [
+      "edbf95811be4"
+     ]
+    },
+    {
+     "text": "C'est le général de Gaulle qui a lancé cette tradition en 1960. En 1974, Valéry Giscard d'Estaing avait parlé au coin du feu. En 1988, François Mitterrand avait présenté ses vœux depuis Strasbourg.",
+     "sources": [
+      "11b931d062ae"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg/1280px-Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
+    "source": "Wyslijp16 (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg/1280px-Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
+     "nom": "",
+     "auteur": "Wyslijp16",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
+     "date": "2025-10-09",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 436,
+   "section": "institutions",
+   "reviewed_at": "2026-12-28T15:39:21+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.0,
+   "sources": [
+    {
+     "id": "11b931d062ae",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Emmanuel Macron prononcera ses derniers vœux jeudi à 20 heures",
+     "url": "https://www.leparisien.fr/politique/emmanuel-macron-prononcera-ses-derniers-voeux-jeudi-a-20-heures-28-12-2026-UPEWMVPQSJF77MI56ILAW5FC2U.php",
+     "published_at": "2026-12-28T13:31:39+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "8b7f85b7418f",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Politique. Derniers vœux aux Français : que va annoncer Emmanuel Macron pour son ultime 31 décembre à l'Élysée ?",
+     "url": "https://www.leprogres.fr/politique/2026/12/28/derniers-voeux-aux-francais-que-va-annoncer-emmanuel-macron-pour-son-ultime-31-decembre-a-l-elysee",
+     "published_at": "2026-12-28T10:55:00+00:00",
+     "snippet": "Le président prononcera jeudi sa dernière allocution du Nouvel An, entre défense de son action et volonté de rester engagé jusqu'à la fin de son mandat."
+    },
+    {
+     "id": "9d950f263111",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Derniers vœux du 31 décembre d’Emmanuel Macron : défense de son bilan, présidentielle 2027, dernières annonces... Que va dire le chef de l'État ?",
+     "url": "https://www.ladepeche.fr/2026/12/28/derniers-voeux-du-31-decembre-demmanuel-macron-defense-de-son-bilan-presidentielle-2027-dernieres-annonces-que-va-dire-le-chef-de-letat-13722369.php",
+     "published_at": "2026-12-28T07:51:02+00:00",
+     "snippet": "Jeudi 31 décembre à 20 heures, Emmanuel Macron prononcera sa dernière allocution du Nouvel An à moins de cinq mois de quitter l'Élysée. À l'occasion de cette traditionnelle prise de parole, le chef de l'État pourrait..."
+    },
+    {
+     "id": "d59e5a01c7c5",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Vœux d’Emmanuel Macron : les sujets que le Président devrait aborder lors de ses ultimes vœux à la Nation, ce 31 décembre",
+     "url": "https://www.midilibre.fr/2026/12/28/voeux-demmanuel-macron-les-sujets-que-le-president-devrait-aborder-lors-de-ses-ultimes-voeux-a-la-nation-ce-31-decembre-13722375.php",
+     "published_at": "2026-12-28T09:02:02+00:00",
+     "snippet": "Emmanuel Macron adressera jeudi 31 décembre à 20 h ses derniers vœux aux Français, à moins de cinq mois de son départ de l’Elysée. Bilan de son décennat, derniers chantiers, mise en garde sur la présidentielle… à quoi..."
+    },
+    {
+     "id": "edbf95811be4",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Vœux présidentiels : duel RN-LFI, bilan de ses mandats, avenir politique… Que pourrait dire Emmanuel Macron pour sa dernière allocution de Nouvel An ?",
+     "url": "https://www.cnews.fr/france/2026-12-27/voeux-presidentiels-duel-rn-lfi-bilan-de-ses-mandats-avenir-politique-que",
+     "published_at": "2026-12-27T14:42:14+00:00",
+     "snippet": "À quelques jours de la nouvelle année, Emmanuel Macron s'apprête à prononcer ses derniers vœux aux Français avant la fin de son second quinquennat. Une allocution particulièrement attendue qui suscite déjà des interrogations quant aux sujets que le chef de l'État choisira d'aborder. Un dernier rendez-vous avec les Français. Le 31 décembre, Emmanuel Macron prendra la parole à l'occasion de la traditionnelle allocution du Nouvel An. Celle-ci aurait été annoncée comme «courte» et «sobre» par l'Élysée. Pour ces derniers vœux avant son départ de l'Élysée en 2027, plusieurs thèmes pourraient être ab"
     }
    ]
   },
