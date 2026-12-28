@@ -1,6 +1,286 @@
 {
- "generated_at": "2026-12-28T15:35:49+00:00",
+ "generated_at": "2026-12-28T15:36:10+00:00",
  "posts": [
+  {
+   "headline": "Septennat, ordonnances, référendum : comment David Lisnard veut gouverner s'il est élu",
+   "chapo": "Le candidat de Nouvelle Énergie détaille sa méthode dans un entretien à la revue Le Grand Continent, publié lundi 28 décembre. Il veut revenir à un mandat de sept ans et réformer vite, dès l'été 2027.",
+   "points": [
+    {
+     "text": "David Lisnard veut un mandat présidentiel de sept ans, renouvelable une fois. Selon lui, le quinquennat « a dénaturé la présidence ».",
+     "sources": [
+      "f64d6aa6af96",
+      "bb8c61da67ea"
+     ]
+    },
+    {
+     "text": "Le mandat est passé de 7 à 5 ans avec une réforme portée par Jacques Chirac en 2000. Pour revenir en arrière, il faut modifier la Constitution. David Lisnard veut le faire par référendum, après un vote de l'Assemblée et du Sénat.",
+     "sources": [
+      "073a7da29117",
+      "40ecb77e7fde"
+     ]
+    },
+    {
+     "text": "Il compte gouverner « largement par ordonnances » dès l'été 2027. Une ordonnance permet au gouvernement d'écrire lui-même une loi, si le Parlement l'y autorise. Les premières porteraient sur les comptes publics et les règles des entreprises.",
+     "sources": [
+      "6078184de642",
+      "40ecb77e7fde"
+     ]
+    },
+    {
+     "text": "Si le Parlement bloque ou affaiblit ses grandes réformes, il les soumettra au référendum. Il veut aussi que les citoyens puissent en demander un. Le résultat ne compterait que si au moins la moitié des électeurs participent.",
+     "sources": [
+      "6078184de642",
+      "40ecb77e7fde"
+     ]
+    },
+    {
+     "text": "Et s'il est élu sans majorité à l'Assemblée ? Il dit qu'il en tirerait « toutes les conséquences ». Plusieurs médias y voient une possible démission, qu'il ne confirme pas clairement.",
+     "sources": [
+      "71d37f5bf761",
+      "8dafbf15b04a"
+     ]
+    },
+    {
+     "text": "Il veut interdire le Syndicat de la magistrature, un syndicat de juges qu'il accuse de ne pas être impartial. Il reste favorable au droit des magistrats de se syndiquer.",
+     "sources": [
+      "bb8c61da67ea",
+      "f64d6aa6af96"
+     ]
+    },
+    {
+     "text": "Il écarte une interdiction générale du voile dans la rue. Il veut en revanche l'interdire aux petites filles dans l'espace public.",
+     "sources": [
+      "71d37f5bf761",
+      "8dafbf15b04a"
+     ]
+    },
+    {
+     "text": "L'Humanité critique ce projet. Pour le journal, David Lisnard dénonce un président trop puissant, mais commence par renforcer ses pouvoirs et affaiblir le Parlement.",
+     "sources": [
+      "3fcb81693fef"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/David_Lisnard.png",
+    "source": "Gilles Traverso (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard.png",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/David_Lisnard.png",
+     "nom": "",
+     "auteur": "Gilles Traverso",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard.png",
+     "date": "2013-04-02",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 435,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-28T15:36:08+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "073a7da29117",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : David Lisnard souhaite rétablir le septennat présidentiel \"renouvelable une fois\" s'il est élu en avril prochain",
+     "url": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
+     "published_at": "2026-12-28T13:03:21+00:00",
+     "snippet": "Retrouvez les échos de la campagne de la présidentielle 2027, pour la journée du lundi 28 décembre 2026 sur ladepeche.fr"
+    },
+    {
+     "id": "3fcb81693fef",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard veut en finir avec les contre-pouvoirs",
+     "url": "https://www.humanite.fr/politique/constitution/presidentielle-2027-david-lisnard-veut-en-finir-avec-les-contre-pouvoirs",
+     "published_at": "2026-12-28T13:18:00+00:00",
+     "snippet": "Gouverner par ordonnances, contourner le Parlement, s’affranchir des décisions des juges… Dans un entretien accordé au constitutionnaliste Benjamin Morel, dans le « Grand Continent », lundi 28 décembre, le candidat de Nouvelle Énergie détaille sa conception très personnelle de l’État de droit et les moyens constitutionnels de la faire prévaloir."
+    },
+    {
+     "id": "40ecb77e7fde",
+     "name": "Le Grand Continent",
+     "kind": "media",
+     "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+     "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+     "published_at": "2026-12-28T05:00:00+00:00",
+     "snippet": "Pour le dernier épisode de notre série d'entretiens présidentiels, nous avons longuement interrogé le maire de Cannes, candidat de Nouvelle Énergie L’article Comment David Lisnard veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent ."
+    },
+    {
+     "id": "6078184de642",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Je gouvernerai largement par ordonnances dès l'été 2027» : les premières réformes que prépare David Lisnard",
+     "url": "https://www.capital.fr/economie-politique/je-gouvernerai-largement-par-ordonnances-des-l-ete-2027-les-premieres-reformes-que-prepare-david-lisnard-1532929",
+     "published_at": "2026-12-28T11:38:16+00:00",
+     "snippet": "Le candidat à l’élection présidentielle David Lisnard entend accélérer les réformes dès son arrivée au pouvoir. Dans un entretien accordé au «Grand Continent», le maire de Cannes annonce vouloir gouverner largement par ordonnances, recourir au référendum et reprendre en main la haute administration."
+    },
+    {
+     "id": "71d37f5bf761",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
+     "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
+     "published_at": "2026-12-28T08:19:11+00:00",
+     "snippet": "Le candidat Nouvelle Energie à la présidentielle David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain. Le maire de Cannes propose notamment le retour au septennat. Toujours bien placé dans les sondages, David Lisnard continue d’esquisser les grandes lignes de son programme. Dans un entretien accordé à la revue Le Grand Continent, le candidat Nouvelle Energie à la présidentielle a annoncé vouloir « revenir au septennat», estimant que quinquennat avait «dénaturé la présidence». Une mesure déjà portée par le maire de Cann"
+    },
+    {
+     "id": "8dafbf15b04a",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
+     "published_at": "2026-12-28T13:31:39+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "bb8c61da67ea",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
+     "published_at": "2026-12-28T08:01:44+00:00",
+     "snippet": "Le candidat Nouvelle Énergie David Lisnard a indiqué dans un long entretien être favorable au retour du septennat pour un mandat présidentiel, \"renouvelable une fois\"."
+    },
+    {
+     "id": "f64d6aa6af96",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
+     "published_at": "2026-12-28T12:55:16+00:00",
+     "snippet": "Dans un entretien paru ce lundi dans «Le Grand Continent», le candidat Nouvelle Énergie à l’élection présidentielle formule plusieurs propositions visant à réformer les institutions. À commencer par la fonction de président de la République."
+    }
+   ]
+  },
+  {
+   "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
+   "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
+   "points": [
+    {
+     "text": "La « garantie émeutes » s'ajoutera aux contrats qui couvrent les dommages aux biens. Elle couvrira les conséquences des émeutes à partir du 1er janvier 2027.",
+     "sources": [
+      "1b87a6ed6e9d"
+     ]
+    },
+    {
+     "text": "Une commission dira s'il y a eu émeute. Il faudra que plus de 150 personnes aient participé aux violences et que les dégâts dépassent un certain montant. Elle aura un mois pour répondre. L'assurance habitation des particuliers est concernée, comme celle des entreprises.",
+     "sources": [
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "Les assureurs alimenteront un fonds commun. L'argent viendra d'une contribution prise sur les cotisations d'assurance de dommages. Elle ne pourra pas dépasser 1,5 % de ces cotisations.",
+     "sources": [
+      "df4cb73870b9"
+     ]
+    },
+    {
+     "text": "La ministre déléguée Éléonore Caroit prévoit une hausse des tarifs, mais pas d'« explosion ». Le patron de la Macif avait prévenu en novembre que le coût serait répercuté sur les clients.",
+     "sources": [
+      "1b87a6ed6e9d",
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "L'idée vient des émeutes de 2023, après la mort de Nahel Merzouk, tué par un policier, et de celles de 2024 en Nouvelle-Calédonie. Les pillages du 17 octobre 2026, en marge d'une mobilisation lancée par les lycéens, l'ont rendue plus attendue.",
+     "sources": [
+      "1d9cc262e8a8"
+     ]
+    },
+    {
+     "text": "Une commission d'enquête de l'Assemblée travaille sur ces violences d'octobre. Selon L'Opinion, elle avance peu et des participants doutent de son utilité. Ses conclusions sont espérées en février.",
+     "sources": [
+      "ac8a52a5a09e"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : de combien les contrats vont augmenter. Selon la ministre, cela dépendra du type de contrat.",
+     "sources": [
+      "1b87a6ed6e9d"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+    "source": "Benoît Prieur (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+    "focus_y": 0.4,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+     "nom": "",
+     "auteur": "Benoît Prieur",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
+     "date": "2023-07-02",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 438,
+   "section": "institutions",
+   "reviewed_at": "2026-12-28T15:35:34+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 11.99,
+   "sources": [
+    {
+     "id": "1b87a6ed6e9d",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Emeutes : pas d’«explosion des primes d’assurance», promet la ministre Eléonore Caroit, sans exclure une hausse",
+     "url": "https://www.capital.fr/economie-politique/emeutes-pas-dexplosion-des-primes-dassurance-promet-la-ministre-eleonore-caroit-sans-exclure-une-hausse-1532915",
+     "published_at": "2026-12-27T17:23:37+00:00",
+     "snippet": "Alors qu’une garantie émeutes sera incorporée aux contrats d’assurance couvrant les dommages aux biens, les assureurs pourraient augmenter leurs tarifs. Une conséquence confirmée, ce dimanche 27 décembre sur CNews et Europe 1 , par la ministre déléguée aux Affaires étrangères Eléonore Caroit, même si elle estime que ce sera contrôlé."
+    },
+    {
+     "id": "1d9cc262e8a8",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
+     "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
+     "published_at": "2026-12-23T19:39:20+00:00",
+     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 16:52 La \"garantie émeutes\", prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations, sera effective au 1er janvier 2027, selon un décret d'application publié ce mercredi. Une entrée en vigueur particulièrement attendue par les commerçants qui avaient été touchés par les dégradations et pillages en marge des manifestations du 17 octobre dernier. Le régime assurantiel au secours de l’État. C'est ce que concrétise la mise en place de la \"garantie émeutes\", dont le fonds doi"
+    },
+    {
+     "id": "ac8a52a5a09e",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "« On est arrivés à la limite de l'exercice » : la commission d'enquête sur le 17 octobre, ultime miroir des fractures de l'Assemblée",
+     "url": "https://www.lopinion.fr/politique/on-est-arrives-a-la-limite-de-lexercice-la-commission-denquete-sur-le-17-octobre-ultime-miroir-des-fractures-de-lassemblee",
+     "published_at": "2026-12-27T15:30:00+00:00",
+     "snippet": "Censée faire la lumière sur les violences du mois d'octobre, elle accumule surtout les tensions, les suspicions de partialité et les règlements de comptes. Au point que ses participants doutent de sa capacité à produire des conclusions utiles"
+    },
+    {
+     "id": "df4cb73870b9",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
+     "published_at": "2026-12-23T14:51:27+00:00",
+     "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
+    }
+   ]
+  },
   {
    "headline": "Retraites : 60, 62 ou 65 ans, ce que proposent cinq candidats à la présidentielle",
    "chapo": "David Lisnard a précisé son projet dans une vidéo diffusée dimanche 27 décembre : un départ à 65 ans, avec 43 ans et demi de cotisation. Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe et Gabriel Attal ont d'autres projets.",
@@ -95,7 +375,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.99,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -159,122 +439,6 @@
      "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
      "published_at": "2026-12-27T19:58:14+00:00",
      "snippet": "Dans une vidéo relayée sur X, ce dimanche 27 décembre, David Lisnard a annoncé vouloir mettre en place l’âge de départ à la retraite à 65 ans avec 43 années et demie de cotisations. Cela permettra de transitionner vers un nouveau système qui donnera droit à partir quand on veut, selon les dires du candidat Nouvelle Energie."
-    }
-   ]
-  },
-  {
-   "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
-   "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
-   "points": [
-    {
-     "text": "La « garantie émeutes » s'ajoutera aux contrats qui couvrent les dommages aux biens. Elle couvrira les conséquences des émeutes à partir du 1er janvier 2027.",
-     "sources": [
-      "1b87a6ed6e9d"
-     ]
-    },
-    {
-     "text": "Une commission dira s'il y a eu émeute. Il faudra que plus de 150 personnes aient participé aux violences et que les dégâts dépassent un certain montant. Elle aura un mois pour répondre. L'assurance habitation des particuliers est concernée, comme celle des entreprises.",
-     "sources": [
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "Les assureurs alimenteront un fonds commun. L'argent viendra d'une contribution prise sur les cotisations d'assurance de dommages. Elle ne pourra pas dépasser 1,5 % de ces cotisations.",
-     "sources": [
-      "df4cb73870b9"
-     ]
-    },
-    {
-     "text": "La ministre déléguée Éléonore Caroit prévoit une hausse des tarifs, mais pas d'« explosion ». Le patron de la Macif avait prévenu en novembre que le coût serait répercuté sur les clients.",
-     "sources": [
-      "1b87a6ed6e9d",
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "L'idée vient des émeutes de 2023, après la mort de Nahel Merzouk, tué par un policier, et de celles de 2024 en Nouvelle-Calédonie. Les pillages du 17 octobre 2026, en marge d'une mobilisation lancée par les lycéens, l'ont rendue plus attendue.",
-     "sources": [
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "Une commission d'enquête de l'Assemblée travaille sur ces violences d'octobre. Selon L'Opinion, elle avance peu et des participants doutent de son utilité. Ses conclusions sont espérées en février.",
-     "sources": [
-      "ac8a52a5a09e"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : de combien les contrats vont augmenter. Selon la ministre, cela dépendra du type de contrat.",
-     "sources": [
-      "1b87a6ed6e9d"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 4,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "source": "Benoît Prieur (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "focus_y": 0.4,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-     "nom": "",
-     "auteur": "Benoît Prieur",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-     "date": "2023-07-02",
-     "focus_y": 0.4
-    }
-   ],
-   "id": 438,
-   "section": "institutions",
-   "reviewed_at": "2026-12-28T15:35:34+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 12.0,
-   "sources": [
-    {
-     "id": "1b87a6ed6e9d",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Emeutes : pas d’«explosion des primes d’assurance», promet la ministre Eléonore Caroit, sans exclure une hausse",
-     "url": "https://www.capital.fr/economie-politique/emeutes-pas-dexplosion-des-primes-dassurance-promet-la-ministre-eleonore-caroit-sans-exclure-une-hausse-1532915",
-     "published_at": "2026-12-27T17:23:37+00:00",
-     "snippet": "Alors qu’une garantie émeutes sera incorporée aux contrats d’assurance couvrant les dommages aux biens, les assureurs pourraient augmenter leurs tarifs. Une conséquence confirmée, ce dimanche 27 décembre sur CNews et Europe 1 , par la ministre déléguée aux Affaires étrangères Eléonore Caroit, même si elle estime que ce sera contrôlé."
-    },
-    {
-     "id": "1d9cc262e8a8",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
-     "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
-     "published_at": "2026-12-23T19:39:20+00:00",
-     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 16:52 La \"garantie émeutes\", prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations, sera effective au 1er janvier 2027, selon un décret d'application publié ce mercredi. Une entrée en vigueur particulièrement attendue par les commerçants qui avaient été touchés par les dégradations et pillages en marge des manifestations du 17 octobre dernier. Le régime assurantiel au secours de l’État. C'est ce que concrétise la mise en place de la \"garantie émeutes\", dont le fonds doi"
-    },
-    {
-     "id": "ac8a52a5a09e",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "« On est arrivés à la limite de l'exercice » : la commission d'enquête sur le 17 octobre, ultime miroir des fractures de l'Assemblée",
-     "url": "https://www.lopinion.fr/politique/on-est-arrives-a-la-limite-de-lexercice-la-commission-denquete-sur-le-17-octobre-ultime-miroir-des-fractures-de-lassemblee",
-     "published_at": "2026-12-27T15:30:00+00:00",
-     "snippet": "Censée faire la lumière sur les violences du mois d'octobre, elle accumule surtout les tensions, les suspicions de partialité et les règlements de comptes. Au point que ses participants doutent de sa capacité à produire des conclusions utiles"
-    },
-    {
-     "id": "df4cb73870b9",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
-     "published_at": "2026-12-23T14:51:27+00:00",
-     "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
     }
    ]
   },
