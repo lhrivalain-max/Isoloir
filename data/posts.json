@@ -1,6 +1,167 @@
 {
- "generated_at": "2026-12-28T15:35:35+00:00",
+ "generated_at": "2026-12-28T15:35:49+00:00",
  "posts": [
+  {
+   "headline": "Retraites : 60, 62 ou 65 ans, ce que proposent cinq candidats à la présidentielle",
+   "chapo": "David Lisnard a précisé son projet dans une vidéo diffusée dimanche 27 décembre : un départ à 65 ans, avec 43 ans et demi de cotisation. Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe et Gabriel Attal ont d'autres projets.",
+   "points": [
+    {
+     "text": "David Lisnard appelle cela une « dernière réforme » avant un nouveau système. Ensuite, chacun pourrait choisir son âge de départ, à condition d'avoir droit à une pension minimale. Il n'en a pas fixé le montant.",
+     "sources": [
+      "a0a2ca06fd6d"
+     ]
+    },
+    {
+     "text": "Édouard Philippe veut aussi 65 ans, mais avec 45 années de cotisation, en moins de dix ans. Environ un tiers des Français pourraient partir plus tôt.",
+     "sources": [
+      "123ec22955f8"
+     ]
+    },
+    {
+     "text": "Gabriel Attal veut supprimer l'âge légal. Seule la durée de cotisation compterait. On pourrait partir plus tôt avec une pension plus basse, ou plus tard avec une pension plus élevée.",
+     "sources": [
+      "123ec22955f8"
+     ]
+    },
+    {
+     "text": "Marine Le Pen propose un départ entre 60 et 62 ans, selon l'âge du premier emploi. Il faudrait avoir cotisé 40 à 42 ans. Elle veut supprimer la réforme Borne au 1er janvier 2028.",
+     "sources": [
+      "90436683e688",
+      "80eaa15672e7"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon veut d'abord revenir à 62 ans, puis à 60 ans à taux plein pour 40 années de cotisation.",
+     "sources": [
+      "004f5e312abc"
+     ]
+    },
+    {
+     "text": "Aujourd'hui, les cotisations des actifs paient les pensions des retraités : c'est la répartition. Avec la capitalisation, chacun épargne pour sa propre retraite. David Lisnard et Marine Le Pen veulent en ajouter une part.",
+     "sources": [
+      "80eaa15672e7",
+      "a0a2ca06fd6d"
+     ]
+    },
+    {
+     "text": "Pour Mediapart, la gauche s'oppose sur ce sujet à la droite et à l'extrême droite. Le Monde relève que le projet de Marine Le Pen inquiète les professionnels du logement et de la formation, dont les fonds seraient mis à contribution.",
+     "sources": [
+      "5e47c6d52340",
+      "5c7a2050e583"
+     ]
+    },
+    {
+     "text": "La réforme Borne prévoyait de repousser le départ à 64 ans. Elle a été suspendue en 2025.",
+     "sources": [
+      "80eaa15672e7",
+      "90436683e688"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg/1280px-1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg",
+    "source": "Elekes Andor (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:1st_Patriots%27_Grand_Assembly_-_Budapest_(36).jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg/1280px-1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg",
+     "nom": "Le Pen",
+     "auteur": "Elekes Andor",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:1st_Patriots%27_Grand_Assembly_-_Budapest_(36).jpg",
+     "date": "2026-03-23",
+     "focus_y": 0.3
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Edouard_Philippe_en_2025.png/1280px-Edouard_Philippe_en_2025.png",
+     "nom": "Philippe",
+     "auteur": "Maxime Davaine",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_en_2025.png",
+     "date": "2025-11-22",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 437,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-28T15:35:47+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "004f5e312abc",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : de la retraite à 60 ans au Smic à 1 700 euros, que propose Jean-Luc Mélenchon dans son programme ?",
+     "url": "https://www.ladepeche.fr/2026/11/06/presidentielle-2027-de-la-retraite-a-60-ans-au-smic-a-1-700-euros-que-propose-jean-luc-melenchon-dans-son-programme-13639985.php",
+     "published_at": "2026-11-06T16:08:52+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "123ec22955f8",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ?",
+     "url": "https://www.cnews.fr/france/2026-12-24/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-edouard",
+     "published_at": "2026-12-24T05:03:00+00:00",
+     "snippet": "A moins de quatre mois du premier tour de l'élection présidentielle, le bloc central accuse le coup dans les sondages. Pour autant, Edouard Philippe et Gabriel Attal sont encore dans la course et pourraient se livrer bataille jusqu'au bout. Voici cinq éléments majeurs sur lesquels leur programme diffère. Si près si loin. Si sur de nombreux points, Edouard Philippe et Gabriel Attal, les deux candidats principaux du bloc central, se rejoignent, ils proposent cependant des mesures bien différentes sur nombre de sujets essentiels. Retraites, temps de travail, institutions... Voici les principaux s"
+    },
+    {
+     "id": "5c7a2050e583",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
+     "published_at": "2026-12-28T04:00:03+00:00",
+     "snippet": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution."
+    },
+    {
+     "id": "5e47c6d52340",
+     "name": "Mediapart",
+     "kind": "media",
+     "title": "Présidentielle: le très net clivage gauche-droite sur les retraites",
+     "url": "https://www.mediapart.fr/journal/economie-et-social/231226/presidentielle-le-tres-net-clivage-gauche-droite-sur-les-retraites",
+     "published_at": "2026-12-23T11:24:17+00:00",
+     "snippet": "Capitalisation, abandon de la réforme Borne, allongement de la durée de cotisation, hausse ou baisse de l’âge légal… Les candidat·es à la présidentielle se positionnent sur les retraites avec une division flagrante entre la gauche d’un côté et la droite et l’extrême droite de l’autre."
+    },
+    {
+     "id": "80eaa15672e7",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Age de départ, part de capitalisation, possible référendum… Que propose le Rassemblement national pour réformer les retraites ?",
+     "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-11-17T13:03:56+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "90436683e688",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Présidentielle 2027 : comment le RN compte-t-il financer sa réforme des retraites et le départ entre 60 et 62 ans ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/reforme-des-retraites-comment-le-rn-veut-il-financer-son-projet-7489386",
+     "published_at": "2026-11-17T12:01:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a0a2ca06fd6d",
+     "name": "Capital",
+     "kind": "media",
+     "title": "43 ans et demi de cotisation, départ à 65 ans : la «dernière réforme» des retraites que prévoit David Lisnard",
+     "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
+     "published_at": "2026-12-27T19:58:14+00:00",
+     "snippet": "Dans une vidéo relayée sur X, ce dimanche 27 décembre, David Lisnard a annoncé vouloir mettre en place l’âge de départ à la retraite à 65 ans avec 43 années et demie de cotisations. Cela permettra de transitionner vers un nouveau système qui donnera droit à partir quand on veut, selon les dires du candidat Nouvelle Energie."
+    }
+   ]
+  },
   {
    "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
    "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
@@ -114,6 +275,160 @@
      "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
      "published_at": "2026-12-23T14:51:27+00:00",
      "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
+    }
+   ]
+  },
+  {
+   "headline": "120 élus et personnalités soutiennent Dominique de Villepin et demandent aux maires de le parrainer",
+   "chapo": "Leur tribune est parue dimanche 27 décembre dans La Tribune Dimanche. L'ancien Premier ministre est crédité de 2 % dans un sondage du 20 décembre. Il lui faut 500 parrainages d'élus pour être candidat.",
+   "points": [
+    {
+     "text": "La liste réunit 63 élus et responsables politiques et 57 membres de la société civile. 20 Minutes y compte 29 maires en exercice, Le Parisien 31.",
+     "sources": [
+      "b5dc0d61f61a",
+      "d598db3e5e46",
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Parmi les signataires figurent Pascal Gentil, double médaillé olympique de taekwondo, l'historien Michel Fourcade et l'actrice Awa Sagna. Laurent de Gaulle, petit-neveu du général et maire de Valmondois, dans le Val-d'Oise, a aussi signé.",
+     "sources": [
+      "b5dc0d61f61a",
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Pour eux, Dominique de Villepin est « le seul à pouvoir incarner cette alternative » face à des candidats qui divisent les Français. Ils veulent un président arbitre. Ils citent cinq priorités : la justice sociale, la réussite pour tous, l'écologie, la démocratie et le service public.",
+     "sources": [
+      "b5dc0d61f61a",
+      "7e06bfb4f2c3",
+      "ce2a5d1549ac"
+     ]
+    },
+    {
+     "text": "Le texte vise trois « radicalités » sans nommer de parti. La première ne parlerait que de liberté, la deuxième que d'égalité, la troisième que d'identité.",
+     "sources": [
+      "ce2a5d1549ac",
+      "d598db3e5e46"
+     ]
+    },
+    {
+     "text": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Dominique de Villepin a jusqu'au 5 mars pour en réunir 500. Il disait il y a quelques semaines avoir dépassé les 300 promesses. En 2012, il n'avait pas atteint le seuil.",
+     "sources": [
+      "e5cce097a0b5"
+     ]
+    },
+    {
+     "text": "Il n'est pas le seul à chercher des signatures. Le JDD écrivait le 20 décembre qu'Éric Zemmour n'aurait que 350 promesses. Près d'un maire sur deux déclare ne vouloir parrainer personne.",
+     "sources": [
+      "5ef02d05d626"
+     ]
+    },
+    {
+     "text": "La famille de Gaulle, elle, ne parle pas d'une seule voix. Selon Le Figaro, des descendants du général soutiennent Dominique de Villepin, d'autres Bruno Retailleau, et d'autres ont rejoint le RN.",
+     "sources": [
+      "2580c2d2d297"
+     ]
+    },
+    {
+     "text": "Dominique de Villepin est candidat depuis le 20 novembre, sous l'étiquette de son parti, La France humaniste. Il a été Premier ministre de Jacques Chirac.",
+     "sources": [
+      "b5dc0d61f61a"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+    "source": "Georges Seguin (Okki) (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+     "nom": "",
+     "auteur": "Georges Seguin (Okki)",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
+     "date": "2010-03-30",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 429,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-27T15:34:48+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 10.5,
+   "sources": [
+    {
+     "id": "2580c2d2d297",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général éparpillés",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227",
+     "published_at": "2026-12-27T07:00:00+00:00",
+     "snippet": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand d’autres ont adhéré au RN."
+    },
+    {
+     "id": "5ef02d05d626",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+     "published_at": "2026-12-20T07:45:05+00:00",
+     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
+    },
+    {
+     "id": "7e06bfb4f2c3",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
+     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
+     "published_at": "2026-12-27T11:12:02+00:00",
+     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
+    },
+    {
+     "id": "b5dc0d61f61a",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
+     "published_at": "2026-12-27T09:05:31+00:00",
+     "snippet": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle. Ils défendent \"le seul à pouvoir incarner\" une \"alternative\" face à des candidats qui \"opposent les Français entre eux\"."
+    },
+    {
+     "id": "ce2a5d1549ac",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
+     "published_at": "2026-12-26T18:15:59+00:00",
+     "snippet": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle."
+    },
+    {
+     "id": "d598db3e5e46",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+     "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-27T13:06:52+00:00",
+     "snippet": "À quelques mois de l’élection présidentielle, 63 élus et 57 membres de la société civile appellent à soutenir l’ancien Premier ministre et invitent les maires à le parrainer dans « La Tribune »"
+    },
+    {
+     "id": "e5cce097a0b5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
+     "published_at": "2026-12-27T15:12:10+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -270,160 +585,6 @@
      "title": "Présidentielle 2027 : devancé dans les sondages par David Lisnard, Bruno Retailleau n'exclut pas de retirer sa candidature",
      "url": "https://www.ladepeche.fr/2026/12/19/presidentielle-2027-devance-dans-les-sondages-par-david-lisnard-bruno-retailleau-nexclut-pas-de-retirer-sa-candidature-13711821.php",
      "published_at": "2026-12-19T12:21:59+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
-   "headline": "120 élus et personnalités soutiennent Dominique de Villepin et demandent aux maires de le parrainer",
-   "chapo": "Leur tribune est parue dimanche 27 décembre dans La Tribune Dimanche. L'ancien Premier ministre est crédité de 2 % dans un sondage du 20 décembre. Il lui faut 500 parrainages d'élus pour être candidat.",
-   "points": [
-    {
-     "text": "La liste réunit 63 élus et responsables politiques et 57 membres de la société civile. 20 Minutes y compte 29 maires en exercice, Le Parisien 31.",
-     "sources": [
-      "b5dc0d61f61a",
-      "d598db3e5e46",
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Parmi les signataires figurent Pascal Gentil, double médaillé olympique de taekwondo, l'historien Michel Fourcade et l'actrice Awa Sagna. Laurent de Gaulle, petit-neveu du général et maire de Valmondois, dans le Val-d'Oise, a aussi signé.",
-     "sources": [
-      "b5dc0d61f61a",
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Pour eux, Dominique de Villepin est « le seul à pouvoir incarner cette alternative » face à des candidats qui divisent les Français. Ils veulent un président arbitre. Ils citent cinq priorités : la justice sociale, la réussite pour tous, l'écologie, la démocratie et le service public.",
-     "sources": [
-      "b5dc0d61f61a",
-      "7e06bfb4f2c3",
-      "ce2a5d1549ac"
-     ]
-    },
-    {
-     "text": "Le texte vise trois « radicalités » sans nommer de parti. La première ne parlerait que de liberté, la deuxième que d'égalité, la troisième que d'identité.",
-     "sources": [
-      "ce2a5d1549ac",
-      "d598db3e5e46"
-     ]
-    },
-    {
-     "text": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Dominique de Villepin a jusqu'au 5 mars pour en réunir 500. Il disait il y a quelques semaines avoir dépassé les 300 promesses. En 2012, il n'avait pas atteint le seuil.",
-     "sources": [
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Il n'est pas le seul à chercher des signatures. Le JDD écrivait le 20 décembre qu'Éric Zemmour n'aurait que 350 promesses. Près d'un maire sur deux déclare ne vouloir parrainer personne.",
-     "sources": [
-      "5ef02d05d626"
-     ]
-    },
-    {
-     "text": "La famille de Gaulle, elle, ne parle pas d'une seule voix. Selon Le Figaro, des descendants du général soutiennent Dominique de Villepin, d'autres Bruno Retailleau, et d'autres ont rejoint le RN.",
-     "sources": [
-      "2580c2d2d297"
-     ]
-    },
-    {
-     "text": "Dominique de Villepin est candidat depuis le 20 novembre, sous l'étiquette de son parti, La France humaniste. Il a été Premier ministre de Jacques Chirac.",
-     "sources": [
-      "b5dc0d61f61a"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-    "source": "Georges Seguin (Okki) (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-     "nom": "",
-     "auteur": "Georges Seguin (Okki)",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-     "date": "2010-03-30",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 429,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-27T15:34:48+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 10.5,
-   "sources": [
-    {
-     "id": "2580c2d2d297",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général éparpillés",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227",
-     "published_at": "2026-12-27T07:00:00+00:00",
-     "snippet": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand d’autres ont adhéré au RN."
-    },
-    {
-     "id": "5ef02d05d626",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
-     "published_at": "2026-12-20T07:45:05+00:00",
-     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
-    },
-    {
-     "id": "7e06bfb4f2c3",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
-     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
-     "published_at": "2026-12-27T11:12:02+00:00",
-     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
-    },
-    {
-     "id": "b5dc0d61f61a",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
-     "published_at": "2026-12-27T09:05:31+00:00",
-     "snippet": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle. Ils défendent \"le seul à pouvoir incarner\" une \"alternative\" face à des candidats qui \"opposent les Français entre eux\"."
-    },
-    {
-     "id": "ce2a5d1549ac",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
-     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
-     "published_at": "2026-12-26T18:15:59+00:00",
-     "snippet": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle."
-    },
-    {
-     "id": "d598db3e5e46",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
-     "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-27T13:06:52+00:00",
-     "snippet": "À quelques mois de l’élection présidentielle, 63 élus et 57 membres de la société civile appellent à soutenir l’ancien Premier ministre et invitent les maires à le parrainer dans « La Tribune »"
-    },
-    {
-     "id": "e5cce097a0b5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
-     "published_at": "2026-12-27T15:12:10+00:00",
      "snippet": ""
     }
    ]
@@ -1611,7 +1772,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.05,
+   "score": 4.04,
    "sources": [
     {
      "id": "678b33ba1df7",
