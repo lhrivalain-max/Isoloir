@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T09:02:37+00:00",
+ "generated_at": "2026-12-29T14:39:42+00:00",
  "posts": [
   {
    "headline": "Frappe américaine à Cuba : Macron dénonce une violation du droit international, les candidats aussi",
@@ -97,7 +97,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.08,
+   "score": 13.27,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -279,7 +279,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.9,
+   "score": 12.24,
    "sources": [
     {
      "id": "073a7da29117",
@@ -352,6 +352,164 @@
      "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
      "published_at": "2026-12-28T12:55:16+00:00",
      "snippet": "Dans un entretien paru ce lundi dans «Le Grand Continent», le candidat Nouvelle Énergie à l’élection présidentielle formule plusieurs propositions visant à réformer les institutions. À commencer par la fonction de président de la République."
+    }
+   ]
+  },
+  {
+   "headline": "Aide à l'Ukraine : ce que feraient les candidats à la présidentielle s'ils étaient élus",
+   "chapo": "Le RN a répété lundi 28 décembre que la France n'a plus les moyens d'aider financièrement l'Ukraine. La plupart des autres grands candidats veulent continuer. Voici leurs positions, et ce que cette aide a coûté.",
+   "points": [
+    {
+     "text": "Marine Le Pen arrêterait l'aide financière six mois après son élection. Son porte-parole Gaëtan Dussausaye assure qu'elle respecterait les engagements déjà pris, dont le prêt européen de 90 milliards d'euros.",
+     "sources": [
+      "85ce01d133c1",
+      "ed5565e34aca"
+     ]
+    },
+    {
+     "text": "Le RN dit vouloir aider autrement : par la diplomatie, la formation militaire et la logistique. Il propose aussi une grande conférence internationale pour la paix.",
+     "sources": [
+      "ed5565e34aca"
+     ]
+    },
+    {
+     "text": "Combien cela coûte-t-il ? Depuis le début de l'invasion russe, la France a donné 29,2 milliards d'euros, selon l'institut allemand de Kiel. Cela fait 423 euros par Français en plus de quatre ans et demi. La plus grande partie passe par l'Union européenne.",
+     "sources": [
+      "b92704d2cada"
+     ]
+    },
+    {
+     "text": "Édouard Philippe veut que la France prenne toute sa part dans l'aide. Il souhaite que l'Ukraine entre dans l'Otan, l'alliance militaire occidentale. Bruno Retailleau garderait l'aide à son niveau actuel, en insistant sur le matériel.",
+     "sources": [
+      "2362be91ee11"
+     ]
+    },
+    {
+     "text": "Gabriel Attal et Raphaël Glucksmann veulent utiliser l'argent russe bloqué en Europe pour financer l'Ukraine. Gabriel Attal s'est rendu à Kiev en décembre.",
+     "sources": [
+      "2362be91ee11",
+      "0cace929d00d"
+     ]
+    },
+    {
+     "text": "Pour David Lisnard, il est dans l'intérêt de la France que l'Ukraine résiste. Mais la France ne doit « pas devenir belligérante », c'est-à-dire entrer dans la guerre.",
+     "sources": [
+      "5f87a8a15110"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon continuerait à soutenir l'Ukraine tant que l'agression russe dure. Il s'y est engagé dans son accord avec les écologistes. Il veut que les Ukrainiens décident eux-mêmes d'un accord de paix.",
+     "sources": [
+      "2362be91ee11"
+     ]
+    },
+    {
+     "text": "Éric Zemmour estime que « ce n'est pas la guerre de la France ». Il garderait pourtant les livraisons d'armes, utiles selon lui à l'industrie française. Teddy Riner a lui aussi critiqué l'aide française.",
+     "sources": [
+      "2362be91ee11",
+      "b92704d2cada"
+     ]
+    },
+    {
+     "text": "Pour l'instant, l'aide continue. Le 16 décembre, Emmanuel Macron a reçu Volodymyr Zelensky à Paris et annoncé l'accélération d'un projet de défense contre les missiles.",
+     "sources": [
+      "4303dd91ebf9"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_%281767702506%29.jpg",
+    "source": "Vinnytsia Oblast State Administration (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_(1767702506).jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "social_requested": "2026-12-29T14:39:08+00:00",
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_%281767702506%29.jpg",
+     "nom": "",
+     "auteur": "Vinnytsia Oblast State Administration",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_and_Volodymyr_Zelenskyy_in_Paris_on_January_2026_(1767702506).jpg",
+     "date": "2026-01-06",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 443,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-29T14:39:41+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 19.0,
+   "sources": [
+    {
+     "id": "0cace929d00d",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Guerre en Ukraine: \"Ce qui se joue ici, ça nous impacte très directement\", estime Gabriel Attal, candidat Renaissance à l'élection présidentielle en déplacement à Kiev",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-guerre-en-ukraine-ce-qui-se-joue-ici-ca-nous-impacte-tres-directement-estime-gabriel-attal-candidat-renaissance-a-l-election-presidentielle-en-deplacement-a-kiev_VN-202612180827.html",
+     "published_at": "2026-12-18T19:45:49+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "2362be91ee11",
+     "name": "LCP",
+     "kind": "media",
+     "title": "La France doit-elle continuer à aider l'Ukraine? Ce qu’en pensent les candidats à la présidentielle",
+     "url": "https://lcp.fr/actualites/la-france-doit-elle-continuer-a-aider-l-ukraine-ce-qu-en-pensent-les-candidats-a-la",
+     "published_at": "2026-12-23T11:42:22+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4303dd91ebf9",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Depuis l’Élysée, Zelensky et Macron actent une nouvelle aide militaire pour la défense aérienne ukrainienne",
+     "url": "https://www.humanite.fr/monde/aides-europeennes/depuis-lelysee-zelensky-et-macron-actent-une-nouvelle-aide-militaire-pour-la-defense-aerienne-ukrainienne",
+     "published_at": "2026-12-16T17:52:51+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "5f87a8a15110",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«Prudent», «pragmatique», «une optique de droite classique» : quelle est la position de David Lisnard sur la guerre en Ukraine ?",
+     "url": "https://www.lefigaro.fr/politique/prudent-mainstream-une-optique-de-droite-classique-quelle-est-la-position-de-david-lisnard-sur-l-ukraine-20261211",
+     "published_at": "2026-12-11T19:01:08+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "85ce01d133c1",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Guerre en Ukraine : Marine Le Pen condamne «avec la plus grande fermeté» la frappe russe contre le siège du CICR",
+     "url": "https://www.lefigaro.fr/politique/guerre-en-ukraine-marine-le-pen-condamne-avec-la-plus-grande-fermete-la-frappe-russe-contre-le-siege-du-cicr-20261224",
+     "published_at": "2026-12-24T11:38:25+00:00",
+     "snippet": "La candidate du Rassemblement national, accusée d’accointances avec le Kremlin, promet si elle est élue de cesser l’aide financière à l’Ukraine après une période de six mois."
+    },
+    {
+     "id": "b92704d2cada",
+     "name": "L'Express",
+     "kind": "media",
+     "title": "\"Nous n’avons plus les moyens\" : ce que l’aide à l’Ukraine coûte réellement aux Français… et aux Européens",
+     "url": "https://www.lexpress.fr/monde/europe/nous-navons-plus-les-moyens-ce-que-laide-a-lukraine-coute-reellement-aux-francais-et-aux-europeens-ETBKGCXWP5ABLAGNE6APBKNYUA/",
+     "published_at": "2026-12-28T07:30:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "ed5565e34aca",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Guerre en Ukraine : \"La France n'a plus les moyens d'apporter son soutien financier\", dit Gaëtan Dussausaye, député RN",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543",
+     "published_at": "2026-12-28T07:22:10+00:00",
+     "snippet": "Le porte-parole de la campagne de Marine Le Pen pour l'élection présidentielle réaffirme la position de la candidate du Rassemblement national sur l'aide à l'Ukraine. Le parti d'extrême droite souhaite couper les aides à l'Ukraine, sans se retirer des prêts déjà engagés."
     }
    ]
   },
@@ -449,7 +607,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.16,
+   "score": 10.71,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -602,7 +760,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.96,
+   "score": 6.13,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -727,7 +885,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.95,
+   "score": 6.12,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -854,7 +1012,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.7,
+   "score": 7.09,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -1011,7 +1169,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.98,
+   "score": 6.43,
    "sources": [
     {
      "id": "3438404275a9",
@@ -1160,7 +1318,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.6,
+   "score": 6.08,
    "sources": [
     {
      "id": "0c997f987037",
@@ -1296,7 +1454,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.9,
+   "score": 5.43,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -1437,7 +1595,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.3,
+   "score": 3.04,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -1609,7 +1767,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.39,
+   "score": 7.89,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -1797,7 +1955,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.5,
+   "score": 6.11,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -1959,7 +2117,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.87,
+   "score": 4.58,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -2119,7 +2277,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.87,
+   "score": 4.58,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -2261,7 +2419,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.25,
+   "score": 3.06,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -2400,7 +2558,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.19,
+   "score": 6.84,
    "sources": [
     {
      "id": "064cd1906760",
@@ -2612,7 +2770,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.88,
+   "score": 5.6,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -2792,7 +2950,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.23,
+   "score": 4.97,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -2960,7 +3118,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.27,
+   "score": 3.11,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -3075,7 +3233,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.61,
+   "score": 2.49,
    "sources": [
     {
      "id": "196bef4097c8",
@@ -3112,928 +3270,6 @@
      "url": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
      "published_at": "2026-12-24T13:56:48+00:00",
      "snippet": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme."
-    }
-   ]
-  },
-  {
-   "headline": "Delphine Batho se dit « seule candidate » de l'écologie et assure que ses parrainages avancent",
-   "chapo": "La candidate de Génération Écologie était l'invitée de Sud Radio jeudi 24 décembre. Marine Tondelier, la cheffe des Écologistes, soutient désormais Jean-Luc Mélenchon. Delphine Batho veut donc porter seule ce thème à la présidentielle, à condition de réunir 500 signatures d'élus.",
-   "points": [
-    {
-     "text": "Delphine Batho affirme que sa récolte de parrainages « avance pas mal ». Elle ne donne pas de nombre. Elle dit avoir la confiance d'élus locaux et demande aux autres de la soutenir aussi.",
-     "sources": [
-      "2e743e863cbf",
-      "2ea890fc1f14"
-     ]
-    },
-    {
-     "text": "Pour se présenter, un candidat doit réunir 500 parrainages d'élus. La date limite était le 12 mars. Elle passe au 5 mars, car l'élection a été avancée d'une semaine, aux 11 et 25 avril.",
-     "sources": [
-      "9b4898e6e00e",
-      "a6f2d99ad547"
-     ]
-    },
-    {
-     "text": "D'autres candidats donnent leur compte. Natacha Polony revendique 324 promesses. Éric Zemmour n'en aurait que 350, selon Le JDD, qui ajoute que près d'un maire sur deux refuse de parrainer quelqu'un.",
-     "sources": [
-      "2f70600a02e8",
-      "5ef02d05d626"
-     ]
-    },
-    {
-     "text": "Le départ de Marine Tondelier vers Jean-Luc Mélenchon lui laisse le champ libre, estime-t-elle. Elle y voit « la dérive, depuis trop longtemps, des Verts vers l'extrême gauche ». En novembre, elle appelait déjà les militants écologistes à la rejoindre.",
-     "sources": [
-      "2ce5f14b2ff2",
-      "c91e47f74a1b"
-     ]
-    },
-    {
-     "text": "Elle refuse de choisir entre La France insoumise et Raphaël Glucksmann, le candidat social-démocrate. Elle leur reproche la même erreur : « un suicide politique de l'écologie ».",
-     "sources": [
-      "2e743e863cbf",
-      "87362c159306"
-     ]
-    },
-    {
-     "text": "Sa première mesure serait d'interdire les pesticides cancérogènes. Elle défend aussi une « décroissance différenciée » : le budget de l'État viserait des objectifs de santé, et non plus la croissance de la richesse produite.",
-     "sources": [
-      "ec7d88a53349",
-      "cb6fb4533bba"
-     ]
-    },
-    {
-     "text": "Elle relie l'écologie au pouvoir d'achat. Selon elle, la sécheresse de 2026 a fait perdre des récoltes et monter les prix de l'alimentation. Et les carburants coûtent plus cher parce que la France dépend du pétrole et du gaz.",
-     "sources": [
-      "2ea890fc1f14",
-      "ec7d88a53349"
-     ]
-    },
-    {
-     "text": "Delphine Batho est députée des Deux-Sèvres. Elle a été ministre de l'Écologie sous la présidence de François Hollande.",
-     "sources": [
-      "2e743e863cbf"
-     ]
-    },
-    {
-     "text": "On ne sait pas encore qui sera sur la ligne de départ. TF1 et LCI comptaient 61 candidats déclarés au 22 décembre. La récolte officielle des parrainages s'ouvrira après la publication d'un décret, prévue fin janvier.",
-     "sources": [
-      "f621832e9ac5"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 12,
-    "outlets": 10
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Delphine_Batho.png/1280px-Delphine_Batho.png",
-    "source": "DeuxSevres79 (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Delphine_Batho.png",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Delphine_Batho.png/1280px-Delphine_Batho.png",
-     "nom": "",
-     "auteur": "DeuxSevres79",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Delphine_Batho.png",
-     "date": "2018-09-08",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 414,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-24T13:13:06+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.49,
-   "sources": [
-    {
-     "id": "2ce5f14b2ff2",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Teddy Riner va organiser un premier meeting de campagne samedi en Guadeloupe",
-     "url": "https://www.ladepeche.fr/2026/12/24/direct-presidentielle-2027-le-changement-de-date-du-scrutin-satisfait-les-candidats-sauf-lfi-et-les-ecologistes-13717438.php",
-     "published_at": "2026-12-24T11:43:00+00:00",
-     "snippet": "Suivez la campagne de la présidentielle 2027, ce jeudi 24 décembre 2026, en direct toute la journée sur ladepeche.fr"
-    },
-    {
-     "id": "2e743e863cbf",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : «Seule candidate» écologiste, Delphine Batho assure que ses parrainages «avancent pas mal»",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-seule-candidate-ecologiste-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal-20261224",
-     "published_at": "2026-12-24T12:07:08+00:00",
-     "snippet": "Depuis le ralliement de Marine Tondelier à Jean-Luc Mélenchon, Delphine Batho se présente comme la «seule candidate» écologiste à la présidentielle de 2027. L’ancienne ministre a assuré ce jeudi 24 décembre que sa quête de parrainages «avance pas mal»."
-    },
-    {
-     "id": "2ea890fc1f14",
-     "name": "Le Dauphiné libéré",
-     "kind": "media",
-     "title": "Présidentielle 2027. Après le ralliement de Tondelier à Mélenchon, Delphine Batho veut porter seule l'écologie",
-     "url": "https://www.ledauphine.com/elections/2026/12/24/apres-le-ralliement-de-tondelier-a-melenchon-delphine-batho-veut-porter-seule-l-ecologie",
-     "published_at": "2026-12-24T09:59:00+00:00",
-     "snippet": "La candidate de Génération Écologie estime que le ralliement de Marine Tondelier à Jean-Luc Mélenchon lui laisse le champ libre pour défendre l'écologie dans la course à l'Élysée."
-    },
-    {
-     "id": "2f70600a02e8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
-     "published_at": "2026-12-21T18:18:58+00:00",
-     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
-    },
-    {
-     "id": "5ef02d05d626",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
-     "published_at": "2026-12-20T07:45:05+00:00",
-     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
-    },
-    {
-     "id": "87362c159306",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "EN DIRECT Présidentielle 2027 : Les deux tours auront lieu les 11 et 25 avril, grosse colère de LFI et des Ecologistes…",
-     "url": "https://www.20minutes.fr/politique/4271934-20261224-direct-presidentielle-2027-deux-tours-lieu-11-25-avril-grosse-colere-lfi-ecologistes?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-24T06:07:35+00:00",
-     "snippet": "Suivez avec nous l’actualité de la campagne présidentielle de ce jeudi 24 décembre, à 108 jours de l’élection"
-    },
-    {
-     "id": "9b4898e6e00e",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
-     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
-     "published_at": "2026-12-23T15:20:00+00:00",
-     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
-    },
-    {
-     "id": "a6f2d99ad547",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Modification des dates de l’élection présidentielle 2027 : procurations, parrainages, listes électorales… tous les changements qui en découlent",
-     "url": "https://www.midilibre.fr/2026/12/24/presidentielle-2027-les-nouvelles-dates-de-lelection-changent-plusieurs-choses-pour-les-candidats-voici-lesquelles-13717982.php",
-     "published_at": "2026-12-24T07:20:42+00:00",
-     "snippet": "Les dates de l’élection présidentielle ont été modifiées et auront lieu les dimanches 11 et 25 avril, a annoncé l’Élysée ce mercredi 23 décembre. Ces nouvelles dates amènent plusieurs modifications pour les candidats..."
-    },
-    {
-     "id": "c91e47f74a1b",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Un acte d’abandon » : Delphine Batho appelle les militants écologistes à la rejoindre après la main tendue de Marine Tondelier aux Insoumis",
-     "url": "https://www.leparisien.fr/elections/presidentielle/un-acte-dabandon-delphine-batho-appelle-les-militants-ecologistes-a-la-rejoindre-apres-la-main-tendue-de-marine-tondelier-aux-insoumis-19-11-2026-WF7SMKB2WBDWDPK3OJMDO23XXQ.php",
-     "published_at": "2026-11-19T22:46:32+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "cb6fb4533bba",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe",
-     "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-les-dates-du-scrutin-avancees-jean-luc-melenchon-fustige-une-situation-insupportable-24-12-2026-US73XZLUMNGTZL65KZVNF37YU4.php",
-     "published_at": "2026-12-24T11:47:24+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "ec7d88a53349",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Présidentielle 2027: la candidate Génération Écologie Delphine Batho assure que ses parrainages \"avancent pas mal\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-la-candidate-generation-ecologie-delphine-batho-assure-que-ses-parrainages-avancent-pas-mal_AD-202612240257.html",
-     "published_at": "2026-12-24T10:28:14+00:00",
-     "snippet": "Delphine Batho se considère \"la seule candidate\" écologiste en lice après le ralliement des Écologistes à la candidature de Jean-Luc Mélenchon."
-    },
-    {
-     "id": "f621832e9ac5",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Élection présidentielle : pas moins d'une soixantaine de candidats en lice à ce stade",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-pas-moins-d-une-soixantaine-de-candidats-en-lice-a-ce-stade-2484573.html",
-     "published_at": "2026-12-24T10:29:06+00:00",
-     "snippet": "À moins de quatre mois du premier tour de l'élection présidentielle, 61 candidats ont déclaré leur candidature, selon notre décompte au 22 décembre. Parmi eux, 34 candidatures sont issues de la société civile. Les prétendants devront encore, s'ils se maintiennent, passer le cap des 500 parrainages à recueillir."
-    }
-   ]
-  },
-  {
-   "headline": "Teddy Riner tient samedi son premier meeting, en Guadeloupe, avec moins de 2 % dans les sondages",
-   "chapo": "Le judoka a annoncé dans la nuit du 23 au 24 décembre un meeting au Gosier, samedi 26 décembre. C'est le premier depuis qu'il s'est déclaré candidat à la présidentielle, le 9 novembre. Il essaie de relancer sa campagne sur son archipel d'origine.",
-   "points": [
-    {
-     "text": "Teddy Riner donne rendez-vous samedi 26 décembre à 14 heures à l'aéroport de Pointe-à-Pitre, pour un accueil public. Le meeting commence à 19 heures au Gosier, une ville du sud de la Guadeloupe. L'affiche publiée sur X invite à accueillir « l'enfant du pays ».",
-     "sources": [
-      "f2e0bae87d29",
-      "20a790f9f64b"
-     ]
-    },
-    {
-     "text": "Son équipe annonce un séjour du 26 au 31 décembre, sans détailler le programme. Outremers 360 est le seul média à donner la suite : la Martinique le 28 décembre, puis la Guyane le 30.",
-     "sources": [
-      "20a790f9f64b",
-      "cd102a4b721e"
-     ]
-    },
-    {
-     "text": "Un sondage Elabe pour BFMTV et La Tribune lui donne 1,5 % des intentions de vote au premier tour. Dans le baromètre Odoxa de décembre, 20 % des personnes interrogées disent adhérer à lui, sept points de moins en un mois. Et 42 % le rejettent.",
-     "sources": [
-      "f289718d83c3",
-      "ac9e23bd6bc7"
-     ]
-    },
-    {
-     "text": "Sa phrase sur l'Ukraine a marqué le début de campagne. Au Salon des maires, en novembre, il a estimé que ce conflit « n'est pas notre guerre ». Il a ensuite reconnu « un quiproquo » auprès d'une habitante d'Épernay.",
-     "sources": [
-      "f289718d83c3",
-      "4deec7d3ad8f"
-     ]
-    },
-    {
-     "text": "Une partie de son équipe l'a quitté : François Braun, ancien ministre de la Santé, puis son équipe de communication, puis Cédric Viot, chargé de récolter les parrainages. Teddy Riner a depuis recruté un chef de cabinet, Sylvestre Piriot, passé par l'équipe d'Anne Hidalgo, et une directrice de la communication.",
-     "sources": [
-      "ac9e23bd6bc7",
-      "f289718d83c3"
-     ]
-    },
-    {
-     "text": "Dans une lettre publiée le 15 décembre, il présente huit priorités, dont la jeunesse, la santé, la sécurité et la maîtrise des dépenses publiques. Aucun chiffre ne les accompagne. Il promet des propositions concrètes au fil de la campagne.",
-     "sources": [
-      "4deec7d3ad8f"
-     ]
-    },
-    {
-     "text": "À Toulouse, le 16 décembre, il a donné quelques pistes pour l'industrie : simplifier les normes, baisser les impôts de production et réduire les charges patronales et salariales. Il parle d'un « pacte jeunesse » pour attirer les jeunes vers ces métiers.",
-     "sources": [
-      "8d9a0e892c21",
-      "0483af785a69"
-     ]
-    },
-    {
-     "text": "On ne sait pas encore combien d'élus sont prêts à le parrainer. Il faut 500 signatures pour se présenter, à réunir au plus tard le 5 mars, une semaine plus tôt que prévu. Teddy Riner assure qu'il maintiendra sa candidature.",
-     "sources": [
-      "a6f2d99ad547",
-      "9b4898e6e00e",
-      "f2e0bae87d29"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Teddy_Riner_2010.jpg/1280px-Teddy_Riner_2010.jpg",
-    "source": "Nicolas Richoffer (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_2010.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Teddy_Riner_2010.jpg/1280px-Teddy_Riner_2010.jpg",
-     "nom": "",
-     "auteur": "Nicolas Richoffer",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Teddy_Riner_2010.jpg",
-     "date": "2010-09-16",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 413,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-24T13:13:22+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.81,
-   "sources": [
-    {
-     "id": "0483af785a69",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Je ne me suis pas arrêté, j'ai travaillé mon programme...\" à Toulouse, le candidat Teddy Riner sort du silence pour défendre l'industrie et le Cachou Lajaunie",
-     "url": "https://www.ladepeche.fr/2026/12/16/presidentielle-2027-je-ne-me-suis-pas-arrete-jai-travaille-mon-programme-a-toulouse-le-candidat-teddy-riner-sort-du-silence-pour-defendre-lindustrie-13706142.php",
-     "published_at": "2026-12-16T14:38:15+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "20a790f9f64b",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : «Accueillons l’enfant du pays», Teddy Riner organise son premier meeting en Guadeloupe samedi",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-accueillons-l-enfant-du-pays-teddy-riner-organise-son-premier-meeting-en-guadeloupe-samedi-20261224",
-     "published_at": "2026-12-24T11:44:25+00:00",
-     "snippet": "Crédité de moins de 2 % des intentions de vote à la présidentielle de 2027, le quintuple champion olympique de judo tentera de relancer sa campagne samedi 26 décembre au Gosier, en Guadeloupe, sa terre natale."
-    },
-    {
-     "id": "4deec7d3ad8f",
-     "name": "Linternaute",
-     "kind": "media",
-     "title": "\"C'est terminé\", \"Ça l'a touché\"... Pour contrer les rumeurs et bruits de couloir, Teddy Riner publie une nouvelle lettre pour s'adresser aux Français",
-     "url": "https://www.linternaute.com/actualite/politique/11319951-presidentielle-2027-teddy-riner-se-fait-discret-se-qui-se-prepare-en-coulisses/",
-     "published_at": "2026-12-16T14:39:13+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "8d9a0e892c21",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : à Toulouse, Teddy Riner mise sur le Made in France pour relancer sa campagne",
-     "url": "https://www.cnews.fr/france/2026-12-17/presidentielle-2027-toulouse-teddy-riner-mise-sur-le-made-france-pour-relancer-sa",
-     "published_at": "2026-12-17T10:26:02+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "9b4898e6e00e",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
-     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
-     "published_at": "2026-12-23T15:20:00+00:00",
-     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
-    },
-    {
-     "id": "a6f2d99ad547",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Modification des dates de l’élection présidentielle 2027 : procurations, parrainages, listes électorales… tous les changements qui en découlent",
-     "url": "https://www.midilibre.fr/2026/12/24/presidentielle-2027-les-nouvelles-dates-de-lelection-changent-plusieurs-choses-pour-les-candidats-voici-lesquelles-13717982.php",
-     "published_at": "2026-12-24T07:20:42+00:00",
-     "snippet": "Les dates de l’élection présidentielle ont été modifiées et auront lieu les dimanches 11 et 25 avril, a annoncé l’Élysée ce mercredi 23 décembre. Ces nouvelles dates amènent plusieurs modifications pour les candidats..."
-    },
-    {
-     "id": "ac9e23bd6bc7",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pourquoi Teddy Riner ne fait-il pas recette auprès des électeurs malgré son statut de champion ?",
-     "url": "https://www.ladepeche.fr/2026/12/18/presidentielle-2027-pourquoi-teddy-riner-ne-fait-il-pas-recette-aupres-des-electeurs-malgre-son-statut-de-champion-13710773.php",
-     "published_at": "2026-12-18T19:05:02+00:00",
-     "snippet": "Sa popularité sur les tatamis ne lui garantit pas les faveurs des électeurs. Un peu plus d'un mois après son entrée en campagne, Teddy Riner voit sa cote d'adhésion chuter, tandis que les maladresses s'enchaînent et..."
-    },
-    {
-     "id": "cd102a4b721e",
-     "name": "Outremers 360",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, Martinique et Guyane à partir de samedi",
-     "url": "https://outremers360.com/bassin-atlantique-appli/presidentielle-2027-teddy-riner-en-guadeloupe-martinique-et-guyane-a-partir-de-samedi",
-     "published_at": "2026-12-24T09:16:53+00:00",
-     "snippet": "Le candidat à la présidentielle arrive en Guadeloupe ce samedi 26 décembre. Un « grand meeting public » est organisé au Gosier à 19h le même jour. Selon nos informations, il doit aussi se rendre en Martinique et en Guyane.« Accueillons l'enfant du..."
-    },
-    {
-     "id": "f289718d83c3",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne en Guadeloupe samedi",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-en-guadeloupe-samedi-24-12-2026-CYDBZUW7BBBMFGDUNK4NOKFOWA.php",
-     "published_at": "2026-12-24T11:47:24+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "f2e0bae87d29",
-     "name": "La 1ère",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Teddy Riner attendu en Guadeloupe pour son premier meeting de campagne",
-     "url": "https://la1ere.franceinfo.fr/presidentielle-2027-teddy-riner-attendu-en-guadeloupe-pour-son-premier-meeting-de-campagne-1770344.html",
-     "published_at": "2026-12-24T10:38:15+00:00",
-     "snippet": "Le judoka, à la peine dans les sondages, sera en déplacement aux Antilles du 26 au 31 décembre."
-    }
-   ]
-  },
-  {
-   "headline": "Budget 2027 : après la gauche et le Premier ministre, le RN saisit à son tour le Conseil constitutionnel",
-   "chapo": "Le Conseil constitutionnel a annoncé mercredi 23 décembre avoir reçu le recours des députés RN. Il vise les budgets de l'État et de la Sécurité sociale, adoptés le 18 décembre. Le Conseil peut annuler certaines mesures avant leur entrée en vigueur.",
-   "points": [
-    {
-     "text": "Les députés RN contestent des mesures qu'ils jugent contraires à la Constitution. C'est leur dernière possibilité de les faire tomber avant la promulgation, c'est-à-dire la signature des lois par le président.",
-     "sources": [
-      "fe7dcd4941c8",
-      "3d826887811c"
-     ]
-    },
-    {
-     "text": "Ils ne sont pas les seuls. Des élus socialistes, insoumis, écologistes et communistes ont aussi saisi le Conseil, tout comme 83 députés de plusieurs groupes, dont Gabriel Attal, LR, le MoDem et Horizons. Le Premier ministre Sébastien Lecornu l'a fait lui-même.",
-     "sources": [
-      "68a8a3873891",
-      "1e8fb4423950"
-     ]
-    },
-    {
-     "text": "La mesure la plus contestée touche les indemnités de licenciement et de rupture conventionnelle. La part exonérée d'impôt sur le revenu serait plafonnée à 48 060 euros pour 2026. La règle s'appliquerait donc à des sommes déjà versées, et ce caractère rétroactif est critiqué jusque chez les soutiens du gouvernement.",
-     "sources": [
-      "3d826887811c",
-      "012e92401163"
-     ]
-    },
-    {
-     "text": "La gauche a déposé trois recours le 21 décembre contre le budget de la Sécurité sociale. Elle vise surtout l'article qui restreint l'accès aux prestations familiales pour les étrangers venus de pays hors de l'Union européenne. Elle y voit un pas vers la « préférence nationale » défendue par le RN.",
-     "sources": [
-      "34060e66e08c",
-      "1e8fb4423950",
-      "66641609b9a4"
-     ]
-    },
-    {
-     "text": "D'autres mesures sont attaquées. La gauche conteste la « taxe lapin », payée par les patients qui ne viennent pas à un rendez-vous médical. La droite vise une taxe sur les loueurs de meublés. La fin anticipée de contrats de soutien à l'électricité solaire est aussi critiquée.",
-     "sources": [
-      "10fbcbe202f7",
-      "68a8a3873891"
-     ]
-    },
-    {
-     "text": "Les deux budgets sont passés avec le 49.3, un article de la Constitution qui permet d'adopter un texte sans vote, sauf si une motion de censure renverse le gouvernement. Le RN n'avait pas voté les motions déposées par la gauche.",
-     "sources": [
-      "012e92401163",
-      "fe7dcd4941c8"
-     ]
-    },
-    {
-     "text": "Une censure ne ferait pas tomber le gouvernement. Les recours portent sur des mesures précises, pas sur tout le budget.",
-     "sources": [
-      "ac77e7fce7fa",
-      "10fbcbe202f7"
-     ]
-    },
-    {
-     "text": "On ne sait pas encore quelles mesures seront annulées. Le Conseil a un mois pour répondre, ou huit jours si le gouvernement invoque l'urgence. Pour un budget, il se prononce en général avant la fin de l'année.",
-     "sources": [
-      "fe7dcd4941c8",
-      "3d826887811c"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 9,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-    "source": "Vox España (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-     "nom": "Le Pen",
-     "auteur": "Vox España",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_%C3%A0_Mormant-sur-Vernisson_le_9_juin_2025.jpg",
-     "date": "2025-06-09",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/4/45/S%C3%A9bastien_Lecornu%2C_April_2025.jpg",
-     "nom": "Lecornu",
-     "auteur": "Polish presidency of the Council of the EU 2025",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:S%C3%A9bastien_Lecornu,_April_2025.jpg",
-     "date": "2025-04-03",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 416,
-   "section": "institutions",
-   "reviewed_at": "2026-12-24T13:12:40+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.29,
-   "sources": [
-    {
-     "id": "012e92401163",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Budget 2027: Le RN saisit à son tour le Conseil constitutionnel",
-     "url": "https://www.20minutes.fr/politique/4271835-20261223-budgets-2027-rn-saisit-conseil-constitutionnel?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-23T12:25:38+00:00",
-     "snippet": "Après la gauche, la droite et Matignon, le Rassemblement national saisit à son tour le Conseil constitutionnel sur le budget 2027, adopté via le 49.3. Parmi les cibles : les indemnités de licenciement, au cœur de la contestation"
-    },
-    {
-     "id": "10fbcbe202f7",
-     "name": "RMC",
-     "kind": "media",
-     "title": "Budget 2027: rupture conventionnelle, taxe lapin, plusieurs recours déposés devant le Conseil constitutionnel",
-     "url": "https://rmc.bfmtv.com/actualites/politique/budget-2027-rupture-conventionnelle-taxe-lapin-plusieurs-recours-deposes-devant-le-conseil-constitutionnel_AN-202612220084.html",
-     "published_at": "2026-12-22T06:19:27+00:00",
-     "snippet": "Adopté vendredi 18 décembre, le budget fait déjà l'objet de saisines de la gauche, de la droite, du bloc central et du Premier ministre lui-même. Au cœur des contestations: l'alourdissement rétroactif de la fiscalité sur les ruptures conventionnelles, la \"taxe lapin\" et la taxation des meublés."
-    },
-    {
-     "id": "1e8fb4423950",
-     "name": "Le Club des juristes",
-     "kind": "media",
-     "title": "Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche",
-     "url": "https://www.leclubdesjuristes.com/en-bref/budget-securite-sociale-2027-saisine-du-conseil-constitutionnel-par-la-gauche-19209/",
-     "published_at": "2026-12-22T11:35:38+00:00",
-     "snippet": "Ce lundi 21 décembre, les députés et sénateurs communistes, écologistes, insoumis et socialistes ont saisi le Conseil constitutionnel de trois recours contre la loi de financement de la Sécurité sociale pour 2027, une loi adoptée par le Parlement trois jours auparavant. Les requérants contestent plusieurs articles de cette loi, notamment celui qui restreint l’accès aux […] The post Budget sécurité sociale 2027 : saisine du Conseil constitutionnel par la gauche appeared first on Le Club des Juristes ."
-    },
-    {
-     "id": "34060e66e08c",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-     "published_at": "2026-12-22T09:20:16+00:00",
-     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
-    },
-    {
-     "id": "3d826887811c",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Budgets 2027 : les députés RN saisissent à leur tour le Conseil constitutionnel",
-     "url": "https://www.leparisien.fr/politique/budgets-2027-les-deputes-rn-saisissent-a-leur-tour-le-conseil-constitutionnel-23-12-2026-GGTQRELS5ZBB3DDRBJRB4XLZ6I.php",
-     "published_at": "2026-12-23T13:07:32+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "66641609b9a4",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
-     "published_at": "2026-12-22T18:28:02+00:00",
-     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
-    },
-    {
-     "id": "68a8a3873891",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "\"Mauvais\", \"récessif\", \"un coup de rabot dans le dos\"… les saisines du Conseil constitutionnel se multiplient contre le budget 2027",
-     "url": "https://www.midilibre.fr/2026/12/24/mauvais-recessif-un-coup-de-rabot-dans-le-dos-les-saisines-du-conseil-constitutionnel-se-multiplient-contre-le-budget-2027-13717975.php",
-     "published_at": "2026-12-24T05:01:04+00:00",
-     "snippet": "Les coupes budgétaires suscitent de vives réactions."
-    },
-    {
-     "id": "ac77e7fce7fa",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Budget 2027 : ces textes adoptés à l’Assemblée et au Sénat que le RN espère faire annuler en saisissant le Conseil constitutionnel ?",
-     "url": "https://www.midilibre.fr/2026/12/23/budget-2027-ces-textes-adoptes-a-lassemblee-et-au-senat-que-le-rn-espere-faire-annuler-en-saisissant-le-conseil-constitutionnel-13717574.php",
-     "published_at": "2026-12-23T14:33:01+00:00",
-     "snippet": "Le Rassemblement national a saisi le Conseil constitutionnel sur les budgets de l’État et de la Sécurité sociale pour 2027 votés et adoptés récemment. Le parti conteste plusieurs mesures. Explications"
-    },
-    {
-     "id": "fe7dcd4941c8",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
-     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
-     "published_at": "2026-12-23T13:01:49+00:00",
-     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
-    }
-   ]
-  },
-  {
-   "headline": "Impôts : le RN accuse David Lisnard de vouloir les augmenter, que propose le candidat ?",
-   "chapo": "Yoann Gillet, directeur adjoint de la campagne de Marine Le Pen, a attaqué David Lisnard sur TF1 jeudi 24 décembre. Il l'accuse de vouloir rétablir la taxe d'habitation et augmenter la taxe foncière. Le candidat libéral prévoit bien un nouvel impôt local, mais promet aussi de fortes baisses ailleurs.",
-   "points": [
-    {
-     "text": "Yoann Gillet reproche à David Lisnard de vouloir rétablir la taxe d'habitation et augmenter « de manière considérable » la taxe foncière. Il juge aussi son programme « mal chiffré ». Le RN, lui, promet 140 milliards d'euros d'économies sur les dépenses publiques.",
-     "sources": [
-      "66c42f1c83b8",
-      "2ce5f14b2ff2"
-     ]
-    },
-    {
-     "text": "Sur la taxe d'habitation, David Lisnard propose bien un impôt payé par les habitants, sous une autre forme. Il veut « un impôt résidentiel plus faible, mais payé par davantage de monde ». Il estime que supprimer l'ancienne taxe a été « un crime contre les finances publiques ».",
-     "sources": [
-      "16cdd1b8dea4"
-     ]
-    },
-    {
-     "text": "Sur la taxe foncière, payée par les propriétaires, l'accusation avait déjà été portée le 17 décembre par Jordan Bardella, le président du RN. Capital, qui rapporte ces propos, ne cite pas de proposition de David Lisnard sur cet impôt.",
-     "sources": [
-      "8e6fa389c008",
-      "66c42f1c83b8"
-     ]
-    },
-    {
-     "text": "Sur les retraités, le candidat a changé d'avis. Il voulait supprimer l'abattement de 10 %, qui réduit leur impôt sur le revenu. Le 10 décembre, sur France 2, il a dit ne plus vouloir y toucher, « parce que supprimer 10%, c'est un impôt en plus ».",
-     "sources": [
-      "1e70f5a0284a"
-     ]
-    },
-    {
-     "text": "David Lisnard promet aussi des baisses. Il veut rendre environ 120 milliards d'euros aux ménages et baisser de trois points la CSG sur les revenus du travail, soit quelque 35 milliards. La CSG est un prélèvement qui finance la Sécurité sociale. En face, il annonce 200 milliards d'euros d'économies.",
-     "sources": [
-      "a2fe1fbdfb97",
-      "f289d9498000"
-     ]
-    },
-    {
-     "text": "Éric Ciotti, maire de Nice et allié du RN, dit lui aussi être opposé à un nouvel impôt local. Il exclut toute alliance avec David Lisnard, qu'il avait soutenu aux municipales.",
-     "sources": [
-      "82303b737f02"
-     ]
-    },
-    {
-     "text": "Les économistes ne sont pas d'accord entre eux. Gabriel Zucman, partisan d'une taxe sur les très grandes fortunes, conteste ses économies et sa réforme de la santé. Pierre Bentata, essayiste libéral, juge ces critiques en grande partie injustifiées.",
-     "sources": [
-      "f289d9498000",
-      "07c4ac8337bd"
-     ]
-    },
-    {
-     "text": "Ces attaques suivent la montée du maire de Cannes dans les sondages. Il est régulièrement troisième, derrière Marine Le Pen et Jean-Luc Mélenchon.",
-     "sources": [
-      "7cfcedb92f1e"
-     ]
-    },
-    {
-     "text": "On ne sait pas encore combien rapporterait le nouvel impôt local, ni qui le paierait exactement. David Lisnard annonce un budget détaillé pour janvier.",
-     "sources": [
-      "a2fe1fbdfb97"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David_Lisnard.jpg",
-    "source": "Marie tavares (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/David_Lisnard.jpg",
-     "nom": "Lisnard",
-     "auteur": "Marie tavares",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard.jpg",
-     "date": "21/05/2026",
-     "focus_y": 0.3
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/2024-03-23_10-16-39_Bardella-Belfort.jpg/1280px-2024-03-23_10-16-39_Bardella-Belfort.jpg",
-     "nom": "Bardella",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2024-03-23_10-16-39_Bardella-Belfort.jpg",
-     "date": "2024-03-23",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 417,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-24T13:12:22+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.78,
-   "sources": [
-    {
-     "id": "07c4ac8337bd",
-     "name": "L'Express",
-     "kind": "media",
-     "title": "David Lisnard a-t-il \"menti\" sur les dépenses publiques ou les retraites ? La réponse cinglante de l’économiste Pierre Bentata à Gabriel Zucman",
-     "url": "https://www.lexpress.fr/idees-et-debats/david-lisnard-a-t-il-menti-sur-les-depenses-publiques-ou-les-retraites-la-reponse-cinglante-de-LB74IUCA6ND6JPEFOENNZ37JIE/",
-     "published_at": "2026-12-16T10:45:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "16cdd1b8dea4",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Il est antisocial» : retraites, taxe d’habitation, heures sup… Laurent Jacobelli (RN) charge David Lisnard",
-     "url": "https://www.capital.fr/economie-politique/il-est-antisocial-retraites-taxe-dhabitation-heures-sup-laurent-jacobelli-rn-charge-david-lisnard-1532853",
-     "published_at": "2026-12-22T21:59:17+00:00",
-     "snippet": "Sur le plateau de France Inter , le député RN Laurent Jacobelli a vivement critiqué le programme de David Lisnard, qu’il juge défavorable aux Français. Il l’accuse notamment de vouloir toucher aux retraites ou de remettre un impôt sur les habitations."
-    },
-    {
-     "id": "1e70f5a0284a",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Un ultra-libéral qui souhaite augmenter les impôts des retraités» : Andréa Kotarac (RN) charge David Lisnard",
-     "url": "https://www.capital.fr/votre-retraite/un-ultra-liberal-qui-souhaite-augmenter-les-impots-des-retraites-andrea-kotarac-rn-charge-david-lisnard-1532847",
-     "published_at": "2026-12-22T11:30:46+00:00",
-     "snippet": "Favorable dans un premier temps à la suppression de l’abattement fiscal des retraités, David Lisnard est finalement revenu sur sa position. Mais pour le RN, qui voit peut-être la menace se rapprocher, le candidat Nouvelle Energie est un «ultra-libéral» qui veut frapper au porte-monnaie des retraités."
-    },
-    {
-     "id": "2ce5f14b2ff2",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Teddy Riner va organiser un premier meeting de campagne samedi en Guadeloupe",
-     "url": "https://www.ladepeche.fr/2026/12/24/direct-presidentielle-2027-le-changement-de-date-du-scrutin-satisfait-les-candidats-sauf-lfi-et-les-ecologistes-13717438.php",
-     "published_at": "2026-12-24T11:43:00+00:00",
-     "snippet": "Suivez la campagne de la présidentielle 2027, ce jeudi 24 décembre 2026, en direct toute la journée sur ladepeche.fr"
-    },
-    {
-     "id": "66c42f1c83b8",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Taxe foncière : David Lisnard veut l'augmenter «de manière considérable», accuse le camp de Marine Le Pen",
-     "url": "https://www.capital.fr/immobilier/taxe-fonciere-david-lisnard-veut-l-augmenter-de-maniere-considerable-accuse-le-camp-de-marine-le-pen-1532873",
-     "published_at": "2026-12-24T08:05:28+00:00",
-     "snippet": "Comme il le fait depuis plusieurs jours, le Rassemblement national attaque David Lisnard sur son projet, ou plutôt l’absence de projet qu’il dénonce. Le camp de Marine Le Pen l’accuse surtout de vouloir augmenter les impôts des Français, à commencer par la taxe foncière."
-    },
-    {
-     "id": "7cfcedb92f1e",
-     "name": "Linternaute",
-     "kind": "media",
-     "title": "Programme de David Lisnard : immigration, retraites, nucléaire... Ses grandes orientations pour la présidentielle 2027",
-     "url": "https://www.linternaute.com/actualite/politique/11316717-programme-de-david-lisnard-immigration-retraites-nucleaire-ses-grandes-orientations-pour-la-presidentielle-2027/",
-     "published_at": "2026-12-22T15:57:00+00:00",
-     "snippet": "David Lisnard accélère sa campagne présidentielle. Sécurité, immigration, retraites, pouvoir d'achat… Le maire de Cannes a déjà détaillé plusieurs mesures de son programme pour la présidentielle."
-    },
-    {
-     "id": "82303b737f02",
-     "name": "Paris Match",
-     "kind": "media",
-     "title": "« Quand on est libéral, on ne cherche pas à augmenter les impôts ! » : Eric Ciotti exclut tout rapprochement avec David Lisnard",
-     "url": "https://www.parismatch.com/eric-ciotti-david-lisnard-nest-quun-maillon-plus-service-pretendu-front-republicain-6u7hiT0WJcZQpE7mProA2F",
-     "published_at": "2026-12-23T06:00:18+00:00",
-     "snippet": "ENTRETIEN - Le maire de Nice n’envisage aucune alliance avec celui qu’il soutenait pourtant aux dernières municipales, ni à la présidentielle ni aux législatives."
-    },
-    {
-     "id": "8e6fa389c008",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Travailler autant pour gagner moins» : heures sup, retraites, taxe foncière, Jordan Bardella étrille le programme de David Lisnard",
-     "url": "https://www.capital.fr/economie-politique/travailler-autant-pour-gagner-moins-heures-sup-retraites-taxe-fonciere-jordan-bardella-etrille-le-programme-de-david-lisnard-1532774",
-     "published_at": "2026-12-18T12:36:19+00:00",
-     "snippet": "Sur CNews, Jordan Bardella a vertement critiqué le programme de David Lisnard, qu'il accuse de vouloir baisser les pensions et alourdir la fiscalité. Sur les heures supplémentaires, il dénonce notamment le principe du «travailler autant pour gagner moins»."
-    },
-    {
-     "id": "a2fe1fbdfb97",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Comptes publics : le plan à 270 milliards de Lisnard",
-     "url": "https://www.lopinion.fr/politique/comptes-publics-le-plan-a-270-milliards-de-lisnard",
-     "published_at": "2026-12-22T18:45:00+00:00",
-     "snippet": "La baisse massive des impôts et des dépenses promise par le candidat de Nouvelle Energie est-elle compatible avec une maîtrise des déficits ? L'Opinion évalue l'impact budgétaire du choc libéral"
-    },
-    {
-     "id": "f289d9498000",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Gabriel Zucman démonte le programme économique de David Lisnard",
-     "url": "https://www.ladepeche.fr/2026/12/20/presidentielle-2027-gabriel-zucman-demonte-le-programme-economique-de-david-lisnard-13712883.php",
-     "published_at": "2026-12-20T08:10:48+00:00",
-     "snippet": "Réduction massive des dépenses publiques, retraites, privatisation de l’assurance maladie, fiscalité des plus riches : l’économiste Gabriel Zucman conteste, chiffres à l’appui, quatre des principaux postulats..."
-    }
-   ]
-  },
-  {
-   "headline": "Élections dans la fonction publique : la CGT reste première, la participation remonte à 45,8 %",
-   "chapo": "Les résultats définitifs ont été publiés mardi 22 décembre au soir. Du 3 au 10 décembre, les agents de l'État, des collectivités et des hôpitaux ont élu leurs représentants syndicaux. Plus de la moitié n'a pas voté, mais la participation progresse par rapport à 2022.",
-   "points": [
-    {
-     "text": "La CGT arrive en tête avec 20,7 % des voix, presque comme en 2022 (20,8 %). FO et la CFDT sont à égalité derrière elle, avec 18,1 % chacune.",
-     "sources": [
-      "97a9052dd80a",
-      "5907bdc86f2c"
-     ]
-    },
-    {
-     "text": "Sur 5,3 millions d'inscrits, 2,4 millions ont voté. Cela fait 45,8 % de participation, contre 43,7 % en 2022, soit 160 000 votants de plus. Le niveau de 2018 n'est pas retrouvé.",
-     "sources": [
-      "49076c07dc05",
-      "3949638813b6"
-     ]
-    },
-    {
-     "text": "L'Unsa obtient 12,3 % des voix, la FSU 9,1 % et Solidaires 5,9 %. L'Unsa progresse, tandis que FO et la CFDT reculent un peu : elles avaient 18,7 % et 18,5 % en 2022.",
-     "sources": [
-      "97a9052dd80a",
-      "3949638813b6"
-     ]
-    },
-    {
-     "text": "Ces élus peuvent négocier des accords avec les administrations et participent aux règles qui concernent les agents. Le vote a lieu tous les quatre ans. Les nouveaux élus siégeront jusqu'à la fin de 2030, donc pendant la majeure partie du prochain quinquennat.",
-     "sources": [
-      "97d9be1e934d"
-     ]
-    },
-    {
-     "text": "L'ordre change selon les employeurs. Chez les 2,5 millions d'agents de l'État, les résultats provisoires plaçaient FO première (17,2 %), devant l'Unsa (17,1 %) et la FSU (16,7 %). La CGT était déjà première dans les collectivités et les hôpitaux.",
-     "sources": [
-      "f03e37aa7dd9"
-     ]
-    },
-    {
-     "text": "Le vote suit plusieurs journées de grève pour les salaires. Les syndicats demandent une augmentation générale, que le gouvernement refuse. Ils soulignent que plus de 600 000 agents ont un salaire de base inférieur au Smic et touchent une indemnité pour l'atteindre.",
-     "sources": [
-      "f03e37aa7dd9",
-      "97a9052dd80a"
-     ]
-    },
-    {
-     "text": "Les journaux ne retiennent pas la même chose du vote. L'Opinion y voit un « message d'espoir » contre l'abstention avant la présidentielle. Le Monde y lit d'abord « une très forte colère ». L'Humanité cite un sociohistorien pour qui le vote électronique a été mieux maîtrisé.",
-     "sources": [
-      "49076c07dc05",
-      "400c01f2598e",
-      "3949638813b6"
-     ]
-    },
-    {
-     "text": "On ne sait pas encore quand les discussions reprendront. Le Premier ministre, Sébastien Lecornu, avait donné rendez-vous aux syndicats le 11 décembre, notamment sur les grilles de salaires. La rencontre a été reportée sans nouvelle date.",
-     "sources": [
-      "97a9052dd80a",
-      "f03e37aa7dd9"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sens-FR-89-manif_17_11_2026-a3.jpg/1280px-Sens-FR-89-manif_17_11_2026-a3.jpg",
-    "source": "François GOGLINS (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Sens-FR-89-manif_17_11_2026-a3.jpg",
-    "focus_y": 0.45,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Sens-FR-89-manif_17_11_2026-a3.jpg/1280px-Sens-FR-89-manif_17_11_2026-a3.jpg",
-     "nom": "",
-     "auteur": "François GOGLINS",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Sens-FR-89-manif_17_11_2026-a3.jpg",
-     "date": "2026-11-17",
-     "focus_y": 0.45
-    }
-   ],
-   "id": 415,
-   "section": "institutions",
-   "reviewed_at": "2026-12-24T13:12:50+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.6,
-   "sources": [
-    {
-     "id": "3949638813b6",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Élections dans la fonction publique : la CGT confirme sa première place devant FO et la CFDT, l’Unsa en progression",
-     "url": "https://www.humanite.fr/social-et-economie/cfdt/elections-dans-la-fonction-publique-la-cgt-confirme-sa-premiere-place-devant-fo-et-la-cfdt-lunsa-en-progression",
-     "published_at": "2026-12-23T10:07:00+00:00",
-     "snippet": "2,4 millions de votants ont pris part aux élections professionnelles, entre le 3 et le 10 décembre, dans les trois fonctions publiques (Etat, territoriale, hospitalière). Si la CGT, la FSU et Solidaire parviennent à se maintenir, FO et la CFDT accusent le coup, au bénéfice de l’Unsa."
-    },
-    {
-     "id": "400c01f2598e",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Elections dans la fonction publique : derrière le regain de participation, une très forte colère",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/23/elections-dans-la-fonction-publique-derriere-le-regain-de-participation-une-tres-forte-colere_6824911_823448.html",
-     "published_at": "2026-12-23T18:00:04+00:00",
-     "snippet": "Dévoilés mardi soir, les résultats du scrutin, qui s’est tenu du 3 au 10 décembre, montrent que la hiérarchie entre les syndicats demeure inchangée. La CGT conserve la première place."
-    },
-    {
-     "id": "49076c07dc05",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Elections dans la fonction publique : un recul historique de l'abstention",
-     "url": "https://www.lopinion.fr/economie/elections-dans-la-fonction-publique-un-recul-historique-de-labstention",
-     "published_at": "2026-12-23T14:30:00+00:00",
-     "snippet": "Le scrutin 2026 marque un regain historique de participation, sans toutefois bousculer la hiérarchie syndicale : la CGT garde son leadership, suivie de FO et de la CFDT, ex aequo"
-    },
-    {
-     "id": "5907bdc86f2c",
-     "name": "Nice-Matin",
-     "kind": "media",
-     "title": "Élections dans la fonction publique : la CGT reste en tête, FO et la CFDT à égalité, la participation remonte légèrement",
-     "url": "https://www.nicematin.com/societe/elections-dans-la-fonction-publique-la-cgt-reste-en-tete-fo-et-la-cfdt-a-egalite-la-participation-remonte-legerement-10779635",
-     "published_at": "2026-12-23T08:52:03+00:00",
-     "snippet": "La CGT conserve sa première place chez les agents publics avec 20,7 % des voix, selon les résultats des élections professionnelles publiés mardi 22 décembre 2026 au soir. La participation progresse pour la première fois depuis près de quinze ans."
-    },
-    {
-     "id": "97a9052dd80a",
-     "name": "BFM Business",
-     "kind": "media",
-     "title": "En plein bras de fer avec le gouvernement sur les salaires, la CGT reste en tête aux élections dans la fonction publique avec plus de 20% des voix, devant FO et la CFDT à égalité",
-     "url": "https://www.bfmtv.com/economie/economie-social/social/en-plein-bras-de-fer-avec-le-gouvernement-sur-les-salaires-la-cgt-reste-en-tete-aux-elections-dans-la-fonction-publique-avec-plus-de-20-des-voix-devant-fo-et-la-cfdt-a-egalite_AD-202612230265.html",
-     "published_at": "2026-12-23T09:13:59+00:00",
-     "snippet": "Les représentants élus siègeront au sein des quelque 20.000 instances supérieures du dialogue social dans la fonction publique, où sont notamment présentés et soumis pour avis certains projets de textes réglementaires ou d'accords."
-    },
-    {
-     "id": "97d9be1e934d",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Fonction publique : ce qui se joue à partir de ce jeudi lors des élections professionnelles",
-     "url": "https://www.cnews.fr/france/2026-12-03/fonction-publique-ce-qui-se-joue-partir-de-ce-jeudi-lors-des-elections",
-     "published_at": "2026-12-03T05:14:06+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "f03e37aa7dd9",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Élections professionnelles : un trio FO-Unsa-FSU en tête dans la fonction publique de l’État, la participation sous les 50 %",
-     "url": "https://www.leparisien.fr/societe/elections-professionnelles-un-trio-fo-unsa-fsu-en-tete-dans-la-fonction-publique-de-letat-la-participation-sous-les-50-11-12-2026-PHCQ7BLSCBFLNPAQCNXE3BKOOY.php",
-     "published_at": "2026-12-11T02:47:18+00:00",
-     "snippet": ""
     }
    ]
   }
