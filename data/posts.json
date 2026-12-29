@@ -1,193 +1,179 @@
 {
- "generated_at": "2026-12-29T14:39:42+00:00",
+ "generated_at": "2026-12-29T14:39:56+00:00",
  "posts": [
   {
-   "headline": "Frappe américaine à Cuba : Macron dénonce une violation du droit international, les candidats aussi",
-   "chapo": "Les États-Unis ont bombardé lundi 28 décembre un site militaire du port de La Havane. En France, Emmanuel Macron appelle Washington à la retenue. De Jean-Luc Mélenchon à Marine Le Pen, les principaux candidats à la présidentielle condamnent l'attaque.",
+   "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
+   "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
    "points": [
     {
-     "text": "La frappe a visé une installation militaire et un chantier naval. Donald Trump affirme que Cuba y fabriquait et y testait des drones d'attaque. Il parle de 32 bombes larguées par des avions de combat.",
+     "text": "Le Conseil a reçu onze recours, un record : sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Ils viennent de la gauche, de la droite, de députés macronistes, du RN et du gouvernement lui-même.",
      "sources": [
-      "117ca051e3d2",
-      "e2029a23d490"
+      "f3c6257c1cd3",
+      "5d4b6e6073f2"
      ]
     },
     {
-     "text": "Cuba dément avoir acheté ou développé des armes pour attaquer les États-Unis. Le pays a annoncé la rupture de ses relations diplomatiques avec Washington. Selon son gouvernement, le bombardement a mis en danger environ 6 000 personnes.",
+     "text": "La mesure la plus critiquée touche les indemnités de licenciement et de rupture conventionnelle. Pour 2026, la partie sans impôt sur le revenu serait limitée à 48 060 euros.",
      "sources": [
-      "b45588d19f29",
-      "785fd784d71e"
+      "fe7dcd4941c8",
+      "a45475258dab"
      ]
     },
     {
-     "text": "Emmanuel Macron « déplore » une action « menée en violation du droit international ». Il demande aussi au régime cubain de répondre aux aspirations de son peuple à la liberté.",
+     "text": "Le problème : elle s'appliquerait à des sommes déjà versées. Un salarié parti en 2025 et payé en 2026 pourrait devoir un impôt qu'il n'avait pas prévu. Même le Premier ministre a demandé au Conseil de vérifier ce point.",
      "sources": [
-      "d63e9efac69a",
-      "966b5ed5cd40"
+      "a45475258dab",
+      "0901624b2dae"
      ]
     },
     {
-     "text": "À gauche, Raphaël Glucksmann juge l'attaque « inacceptable ». Jean-Luc Mélenchon veut que la France aille à l'ONU pour isoler Donald Trump. Le communiste Fabien Roussel et l'écologiste Marine Tondelier demandent aussi à la France d'agir.",
+     "text": "Autre mesure contestée : la fin anticipée de contrats solaires signés entre 2006 et 2010. L'État avait garanti pendant vingt ans un prix d'achat élevé de l'électricité. Il juge maintenant ces contrats trop chers.",
      "sources": [
-      "7ca60a87e7b2",
-      "14cad2c6bf18"
+      "ed29f1e03b0f",
+      "86b271b30dbf"
      ]
     },
     {
-     "text": "Marine Le Pen demande à la France de condamner les frappes et de protéger ses territoires des Caraïbes : la Guadeloupe, la Martinique, Saint-Martin et Saint-Barthélemy. Elle précise que cela « n'absout en rien la dictature communiste ».",
+     "text": "La « taxe lapin » permettrait aux soignants de faire payer un patient qui manque son rendez-vous ou l'annule trop tard. Pour la gauche, elle risque de décourager les plus modestes de se soigner.",
      "sources": [
-      "966b5ed5cd40",
-      "fdac313b9e9e"
+      "0901624b2dae",
+      "8e2cc36c5fa7"
      ]
     },
     {
-     "text": "Édouard Philippe veut que la France saisisse le Conseil de sécurité de l'ONU, dont elle est membre permanent. Dominique de Villepin réclame des sanctions contre Washington. David Lisnard propose une médiation internationale.",
+     "text": "La gauche conteste aussi une nouvelle condition pour les étrangers venus d'un pays hors de l'Union européenne : vivre en France de façon régulière depuis au moins un an pour toucher les allocations familiales et les aides au logement. Les réfugiés ne sont pas concernés.",
      "sources": [
-      "fdac313b9e9e",
-      "b45588d19f29"
+      "34060e66e08c",
+      "66641609b9a4"
      ]
     },
     {
-     "text": "La France insoumise et le Parti communiste ont appelé à des rassemblements dès lundi soir, à Paris et dans plusieurs villes.",
+     "text": "Les recours visent des mesures précises, pas tout le budget. Une fois les décisions rendues, Emmanuel Macron pourra faire entrer les deux textes en vigueur avant la fin de l'année.",
      "sources": [
-      "b04dbf5990da",
-      "b45588d19f29"
-     ]
-    },
-    {
-     "text": "Depuis le début de 2026, les États-Unis imposent à Cuba un blocus pétrolier presque total et de nouvelles sanctions. En janvier, ils avaient déjà capturé au Venezuela le président Nicolás Maduro.",
-     "sources": [
-      "e2029a23d490",
-      "966b5ed5cd40"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : s'il y aura d'autres frappes. Donald Trump dit ne pas en prévoir, mais il menace Cuba d'une attaque bien plus puissante en cas de riposte.",
-     "sources": [
-      "e2029a23d490",
-      "117ca051e3d2"
+      "8e2cc36c5fa7",
+      "86b271b30dbf"
      ]
     }
    ],
    "coverage": {
     "articles": 10,
-    "outlets": 8
+    "outlets": 10
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
-    "source": "The White House (Public domain)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
-    "focus_y": 0.35,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
+    "source": "Jacques Paquier (CC BY 2.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+    "focus_y": 0.3,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
      "nom": "",
-     "auteur": "The White House",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
-     "date": "2026-06-15",
-     "focus_y": 0.35
+     "auteur": "Jacques Paquier",
+     "licence": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+     "date": "2018-10-23",
+     "focus_y": 0.3
     }
    ],
-   "id": 434,
+   "id": 442,
    "section": "institutions",
-   "reviewed_at": "2026-12-28T15:39:13+00:00",
+   "reviewed_at": "2026-12-29T14:39:54+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.27,
+   "score": 30.0,
    "sources": [
     {
-     "id": "117ca051e3d2",
-     "name": "LCP",
+     "id": "0901624b2dae",
+     "name": "CNews",
      "kind": "media",
-     "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
-     "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
-     "published_at": "2026-12-28T13:31:46+00:00",
-     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 09:09 Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. La Russie dénonce des \"actes irresponsables\". Les États-Unis ont mené une frappe militaire contre Cuba, a annoncé ce lundi le président Donald Trump. \"Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque\", a annoncé le président américain dans une publication sur so"
+     "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
+     "url": "https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et",
+     "published_at": "2026-12-21T21:35:44+00:00",
+     "snippet": ""
     },
     {
-     "id": "14cad2c6bf18",
-     "name": "BFMTV",
+     "id": "34060e66e08c",
+     "name": "Le Monde",
      "kind": "media",
-     "title": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
-     "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
-     "published_at": "2026-12-28T11:04:11+00:00",
-     "snippet": "La gauche française a rapidement dénoncé les frappes américaines de Donald Trump contre Cuba, appelant d'une voix la France et l'Europe à prendre position et à demander d'urgence une réunion du conseil de sécurité de l'ONU."
+     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+     "published_at": "2026-12-22T09:20:16+00:00",
+     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
     },
     {
-     "id": "785fd784d71e",
+     "id": "5d4b6e6073f2",
+     "name": "L'Est républicain",
+     "kind": "media",
+     "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
+     "published_at": "2026-12-28T14:32:00+00:00",
+     "snippet": "Les Sages doivent se prononcer mercredi sur la constitutionnalité des budgets de la Sécurité sociale et de l'État pour 2027, afin qu'ils puissent être promulgués avant la fin de l'année."
+    },
+    {
+     "id": "66641609b9a4",
      "name": "L'Humanité",
      "kind": "media",
-     "title": "Emmanuel Macron déplore une « violation du droit international » après les frappes américaines à Cuba",
-     "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba",
-     "published_at": "2026-12-28T11:58:02+00:00",
-     "snippet": "La diplomatie française a réagi à la mi-journée à l'agression militaire menée par les États-Unis contre Cuba, appelant Washington à la retenue tout en interpellant le régime de La Havane. Sur le réseau social X, Emmanuel Macron a condamné l'intervention américaine : « L’action militaire des États-Unis contre Cuba a été menée en violation du droit…"
+     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
+     "published_at": "2026-12-22T18:28:02+00:00",
+     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
     },
     {
-     "id": "7ca60a87e7b2",
+     "id": "86b271b30dbf",
      "name": "LCP",
      "kind": "media",
-     "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-     "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-     "published_at": "2026-12-28T13:31:46+00:00",
-     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 11:15 Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen, Dominique de Villepin ou encore Édouard Philippe condamnent sans ambiguïté les frappes annoncées ce lundi matin. Il s'agit, selon Raphaël Glucksmann, d'une attaque \"inacceptable\", tandis que Jean-Luc Mélenchon dénonce une \"nouvelle agression militaire\" qui constitue un \"crime\". A droite, Edouard Phil"
+     "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
+     "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
+     "published_at": "2026-12-29T12:54:12+00:00",
+     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 13:09 Le Conseil constitutionnel doit rendre ce mercredi ses décisions sur le budget de l'État et celui de la Sécurité sociale, afin que les textes puissent être promulgués d'ici à la fin de l'année. Certaines mesures sont particulièrement ciblées par les auteurs des saisines. Pas de trêve des confiseurs pour le Conseil constitutionnel. L'institution de la rue de Montpensier rendra ce mercredi ses décisions sur les textes budgétaires, définitivement adoptés à l'issue d'une séquence rythmée par sept 49.3 et le rejet de quatorze motions de censur"
     },
     {
-     "id": "966b5ed5cd40",
+     "id": "8e2cc36c5fa7",
+     "name": "Capital",
+     "kind": "media",
+     "title": "À peine adoptée, la taxe lapin sur les rendez-vous médicaux est déjà contestée devant le Conseil constitutionnel",
+     "url": "https://www.capital.fr/economie-politique/a-peine-adoptee-la-taxe-lapin-sur-les-rendez-vous-medicaux-est-deja-contestee-devant-le-conseil-constitutionnel-1532886",
+     "published_at": "2026-12-25T08:32:15+00:00",
+     "snippet": "Le budget 2027 a été adopté mais il fait encore largement débat. Il fait l’objet de plusieurs recours devant le Conseil constitutionnel. Notamment contre la «taxe lapin» dans le budget de la Sécurité sociale."
+    },
+    {
+     "id": "a45475258dab",
      "name": "Le HuffPost",
      "kind": "media",
-     "title": "L’attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
-     "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
-     "published_at": "2026-12-28T14:34:21+00:00",
-     "snippet": "Malgré de profondes divergences sur les questions internationales, tous les candidats ont reconnu dans les frappes américaines une « violation du droit international »."
+     "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de se pencher dessus",
+     "url": "https://www.huffingtonpost.fr/politique/article/cette-disposition-du-budget-est-si-decriee-que-meme-lecornu-demande-au-conseil-constitutionnel-de-se-pencher-dessus_375708.html",
+     "published_at": "2026-12-19T14:56:10+00:00",
+     "snippet": ""
     },
     {
-     "id": "b04dbf5990da",
+     "id": "ed29f1e03b0f",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Le prix d’achat de l’électricité photovoltaïque divisé par dix : colère des producteurs, le Conseil constitutionnel saisi",
+     "url": "https://www.midilibre.fr/2026/12/25/le-prix-dachat-de-lelectricite-photovoltaique-divise-par-dix-colere-des-producteurs-le-conseil-constitutionnel-saisi-13717109.php",
+     "published_at": "2026-12-25T14:08:29+00:00",
+     "snippet": "La loi de Finances 2027 prévoit de revenir sur le prix d’achat de l’électricité aux particuliers et industriels, de manière rétroactive. Ces contrats avaient été signés entre 2026 et 2010 pour une période de 20 ans."
+    },
+    {
+     "id": "f3c6257c1cd3",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Fiscalité sur les indemnités de licenciements, \"taxe lapin\"... Face à un nombre record de 11 saisines, le Conseil constitutionnel rendra son verdict mercredi",
+     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
+     "published_at": "2026-12-28T15:39:15+00:00",
+     "snippet": "Après avoir fait l'objet de onze saisines de la part de parlementaires, le Conseil constitutionnel va se prononcer sur la constitutionnalité des budgets de l'État et de la Sécurité sociale."
+    },
+    {
+     "id": "fe7dcd4941c8",
      "name": "Le Figaro",
      "kind": "media",
-     "title": "Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris",
-     "url": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228",
-     "published_at": "2026-12-28T11:46:21+00:00",
-     "snippet": "Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris."
-    },
-    {
-     "id": "b45588d19f29",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Conflit. Frappes américaines sur Cuba : LFI et le PCF appellent à des rassemblements dans de nombreuses villes de France ce lundi soir",
-     "url": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
-     "published_at": "2026-12-28T13:26:00+00:00",
-     "snippet": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct."
-    },
-    {
-     "id": "d63e9efac69a",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
-     "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
-     "published_at": "2026-12-28T12:28:58+00:00",
-     "snippet": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire»."
-    },
-    {
-     "id": "e2029a23d490",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "Les États-Unis lancent une frappe « de précision » contre Cuba, Emmanuel Macron appelle à « la retenue »",
-     "url": "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
-     "published_at": "2026-12-28T09:08:38+00:00",
-     "snippet": "L'armée américaine a mené ce lundi une frappe de précision à Cuba, visant des installations militaires et des entrepôts de drones dans le port de La Havane. Dans la foulée, Donald Trump a affirmé ne pas prévoir d'autres bombardements."
-    },
-    {
-     "id": "fdac313b9e9e",
-     "name": "Euronews",
-     "kind": "media",
-     "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
-     "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
-     "published_at": "2026-12-28T09:17:35+00:00",
-     "snippet": "Donald Trump a annoncé lundi matin que l'armée américaine avait lancé \"une frappe de précision contre Cuba\". Le président français et plusieurs candidats à la présidentielle française ont condamné cette action militaire."
+     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
+     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
+     "published_at": "2026-12-23T13:01:49+00:00",
+     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
     }
    ]
   },
@@ -510,6 +496,196 @@
      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543",
      "published_at": "2026-12-28T07:22:10+00:00",
      "snippet": "Le porte-parole de la campagne de Marine Le Pen pour l'élection présidentielle réaffirme la position de la candidate du Rassemblement national sur l'aide à l'Ukraine. Le parti d'extrême droite souhaite couper les aides à l'Ukraine, sans se retirer des prêts déjà engagés."
+    }
+   ]
+  },
+  {
+   "headline": "Frappe américaine à Cuba : Macron dénonce une violation du droit international, les candidats aussi",
+   "chapo": "Les États-Unis ont bombardé lundi 28 décembre un site militaire du port de La Havane. En France, Emmanuel Macron appelle Washington à la retenue. De Jean-Luc Mélenchon à Marine Le Pen, les principaux candidats à la présidentielle condamnent l'attaque.",
+   "points": [
+    {
+     "text": "La frappe a visé une installation militaire et un chantier naval. Donald Trump affirme que Cuba y fabriquait et y testait des drones d'attaque. Il parle de 32 bombes larguées par des avions de combat.",
+     "sources": [
+      "117ca051e3d2",
+      "e2029a23d490"
+     ]
+    },
+    {
+     "text": "Cuba dément avoir acheté ou développé des armes pour attaquer les États-Unis. Le pays a annoncé la rupture de ses relations diplomatiques avec Washington. Selon son gouvernement, le bombardement a mis en danger environ 6 000 personnes.",
+     "sources": [
+      "b45588d19f29",
+      "785fd784d71e"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron « déplore » une action « menée en violation du droit international ». Il demande aussi au régime cubain de répondre aux aspirations de son peuple à la liberté.",
+     "sources": [
+      "d63e9efac69a",
+      "966b5ed5cd40"
+     ]
+    },
+    {
+     "text": "À gauche, Raphaël Glucksmann juge l'attaque « inacceptable ». Jean-Luc Mélenchon veut que la France aille à l'ONU pour isoler Donald Trump. Le communiste Fabien Roussel et l'écologiste Marine Tondelier demandent aussi à la France d'agir.",
+     "sources": [
+      "7ca60a87e7b2",
+      "14cad2c6bf18"
+     ]
+    },
+    {
+     "text": "Marine Le Pen demande à la France de condamner les frappes et de protéger ses territoires des Caraïbes : la Guadeloupe, la Martinique, Saint-Martin et Saint-Barthélemy. Elle précise que cela « n'absout en rien la dictature communiste ».",
+     "sources": [
+      "966b5ed5cd40",
+      "fdac313b9e9e"
+     ]
+    },
+    {
+     "text": "Édouard Philippe veut que la France saisisse le Conseil de sécurité de l'ONU, dont elle est membre permanent. Dominique de Villepin réclame des sanctions contre Washington. David Lisnard propose une médiation internationale.",
+     "sources": [
+      "fdac313b9e9e",
+      "b45588d19f29"
+     ]
+    },
+    {
+     "text": "La France insoumise et le Parti communiste ont appelé à des rassemblements dès lundi soir, à Paris et dans plusieurs villes.",
+     "sources": [
+      "b04dbf5990da",
+      "b45588d19f29"
+     ]
+    },
+    {
+     "text": "Depuis le début de 2026, les États-Unis imposent à Cuba un blocus pétrolier presque total et de nouvelles sanctions. En janvier, ils avaient déjà capturé au Venezuela le président Nicolás Maduro.",
+     "sources": [
+      "e2029a23d490",
+      "966b5ed5cd40"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : s'il y aura d'autres frappes. Donald Trump dit ne pas en prévoir, mais il menace Cuba d'une attaque bien plus puissante en cas de riposte.",
+     "sources": [
+      "e2029a23d490",
+      "117ca051e3d2"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
+    "source": "The White House (Public domain)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
+     "nom": "",
+     "auteur": "The White House",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
+     "date": "2026-06-15",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 434,
+   "section": "institutions",
+   "reviewed_at": "2026-12-28T15:39:13+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 13.27,
+   "sources": [
+    {
+     "id": "117ca051e3d2",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
+     "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
+     "published_at": "2026-12-28T13:31:46+00:00",
+     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 09:09 Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. La Russie dénonce des \"actes irresponsables\". Les États-Unis ont mené une frappe militaire contre Cuba, a annoncé ce lundi le président Donald Trump. \"Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque\", a annoncé le président américain dans une publication sur so"
+    },
+    {
+     "id": "14cad2c6bf18",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
+     "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
+     "published_at": "2026-12-28T11:04:11+00:00",
+     "snippet": "La gauche française a rapidement dénoncé les frappes américaines de Donald Trump contre Cuba, appelant d'une voix la France et l'Europe à prendre position et à demander d'urgence une réunion du conseil de sécurité de l'ONU."
+    },
+    {
+     "id": "785fd784d71e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Emmanuel Macron déplore une « violation du droit international » après les frappes américaines à Cuba",
+     "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba",
+     "published_at": "2026-12-28T11:58:02+00:00",
+     "snippet": "La diplomatie française a réagi à la mi-journée à l'agression militaire menée par les États-Unis contre Cuba, appelant Washington à la retenue tout en interpellant le régime de La Havane. Sur le réseau social X, Emmanuel Macron a condamné l'intervention américaine : « L’action militaire des États-Unis contre Cuba a été menée en violation du droit…"
+    },
+    {
+     "id": "7ca60a87e7b2",
+     "name": "LCP",
+     "kind": "media",
+     "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
+     "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
+     "published_at": "2026-12-28T13:31:46+00:00",
+     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 11:15 Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen, Dominique de Villepin ou encore Édouard Philippe condamnent sans ambiguïté les frappes annoncées ce lundi matin. Il s'agit, selon Raphaël Glucksmann, d'une attaque \"inacceptable\", tandis que Jean-Luc Mélenchon dénonce une \"nouvelle agression militaire\" qui constitue un \"crime\". A droite, Edouard Phil"
+    },
+    {
+     "id": "966b5ed5cd40",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "L’attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
+     "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
+     "published_at": "2026-12-28T14:34:21+00:00",
+     "snippet": "Malgré de profondes divergences sur les questions internationales, tous les candidats ont reconnu dans les frappes américaines une « violation du droit international »."
+    },
+    {
+     "id": "b04dbf5990da",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris",
+     "url": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228",
+     "published_at": "2026-12-28T11:46:21+00:00",
+     "snippet": "Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris."
+    },
+    {
+     "id": "b45588d19f29",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Conflit. Frappes américaines sur Cuba : LFI et le PCF appellent à des rassemblements dans de nombreuses villes de France ce lundi soir",
+     "url": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
+     "published_at": "2026-12-28T13:26:00+00:00",
+     "snippet": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct."
+    },
+    {
+     "id": "d63e9efac69a",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
+     "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
+     "published_at": "2026-12-28T12:28:58+00:00",
+     "snippet": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire»."
+    },
+    {
+     "id": "e2029a23d490",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "Les États-Unis lancent une frappe « de précision » contre Cuba, Emmanuel Macron appelle à « la retenue »",
+     "url": "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
+     "published_at": "2026-12-28T09:08:38+00:00",
+     "snippet": "L'armée américaine a mené ce lundi une frappe de précision à Cuba, visant des installations militaires et des entrepôts de drones dans le port de La Havane. Dans la foulée, Donald Trump a affirmé ne pas prévoir d'autres bombardements."
+    },
+    {
+     "id": "fdac313b9e9e",
+     "name": "Euronews",
+     "kind": "media",
+     "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
+     "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
+     "published_at": "2026-12-28T09:17:35+00:00",
+     "snippet": "Donald Trump a annoncé lundi matin que l'armée américaine avait lancé \"une frappe de précision contre Cuba\". Le président français et plusieurs candidats à la présidentielle française ont condamné cette action militaire."
     }
    ]
   },
