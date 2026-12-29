@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T14:39:56+00:00",
+ "generated_at": "2026-12-29T14:42:49+00:00",
  "posts": [
   {
    "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
@@ -83,7 +83,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 30.0,
+   "score": 29.94,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -178,6 +178,170 @@
    ]
   },
   {
+   "headline": "Vigipirate : le gouvernement maintient le niveau d'alerte jusqu'à la présidentielle",
+   "chapo": "Sébastien Lecornu a décidé mardi 29 décembre de ne pas changer les niveaux d'alerte. Le gouvernement surveille surtout deux choses avant le vote d'avril : le risque d'attentat et les tentatives d'influence venues de l'étranger.",
+   "points": [
+    {
+     "text": "Vigipirate reste au niveau « vigilance renforcée » pour l'hiver et le printemps 2027. C'est le niveau intermédiaire. Ce plan concerne la sécurité du quotidien et la protection du public.",
+     "sources": [
+      "f64638e2f924",
+      "92f7b72435cc"
+     ]
+    },
+    {
+     "text": "Pour les services du Premier ministre, ces niveaux « restent adaptés ». Il n'est donc pas nécessaire de renforcer les dispositifs.",
+     "sources": [
+      "9e199cdfe93d",
+      "288ebfea06bf"
+     ]
+    },
+    {
+     "text": "L'effort porte sur les grandes fêtes religieuses et sur les élections du printemps. La présidentielle aura lieu les 11 et 25 avril.",
+     "sources": [
+      "f64638e2f924",
+      "9b4898e6e00e"
+     ]
+    },
+    {
+     "text": "Un second plan est maintenu : le plan de défense et de sécurité nationale. Il prépare l'État aux crises les plus graves. Il reste au niveau 4, sur une échelle qui va de 5, le plus bas, à 1, le plus critique.",
+     "sources": [
+      "92f7b72435cc",
+      "dc35f83f0269"
+     ]
+    },
+    {
+     "text": "Ce second plan insiste sur la protection des réseaux d'énergie, des transports et des systèmes informatiques. Il demande une attention particulière aux ingérences étrangères pendant la présidentielle et les législatives. Une ingérence, c'est une tentative d'un autre pays de peser sur le vote.",
+     "sources": [
+      "dc35f83f0269",
+      "288ebfea06bf"
+     ]
+    },
+    {
+     "text": "Le 22 décembre, le ministre de l'Intérieur, Laurent Nuñez, avait déjà demandé aux préfets de renforcer la sécurité pendant les fêtes. Il parlait d'une menace terroriste à un niveau « particulièrement élevé ».",
+     "sources": [
+      "c1304e226af3",
+      "252550e4dccc"
+     ]
+    },
+    {
+     "text": "Il citait des appels d'organisations terroristes à frapper la France, et l'attentat raciste de Trappes, dans les Yvelines. Cette attaque a fait un mort et sept blessés il y a deux mois.",
+     "sources": [
+      "c1304e226af3"
+     ]
+    },
+    {
+     "text": "Ces niveaux peuvent encore changer. L'État se dit prêt à adapter les mesures « sans délai » si la situation évolue.",
+     "sources": [
+      "f64638e2f924",
+      "92f7b72435cc"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vigipirate%2C_gare_Montparnasse%2C_Paris..jpg/1280px-Vigipirate%2C_gare_Montparnasse%2C_Paris..jpg",
+    "source": "Rc1959 (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Vigipirate,_gare_Montparnasse,_Paris..jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Vigipirate%2C_gare_Montparnasse%2C_Paris..jpg/1280px-Vigipirate%2C_gare_Montparnasse%2C_Paris..jpg",
+     "nom": "",
+     "auteur": "Rc1959",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Vigipirate,_gare_Montparnasse,_Paris..jpg",
+     "date": "6 November",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 440,
+   "section": "institutions",
+   "reviewed_at": "2026-12-29T14:42:47+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 22.0,
+   "sources": [
+    {
+     "id": "252550e4dccc",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "« Niveau élevé de menace terroriste » : Laurent Nuñez demande le renforcement de la sécurité dans plusieurs lieux à risque",
+     "url": "https://www.europe1.fr/police-justice/niveau-eleve-de-menace-terroriste-laurent-nunez-demande-le-renforcement-de-la-securite-dans-plusieurs-lieux-a-risque-1263248?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-23T17:33:13+00:00",
+     "snippet": "Face à une menace terroriste jugée particulièrement élevée pendant les fêtes de fin d'année, Laurent Nuñez demande aux préfets de renforcer les dispositifs de sécurité. Lieux de culte, centres commerciaux et rassemblements festifs sont concernés. Laurent Nuñez alerte sur « le niveau particulièrement élevé et actuel de la menace terroriste ». Et pour cause, des messages récents émis par plusieurs groupes djihadistes appellent à frapper la France via des attaques solitaires en cette période de fêtes de fin d'année. Possible déploiement de la force Sentinelle La sécurité autour des lieux de culte"
+    },
+    {
+     "id": "288ebfea06bf",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Plan Vigipirate : Sébastien Lecornu maintient les niveaux d'alerte jusqu'à la présidentielle",
+     "url": "https://www.europe1.fr/politique/plan-vigipirate-sebastien-lecornu-maintient-les-niveaux-dalerte-jusqua-la-presidentielle-1265182?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-29T10:50:00+00:00",
+     "snippet": "Les dispositifs de sécurité ne seront pas renforcés dans l'immédiat. Sébastien Lecornu a décidé de maintenir les niveaux actuels des plans Vigipirate et de défense et de sécurité nationale jusqu'à l'élection présidentielle. Matignon souligne toutefois une vigilance particulière face aux risques d'ingérences étrangères et aux menaces visant les infrastructures critiques. Sébastien Lecornu a maintenu inchangés les niveaux d'alerte pour le plan Vigipirate et le plan de défense et de sécurité nationale (PDSN) jusqu'à la présidentielle, avec une attention particulière sur les ingérences étrangères,"
+    },
+    {
+     "id": "92f7b72435cc",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : les niveaux d’alerte Vigipirate et de défense maintenus jusqu’au scrutin",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-les-niveaux-d-alerte-vigipirate-et-de-defense-maintenus-jusqu-au-scrutin-20261229",
+     "published_at": "2026-12-29T10:57:56+00:00",
+     "snippet": "Le gouvernement a décidé de maintenir les niveaux d’alerte des plans Vigipirate et de défense et de sécurité nationale jusqu’à l’élection présidentielle. Matignon souligne notamment la nécessité de rester vigilant face aux ingérences étrangères."
+    },
+    {
+     "id": "9b4898e6e00e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
+     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
+     "published_at": "2026-12-23T15:20:00+00:00",
+     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
+    },
+    {
+     "id": "9e199cdfe93d",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« Les niveaux d’alerte actuels restent adaptés » : Vigipirate maintenu en « Vigilance renforcée » jusqu’à la présidentielle, les ingérences étrangères surveillées",
+     "url": "https://www.nicematin.com/societe/securite/les-niveaux-d-alerte-actuels-restent-adaptes-vigipirate-maintenu-en-vigilance-renforcee-jusqu-a-la-presidentielle-les-ingerences-etrangeres-surveillees-10783541",
+     "published_at": "2026-12-29T11:03:03+00:00",
+     "snippet": "Le Premier ministre Sébastien Lecornu maintient inchangés les niveaux d’alerte du plan Vigipirate et du plan de défense et de sécurité nationale (PDSN) jusqu’à la présidentielle, a indiqué Matignon ce mardi 29 décembre."
+    },
+    {
+     "id": "c1304e226af3",
+     "name": "RFI",
+     "kind": "media",
+     "title": "France: Laurent Nuñez demande aux préfets de renforcer la sécurité pendant les fêtes",
+     "url": "https://www.rfi.fr/fr/france/20261223-france-laurent-nu%C3%B1ez-demande-aux-pr%C3%A9fets-de-renforcer-la-s%C3%A9curit%C3%A9-pendant-les-f%C3%AAtes",
+     "published_at": "2026-12-23T14:44:52+00:00",
+     "snippet": "Face à un niveau de menace terroriste « particulièrement élevé », le ministre de l'Intérieur, Laurent Nuñez, a demandé aux préfets de renforcer la sécurité des lieux de culte chrétiens et des rassemblements de Noël. Il s'inquiète aussi pour la nuit du Nouvel An, traditionnellement marquée par des violences urbaines, dans un contexte de contestation sociale persistante."
+    },
+    {
+     "id": "dc35f83f0269",
+     "name": "L'Est républicain",
+     "kind": "media",
+     "title": "Sécurité. Vigipirate : Sébastien Lecornu maintient le niveau d'alerte jusqu'à la présidentielle",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/29/vigipirate-sebastien-lecornu-maintient-le-niveau-d-alerte-jusqu-a-la-presidentielle",
+     "published_at": "2026-12-29T11:20:00+00:00",
+     "snippet": "À l'approche de l'élection présidentielle, l'exécutif maintient les dispositifs de sécurité en vigueur et renforce sa vigilance face aux menaces étrangères."
+    },
+    {
+     "id": "f64638e2f924",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Vigipirate : Sébastien Lecornu annonce le maintien des niveaux d’alerte actuels : « Cette posture marque l’effort sur la sécurisation des grandes fêtes religieuses et des échéances électorales nationales du printemps »",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/29/vigipirate-sebastien-lecornu-annonce-le-maintien-des-niveaux-d-alerte-actuels-cette-posture-marque-l-effort-sur-la-securisation-des-grandes-fetes-religieuses-et-des-echeances-electorales-nationales-du-printemps_6826240_3224.html",
+     "published_at": "2026-12-29T11:07:34+00:00",
+     "snippet": "Le niveau d’alerte du plan Vigipirate, qui concerne la sécurité du quotidien et la protection du public, reste à son niveau intermédiaire « vigilance renforcée » pour la période hiver-printemps 2027."
+    }
+   ]
+  },
+  {
    "headline": "Septennat, ordonnances, référendum : comment David Lisnard veut gouverner s'il est élu",
    "chapo": "Le candidat de Nouvelle Énergie détaille sa méthode dans un entretien à la revue Le Grand Continent, publié lundi 28 décembre. Il veut revenir à un mandat de sept ans et réformer vite, dès l'été 2027.",
    "points": [
@@ -265,7 +429,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.24,
+   "score": 12.23,
    "sources": [
     {
      "id": "073a7da29117",
@@ -432,7 +596,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.0,
+   "score": 18.96,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -595,7 +759,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.27,
+   "score": 13.26,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -783,7 +947,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.71,
+   "score": 10.7,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -936,7 +1100,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.13,
+   "score": 6.12,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -1061,7 +1225,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.12,
+   "score": 6.11,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -1345,7 +1509,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.43,
+   "score": 6.42,
    "sources": [
     {
      "id": "3438404275a9",
@@ -1494,7 +1658,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.08,
+   "score": 6.07,
    "sources": [
     {
      "id": "0c997f987037",
@@ -1630,7 +1794,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.43,
+   "score": 5.42,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -1771,7 +1935,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.04,
+   "score": 3.03,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -2595,7 +2759,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.06,
+   "score": 3.05,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -2946,7 +3110,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.6,
+   "score": 5.59,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
