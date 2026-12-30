@@ -1,194 +1,219 @@
 {
- "generated_at": "2026-12-30T15:55:02+00:00",
+ "generated_at": "2026-12-30T15:55:10+00:00",
  "posts": [
   {
-   "headline": "Logement : Sébastien Lecornu veut sa loi avant la fin de l'hiver",
-   "chapo": "Dans une tribune publiée mardi 29 décembre, le Premier ministre regrette que le logement n'ait pas été au centre de l'accord sur le budget. Il demande un vote rapide du projet de loi et veut que les candidats à la présidentielle s'en emparent.",
+   "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
+   "chapo": "Les deux sites étaient toujours inaccessibles mercredi 30 décembre. Le pirate dit avoir volé des données, ce que l'Assemblée n'a pas confirmé. Une enquête est ouverte et Sébastien Lecornu promet d'aller plus vite pour protéger l'État.",
    "points": [
     {
-     "text": "Sébastien Lecornu écrit que le logement « aurait dû être au cœur du compromis budgétaire et politique ». Sa tribune est parue dans Ouest-France et plusieurs quotidiens régionaux.",
+     "text": "Dans la nuit du 29 au 30 décembre, la page d'accueil des deux sites a été remplacée par un écran noir signé du pirate. On appelle cela un « défaçage ». Les documents des députés n'étaient plus consultables mercredi matin.",
      "sources": [
-      "9b2c192cb3d3",
-      "202b4661375f"
+      "60b4e4d8df09",
+      "040cb76c1a2a",
+      "c307118fe25f"
      ]
     },
     {
-     "text": "Il veut que la loi soit promulguée, la dernière étape après le vote, avant la fin de l'hiver. Il souhaite aussi que la crise du logement soit au centre de la campagne.",
+     "text": "Le pirate se fait appeler 0xRuby. Selon FrenchBreaches, un site qui suit les fuites de données, c'est aussi lui qui a visé le cadastre, géré par les impôts, dans la nuit du 23 au 24 décembre.",
      "sources": [
-      "202b4661375f",
-      "ab4b0ced11de"
+      "5d2a48cd03a3",
+      "040cb76c1a2a"
      ]
     },
     {
-     "text": "Les députés ont voté le texte le 16 décembre : 239 voix pour, 54 contre et 122 abstentions. Il arrive au Sénat à partir du 13 janvier. Députés et sénateurs n'avaient pas réussi à se mettre d'accord début décembre.",
+     "text": "Il dit vendre 35 millions d'enregistrements pris dans les bases du Parlement. Des données personnelles de députés pourraient en faire partie.",
      "sources": [
-      "713f417abb37",
-      "cd7f35e6798c",
-      "4a23be7aca4f"
+      "ab68a1dd08e6",
+      "d491656efb79"
      ]
     },
     {
-     "text": "L'objectif est de construire 400 000 logements par an. Le texte crée un statut pour les particuliers qui louent un bien. Il prévoit aussi 5 milliards d'euros pour rénover des quartiers.",
+     "text": "Ce vol n'est pas prouvé. L'Assemblée n'a pas confirmé de fuite, selon LCP.",
      "sources": [
-      "713f417abb37"
+      "659f0d3cdf44"
      ]
     },
     {
-     "text": "Il assouplit une règle sur les logements qui consomment le plus d'énergie, classés G et F. Ils pourraient encore être loués si le propriétaire s'engage à faire des travaux, sous 3 ans pour une maison et 5 ans en copropriété.",
+     "text": "Le parquet de Paris a ouvert une enquête.",
      "sources": [
-      "713f417abb37"
+      "b8ff281b7044",
+      "60b4e4d8df09"
      ]
     },
     {
-     "text": "Le budget 2027 change aussi l'APL, l'aide au logement. Environ 80 000 étudiants de plus de 20 ans, issus de familles aisées, pourraient la perdre. Leurs parents devront choisir entre cette aide et un avantage fiscal.",
+     "text": "Sébastien Lecornu parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent ». Dès janvier, il fixera des priorités à chaque ministre. La sécurité passera avant la création de nouveaux services en ligne.",
      "sources": [
-      "73fb7495ca4c"
+      "55999d8a0884",
+      "3f958015924b"
      ]
     },
     {
-     "text": "À gauche, L'Humanité critique une autre décision : le ministre du Logement plafonne à 100 % la hausse des amendes pour les communes qui manquent de logements sociaux. La loi permet d'aller jusqu'à 400 %.",
+     "text": "Le Premier ministre prévient aussi les Français : l'État coupera certains services dès qu'une attaque est repérée. Il demande d'accepter ces « interruptions temporaires ».",
      "sources": [
-      "a11814715f6c"
+      "d95d6db078c7",
+      "aa63a3c2c38b"
      ]
     },
     {
-     "text": "L'Opinion, journal libéral, vise plutôt le budget. Selon lui, la réforme de la location meublée va aggraver la crise.",
+     "text": "Une loi sur la cybersécurité a été promulguée le 23 décembre. Elle concerne 18 000 organismes et entreprises. Il manque encore des textes pour l'appliquer : ils sont attendus dans les prochaines semaines.",
      "sources": [
-      "de29f97d6470"
+      "24fb31ae032d"
      ]
     },
     {
-     "text": "Acheter est devenu très difficile, rappelle Le Monde : les taux d'intérêt et le coût de la construction pèsent, et des aides fiscales ont disparu.",
+     "text": "Ce qu'on ne sait pas encore : si des données ont vraiment été volées, qui se cache derrière ce pseudonyme et quand les sites reviendront.",
      "sources": [
-      "6946b7a9dfbe"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si le texte sera voté à temps, à quelques semaines de la présidentielle.",
-     "sources": [
-      "202b4661375f"
+      "659f0d3cdf44",
+      "b8ff281b7044"
      ]
     }
    ],
    "coverage": {
-    "articles": 10,
-    "outlets": 7
+    "articles": 13,
+    "outlets": 11
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
-    "source": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
-    "focus_y": 0.3,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
+    "source": "Cloudwatt (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+    "focus_y": 0.5,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
      "nom": "",
-     "auteur": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
-     "date": "2026-07-06",
-     "focus_y": 0.3
+     "auteur": "Cloudwatt",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+     "date": "2013-01-08",
+     "focus_y": 0.5
     }
    ],
-   "id": 447,
+   "id": 444,
    "section": "institutions",
-   "reviewed_at": "2026-12-30T15:54:56+00:00",
+   "reviewed_at": "2026-12-30T15:55:04+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 35.0,
    "sources": [
     {
-     "id": "202b4661375f",
-     "name": "Capital",
+     "id": "040cb76c1a2a",
+     "name": "Europe 1",
      "kind": "media",
-     "title": "Loi logement : Sébastien Lecornu veut une promulgation avant la fin de l'hiver",
-     "url": "https://www.capital.fr/immobilier/loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver-1532953",
-     "published_at": "2026-12-29T19:00:00+00:00",
-     "snippet": "Dans une tribune publiée ce mardi 29 décembre par plusieurs quotidiens régionaux, le Premier ministre exhorte à l'adoption rapide du projet de loi de relance du logement. Regrettant que la crise du logement n'ait pas été «au cœur du compromis budgétaire et politique» du budget 2027, Sébastien Lecornu plaide pour que l'élection présidentielle lui accorde toute sa place."
+     "title": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
+     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T06:49:00+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque. Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l'AFP. Le site affiche désormais une page noire et le message \"Defaced by 0xRuby\" (\"défiguré par 0xRuby) ainsi qu'un dessin d'un personnage aux cheveux roses et plusieurs liens. Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l'attaque, il s'agirait du même pirate qui a visé la Direction générale des Finances publique"
     },
     {
-     "id": "4a23be7aca4f",
-     "name": "LCP",
+     "id": "24fb31ae032d",
+     "name": "ici (France Bleu)",
      "kind": "media",
-     "title": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi?",
-     "url": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
-     "published_at": "2026-12-03T11:51:36+00:00",
-     "snippet": ""
+     "title": "Cyberattaque : le site de l'Assemblée nationale piraté, Sébastien Lecornu veut \"accélérer\" la sécurisation des systèmes",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-30T11:31:03+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été victime d'une cyberattaque dans la nuit de mardi à mercredi et n'est plus accessible ce mercredi matin. Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l’État\"."
     },
     {
-     "id": "6946b7a9dfbe",
+     "id": "3f958015924b",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+     "published_at": "2026-12-30T11:25:07+00:00",
+     "snippet": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doit désormais passer avant le développement de nouvelles fonctionnalités."
+    },
+    {
+     "id": "55999d8a0884",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
+     "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T13:04:00+00:00",
+     "snippet": "Face à \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", le Premier ministre Sébastien Lecornu a promis d'«accélérer» la sécurisation des systèmes informatiques de l’État. Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l’État. «Nous allons encore accélérer», a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait «à chaque ministre ses priorité"
+    },
+    {
+     "id": "5d2a48cd03a3",
      "name": "Le Monde",
      "kind": "media",
-     "title": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
-     "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html",
-     "published_at": "2026-12-30T04:00:02+00:00",
-     "snippet": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France."
+     "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+     "published_at": "2026-12-30T07:30:02+00:00",
+     "snippet": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
     },
     {
-     "id": "713f417abb37",
+     "id": "60b4e4d8df09",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-30T11:52:33+00:00",
+     "snippet": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker."
+    },
+    {
+     "id": "659f0d3cdf44",
      "name": "LCP",
      "kind": "media",
-     "title": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
-     "url": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
-     "published_at": "2026-12-17T15:34:51+00:00",
-     "snippet": ""
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
+     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+     "published_at": "2026-12-30T14:42:46+00:00",
+     "snippet": "Par Ivan Valerio , le Mercredi 30 décembre 2026 à 07:00 Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre. L’Assemblée nationale victime d’une cyberattaque. Dans la nuit du 29 au 30 décembre, le site Internet de l’institution a fait l’objet d’un piratage. Plus précisément, il s'agit d'un \"défaçage\", sa page d'accueil avait été remplacée par un écran noir comportant une signature de l'action. Depuis envi"
     },
     {
-     "id": "73fb7495ca4c",
-     "name": "LCP",
+     "id": "aa63a3c2c38b",
+     "name": "Capital",
      "kind": "media",
-     "title": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
-     "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433",
-     "published_at": "2026-12-29T20:53:51+00:00",
-     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 18:41 Selon une estimation du gouvernement, environ 80 000 étudiants pourraient perdre leur aide personnalisée au logement (APL) et les parents de 70 000 autres renoncer à l'avantage fiscal apporté par un étudiant à charge, le budget 2027 imposant aux familles les plus aisées de choisir entre les deux. C'est une mesure qui était prévue dès la présentation du projet de loi de finances pour 2027 : le recentrage des aides personnalisées au logement (APL). Les étudiants de plus de 20 ans issus des foyers fiscaux les plus aisés devront choisir, dès "
+     "title": "Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu",
+     "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964",
+     "published_at": "2026-12-30T12:22:48+00:00",
+     "snippet": "Le Premier ministre a pris la parole ce mercredi 30 décembre sur la série de piratages qui touche l'État. Il assume de couper des services en ligne dès qu'une attaque est détectée et annonce plusieurs mesures, dont des priorités fixées à chaque ministre en janvier."
     },
     {
-     "id": "9b2c192cb3d3",
-     "name": "Midi Libre",
+     "id": "ab68a1dd08e6",
+     "name": "France Inter",
      "kind": "media",
-     "title": "TRIBUNE Sébastien Lecornu : \"Le logement aurait dû être au cœur du compromis budgétaire et politique\"",
-     "url": "https://www.midilibre.fr/2026/12/29/tribune-sebastien-lecornu-le-logement-aurait-du-etre-au-coeur-du-compromis-budgetaire-et-politique-13724261.php",
-     "published_at": "2026-12-29T17:32:20+00:00",
-     "snippet": "Dans cette tribune transmise à Midi Libre, le Premier ministre Sébastien Lecornu regrette l’absence de compromis politique sur la crise du logement lors des débats budgétaires, détaille les mesures engagées par son..."
+     "title": "Cyberattaque du site de l'Assemblée nationale : qui est 0xRuby, le hacker qui revendique le vol de milliers de données ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-portrait-de-ox-ruby-l-auteur-du-piratage-du-site-de-l-assemblee-nationale-5989176",
+     "published_at": "2026-12-30T12:03:00+00:00",
+     "snippet": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par Ox Ruby. Selon Frenchbreaches, le pirate a proposé à la vente des bases de données issues des deux sites : 35 millions d'enregistrements issus des bases parlementaires."
     },
     {
-     "id": "a11814715f6c",
-     "name": "L'Humanité",
+     "id": "b8ff281b7044",
+     "name": "Ouest-France",
      "kind": "media",
-     "title": "Logement social : le cadeau de Noël du gouvernement aux maires hors-la-loi",
-     "url": "https://www.humanite.fr/societe/acces-au-logement/logement-social-le-cadeau-de-noel-de-vincent-jeanbrun-aux-maires-hors-la-loi",
-     "published_at": "2026-12-26T14:00:00+00:00",
-     "snippet": "Le ministre du Logement, Vincent Jeanbrun, a décidé de plafonner à 100 % les majorations de pénalités infligées aux communes récalcitrantes, contre un maximum de 400 % autorisé par la loi SRU. Une nouvelle offensive contre le logement social qui profitera notamment aux municipalités les plus réfractaires à la mixité sociale."
+     "title": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs, une enquête ouverte",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "published_at": "2026-12-30T11:54:04+00:00",
+     "snippet": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d’enregistrements du cadastre français. Le parquet de Paris a ouvert une enquête."
     },
     {
-     "id": "ab4b0ced11de",
-     "name": "BFMTV",
+     "id": "c307118fe25f",
+     "name": "La Dépêche du Midi",
      "kind": "media",
-     "title": "Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
-     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html",
-     "published_at": "2026-12-29T21:25:31+00:00",
-     "snippet": "Dans une tribune publiée par Ouest-France ce mardi 29 décembre, le Premier ministre affirme sa volonté de voir le projet de loi sur le logement aboutir. Il appelle en outre à ce que la crise du logement soit au cœur de la campagne présidentielle."
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
+     "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
+     "published_at": "2026-12-30T06:52:21+00:00",
+     "snippet": "Le site du Palais-Bourbon était inaccessible ce mercredi 30 décembre au matin. L’auteur présumé de l’attaque pourrait également être impliqué dans une récente fuite de données cadastrales."
     },
     {
-     "id": "cd7f35e6798c",
-     "name": "LCP",
+     "id": "d491656efb79",
+     "name": "Libération",
      "kind": "media",
-     "title": "Sébastien Lecornu souhaite que le sujet du logement soit au cœur de la campagne présidentielle",
-     "url": "https://lcp.fr/actualites/sebastien-lecornu-souhaite-que-le-sujet-du-logement-soit-au-coeur-de-la-campagne",
-     "published_at": "2026-12-30T12:04:45+00:00",
-     "snippet": "Par Anne-Charlotte Dusseaulx , le Mercredi 30 décembre 2026 à 09:57 Le Premier ministre, Sébastien Lecornu, souligne, dans une tribune publiée mardi dans Ouest-France , sa volonté de voir aboutir le projet de loi sur le logement avant la fin de la mandature. A ses yeux, le sujet doit aussi occuper une place centrale dans la campagne présidentielle. Dans une tribune publiée mardi 29 décembre dans Ouest-France , Sébastien Lecornu confie un \"regret\", \"tout particulier\", concernant la discussion budgétaire de la fin 2026. \"Le logement aurait dû être au cœur du compromis budgétaire et politique, [."
+     "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
+     "published_at": "2026-12-30T09:25:39+00:00",
+     "snippet": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
     },
     {
-     "id": "de29f97d6470",
-     "name": "L'Opinion",
+     "id": "d95d6db078c7",
+     "name": "Libération",
      "kind": "media",
-     "title": "Budget 2027 : comment la réforme de la location meublée va aggraver la crise du logement",
-     "url": "https://www.lopinion.fr/economie/budget-2027-comment-la-reforme-de-la-location-meublee-va-aggraver-la-crise-du-logement",
-     "published_at": "2026-12-22T15:30:00+00:00",
-     "snippet": ""
+     "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
+     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
+     "published_at": "2026-12-30T11:55:33+00:00",
+     "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
     }
    ]
   },
@@ -284,7 +309,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 36.0,
+   "score": 35.99,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -577,6 +602,197 @@
      "title": "La baisse de la natalité commence à ralentir en France",
      "url": "https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215",
      "published_at": "2026-12-15T17:58:20+00:00",
+     "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Logement : Sébastien Lecornu veut sa loi avant la fin de l'hiver",
+   "chapo": "Dans une tribune publiée mardi 29 décembre, le Premier ministre regrette que le logement n'ait pas été au centre de l'accord sur le budget. Il demande un vote rapide du projet de loi et veut que les candidats à la présidentielle s'en emparent.",
+   "points": [
+    {
+     "text": "Sébastien Lecornu écrit que le logement « aurait dû être au cœur du compromis budgétaire et politique ». Sa tribune est parue dans Ouest-France et plusieurs quotidiens régionaux.",
+     "sources": [
+      "9b2c192cb3d3",
+      "202b4661375f"
+     ]
+    },
+    {
+     "text": "Il veut que la loi soit promulguée, la dernière étape après le vote, avant la fin de l'hiver. Il souhaite aussi que la crise du logement soit au centre de la campagne.",
+     "sources": [
+      "202b4661375f",
+      "ab4b0ced11de"
+     ]
+    },
+    {
+     "text": "Les députés ont voté le texte le 16 décembre : 239 voix pour, 54 contre et 122 abstentions. Il arrive au Sénat à partir du 13 janvier. Députés et sénateurs n'avaient pas réussi à se mettre d'accord début décembre.",
+     "sources": [
+      "713f417abb37",
+      "cd7f35e6798c",
+      "4a23be7aca4f"
+     ]
+    },
+    {
+     "text": "L'objectif est de construire 400 000 logements par an. Le texte crée un statut pour les particuliers qui louent un bien. Il prévoit aussi 5 milliards d'euros pour rénover des quartiers.",
+     "sources": [
+      "713f417abb37"
+     ]
+    },
+    {
+     "text": "Il assouplit une règle sur les logements qui consomment le plus d'énergie, classés G et F. Ils pourraient encore être loués si le propriétaire s'engage à faire des travaux, sous 3 ans pour une maison et 5 ans en copropriété.",
+     "sources": [
+      "713f417abb37"
+     ]
+    },
+    {
+     "text": "Le budget 2027 change aussi l'APL, l'aide au logement. Environ 80 000 étudiants de plus de 20 ans, issus de familles aisées, pourraient la perdre. Leurs parents devront choisir entre cette aide et un avantage fiscal.",
+     "sources": [
+      "73fb7495ca4c"
+     ]
+    },
+    {
+     "text": "À gauche, L'Humanité critique une autre décision : le ministre du Logement plafonne à 100 % la hausse des amendes pour les communes qui manquent de logements sociaux. La loi permet d'aller jusqu'à 400 %.",
+     "sources": [
+      "a11814715f6c"
+     ]
+    },
+    {
+     "text": "L'Opinion, journal libéral, vise plutôt le budget. Selon lui, la réforme de la location meublée va aggraver la crise.",
+     "sources": [
+      "de29f97d6470"
+     ]
+    },
+    {
+     "text": "Acheter est devenu très difficile, rappelle Le Monde : les taux d'intérêt et le coût de la construction pèsent, et des aides fiscales ont disparu.",
+     "sources": [
+      "6946b7a9dfbe"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le texte sera voté à temps, à quelques semaines de la présidentielle.",
+     "sources": [
+      "202b4661375f"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
+    "source": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
+     "nom": "",
+     "auteur": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
+     "date": "2026-07-06",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 447,
+   "section": "institutions",
+   "reviewed_at": "2026-12-30T15:54:56+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "202b4661375f",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Loi logement : Sébastien Lecornu veut une promulgation avant la fin de l'hiver",
+     "url": "https://www.capital.fr/immobilier/loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver-1532953",
+     "published_at": "2026-12-29T19:00:00+00:00",
+     "snippet": "Dans une tribune publiée ce mardi 29 décembre par plusieurs quotidiens régionaux, le Premier ministre exhorte à l'adoption rapide du projet de loi de relance du logement. Regrettant que la crise du logement n'ait pas été «au cœur du compromis budgétaire et politique» du budget 2027, Sébastien Lecornu plaide pour que l'élection présidentielle lui accorde toute sa place."
+    },
+    {
+     "id": "4a23be7aca4f",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi?",
+     "url": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
+     "published_at": "2026-12-03T11:51:36+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "6946b7a9dfbe",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html",
+     "published_at": "2026-12-30T04:00:02+00:00",
+     "snippet": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France."
+    },
+    {
+     "id": "713f417abb37",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
+     "url": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
+     "published_at": "2026-12-17T15:34:51+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "73fb7495ca4c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
+     "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433",
+     "published_at": "2026-12-29T20:53:51+00:00",
+     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 18:41 Selon une estimation du gouvernement, environ 80 000 étudiants pourraient perdre leur aide personnalisée au logement (APL) et les parents de 70 000 autres renoncer à l'avantage fiscal apporté par un étudiant à charge, le budget 2027 imposant aux familles les plus aisées de choisir entre les deux. C'est une mesure qui était prévue dès la présentation du projet de loi de finances pour 2027 : le recentrage des aides personnalisées au logement (APL). Les étudiants de plus de 20 ans issus des foyers fiscaux les plus aisés devront choisir, dès "
+    },
+    {
+     "id": "9b2c192cb3d3",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "TRIBUNE Sébastien Lecornu : \"Le logement aurait dû être au cœur du compromis budgétaire et politique\"",
+     "url": "https://www.midilibre.fr/2026/12/29/tribune-sebastien-lecornu-le-logement-aurait-du-etre-au-coeur-du-compromis-budgetaire-et-politique-13724261.php",
+     "published_at": "2026-12-29T17:32:20+00:00",
+     "snippet": "Dans cette tribune transmise à Midi Libre, le Premier ministre Sébastien Lecornu regrette l’absence de compromis politique sur la crise du logement lors des débats budgétaires, détaille les mesures engagées par son..."
+    },
+    {
+     "id": "a11814715f6c",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Logement social : le cadeau de Noël du gouvernement aux maires hors-la-loi",
+     "url": "https://www.humanite.fr/societe/acces-au-logement/logement-social-le-cadeau-de-noel-de-vincent-jeanbrun-aux-maires-hors-la-loi",
+     "published_at": "2026-12-26T14:00:00+00:00",
+     "snippet": "Le ministre du Logement, Vincent Jeanbrun, a décidé de plafonner à 100 % les majorations de pénalités infligées aux communes récalcitrantes, contre un maximum de 400 % autorisé par la loi SRU. Une nouvelle offensive contre le logement social qui profitera notamment aux municipalités les plus réfractaires à la mixité sociale."
+    },
+    {
+     "id": "ab4b0ced11de",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
+     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html",
+     "published_at": "2026-12-29T21:25:31+00:00",
+     "snippet": "Dans une tribune publiée par Ouest-France ce mardi 29 décembre, le Premier ministre affirme sa volonté de voir le projet de loi sur le logement aboutir. Il appelle en outre à ce que la crise du logement soit au cœur de la campagne présidentielle."
+    },
+    {
+     "id": "cd7f35e6798c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Sébastien Lecornu souhaite que le sujet du logement soit au cœur de la campagne présidentielle",
+     "url": "https://lcp.fr/actualites/sebastien-lecornu-souhaite-que-le-sujet-du-logement-soit-au-coeur-de-la-campagne",
+     "published_at": "2026-12-30T12:04:45+00:00",
+     "snippet": "Par Anne-Charlotte Dusseaulx , le Mercredi 30 décembre 2026 à 09:57 Le Premier ministre, Sébastien Lecornu, souligne, dans une tribune publiée mardi dans Ouest-France , sa volonté de voir aboutir le projet de loi sur le logement avant la fin de la mandature. A ses yeux, le sujet doit aussi occuper une place centrale dans la campagne présidentielle. Dans une tribune publiée mardi 29 décembre dans Ouest-France , Sébastien Lecornu confie un \"regret\", \"tout particulier\", concernant la discussion budgétaire de la fin 2026. \"Le logement aurait dû être au cœur du compromis budgétaire et politique, [."
+    },
+    {
+     "id": "de29f97d6470",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Budget 2027 : comment la réforme de la location meublée va aggraver la crise du logement",
+     "url": "https://www.lopinion.fr/economie/budget-2027-comment-la-reforme-de-la-location-meublee-va-aggraver-la-crise-du-logement",
+     "published_at": "2026-12-22T15:30:00+00:00",
      "snippet": ""
     }
    ]
@@ -1533,7 +1749,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.64,
+   "score": 8.63,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -1715,7 +1931,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.97,
+   "score": 7.96,
    "sources": [
     {
      "id": "073a7da29117",
@@ -3395,7 +3611,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.62,
+   "score": 3.61,
    "sources": [
     {
      "id": "424b7a0be59b",
