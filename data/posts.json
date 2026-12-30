@@ -1,6 +1,178 @@
 {
- "generated_at": "2026-12-29T17:05:23+00:00",
+ "generated_at": "2026-12-30T09:02:08+00:00",
  "posts": [
+  {
+   "headline": "500 signatures pour être candidat : Glucksmann et Retailleau en annoncent 1 000, d'autres en cherchent encore",
+   "chapo": "L'équipe de Raphaël Glucksmann a annoncé mardi 29 décembre avoir 1 000 promesses de parrainage. Il faut 500 signatures d'élus pour se présenter à la présidentielle, à réunir avant le 5 mars. Où en sont les autres ?",
+   "points": [
+    {
+     "text": "Le candidat du Parti socialiste et de Place publique annonce le double du minimum. Son camp attend toujours de savoir si François Hollande sera lui aussi candidat.",
+     "sources": [
+      "d75b98adb89c",
+      "d3a88c923fa5"
+     ]
+    },
+    {
+     "text": "Bruno Retailleau, candidat LR, en compte aussi plus de 1 000, selon son entourage. David Lisnard en avait déjà 500 en septembre. Marine Le Pen en comptait un peu plus de 400 il y a quelques semaines.",
+     "sources": [
+      "b24cbd40c1b7"
+     ]
+    },
+    {
+     "text": "D'autres ne donnent pas de chiffre : Édouard Philippe, Gabriel Attal et Jean-Luc Mélenchon. L'équipe d'Édouard Philippe assure ne pas être inquiète, car son parti compte beaucoup d'élus.",
+     "sources": [
+      "b24cbd40c1b7"
+     ]
+    },
+    {
+     "text": "Pour certains, c'est plus difficile. Éric Zemmour n'aurait que 350 promesses, selon Le JDD. Natacha Polony en revendiquait 324 le 20 décembre.",
+     "sources": [
+      "5ef02d05d626",
+      "2f70600a02e8"
+     ]
+    },
+    {
+     "text": "Les maires, les parlementaires et les élus des départements et des régions peuvent parrainer. Les 500 signatures doivent venir d'au moins 30 départements. Le but est d'éviter les candidatures fantaisistes.",
+     "sources": [
+      "ccdcfc2f14f5",
+      "2f70600a02e8"
+     ]
+    },
+    {
+     "text": "La date limite est fixée au 5 mars. Elle a été avancée d'une semaine, comme l'élection.",
+     "sources": [
+      "4aa7c8da465e",
+      "9b4898e6e00e"
+     ]
+    },
+    {
+     "text": "Beaucoup de maires ne veulent pas choisir. Selon une étude de l'Association des maires de France et de Sciences Po, 48,3 % refuseraient de parrainer un candidat et 27,6 % accepteraient. Un maire de Dordogne dénonce un « harcèlement » : des candidats l'ont appelé une vingtaine de fois.",
+     "sources": [
+      "2f70600a02e8",
+      "dd0faa9b8927"
+     ]
+    },
+    {
+     "text": "Une promesse n'est pas encore une signature. Les chiffres viennent des équipes de campagne et ne sont pas vérifiés. En 2022, Christiane Taubira avait dû abandonner, faute de parrainages suffisants.",
+     "sources": [
+      "b24cbd40c1b7",
+      "2f70600a02e8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
+    "source": "Port!mimi!able (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
+     "nom": "",
+     "auteur": "Port!mimi!able",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
+     "date": "2026-09-06",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 441,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-29T14:43:24+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 14.18,
+   "sources": [
+    {
+     "id": "2f70600a02e8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+     "published_at": "2026-12-21T18:18:58+00:00",
+     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
+    },
+    {
+     "id": "4aa7c8da465e",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-29T09:47:32+00:00",
+     "snippet": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027."
+    },
+    {
+     "id": "5ef02d05d626",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+     "published_at": "2026-12-20T07:45:05+00:00",
+     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
+    },
+    {
+     "id": "9b4898e6e00e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
+     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
+     "published_at": "2026-12-23T15:20:00+00:00",
+     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
+    },
+    {
+     "id": "b24cbd40c1b7",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Présidentielle 2027 : dans la course aux parrainages, Raphaël Glucksmann annonce dépasser les 1000 promesses d'élus",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-cours-aux-parrainages-2224110",
+     "published_at": "2026-12-29T13:25:00+00:00",
+     "snippet": "La campagne présidentielle bat son plein et c'est la course aux parrainages pour tous les candidats. Le candidat du Parti socialiste et de Place publique, Raphaël Glucksmann, a déjà \"enregistré 1 000 intentions de parrainage\", soit le double du minimum requis pour pouvoir se présenter."
+    },
+    {
+     "id": "ccdcfc2f14f5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
+     "published_at": "2026-12-23T11:42:17+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d3a88c923fa5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228",
+     "published_at": "2026-12-28T17:26:29+00:00",
+     "snippet": "RÉCIT - En attendant la décision de l’ancien chef de l’État sur son propre avenir présidentiel, le candidat investi par les socialistes résiste dans les sondages, mais reste encore loin d’une qualification au second tour."
+    },
+    {
+     "id": "d75b98adb89c",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+     "published_at": "2026-12-29T01:10:49+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "dd0faa9b8927",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
+     "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-29T14:11:20+00:00",
+     "snippet": "Sollicité de toutes parts, le maire de la petite commune de Rouffignac-de-Sigoulès (Dordogne), Alain Castang, a annoncé lundi à l’antenne d’Ici Périgord qu’il ne donnera son parrainage à aucun candidat en vue de la présidentielle"
+    }
+   ]
+  },
   {
    "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
    "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
@@ -83,7 +255,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 27.25,
+   "score": 16.99,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -174,178 +346,6 @@
      "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
      "published_at": "2026-12-23T13:01:49+00:00",
      "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
-    }
-   ]
-  },
-  {
-   "headline": "500 signatures pour être candidat : Glucksmann et Retailleau en annoncent 1 000, d'autres en cherchent encore",
-   "chapo": "L'équipe de Raphaël Glucksmann a annoncé mardi 29 décembre avoir 1 000 promesses de parrainage. Il faut 500 signatures d'élus pour se présenter à la présidentielle, à réunir avant le 5 mars. Où en sont les autres ?",
-   "points": [
-    {
-     "text": "Le candidat du Parti socialiste et de Place publique annonce le double du minimum. Son camp attend toujours de savoir si François Hollande sera lui aussi candidat.",
-     "sources": [
-      "d75b98adb89c",
-      "d3a88c923fa5"
-     ]
-    },
-    {
-     "text": "Bruno Retailleau, candidat LR, en compte aussi plus de 1 000, selon son entourage. David Lisnard en avait déjà 500 en septembre. Marine Le Pen en comptait un peu plus de 400 il y a quelques semaines.",
-     "sources": [
-      "b24cbd40c1b7"
-     ]
-    },
-    {
-     "text": "D'autres ne donnent pas de chiffre : Édouard Philippe, Gabriel Attal et Jean-Luc Mélenchon. L'équipe d'Édouard Philippe assure ne pas être inquiète, car son parti compte beaucoup d'élus.",
-     "sources": [
-      "b24cbd40c1b7"
-     ]
-    },
-    {
-     "text": "Pour certains, c'est plus difficile. Éric Zemmour n'aurait que 350 promesses, selon Le JDD. Natacha Polony en revendiquait 324 le 20 décembre.",
-     "sources": [
-      "5ef02d05d626",
-      "2f70600a02e8"
-     ]
-    },
-    {
-     "text": "Les maires, les parlementaires et les élus des départements et des régions peuvent parrainer. Les 500 signatures doivent venir d'au moins 30 départements. Le but est d'éviter les candidatures fantaisistes.",
-     "sources": [
-      "ccdcfc2f14f5",
-      "2f70600a02e8"
-     ]
-    },
-    {
-     "text": "La date limite est fixée au 5 mars. Elle a été avancée d'une semaine, comme l'élection.",
-     "sources": [
-      "4aa7c8da465e",
-      "9b4898e6e00e"
-     ]
-    },
-    {
-     "text": "Beaucoup de maires ne veulent pas choisir. Selon une étude de l'Association des maires de France et de Sciences Po, 48,3 % refuseraient de parrainer un candidat et 27,6 % accepteraient. Un maire de Dordogne dénonce un « harcèlement » : des candidats l'ont appelé une vingtaine de fois.",
-     "sources": [
-      "2f70600a02e8",
-      "dd0faa9b8927"
-     ]
-    },
-    {
-     "text": "Une promesse n'est pas encore une signature. Les chiffres viennent des équipes de campagne et ne sont pas vérifiés. En 2022, Christiane Taubira avait dû abandonner, faute de parrainages suffisants.",
-     "sources": [
-      "b24cbd40c1b7",
-      "2f70600a02e8"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 9,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
-    "source": "Port!mimi!able (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
-     "nom": "",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 441,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-29T14:43:24+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 22.76,
-   "sources": [
-    {
-     "id": "2f70600a02e8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
-     "published_at": "2026-12-21T18:18:58+00:00",
-     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
-    },
-    {
-     "id": "4aa7c8da465e",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-29T09:47:32+00:00",
-     "snippet": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027."
-    },
-    {
-     "id": "5ef02d05d626",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
-     "published_at": "2026-12-20T07:45:05+00:00",
-     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
-    },
-    {
-     "id": "9b4898e6e00e",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
-     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
-     "published_at": "2026-12-23T15:20:00+00:00",
-     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
-    },
-    {
-     "id": "b24cbd40c1b7",
-     "name": "France Inter",
-     "kind": "media",
-     "title": "Présidentielle 2027 : dans la course aux parrainages, Raphaël Glucksmann annonce dépasser les 1000 promesses d'élus",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-cours-aux-parrainages-2224110",
-     "published_at": "2026-12-29T13:25:00+00:00",
-     "snippet": "La campagne présidentielle bat son plein et c'est la course aux parrainages pour tous les candidats. Le candidat du Parti socialiste et de Place publique, Raphaël Glucksmann, a déjà \"enregistré 1 000 intentions de parrainage\", soit le double du minimum requis pour pouvoir se présenter."
-    },
-    {
-     "id": "ccdcfc2f14f5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
-     "published_at": "2026-12-23T11:42:17+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d3a88c923fa5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228",
-     "published_at": "2026-12-28T17:26:29+00:00",
-     "snippet": "RÉCIT - En attendant la décision de l’ancien chef de l’État sur son propre avenir présidentiel, le candidat investi par les socialistes résiste dans les sondages, mais reste encore loin d’une qualification au second tour."
-    },
-    {
-     "id": "d75b98adb89c",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
-     "published_at": "2026-12-29T01:10:49+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "dd0faa9b8927",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
-     "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-29T14:11:20+00:00",
-     "snippet": "Sollicité de toutes parts, le maire de la petite commune de Rouffignac-de-Sigoulès (Dordogne), Alain Castang, a annoncé lundi à l’antenne d’Ici Périgord qu’il ne donnera son parrainage à aucun candidat en vue de la présidentielle"
     }
    ]
   },
@@ -441,7 +441,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.75,
+   "score": 14.18,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -614,7 +614,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.02,
+   "score": 12.48,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -781,7 +781,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.25,
+   "score": 10.76,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -953,7 +953,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.62,
+   "score": 9.54,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -1135,7 +1135,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.64,
+   "score": 8.8,
    "sources": [
     {
      "id": "073a7da29117",
@@ -1305,7 +1305,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.18,
+   "score": 7.7,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -1458,7 +1458,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.83,
+   "score": 4.41,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -1583,7 +1583,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.82,
+   "score": 4.4,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -1710,7 +1710,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.86,
+   "score": 5.63,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -1867,7 +1867,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.22,
+   "score": 5.11,
    "sources": [
     {
      "id": "3438404275a9",
@@ -2016,7 +2016,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.88,
+   "score": 4.83,
    "sources": [
     {
      "id": "0c997f987037",
@@ -2152,7 +2152,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.25,
+   "score": 4.31,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -2293,7 +2293,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.94,
+   "score": 2.41,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -2465,7 +2465,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.7,
+   "score": 6.61,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -2653,7 +2653,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.96,
+   "score": 5.11,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -2815,7 +2815,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.47,
+   "score": 3.84,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -2975,7 +2975,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.47,
+   "score": 3.84,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -3117,7 +3117,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.98,
+   "score": 2.56,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -3256,7 +3256,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.7,
+   "score": 5.9,
    "sources": [
     {
      "id": "064cd1906760",
@@ -3468,7 +3468,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.48,
+   "score": 4.83,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -3648,7 +3648,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.87,
+   "score": 4.29,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -3816,7 +3816,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.04,
+   "score": 2.68,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -3931,7 +3931,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.44,
+   "score": 2.15,
    "sources": [
     {
      "id": "196bef4097c8",
