@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-30T15:55:10+00:00",
+ "generated_at": "2026-12-30T15:57:34+00:00",
  "posts": [
   {
    "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
@@ -96,7 +96,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 35.0,
+   "score": 34.94,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -309,7 +309,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 35.99,
+   "score": 35.93,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -440,6 +440,218 @@
    ]
   },
   {
+   "headline": "Lisnard et Knafo : un soutien du candidat refuse le rapprochement à cause de l'AfD",
+   "chapo": "David Lisnard dit du bien de Sarah Knafo, l'eurodéputée du parti d'Éric Zemmour. Mais Guillaume Kasbarian, qui soutient le maire de Cannes, a fixé une « ligne rouge », rapporte BFMTV en cette fin décembre. Où en est-on ?",
+   "points": [
+    {
+     "text": "Guillaume Kasbarian, ancien ministre, reconnaît des idées économiques communes avec Sarah Knafo. Mais il refuse un rapprochement, à cause de son alliance avec l'AfD au Parlement européen. L'AfD est un parti allemand d'extrême droite.",
+     "sources": [
+      "c1a4e929dc3f",
+      "b7174869353d"
+     ]
+    },
+    {
+     "text": "Sarah Knafo a répondu sur les réseaux sociaux : « Les lignes rouges, je les réserve à Mélenchon et à la gauche ».",
+     "sources": [
+      "cc4dafda6ae9"
+     ]
+    },
+    {
+     "text": "Le 16 décembre, dans Valeurs actuelles, David Lisnard a jugé Sarah Knafo « idéologiquement plus proche » de sa ligne libérale que des idées d'Éric Zemmour, qu'il trouve étatistes. Un libéral veut moins d'État dans l'économie.",
+     "sources": [
+      "eadce085dbed"
+     ]
+    },
+    {
+     "text": "Selon Nice-Matin, il veut « additionner pour gagner », du RN à la gauche, et tend la main à Sarah Knafo.",
+     "sources": [
+      "6080b83478a4"
+     ]
+    },
+    {
+     "text": "Sarah Knafo est favorable à « l'union des droites », y compris avec le RN et David Lisnard. Elle reste pour l'instant fidèle à Éric Zemmour, lui aussi candidat.",
+     "sources": [
+      "78481a3998bc",
+      "80a8f26a1e7b"
+     ]
+    },
+    {
+     "text": "Marine Le Pen, elle, pense qu'Éric Zemmour et Sarah Knafo finiront par rejoindre David Lisnard.",
+     "sources": [
+      "35194d651a99"
+     ]
+    },
+    {
+     "text": "Le candidat doit ménager des soutiens très différents. Libération parle d'un « grand écart » entre Sarah Knafo et Bruno Le Maire. Pour L'Opinion, il cherche à séduire les électeurs de l'eurodéputée sans aller jusqu'à une alliance.",
+     "sources": [
+      "484496494ab4",
+      "2ea725ba7e57"
+     ]
+    },
+    {
+     "text": "Ces éloges s'ajoutent à d'autres critiques. Selon franceinfo, David Lisnard est en tête des sondages dans son camp, mais ses explications sur les retraites et sur le voile sont jugées confuses.",
+     "sources": [
+      "244771f1a185"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : s'il y aura un accord. Dans un entretien publié le 28 décembre, David Lisnard parle d'alliances possibles après l'élection autour de trois objectifs, sans citer de parti dans ce passage.",
+     "sources": [
+      "40ecb77e7fde",
+      "2ea725ba7e57"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 12,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sarah_Knafo_le_9_mars_2026_%28crop%29.jpg/1280px-Sarah_Knafo_le_9_mars_2026_%28crop%29.jpg",
+    "source": "Siren-Com (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Sarah_Knafo_le_9_mars_2026_(crop).jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Sarah_Knafo_le_9_mars_2026_%28crop%29.jpg/1280px-Sarah_Knafo_le_9_mars_2026_%28crop%29.jpg",
+     "nom": "Knafo",
+     "auteur": "Siren-Com",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Sarah_Knafo_le_9_mars_2026_(crop).jpg",
+     "date": "2026-03-09",
+     "focus_y": 0.3
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Guillaume_Kasbarian.jpg/1280px-Guillaume_Kasbarian.jpg",
+     "nom": "Kasbarian",
+     "auteur": "Jean-Luc Hauser",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Guillaume_Kasbarian.jpg",
+     "date": "2017-07-05",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 446,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-30T15:57:32+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 32.0,
+   "sources": [
+    {
+     "id": "244771f1a185",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Mesures floues, revirements et ambiguïtés idéologiques… La mauvaise passe médiatique de David Lisnard",
+     "url": "https://www.franceinfo.fr/elections/mesures-floues-revirements-et-convergences-avec-sarah-knafo-la-mauvaise-passe-mediatique-de-david-lisnard_8349041.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-30T09:56:00+00:00",
+     "snippet": "En tête des sondages dans son camp, David Lisnard traverse pourtant une zone de turbulences. Entre ses explications confuses sur les retraites, son flou sur l'interdiction du voile et ses éloges envers Sarah Knafo, le maire de Cannes peine à clarifier sa politique."
+    },
+    {
+     "id": "2ea725ba7e57",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Lisnard-Knafo ou l'art de l'ambiguïté stratégique",
+     "url": "https://www.lopinion.fr/politique/lisnard-knafo-ou-lart-de-lambiguite-strategique",
+     "published_at": "2026-12-29T14:30:24+00:00",
+     "snippet": "Si le candidat Nouvelle Energie flatte Sarah Knafo pour séduire ses électeurs, il se garde de franchir le pas d'une alliance"
+    },
+    {
+     "id": "35194d651a99",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen «pense» qu’Éric Zemmour et Sarah Knafo finiront par «rejoindre» David Lisnard",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-marine-le-pen-pense-qu-eric-zemmour-et-sarah-knafo-finiront-par-rejoindre-david-lisnard-20261216",
+     "published_at": "2026-12-16T21:27:17+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "40ecb77e7fde",
+     "name": "Le Grand Continent",
+     "kind": "media",
+     "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
+     "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
+     "published_at": "2026-12-28T05:00:00+00:00",
+     "snippet": "Pour le dernier épisode de notre série d'entretiens présidentiels, nous avons longuement interrogé le maire de Cannes, candidat de Nouvelle Énergie L’article Comment David Lisnard veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent ."
+    },
+    {
+     "id": "484496494ab4",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Vers Sarah Knafo ou Bruno Le Maire ? David Lisnard contraint à un grand écart scabreux",
+     "url": "https://www.liberation.fr/politique/vers-sarah-knafo-ou-bruno-le-maire-david-lisnard-contraint-a-un-grand-ecart-scabreux-20261222_66KDZM7EYVDFVE6K4ENKD3YLMY/",
+     "published_at": "2026-12-22T14:38:09+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "6080b83478a4",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "David Lisnard veut « additionner pour gagner » du RN à la gauche et tend la main à Sarah Knafo",
+     "url": "https://www.nicematin.com/societe/david-lisnard-veut-additionner-pour-gagner-du-rn-a-la-gauche-et-tend-la-main-a-sarah-knafo-10776727",
+     "published_at": "2026-12-16T21:47:07+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "78481a3998bc",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Sarah Knafo se dit favorable à «l'union des droites», y compris avec le RN et David Lisnard",
+     "url": "https://www.europe1.fr/politique/sarah-knafo-se-dit-favorable-a-lunion-des-droites-y-compris-avec-le-rn-et-david-lisnard-1260626?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-17T20:13:34+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "80a8f26a1e7b",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Sarah Knafo, fidèle à Zemmour et courtisée par toute la droite",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-sarah-knafo-fidele-a-zemmour-et-courtisee-par-toute-la-droite-191737",
+     "published_at": "2026-12-19T19:00:03+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "b7174869353d",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : vers un rapprochement entre Lisnard et Knafo ? Il y a une « ligne rouge », assure Guillaume Kasbarian",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-vers-un-rapprochement-entre-lisnard-et-knafo-il-y-a-une-ligne-rouge-assure-guillaume-kasbarian-29-12-2026-LMCKTVWIAZGSJFB5U33E7GCTHI.php",
+     "published_at": "2026-12-29T12:54:08+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "c1a4e929dc3f",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Une ligne rouge\": soutien de David Lisnard, Guillaume Kasbarian exclut un rapprochement avec Sarah Knafo en raison de son \"alliance\" avec l'AFD au Parlement européen",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/une-ligne-rouge-soutien-de-david-lisnard-guillaume-kasbarian-exclut-un-rapprochement-avec-sarah-knafo-en-raison-de-son-alliance-avec-l-afd-au-parlement-europeen_AV-202612290177.html",
+     "published_at": "2026-12-29T08:50:11+00:00",
+     "snippet": "L'ancien ministre et soutien du candidat à la présidentielle David Lisnard, Guillaume Kasbarian s'est exprimé sur un éventuel rapprochement avec Sarah Knafo. S'il reconnaît des convergences en termes d\"idées libérales\", il pointe une \"ligne rouge\" politique."
+    },
+    {
+     "id": "cc4dafda6ae9",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "«Les lignes rouges, je les réserve à Mélenchon et à la gauche» : passe d'armes entre Knafo et Kasbarian sur la présidentielle",
+     "url": "https://www.lejdd.fr/politique/les-lignes-rouges-je-les-reserve-a-melenchon-et-a-la-gauche-passe-darmes-entre-knafo-et-kasbarian-sur-la-presidentielle-192519",
+     "published_at": "2026-12-30T10:10:10+00:00",
+     "snippet": "L’ancien ministre macroniste, désormais soutien de David Lisnard, et l’eurodéputée Reconquête se sont écharpés sur les réseaux sociaux. En cause ? La rumeur d’un ralliement de Knafo au maire de Cannes."
+    },
+    {
+     "id": "eadce085dbed",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "L'ÉDITO POLITIQUE - Une alliance entre David Lisnard et Sarah Knafo est-elle possible?",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-l-edito-politique-une-alliance-entre-david-lisnard-et-sarah-knafo-est-elle-possible_VN-202612280056.html",
+     "published_at": "2026-12-28T06:05:44+00:00",
+     "snippet": "Dans une interview à Valeurs Actuelles du 16 décembre, le candidat à l'élection présidentielle estimait que Sarah Knafo était \"idéologiquement plus proche\" de sa \"ligne libérale\" que de \"la matrice colbertiste et étatiste\" d'Éric Zemmour."
+    }
+   ]
+  },
+  {
    "headline": "Naissance : Mélenchon veut un congé de 20 semaines, obligatoire pour les deux parents",
    "chapo": "C'est l'une des propositions qui font débat en cette fin décembre. Le candidat de La France insoumise veut remplacer les congés maternité et paternité par un seul congé, le même pour chaque parent. Voici ce qui changerait.",
    "points": [
@@ -530,7 +742,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 23.96,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -703,7 +915,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 23.96,
    "sources": [
     {
      "id": "202b4661375f",
@@ -879,7 +1091,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.62,
+   "score": 14.61,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -1060,7 +1272,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.2,
+   "score": 12.19,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -1237,7 +1449,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.2,
+   "score": 12.19,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -1410,7 +1622,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.73,
+   "score": 10.72,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -1577,7 +1789,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.26,
+   "score": 9.25,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -2101,7 +2313,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.97,
+   "score": 6.96,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -2254,7 +2466,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.99,
+   "score": 3.98,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -3261,7 +3473,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.23,
+   "score": 6.22,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -4052,7 +4264,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.62,
+   "score": 5.61,
    "sources": [
     {
      "id": "064cd1906760",
