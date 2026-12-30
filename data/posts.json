@@ -1,178 +1,6 @@
 {
- "generated_at": "2026-12-30T09:02:08+00:00",
+ "generated_at": "2026-12-30T15:54:54+00:00",
  "posts": [
-  {
-   "headline": "500 signatures pour être candidat : Glucksmann et Retailleau en annoncent 1 000, d'autres en cherchent encore",
-   "chapo": "L'équipe de Raphaël Glucksmann a annoncé mardi 29 décembre avoir 1 000 promesses de parrainage. Il faut 500 signatures d'élus pour se présenter à la présidentielle, à réunir avant le 5 mars. Où en sont les autres ?",
-   "points": [
-    {
-     "text": "Le candidat du Parti socialiste et de Place publique annonce le double du minimum. Son camp attend toujours de savoir si François Hollande sera lui aussi candidat.",
-     "sources": [
-      "d75b98adb89c",
-      "d3a88c923fa5"
-     ]
-    },
-    {
-     "text": "Bruno Retailleau, candidat LR, en compte aussi plus de 1 000, selon son entourage. David Lisnard en avait déjà 500 en septembre. Marine Le Pen en comptait un peu plus de 400 il y a quelques semaines.",
-     "sources": [
-      "b24cbd40c1b7"
-     ]
-    },
-    {
-     "text": "D'autres ne donnent pas de chiffre : Édouard Philippe, Gabriel Attal et Jean-Luc Mélenchon. L'équipe d'Édouard Philippe assure ne pas être inquiète, car son parti compte beaucoup d'élus.",
-     "sources": [
-      "b24cbd40c1b7"
-     ]
-    },
-    {
-     "text": "Pour certains, c'est plus difficile. Éric Zemmour n'aurait que 350 promesses, selon Le JDD. Natacha Polony en revendiquait 324 le 20 décembre.",
-     "sources": [
-      "5ef02d05d626",
-      "2f70600a02e8"
-     ]
-    },
-    {
-     "text": "Les maires, les parlementaires et les élus des départements et des régions peuvent parrainer. Les 500 signatures doivent venir d'au moins 30 départements. Le but est d'éviter les candidatures fantaisistes.",
-     "sources": [
-      "ccdcfc2f14f5",
-      "2f70600a02e8"
-     ]
-    },
-    {
-     "text": "La date limite est fixée au 5 mars. Elle a été avancée d'une semaine, comme l'élection.",
-     "sources": [
-      "4aa7c8da465e",
-      "9b4898e6e00e"
-     ]
-    },
-    {
-     "text": "Beaucoup de maires ne veulent pas choisir. Selon une étude de l'Association des maires de France et de Sciences Po, 48,3 % refuseraient de parrainer un candidat et 27,6 % accepteraient. Un maire de Dordogne dénonce un « harcèlement » : des candidats l'ont appelé une vingtaine de fois.",
-     "sources": [
-      "2f70600a02e8",
-      "dd0faa9b8927"
-     ]
-    },
-    {
-     "text": "Une promesse n'est pas encore une signature. Les chiffres viennent des équipes de campagne et ne sont pas vérifiés. En 2022, Christiane Taubira avait dû abandonner, faute de parrainages suffisants.",
-     "sources": [
-      "b24cbd40c1b7",
-      "2f70600a02e8"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 9,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
-    "source": "Port!mimi!able (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
-     "nom": "",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 441,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-29T14:43:24+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 14.18,
-   "sources": [
-    {
-     "id": "2f70600a02e8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
-     "published_at": "2026-12-21T18:18:58+00:00",
-     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
-    },
-    {
-     "id": "4aa7c8da465e",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-29T09:47:32+00:00",
-     "snippet": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027."
-    },
-    {
-     "id": "5ef02d05d626",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
-     "published_at": "2026-12-20T07:45:05+00:00",
-     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
-    },
-    {
-     "id": "9b4898e6e00e",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
-     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
-     "published_at": "2026-12-23T15:20:00+00:00",
-     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
-    },
-    {
-     "id": "b24cbd40c1b7",
-     "name": "France Inter",
-     "kind": "media",
-     "title": "Présidentielle 2027 : dans la course aux parrainages, Raphaël Glucksmann annonce dépasser les 1000 promesses d'élus",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-cours-aux-parrainages-2224110",
-     "published_at": "2026-12-29T13:25:00+00:00",
-     "snippet": "La campagne présidentielle bat son plein et c'est la course aux parrainages pour tous les candidats. Le candidat du Parti socialiste et de Place publique, Raphaël Glucksmann, a déjà \"enregistré 1 000 intentions de parrainage\", soit le double du minimum requis pour pouvoir se présenter."
-    },
-    {
-     "id": "ccdcfc2f14f5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
-     "published_at": "2026-12-23T11:42:17+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d3a88c923fa5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228",
-     "published_at": "2026-12-28T17:26:29+00:00",
-     "snippet": "RÉCIT - En attendant la décision de l’ancien chef de l’État sur son propre avenir présidentiel, le candidat investi par les socialistes résiste dans les sondages, mais reste encore loin d’une qualification au second tour."
-    },
-    {
-     "id": "d75b98adb89c",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
-     "published_at": "2026-12-29T01:10:49+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "dd0faa9b8927",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
-     "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-29T14:11:20+00:00",
-     "snippet": "Sollicité de toutes parts, le maire de la petite commune de Rouffignac-de-Sigoulès (Dordogne), Alain Castang, a annoncé lundi à l’antenne d’Ici Périgord qu’il ne donnera son parrainage à aucun candidat en vue de la présidentielle"
-    }
-   ]
-  },
   {
    "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
    "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
@@ -255,7 +83,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 16.99,
+   "score": 14.62,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -346,6 +174,400 @@
      "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
      "published_at": "2026-12-23T13:01:49+00:00",
      "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+    }
+   ]
+  },
+  {
+   "headline": "Vidéos, faux soutiens, manipulations : l'intelligence artificielle s'installe dans la campagne",
+   "chapo": "Pour la première fois en France, des contenus faits avec l'intelligence artificielle pourraient jouer un grand rôle dans une présidentielle. À moins de quatre mois du vote, plusieurs médias font le point, en cette fin décembre, sur ses usages et ses risques.",
+   "points": [
+    {
+     "text": "Des vidéos humoristiques faites avec l'IA se multiplient sur les réseaux sociaux. Elles viennent le plus souvent des soutiens des candidats. On parle de « slopagande », un mot qui mélange propagande et contenus produits à la chaîne.",
+     "sources": [
+      "175eeff2f741"
+     ]
+    },
+    {
+     "text": "L'IA permet à des militants de publier énormément de contenus. Des spécialistes de la communication politique s'intéressent aussi aux réponses de ChatGPT, selon La Croix.",
+     "sources": [
+      "e17ab4d72b30"
+     ]
+    },
+    {
+     "text": "Les candidats s'en servent eux-mêmes. Gabriel Attal a présenté une mesure sur les retraites dans une vidéo générée par IA. François Hollande, qui n'est pas candidat, a relayé un clip où il revient sauver la France.",
+     "sources": [
+      "03ad657e7732",
+      "b62a64d3dc3a"
+     ]
+    },
+    {
+     "text": "Des soutiens de Raphaël Glucksmann ont répondu à ceux de François Hollande par d'autres vidéos. Des soutiens de David Lisnard en publient également.",
+     "sources": [
+      "8c1e2f82a803",
+      "68e3ed7176d6"
+     ]
+    },
+    {
+     "text": "Le parti de David Lisnard a été accusé début décembre de s'inventer des militants avec l'IA. Une analyse citée par Nice-Matin conclut surtout à une mobilisation de vrais soutiens, et non à des comptes automatiques.",
+     "sources": [
+      "8d74f32ab756",
+      "4db048c403c8"
+     ]
+    },
+    {
+     "text": "Une fausse vidéo peut peser sur un vote. À Vars, dans les Hautes-Alpes, le Conseil d'État a annulé l'élection municipale le 4 décembre. Une vidéo truquée du maire sortant avait circulé deux jours avant le scrutin, gagné de six voix.",
+     "sources": [
+      "3ca149b5d73c",
+      "a7865d15616d"
+     ]
+    },
+    {
+     "text": "L'IA sert aussi à des manipulations. Selon Le Parisien, Moscou vise les campagnes de Philippe, Attal et Glucksmann avec de fausses vidéos et de faux scandales. Le HuffPost note que Marine Le Pen et Jean-Luc Mélenchon sont épargnés.",
+     "sources": [
+      "427a2a9bbb34",
+      "621258ac156f"
+     ]
+    },
+    {
+     "text": "Pour le politologue Bruno Cautrès, « l'IA devient un véritable élément de cette campagne ».",
+     "sources": [
+      "f6c0dff105db"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si ces contenus changent vraiment le choix des électeurs. La Croix pose la question.",
+     "sources": [
+      "252fbc7d4e2e"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 14,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_student_utilizing_ChatGPT.tif/lossy-page1-1280px-A_student_utilizing_ChatGPT.tif.jpg",
+    "source": "MCGAMER YOUTUBE (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:A_student_utilizing_ChatGPT.tif",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/A_student_utilizing_ChatGPT.tif/lossy-page1-1280px-A_student_utilizing_ChatGPT.tif.jpg",
+     "nom": "",
+     "auteur": "MCGAMER YOUTUBE",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:A_student_utilizing_ChatGPT.tif",
+     "date": "2025",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 448,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-30T15:54:52+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 36.0,
+   "sources": [
+    {
+     "id": "03ad657e7732",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Dans une vidéo générée par IA, Gabriel Attal, candidat à l'élection présidentielle, souhaite verser 1.000 euros sur un fonds pour chaque enfant pour financer sa retraite par capitalisation",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dans-une-video-generee-par-ia-gabriel-attal-candidat-a-l-election-presidentielle-souhaite-verser-1-000-euros-sur-un-fonds-pour-chaque-enfant-pour-financer-sa-retraite-par-capitalisation_VN-202612050416.html",
+     "published_at": "2026-12-05T19:50:30+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "175eeff2f741",
+     "name": "Dernières Nouvelles d'Alsace",
+     "kind": "media",
+     "title": "Présidentielle 2027. « C’est impossible aujourd’hui de faire sans » : l'IA, nouvelle arme de communication politique",
+     "url": "https://www.dna.fr/elections/2026/12/30/c-est-impossible-aujourd-hui-de-faire-sans-l-ia-nouvelle-arme-de-communication-politique",
+     "published_at": "2026-12-30T05:30:00+00:00",
+     "snippet": "L’intelligence artificielle s’invite dans la campagne présidentielle. Des vidéos humoristiques, produites le plus souvent par les soutiens des candidats, inondent les réseaux sociaux. Leur nom : la slopagande."
+    },
+    {
+     "id": "252fbc7d4e2e",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Présidentielle 2027 : algorithmes et IA vont-ils dicter nos votes ?",
+     "url": "https://www.la-croix.com/a-vif/presidentielle-2027-algorithmes-et-ia-vont-ils-dicter-nos-votes-20261229",
+     "published_at": "2026-12-29T17:33:45+00:00",
+     "snippet": "Pour la première fois en France, les contenus générés à l’aide de l’intelligence artificielle pourraient jouer un rôle primordial lors de la prochaine élection présidentielle."
+    },
+    {
+     "id": "3ca149b5d73c",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Hautes-Alpes : l'élection du maire de Vars annulée après la diffusion d’un deepfake",
+     "url": "https://www.ici.fr/provence-alpes-cote-d-azur/hautes-alpes-05/vars/l-election-du-maire-de-vars-annulee-apres-la-diffusion-d-un-deepfake-8285680?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-07T14:09:57+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "427a2a9bbb34",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : deepfakes et faux scandales, comment Moscou tente de saboter la campagne de Philippe, Attal et Glucksmann",
+     "url": "https://www.leparisien.fr/elections/presidentielle/attal-philippe-glucksmann-des-campagnes-de-desinformation-russe-tentent-de-denigrer-les-candidats-pro-ukraine-selon-une-etude-09-12-2026-EHRF6GD4SJHFZO4SVRB5J2IRJY.php",
+     "published_at": "2026-12-09T18:10:14+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4db048c403c8",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« L’implication de soutiens actifs » plutôt que des comptes automatisés : une analyse décrypte la percée de David Lisnard sur les réseaux avant la présidentielle",
+     "url": "https://www.nicematin.com/societe/politique/l-implication-de-soutiens-actifs-plutot-que-des-comptes-automatises-une-analyse-decrypte-la-percee-de-david-lisnard-sur-les-reseaux-avant-la-presidentielle-10783491",
+     "published_at": "2026-12-29T06:05:03+00:00",
+     "snippet": "La campagne numérique de David Lisnard, maire de Cannes et candidat à la présidentielle, suscite des interrogations. Une analyse conclut avant tout à une mobilisation de soutiens actifs. L’occasion de rappeler les règles, et les zones grises, qui encadrent les réseaux sociaux."
+    },
+    {
+     "id": "621258ac156f",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Présidentielle 2027 : La désinformation russe épargne Marine Le Pen et Jean-Luc Mélenchon, et ce n’est pas anodin",
+     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-la-desinformation-russe-epargne-marine-le-pen-et-jean-luc-melenchon-et-ce-n-est-pas-anodin_372005.html",
+     "published_at": "2026-12-09T16:36:31+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "68e3ed7176d6",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : qui est Rodolphe Hirsch, ce prof de 48 ans qui booste la cote de David Lisnard avec ses vidéos IA ?",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-qui-est-rodolphe-hirsch-lisnardmaniaque-et-autodidacte-de-lintelligence-artificielle-28-12-2026-RPFCN56ZCRFLDCY5MYYYPUKR3Y.php",
+     "published_at": "2026-12-28T13:31:39+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "8c1e2f82a803",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Vidéo IA contre vidéo IA, les soutiens de Raphaël Glucksmann répondent à ceux de François Hollande",
+     "url": "https://www.lefigaro.fr/flash-actu/video-ia-contre-video-ia-les-soutiens-de-raphael-glucksmann-repondent-a-ceux-de-francois-hollande-20261226",
+     "published_at": "2026-12-26T16:54:37+00:00",
+     "snippet": "Un certain Léonblumfan est coupable d’avoir produit plusieurs vidéos dont l’une fait prendre à Glucksmann les traits d’Harry Potter."
+    },
+    {
+     "id": "8d74f32ab756",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Nouvelle Énergie, le parti de David Lisnard, accusé de s’inventer des militants par IA",
+     "url": "https://www.20minutes.fr/politique/4268477-20261207-presidentielle-2027-nouvelle-energie-parti-david-lisnard-accuse-inventer-militants-ia?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-07T17:37:14+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "a7865d15616d",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Hautes-Alpes : le Conseil d’État annule l’élection municipale de Vars après la diffusion d’un deepfake visant le maire sortant",
+     "url": "https://www.lefigaro.fr/politique/hautes-alpes-le-conseil-d-etat-annule-l-election-municipale-de-vars-apres-la-diffusion-d-un-deepfake-visant-le-maire-sortant-20261208",
+     "published_at": "2026-12-08T18:08:33+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "b62a64d3dc3a",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "« Retour pour un meilleur futur » : l’étrange clip relayé par François Hollande où il apparaît comme le sauveur de la France",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/25/retour-pour-un-meilleur-futur-l-etrange-clip-relaye-par-francois-hollande-ou-il-apparait-comme-le-sauveur-de-la-france_6825268_823448.html",
+     "published_at": "2026-12-25T13:33:45+00:00",
+     "snippet": "Cette vidéo, réalisée à l’aide de l’intelligence artificielle et inspirée de la saga « Retour vers le futur », a été publiée jeudi sur un compte X baptisé « Un meilleur futur » et relayée vendredi par l’ancien chef d’Etat."
+    },
+    {
+     "id": "e17ab4d72b30",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Présidentielle 2027 : comment l’intelligence artificielle bouleverse la campagne électorale",
+     "url": "https://www.la-croix.com/politique/presidentielle-2027-comment-l-intelligence-artificielle-bouleverse-la-campagne-electorale-20261229",
+     "published_at": "2026-12-30T06:15:02+00:00",
+     "snippet": "Dans la campagne pour l’élection présidentielle de 2027, l’irruption des intelligences artificielles génératives modifie les règles du jeu. Grâce à elles, des armadas de militants peuvent désormais inonder l’espace numérique de contenus, quand les experts de la communication politique investissent ChatGPT."
+    },
+    {
+     "id": "f6c0dff105db",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Présidentielle 2027 : «l'IA devient un véritable élément de cette campagne» souligne Bruno Cautrès",
+     "url": "https://www.europe1.fr/societe/presidentielle-2027-lia-devient-un-veritable-element-de-cette-campagne-souligne-bruno-cautres-1264057?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-26T12:18:14+00:00",
+     "snippet": "François Hollande a relayé une vidéo générée par intelligence artificielle dans laquelle il met en scène son retour, dix ans après son renoncement à briguer un second mandat. Sur Europe 1, le politologue Bruno Cautrès y voit « quasiment une prédéclaration de candidature à l'élection présidentielle » de 2027. François Hollande prépare-t-il son retour dans la course à l'Élysée ? Si l'ancien président de la République n'a pas encore officialisé de candidature pour 2027, une vidéo réalisée grâce à l 'intelligence artificielle et relayée par l'intéressé nourrit les interrogations sur ses ambitions."
+    }
+   ]
+  },
+  {
+   "headline": "500 signatures pour être candidat : Glucksmann et Retailleau en annoncent 1 000, d'autres en cherchent encore",
+   "chapo": "L'équipe de Raphaël Glucksmann a annoncé mardi 29 décembre avoir 1 000 promesses de parrainage. Il faut 500 signatures d'élus pour se présenter à la présidentielle, à réunir avant le 5 mars. Où en sont les autres ?",
+   "points": [
+    {
+     "text": "Le candidat du Parti socialiste et de Place publique annonce le double du minimum. Son camp attend toujours de savoir si François Hollande sera lui aussi candidat.",
+     "sources": [
+      "d75b98adb89c",
+      "d3a88c923fa5"
+     ]
+    },
+    {
+     "text": "Bruno Retailleau, candidat LR, en compte aussi plus de 1 000, selon son entourage. David Lisnard en avait déjà 500 en septembre. Marine Le Pen en comptait un peu plus de 400 il y a quelques semaines.",
+     "sources": [
+      "b24cbd40c1b7"
+     ]
+    },
+    {
+     "text": "D'autres ne donnent pas de chiffre : Édouard Philippe, Gabriel Attal et Jean-Luc Mélenchon. L'équipe d'Édouard Philippe assure ne pas être inquiète, car son parti compte beaucoup d'élus.",
+     "sources": [
+      "b24cbd40c1b7"
+     ]
+    },
+    {
+     "text": "Pour certains, c'est plus difficile. Éric Zemmour n'aurait que 350 promesses, selon Le JDD. Natacha Polony en revendiquait 324 le 20 décembre.",
+     "sources": [
+      "5ef02d05d626",
+      "2f70600a02e8"
+     ]
+    },
+    {
+     "text": "Les maires, les parlementaires et les élus des départements et des régions peuvent parrainer. Les 500 signatures doivent venir d'au moins 30 départements. Le but est d'éviter les candidatures fantaisistes.",
+     "sources": [
+      "ccdcfc2f14f5",
+      "2f70600a02e8"
+     ]
+    },
+    {
+     "text": "La date limite est fixée au 5 mars. Elle a été avancée d'une semaine, comme l'élection.",
+     "sources": [
+      "4aa7c8da465e",
+      "9b4898e6e00e"
+     ]
+    },
+    {
+     "text": "Beaucoup de maires ne veulent pas choisir. Selon une étude de l'Association des maires de France et de Sciences Po, 48,3 % refuseraient de parrainer un candidat et 27,6 % accepteraient. Un maire de Dordogne dénonce un « harcèlement » : des candidats l'ont appelé une vingtaine de fois.",
+     "sources": [
+      "2f70600a02e8",
+      "dd0faa9b8927"
+     ]
+    },
+    {
+     "text": "Une promesse n'est pas encore une signature. Les chiffres viennent des équipes de campagne et ne sont pas vérifiés. En 2022, Christiane Taubira avait dû abandonner, faute de parrainages suffisants.",
+     "sources": [
+      "b24cbd40c1b7",
+      "2f70600a02e8"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
+    "source": "Port!mimi!able (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Raphael_glucksman_6.jpg/1280px-Raphael_glucksman_6.jpg",
+     "nom": "",
+     "auteur": "Port!mimi!able",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Raphael_glucksman_6.jpg",
+     "date": "2026-09-06",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 441,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-29T14:43:24+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.2,
+   "sources": [
+    {
+     "id": "2f70600a02e8",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/natacha-polony-dit-avoir-obtenu-324-parrainages-en-vue-du-premier-tour-de-la-presidentielle_AV-202612210597.html",
+     "published_at": "2026-12-21T18:18:58+00:00",
+     "snippet": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus. 500 parrainages sont nécessaires d'ici le 12 mars pour se présenter au premier tour."
+    },
+    {
+     "id": "4aa7c8da465e",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+     "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-29T09:47:32+00:00",
+     "snippet": "La date limite de dépôt des parrainages a été avancée d'une semaine, après le décalage des dates de l'élection présidentielle. Elle est désormais fixée au 5 mars 2027."
+    },
+    {
+     "id": "5ef02d05d626",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
+     "published_at": "2026-12-20T07:45:05+00:00",
+     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
+    },
+    {
+     "id": "9b4898e6e00e",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Présidentielle 2027 : tout comprendre aux nouvelles dates de l’élection fixées aux 11 et 25 avril",
+     "url": "https://www.humanite.fr/politique/presidentielle-2027/presidentielle-2027-la-date-de-lelection-avancee-aux-11-et-25-avril",
+     "published_at": "2026-12-23T15:20:00+00:00",
+     "snippet": "Les nouvelles dates de la présidentielle chevauchent les vacances scolaires de printemps des trois zones. Recueil des parrainages, dates de la campagne officielle, dépôt des candidatures, établissement des listes électorales… Tour d’horizon des conséquences du nouvel agenda."
+    },
+    {
+     "id": "b24cbd40c1b7",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Présidentielle 2027 : dans la course aux parrainages, Raphaël Glucksmann annonce dépasser les 1000 promesses d'élus",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/la-cours-aux-parrainages-2224110",
+     "published_at": "2026-12-29T13:25:00+00:00",
+     "snippet": "La campagne présidentielle bat son plein et c'est la course aux parrainages pour tous les candidats. Le candidat du Parti socialiste et de Place publique, Raphaël Glucksmann, a déjà \"enregistré 1 000 intentions de parrainage\", soit le double du minimum requis pour pouvoir se présenter."
+    },
+    {
+     "id": "ccdcfc2f14f5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : en plein tour de France, Olivier Becht assure avoir entre « 200 et 250 » promesses de parrainages",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-en-plein-tour-de-france-olivier-becht-assure-avoir-entre-200-et-250-promesses-de-parrainages-23-12-2026-SP27BTS27FADDCGXR3K3M7ER3A.php",
+     "published_at": "2026-12-23T11:42:17+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d3a88c923fa5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Raphaël Glucksmann toujours en quête d’un sursaut pour dissiper l’ombre de François Hollande",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-raphael-glucksmann-toujours-en-quete-d-un-sursaut-pour-dissiper-l-ombre-de-francois-hollande-20261228",
+     "published_at": "2026-12-28T17:26:29+00:00",
+     "snippet": "RÉCIT - En attendant la décision de l’ancien chef de l’État sur son propre avenir présidentiel, le candidat investi par les socialistes résiste dans les sondages, mais reste encore loin d’une qualification au second tour."
+    },
+    {
+     "id": "d75b98adb89c",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Raphaël Glucksmann dépasse les 1 000 promesses de parrainages d’élus",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-raphael-glucksmann-depasse-les-1-000-promesses-de-parrainages-delus-28-12-2026-BOW4ICOSTZAU7BE5XHQACYSOTE.php",
+     "published_at": "2026-12-29T01:10:49+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "dd0faa9b8927",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Face au « harcèlement » des candidats, ce maire de Dordogne annonce qu’il ne parrainera personne",
+     "url": "https://www.20minutes.fr/politique/4272591-20261229-presidentielle-2027-face-harcelement-candidats-maire-dordogne-annonce-parrainera-personne?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-29T14:11:20+00:00",
+     "snippet": "Sollicité de toutes parts, le maire de la petite commune de Rouffignac-de-Sigoulès (Dordogne), Alain Castang, a annoncé lundi à l’antenne d’Ici Périgord qu’il ne donnera son parrainage à aucun candidat en vue de la présidentielle"
     }
    ]
   },
@@ -441,7 +663,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.18,
+   "score": 12.2,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -614,7 +836,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.48,
+   "score": 10.73,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -781,7 +1003,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.76,
+   "score": 9.26,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -953,7 +1175,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.54,
+   "score": 8.64,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -1135,7 +1357,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.8,
+   "score": 7.97,
    "sources": [
     {
      "id": "073a7da29117",
@@ -1305,7 +1527,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.7,
+   "score": 6.97,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -1458,7 +1680,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.41,
+   "score": 3.99,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -1583,7 +1805,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.4,
+   "score": 3.98,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -1710,7 +1932,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.63,
+   "score": 5.23,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -1867,7 +2089,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.11,
+   "score": 4.74,
    "sources": [
     {
      "id": "3438404275a9",
@@ -2016,7 +2238,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.83,
+   "score": 4.48,
    "sources": [
     {
      "id": "0c997f987037",
@@ -2152,7 +2374,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.31,
+   "score": 4.0,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -2293,7 +2515,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.41,
+   "score": 2.24,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -2465,7 +2687,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.61,
+   "score": 6.23,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -2653,7 +2875,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.11,
+   "score": 4.82,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -2815,7 +3037,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.84,
+   "score": 3.62,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -2975,7 +3197,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.84,
+   "score": 3.61,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -3117,7 +3339,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.56,
+   "score": 2.41,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -3256,7 +3478,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.9,
+   "score": 5.62,
    "sources": [
     {
      "id": "064cd1906760",
@@ -3468,7 +3690,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.83,
+   "score": 4.59,
    "sources": [
     {
      "id": "0ec4d45e8dc7",
@@ -3648,7 +3870,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.29,
+   "score": 4.08,
    "sources": [
     {
      "id": "096d80ae6543",
@@ -3816,7 +4038,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.68,
+   "score": 2.55,
    "sources": [
     {
      "id": "9aef79348d0f",
@@ -3931,7 +4153,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.15,
+   "score": 2.04,
    "sources": [
     {
      "id": "196bef4097c8",
