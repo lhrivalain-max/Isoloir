@@ -1,179 +1,194 @@
 {
- "generated_at": "2026-12-30T15:54:54+00:00",
+ "generated_at": "2026-12-30T15:55:02+00:00",
  "posts": [
   {
-   "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
-   "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
+   "headline": "Logement : Sébastien Lecornu veut sa loi avant la fin de l'hiver",
+   "chapo": "Dans une tribune publiée mardi 29 décembre, le Premier ministre regrette que le logement n'ait pas été au centre de l'accord sur le budget. Il demande un vote rapide du projet de loi et veut que les candidats à la présidentielle s'en emparent.",
    "points": [
     {
-     "text": "Le Conseil a reçu onze recours, un record : sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Ils viennent de la gauche, de la droite, de députés macronistes, du RN et du gouvernement lui-même.",
+     "text": "Sébastien Lecornu écrit que le logement « aurait dû être au cœur du compromis budgétaire et politique ». Sa tribune est parue dans Ouest-France et plusieurs quotidiens régionaux.",
      "sources": [
-      "f3c6257c1cd3",
-      "5d4b6e6073f2"
+      "9b2c192cb3d3",
+      "202b4661375f"
      ]
     },
     {
-     "text": "La mesure la plus critiquée touche les indemnités de licenciement et de rupture conventionnelle. Pour 2026, la partie sans impôt sur le revenu serait limitée à 48 060 euros.",
+     "text": "Il veut que la loi soit promulguée, la dernière étape après le vote, avant la fin de l'hiver. Il souhaite aussi que la crise du logement soit au centre de la campagne.",
      "sources": [
-      "fe7dcd4941c8",
-      "a45475258dab"
+      "202b4661375f",
+      "ab4b0ced11de"
      ]
     },
     {
-     "text": "Le problème : elle s'appliquerait à des sommes déjà versées. Un salarié parti en 2025 et payé en 2026 pourrait devoir un impôt qu'il n'avait pas prévu. Même le Premier ministre a demandé au Conseil de vérifier ce point.",
+     "text": "Les députés ont voté le texte le 16 décembre : 239 voix pour, 54 contre et 122 abstentions. Il arrive au Sénat à partir du 13 janvier. Députés et sénateurs n'avaient pas réussi à se mettre d'accord début décembre.",
      "sources": [
-      "a45475258dab",
-      "0901624b2dae"
+      "713f417abb37",
+      "cd7f35e6798c",
+      "4a23be7aca4f"
      ]
     },
     {
-     "text": "Autre mesure contestée : la fin anticipée de contrats solaires signés entre 2006 et 2010. L'État avait garanti pendant vingt ans un prix d'achat élevé de l'électricité. Il juge maintenant ces contrats trop chers.",
+     "text": "L'objectif est de construire 400 000 logements par an. Le texte crée un statut pour les particuliers qui louent un bien. Il prévoit aussi 5 milliards d'euros pour rénover des quartiers.",
      "sources": [
-      "ed29f1e03b0f",
-      "86b271b30dbf"
+      "713f417abb37"
      ]
     },
     {
-     "text": "La « taxe lapin » permettrait aux soignants de faire payer un patient qui manque son rendez-vous ou l'annule trop tard. Pour la gauche, elle risque de décourager les plus modestes de se soigner.",
+     "text": "Il assouplit une règle sur les logements qui consomment le plus d'énergie, classés G et F. Ils pourraient encore être loués si le propriétaire s'engage à faire des travaux, sous 3 ans pour une maison et 5 ans en copropriété.",
      "sources": [
-      "0901624b2dae",
-      "8e2cc36c5fa7"
+      "713f417abb37"
      ]
     },
     {
-     "text": "La gauche conteste aussi une nouvelle condition pour les étrangers venus d'un pays hors de l'Union européenne : vivre en France de façon régulière depuis au moins un an pour toucher les allocations familiales et les aides au logement. Les réfugiés ne sont pas concernés.",
+     "text": "Le budget 2027 change aussi l'APL, l'aide au logement. Environ 80 000 étudiants de plus de 20 ans, issus de familles aisées, pourraient la perdre. Leurs parents devront choisir entre cette aide et un avantage fiscal.",
      "sources": [
-      "34060e66e08c",
-      "66641609b9a4"
+      "73fb7495ca4c"
      ]
     },
     {
-     "text": "Les recours visent des mesures précises, pas tout le budget. Une fois les décisions rendues, Emmanuel Macron pourra faire entrer les deux textes en vigueur avant la fin de l'année.",
+     "text": "À gauche, L'Humanité critique une autre décision : le ministre du Logement plafonne à 100 % la hausse des amendes pour les communes qui manquent de logements sociaux. La loi permet d'aller jusqu'à 400 %.",
      "sources": [
-      "8e2cc36c5fa7",
-      "86b271b30dbf"
+      "a11814715f6c"
+     ]
+    },
+    {
+     "text": "L'Opinion, journal libéral, vise plutôt le budget. Selon lui, la réforme de la location meublée va aggraver la crise.",
+     "sources": [
+      "de29f97d6470"
+     ]
+    },
+    {
+     "text": "Acheter est devenu très difficile, rappelle Le Monde : les taux d'intérêt et le coût de la construction pèsent, et des aides fiscales ont disparu.",
+     "sources": [
+      "6946b7a9dfbe"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le texte sera voté à temps, à quelques semaines de la présidentielle.",
+     "sources": [
+      "202b4661375f"
      ]
     }
    ],
    "coverage": {
     "articles": 10,
-    "outlets": 10
+    "outlets": 7
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
-    "source": "Jacques Paquier (CC BY 2.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
+    "source": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
     "focus_y": 0.3,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg/1280px-Handshake_between_Vincent_Jeanbrun%2C_French_Minister_for_Urban_Affairs_and_Housing%2C_and_Dan_J%C3%B8rgensen%2C_European_Commissioner_-_2026.jpg",
      "nom": "",
-     "auteur": "Jacques Paquier",
-     "licence": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
-     "date": "2018-10-23",
+     "auteur": "Thomas Padilla / European Union, 2026 / EC - Audiovisual Ser",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Handshake_between_Vincent_Jeanbrun,_French_Minister_for_Urban_Affairs_and_Housing,_and_Dan_J%C3%B8rgensen,_European_Commissioner_-_2026.jpg",
+     "date": "2026-07-06",
      "focus_y": 0.3
     }
    ],
-   "id": 442,
+   "id": 447,
    "section": "institutions",
-   "reviewed_at": "2026-12-29T14:39:54+00:00",
+   "reviewed_at": "2026-12-30T15:54:56+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.62,
+   "score": 24.0,
    "sources": [
     {
-     "id": "0901624b2dae",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
-     "url": "https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et",
-     "published_at": "2026-12-21T21:35:44+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "34060e66e08c",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-     "published_at": "2026-12-22T09:20:16+00:00",
-     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
-    },
-    {
-     "id": "5d4b6e6073f2",
-     "name": "L'Est républicain",
-     "kind": "media",
-     "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
-     "published_at": "2026-12-28T14:32:00+00:00",
-     "snippet": "Les Sages doivent se prononcer mercredi sur la constitutionnalité des budgets de la Sécurité sociale et de l'État pour 2027, afin qu'ils puissent être promulgués avant la fin de l'année."
-    },
-    {
-     "id": "66641609b9a4",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
-     "published_at": "2026-12-22T18:28:02+00:00",
-     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
-    },
-    {
-     "id": "86b271b30dbf",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
-     "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
-     "published_at": "2026-12-29T12:54:12+00:00",
-     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 13:09 Le Conseil constitutionnel doit rendre ce mercredi ses décisions sur le budget de l'État et celui de la Sécurité sociale, afin que les textes puissent être promulgués d'ici à la fin de l'année. Certaines mesures sont particulièrement ciblées par les auteurs des saisines. Pas de trêve des confiseurs pour le Conseil constitutionnel. L'institution de la rue de Montpensier rendra ce mercredi ses décisions sur les textes budgétaires, définitivement adoptés à l'issue d'une séquence rythmée par sept 49.3 et le rejet de quatorze motions de censur"
-    },
-    {
-     "id": "8e2cc36c5fa7",
+     "id": "202b4661375f",
      "name": "Capital",
      "kind": "media",
-     "title": "À peine adoptée, la taxe lapin sur les rendez-vous médicaux est déjà contestée devant le Conseil constitutionnel",
-     "url": "https://www.capital.fr/economie-politique/a-peine-adoptee-la-taxe-lapin-sur-les-rendez-vous-medicaux-est-deja-contestee-devant-le-conseil-constitutionnel-1532886",
-     "published_at": "2026-12-25T08:32:15+00:00",
-     "snippet": "Le budget 2027 a été adopté mais il fait encore largement débat. Il fait l’objet de plusieurs recours devant le Conseil constitutionnel. Notamment contre la «taxe lapin» dans le budget de la Sécurité sociale."
+     "title": "Loi logement : Sébastien Lecornu veut une promulgation avant la fin de l'hiver",
+     "url": "https://www.capital.fr/immobilier/loi-logement-sebastien-lecornu-veut-une-promulgation-avant-la-fin-de-l-hiver-1532953",
+     "published_at": "2026-12-29T19:00:00+00:00",
+     "snippet": "Dans une tribune publiée ce mardi 29 décembre par plusieurs quotidiens régionaux, le Premier ministre exhorte à l'adoption rapide du projet de loi de relance du logement. Regrettant que la crise du logement n'ait pas été «au cœur du compromis budgétaire et politique» du budget 2027, Sébastien Lecornu plaide pour que l'élection présidentielle lui accorde toute sa place."
     },
     {
-     "id": "a45475258dab",
-     "name": "Le HuffPost",
+     "id": "4a23be7aca4f",
+     "name": "LCP",
      "kind": "media",
-     "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de se pencher dessus",
-     "url": "https://www.huffingtonpost.fr/politique/article/cette-disposition-du-budget-est-si-decriee-que-meme-lecornu-demande-au-conseil-constitutionnel-de-se-pencher-dessus_375708.html",
-     "published_at": "2026-12-19T14:56:10+00:00",
+     "title": "Logement: échec de la réunion de conciliation entre députés et sénateurs, quel avenir pour le projet de loi?",
+     "url": "https://lcp.fr/actualites/logement-echec-de-la-reunion-de-conciliation-entre-deputes-et-senateurs-quel-avenir-pour",
+     "published_at": "2026-12-03T11:51:36+00:00",
      "snippet": ""
     },
     {
-     "id": "ed29f1e03b0f",
+     "id": "6946b7a9dfbe",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La France à l’heure du déclassement : le logement, pierre angulaire du sentiment de relégation",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/30/la-france-a-l-heure-du-declassement-le-logement-pierre-angulaire-du-sentiment-de-relegation_6826485_3224.html",
+     "published_at": "2026-12-30T04:00:02+00:00",
+     "snippet": "« La peur du déclassement français » (4/10). Taux d’intérêt, coût des constructions, fin des niches fiscales… il n’a jamais été aussi compliqué d’accéder à la propriété en France."
+    },
+    {
+     "id": "713f417abb37",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Logement: construction et marché locatif, passoires énergétiques, rénovation urbaine... Que prévoit le projet de loi adopté à l'Assemblée?",
+     "url": "https://lcp.fr/actualites/logement-construction-et-marche-locatif-passoires-energetiques-renovation-urbaine-que",
+     "published_at": "2026-12-17T15:34:51+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "73fb7495ca4c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Budget 2027: environ 80.000 étudiants ne devraient plus toucher d'aides au logement",
+     "url": "https://lcp.fr/actualites/budget-2027-environ-80000-etudiants-ne-devraient-plus-toucher-d-aides-au-logement-447433",
+     "published_at": "2026-12-29T20:53:51+00:00",
+     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 18:41 Selon une estimation du gouvernement, environ 80 000 étudiants pourraient perdre leur aide personnalisée au logement (APL) et les parents de 70 000 autres renoncer à l'avantage fiscal apporté par un étudiant à charge, le budget 2027 imposant aux familles les plus aisées de choisir entre les deux. C'est une mesure qui était prévue dès la présentation du projet de loi de finances pour 2027 : le recentrage des aides personnalisées au logement (APL). Les étudiants de plus de 20 ans issus des foyers fiscaux les plus aisés devront choisir, dès "
+    },
+    {
+     "id": "9b2c192cb3d3",
      "name": "Midi Libre",
      "kind": "media",
-     "title": "Le prix d’achat de l’électricité photovoltaïque divisé par dix : colère des producteurs, le Conseil constitutionnel saisi",
-     "url": "https://www.midilibre.fr/2026/12/25/le-prix-dachat-de-lelectricite-photovoltaique-divise-par-dix-colere-des-producteurs-le-conseil-constitutionnel-saisi-13717109.php",
-     "published_at": "2026-12-25T14:08:29+00:00",
-     "snippet": "La loi de Finances 2027 prévoit de revenir sur le prix d’achat de l’électricité aux particuliers et industriels, de manière rétroactive. Ces contrats avaient été signés entre 2026 et 2010 pour une période de 20 ans."
+     "title": "TRIBUNE Sébastien Lecornu : \"Le logement aurait dû être au cœur du compromis budgétaire et politique\"",
+     "url": "https://www.midilibre.fr/2026/12/29/tribune-sebastien-lecornu-le-logement-aurait-du-etre-au-coeur-du-compromis-budgetaire-et-politique-13724261.php",
+     "published_at": "2026-12-29T17:32:20+00:00",
+     "snippet": "Dans cette tribune transmise à Midi Libre, le Premier ministre Sébastien Lecornu regrette l’absence de compromis politique sur la crise du logement lors des débats budgétaires, détaille les mesures engagées par son..."
     },
     {
-     "id": "f3c6257c1cd3",
-     "name": "BFM Business",
+     "id": "a11814715f6c",
+     "name": "L'Humanité",
      "kind": "media",
-     "title": "Fiscalité sur les indemnités de licenciements, \"taxe lapin\"... Face à un nombre record de 11 saisines, le Conseil constitutionnel rendra son verdict mercredi",
-     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
-     "published_at": "2026-12-28T15:39:15+00:00",
-     "snippet": "Après avoir fait l'objet de onze saisines de la part de parlementaires, le Conseil constitutionnel va se prononcer sur la constitutionnalité des budgets de l'État et de la Sécurité sociale."
+     "title": "Logement social : le cadeau de Noël du gouvernement aux maires hors-la-loi",
+     "url": "https://www.humanite.fr/societe/acces-au-logement/logement-social-le-cadeau-de-noel-de-vincent-jeanbrun-aux-maires-hors-la-loi",
+     "published_at": "2026-12-26T14:00:00+00:00",
+     "snippet": "Le ministre du Logement, Vincent Jeanbrun, a décidé de plafonner à 100 % les majorations de pénalités infligées aux communes récalcitrantes, contre un maximum de 400 % autorisé par la loi SRU. Une nouvelle offensive contre le logement social qui profitera notamment aux municipalités les plus réfractaires à la mixité sociale."
     },
     {
-     "id": "fe7dcd4941c8",
-     "name": "Le Figaro",
+     "id": "ab4b0ced11de",
+     "name": "BFMTV",
      "kind": "media",
-     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
-     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
-     "published_at": "2026-12-23T13:01:49+00:00",
-     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+     "title": "Sébastien Lecornu estime que la \"lutte contre la crise du logement\" doit être au cœur de la campagne présidentielle",
+     "url": "https://www.bfmtv.com/politique/gouvernement/sebastien-lecornu-estime-que-la-lutte-contre-la-crise-du-logement-doit-etre-au-c-ur-de-la-campagne-presidentielle_AD-202612290514.html",
+     "published_at": "2026-12-29T21:25:31+00:00",
+     "snippet": "Dans une tribune publiée par Ouest-France ce mardi 29 décembre, le Premier ministre affirme sa volonté de voir le projet de loi sur le logement aboutir. Il appelle en outre à ce que la crise du logement soit au cœur de la campagne présidentielle."
+    },
+    {
+     "id": "cd7f35e6798c",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Sébastien Lecornu souhaite que le sujet du logement soit au cœur de la campagne présidentielle",
+     "url": "https://lcp.fr/actualites/sebastien-lecornu-souhaite-que-le-sujet-du-logement-soit-au-coeur-de-la-campagne",
+     "published_at": "2026-12-30T12:04:45+00:00",
+     "snippet": "Par Anne-Charlotte Dusseaulx , le Mercredi 30 décembre 2026 à 09:57 Le Premier ministre, Sébastien Lecornu, souligne, dans une tribune publiée mardi dans Ouest-France , sa volonté de voir aboutir le projet de loi sur le logement avant la fin de la mandature. A ses yeux, le sujet doit aussi occuper une place centrale dans la campagne présidentielle. Dans une tribune publiée mardi 29 décembre dans Ouest-France , Sébastien Lecornu confie un \"regret\", \"tout particulier\", concernant la discussion budgétaire de la fin 2026. \"Le logement aurait dû être au cœur du compromis budgétaire et politique, [."
+    },
+    {
+     "id": "de29f97d6470",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Budget 2027 : comment la réforme de la location meublée va aggraver la crise du logement",
+     "url": "https://www.lopinion.fr/economie/budget-2027-comment-la-reforme-de-la-location-meublee-va-aggraver-la-crise-du-logement",
+     "published_at": "2026-12-22T15:30:00+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -396,6 +411,349 @@
      "url": "https://www.europe1.fr/societe/presidentielle-2027-lia-devient-un-veritable-element-de-cette-campagne-souligne-bruno-cautres-1264057?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
      "published_at": "2026-12-26T12:18:14+00:00",
      "snippet": "François Hollande a relayé une vidéo générée par intelligence artificielle dans laquelle il met en scène son retour, dix ans après son renoncement à briguer un second mandat. Sur Europe 1, le politologue Bruno Cautrès y voit « quasiment une prédéclaration de candidature à l'élection présidentielle » de 2027. François Hollande prépare-t-il son retour dans la course à l'Élysée ? Si l'ancien président de la République n'a pas encore officialisé de candidature pour 2027, une vidéo réalisée grâce à l 'intelligence artificielle et relayée par l'intéressé nourrit les interrogations sur ses ambitions."
+    }
+   ]
+  },
+  {
+   "headline": "Naissance : Mélenchon veut un congé de 20 semaines, obligatoire pour les deux parents",
+   "chapo": "C'est l'une des propositions qui font débat en cette fin décembre. Le candidat de La France insoumise veut remplacer les congés maternité et paternité par un seul congé, le même pour chaque parent. Voici ce qui changerait.",
+   "points": [
+    {
+     "text": "S'il est élu, Jean-Luc Mélenchon veut créer un « congé d'accueil » de l'enfant. Chaque parent aurait 20 semaines. Ce congé serait obligatoire et identique pour les deux.",
+     "sources": [
+      "df8d67bb2a1f",
+      "367ea03e2ce5"
+     ]
+    },
+    {
+     "text": "Ce congé remplacerait les trois qui existent autour d'une naissance : maternité, paternité et naissance.",
+     "sources": [
+      "62a354130217"
+     ]
+    },
+    {
+     "text": "Aujourd'hui, une mère a droit à 16 semaines pour un premier enfant : 6 avant la naissance et 10 après. Elle doit s'arrêter au moins 8 semaines. À partir du troisième enfant, elle a droit à 26 semaines.",
+     "sources": [
+      "5e9b1ce0f265"
+     ]
+    },
+    {
+     "text": "Le second parent a 3 jours à la naissance, puis 25 jours de congé paternité. Seuls les 4 premiers de ces 25 jours sont obligatoires.",
+     "sources": [
+      "5e9b1ce0f265"
+     ]
+    },
+    {
+     "text": "Depuis le 1er juillet 2026, chaque parent peut aussi prendre un ou deux mois de plus. Il touche 70 % de son salaire net le premier mois et 60 % le second, avec un plafond.",
+     "sources": [
+      "5e9b1ce0f265"
+     ]
+    },
+    {
+     "text": "L'idée est déjà critiquée. Sur RMC, la chroniqueuse Joëlle Dago-Serry estime que « les hommes sont visés ».",
+     "sources": [
+      "62a354130217"
+     ]
+    },
+    {
+     "text": "Les autres candidats ont aussi des propositions pour les familles. Bruno Retailleau veut verser 240 euros par mois et par enfant, dès le premier et jusqu'à 18 ans. Il propose aussi un congé parental jusqu'aux 6 mois de l'enfant.",
+     "sources": [
+      "28bc92f63fcd",
+      "8ee8ced2ee0e"
+     ]
+    },
+    {
+     "text": "Le sujet compte dans la campagne, car la France fait moins d'enfants. En 2025, il y a eu plus de décès que de naissances. La baisse commence toutefois à ralentir, selon Le Figaro.",
+     "sources": [
+      "d5ac08231162",
+      "f6144d53c4ad"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : combien ce congé coûterait et combien les parents toucheraient. Les articles que nous avons pu consulter ne le disent pas.",
+     "sources": [
+      "df8d67bb2a1f",
+      "367ea03e2ce5"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/M%C3%A9lenchon_2027.jpg/1280px-M%C3%A9lenchon_2027.jpg",
+    "source": "jlm2017.fr (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/M%C3%A9lenchon_2027.jpg/1280px-M%C3%A9lenchon_2027.jpg",
+     "nom": "",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027.jpg",
+     "date": "2026-04-16",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 445,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-30T15:55:00+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "28bc92f63fcd",
+     "name": "Boulevard Voltaire",
+     "kind": "media",
+     "title": "[NATALITÉ] Bruno Retailleau passé au crible",
+     "url": "https://www.bvoltaire.fr/natalite-bruno-retailleau-passe-au-crible/",
+     "published_at": "2026-12-17T16:15:54+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "367ea03e2ce5",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Mélenchon veut un congé maternité et paternité obligatoire pour les deux parents de 20 semaines",
+     "url": "https://www.20minutes.fr/politique/4272696-20261230-presidentielle-2027-melenchon-veut-conge-maternite-paternite-obligatoire-deux-parents-20-semaines?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-30T10:34:16+00:00",
+     "snippet": "La France insoumise propose de remplacer les congés maternité et paternité par un dispositif unique et égalitaire : un congé de 20 semaines obligatoire pour les deux parents"
+    },
+    {
+     "id": "5e9b1ce0f265",
+     "name": "Service-Public.fr",
+     "kind": "institution",
+     "title": "Congé maternité, congé de paternité et congé supplémentaire de naissance : les règles en vigueur",
+     "url": "https://www.service-public.gouv.fr/particuliers/vosdroits/F2265",
+     "published_at": "2026-12-30T00:00:00+00:00",
+     "snippet": "Pages officielles F2265, F3156 et F39685, consultées le 30 décembre 2026."
+    },
+    {
+     "id": "62a354130217",
+     "name": "RMC",
+     "kind": "media",
+     "title": "Jean-Luc Mélenchon veut un congé parental unique obligatoire pour les parents: \"Les hommes sont visés\", tacle Joëlle Dago-Serry",
+     "url": "https://rmc.bfmtv.com/actualites/societe/jean-luc-melenchon-veut-un-conge-parental-unique-obligatoire-pour-les-parents-les-hommes-sont-vises-tacle-joelle-dago-serry_AN-202612300330.html",
+     "published_at": "2026-12-30T13:13:23+00:00",
+     "snippet": "Le candidat de La France insoumise (LFI) à la présidentielle veut supprimer les congés maternité, paternité et de naissance pour les remplacer par un congé parental unique et obligatoire allongé pour les deux parents dès la naissance d'un enfant. Une proposition qui fait bondir la sociétaire des Grandes Gueules Joëlle Dago-Serry."
+    },
+    {
+     "id": "8ee8ced2ee0e",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Présidentielle 2027 : politique familiale, crèches… Les propositions des candidats pour relancer la natalité",
+     "url": "https://www.la-croix.com/societe/presidentielle-2027-politique-familiale-creches-les-propositions-des-candidats-pour-relancer-la-natalite-20261227",
+     "published_at": "2026-12-28T05:30:09+00:00",
+     "snippet": "Alors que l’Institut national d’études démographiques (Ined) vient de publier un numéro de Populations&Sociétés sur le désir d’enfants et les conditions nécessaires à sa concrétisation, La Croix a épluché le programme des principaux candidats à la présidentielle pour connaître leurs propositions pour les familles."
+    },
+    {
+     "id": "d5ac08231162",
+     "name": "Public Sénat",
+     "kind": "media",
+     "title": "Natalité en berne, population vieillissante : la France face à un inéluctable déclin démographique ?",
+     "url": "https://www.publicsenat.fr/actualites/politique/natalite-en-berne-population-vieillissante-la-france-face-a-un-ineluctable-declin-demographique",
+     "published_at": "2026-12-15T16:24:37+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "df8d67bb2a1f",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Jean-Luc Mélenchon veut remplacer les congés paternité et maternité par un congé d'accueil de l’enfant d’une durée de 20 semaines et obligatoire",
+     "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-jean-luc-melenchon-veut-remplacer-les-conges-paternite-et-maternite-par-un-conge-daccueil-de-lenfant-dune-duree-de-20-semaines-et-13724138.php",
+     "published_at": "2026-12-29T16:22:59+00:00",
+     "snippet": "S'il est élu en avril prochain, Jean-Luc Mélenchon souhaite remplacer les congés maternité et paternité par un congé d’accueil obligatoire et identique de vingt semaines pour chaque parent. Une mesure qui modifierait..."
+    },
+    {
+     "id": "f6144d53c4ad",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "La baisse de la natalité commence à ralentir en France",
+     "url": "https://www.lefigaro.fr/flash-actu/la-baisse-de-la-natalite-commence-a-ralentir-en-france-20261215",
+     "published_at": "2026-12-15T17:58:20+00:00",
+     "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
+   "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
+   "points": [
+    {
+     "text": "Le Conseil a reçu onze recours, un record : sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Ils viennent de la gauche, de la droite, de députés macronistes, du RN et du gouvernement lui-même.",
+     "sources": [
+      "f3c6257c1cd3",
+      "5d4b6e6073f2"
+     ]
+    },
+    {
+     "text": "La mesure la plus critiquée touche les indemnités de licenciement et de rupture conventionnelle. Pour 2026, la partie sans impôt sur le revenu serait limitée à 48 060 euros.",
+     "sources": [
+      "fe7dcd4941c8",
+      "a45475258dab"
+     ]
+    },
+    {
+     "text": "Le problème : elle s'appliquerait à des sommes déjà versées. Un salarié parti en 2025 et payé en 2026 pourrait devoir un impôt qu'il n'avait pas prévu. Même le Premier ministre a demandé au Conseil de vérifier ce point.",
+     "sources": [
+      "a45475258dab",
+      "0901624b2dae"
+     ]
+    },
+    {
+     "text": "Autre mesure contestée : la fin anticipée de contrats solaires signés entre 2006 et 2010. L'État avait garanti pendant vingt ans un prix d'achat élevé de l'électricité. Il juge maintenant ces contrats trop chers.",
+     "sources": [
+      "ed29f1e03b0f",
+      "86b271b30dbf"
+     ]
+    },
+    {
+     "text": "La « taxe lapin » permettrait aux soignants de faire payer un patient qui manque son rendez-vous ou l'annule trop tard. Pour la gauche, elle risque de décourager les plus modestes de se soigner.",
+     "sources": [
+      "0901624b2dae",
+      "8e2cc36c5fa7"
+     ]
+    },
+    {
+     "text": "La gauche conteste aussi une nouvelle condition pour les étrangers venus d'un pays hors de l'Union européenne : vivre en France de façon régulière depuis au moins un an pour toucher les allocations familiales et les aides au logement. Les réfugiés ne sont pas concernés.",
+     "sources": [
+      "34060e66e08c",
+      "66641609b9a4"
+     ]
+    },
+    {
+     "text": "Les recours visent des mesures précises, pas tout le budget. Une fois les décisions rendues, Emmanuel Macron pourra faire entrer les deux textes en vigueur avant la fin de l'année.",
+     "sources": [
+      "8e2cc36c5fa7",
+      "86b271b30dbf"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
+    "source": "Jacques Paquier (CC BY 2.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg/1280px-Richard_Ferrand_-_Assembl%C3%A9e_nationale_%2832605283857%29.jpg",
+     "nom": "",
+     "auteur": "Jacques Paquier",
+     "licence": "CC BY 2.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Richard_Ferrand_-_Assembl%C3%A9e_nationale_(32605283857).jpg",
+     "date": "2018-10-23",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 442,
+   "section": "institutions",
+   "reviewed_at": "2026-12-29T14:39:54+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 14.62,
+   "sources": [
+    {
+     "id": "0901624b2dae",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
+     "url": "https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et",
+     "published_at": "2026-12-21T21:35:44+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "34060e66e08c",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
+     "published_at": "2026-12-22T09:20:16+00:00",
+     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+    },
+    {
+     "id": "5d4b6e6073f2",
+     "name": "L'Est républicain",
+     "kind": "media",
+     "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
+     "url": "https://www.estrepublicain.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
+     "published_at": "2026-12-28T14:32:00+00:00",
+     "snippet": "Les Sages doivent se prononcer mercredi sur la constitutionnalité des budgets de la Sécurité sociale et de l'État pour 2027, afin qu'ils puissent être promulgués avant la fin de l'année."
+    },
+    {
+     "id": "66641609b9a4",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
+     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
+     "published_at": "2026-12-22T18:28:02+00:00",
+     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
+    },
+    {
+     "id": "86b271b30dbf",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
+     "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
+     "published_at": "2026-12-29T12:54:12+00:00",
+     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 13:09 Le Conseil constitutionnel doit rendre ce mercredi ses décisions sur le budget de l'État et celui de la Sécurité sociale, afin que les textes puissent être promulgués d'ici à la fin de l'année. Certaines mesures sont particulièrement ciblées par les auteurs des saisines. Pas de trêve des confiseurs pour le Conseil constitutionnel. L'institution de la rue de Montpensier rendra ce mercredi ses décisions sur les textes budgétaires, définitivement adoptés à l'issue d'une séquence rythmée par sept 49.3 et le rejet de quatorze motions de censur"
+    },
+    {
+     "id": "8e2cc36c5fa7",
+     "name": "Capital",
+     "kind": "media",
+     "title": "À peine adoptée, la taxe lapin sur les rendez-vous médicaux est déjà contestée devant le Conseil constitutionnel",
+     "url": "https://www.capital.fr/economie-politique/a-peine-adoptee-la-taxe-lapin-sur-les-rendez-vous-medicaux-est-deja-contestee-devant-le-conseil-constitutionnel-1532886",
+     "published_at": "2026-12-25T08:32:15+00:00",
+     "snippet": "Le budget 2027 a été adopté mais il fait encore largement débat. Il fait l’objet de plusieurs recours devant le Conseil constitutionnel. Notamment contre la «taxe lapin» dans le budget de la Sécurité sociale."
+    },
+    {
+     "id": "a45475258dab",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de se pencher dessus",
+     "url": "https://www.huffingtonpost.fr/politique/article/cette-disposition-du-budget-est-si-decriee-que-meme-lecornu-demande-au-conseil-constitutionnel-de-se-pencher-dessus_375708.html",
+     "published_at": "2026-12-19T14:56:10+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "ed29f1e03b0f",
+     "name": "Midi Libre",
+     "kind": "media",
+     "title": "Le prix d’achat de l’électricité photovoltaïque divisé par dix : colère des producteurs, le Conseil constitutionnel saisi",
+     "url": "https://www.midilibre.fr/2026/12/25/le-prix-dachat-de-lelectricite-photovoltaique-divise-par-dix-colere-des-producteurs-le-conseil-constitutionnel-saisi-13717109.php",
+     "published_at": "2026-12-25T14:08:29+00:00",
+     "snippet": "La loi de Finances 2027 prévoit de revenir sur le prix d’achat de l’électricité aux particuliers et industriels, de manière rétroactive. Ces contrats avaient été signés entre 2026 et 2010 pour une période de 20 ans."
+    },
+    {
+     "id": "f3c6257c1cd3",
+     "name": "BFM Business",
+     "kind": "media",
+     "title": "Fiscalité sur les indemnités de licenciements, \"taxe lapin\"... Face à un nombre record de 11 saisines, le Conseil constitutionnel rendra son verdict mercredi",
+     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
+     "published_at": "2026-12-28T15:39:15+00:00",
+     "snippet": "Après avoir fait l'objet de onze saisines de la part de parlementaires, le Conseil constitutionnel va se prononcer sur la constitutionnalité des budgets de l'État et de la Sécurité sociale."
+    },
+    {
+     "id": "fe7dcd4941c8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
+     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
+     "published_at": "2026-12-23T13:01:49+00:00",
+     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
     }
    ]
   },
