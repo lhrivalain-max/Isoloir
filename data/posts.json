@@ -1,6 +1,238 @@
 {
- "generated_at": "2026-12-31T17:07:24+00:00",
+ "generated_at": "2026-12-31T17:08:10+00:00",
  "posts": [
+  {
+   "headline": "Sabrina Roubache démissionne du gouvernement et ne soutiendra aucun candidat à la présidentielle",
+   "chapo": "La ministre déléguée à l'Enseignement professionnel et à l'Apprentissage a remis sa démission mercredi 30 décembre. Emmanuel Macron l'a acceptée. Cette proche du couple présidentiel part à la veille des derniers vœux du chef de l'État.",
+   "points": [
+    {
+     "text": "Le départ de Sabrina Roubache a pris effet jeudi 31 décembre, avec sa publication au Journal officiel. Elle était revenue au gouvernement en février 2026.",
+     "sources": [
+      "a32801b8a1ab",
+      "18524032c9c5",
+      "b5c26b5c2f0f"
+     ]
+    },
+    {
+     "text": "Sur TF1, elle dit avoir terminé toute la mission fixée par le président. « Rester pour rester ne me ressemble pas », explique-t-elle. Elle veut reprendre son métier de cheffe d'entreprise et sa vie de mère.",
+     "sources": [
+      "36547a4dde8b",
+      "3726b93cc9fd",
+      "87019760737a"
+     ]
+    },
+    {
+     "text": "Son cabinet cite une autre raison : elle n'était pas très à l'aise avec la gestion de la crise des lycéens, cet automne. Elle aurait voulu que le gouvernement les écoute davantage.",
+     "sources": [
+      "9c45ec447815",
+      "9ef83a60d75c",
+      "d7fea6acdeb2"
+     ]
+    },
+    {
+     "text": "Son rôle pendant cette crise n'est pas décrit de la même façon partout. L'Humanité la juge très discrète. L'Opinion la place en première ligne et raconte qu'elle est allée voir les lycéens pendant les blocages.",
+     "sources": [
+      "8684f82fd0b7",
+      "381918713a69"
+     ]
+    },
+    {
+     "text": "Elle devance un remaniement, c'est-à-dire un changement de ministres. Sébastien Lecornu y pensait pour début janvier. Il aurait plutôt lieu fin février, selon l'entourage de la ministre.",
+     "sources": [
+      "2019aebca941",
+      "6d69309d19a2",
+      "381918713a69"
+     ]
+    },
+    {
+     "text": "Elle ne soutiendra personne à la présidentielle, ni Gabriel Attal ni Édouard Philippe. Elle veut défendre le bilan d'Emmanuel Macron, à qui elle dit tout devoir en politique.",
+     "sources": [
+      "9c45ec447815",
+      "36547a4dde8b",
+      "b2b0e4c657b3"
+     ]
+    },
+    {
+     "text": "Dans sa lettre, elle met en avant une année de formation de niveau bac +1 pour les bacheliers professionnels. Elle cite aussi le maintien, en 2027, de l'aide aux employeurs d'apprentis.",
+     "sources": [
+      "18524032c9c5",
+      "a32801b8a1ab"
+     ]
+    },
+    {
+     "text": "Née dans un quartier pauvre de Marseille, elle a été productrice audiovisuelle avant de rencontrer le couple Macron en 2016. Élue députée en 2022, elle a perdu son siège en 2024.",
+     "sources": [
+      "2019aebca941",
+      "87019760737a",
+      "9c45ec447815"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : qui reprendra ses dossiers. Les articles que nous avons lus ne donnent pas de nom.",
+     "sources": [
+      "a32801b8a1ab",
+      "b2b0e4c657b3"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 14,
+    "outlets": 13
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Agresti_Roubache_jacques_jesson_6.jpg/1280px-Agresti_Roubache_jacques_jesson_6.jpg",
+    "source": "AntonA555 (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Agresti_Roubache_jacques_jesson_6.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Agresti_Roubache_jacques_jesson_6.jpg/1280px-Agresti_Roubache_jacques_jesson_6.jpg",
+     "nom": "",
+     "auteur": "AntonA555",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Agresti_Roubache_jacques_jesson_6.jpg",
+     "date": "2026-09-04",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 449,
+   "section": "institutions",
+   "reviewed_at": "2026-12-31T17:08:09+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 40.0,
+   "sources": [
+    {
+     "id": "18524032c9c5",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Proche de Macron, Sabrina Roubache, ministre de l’Enseignement professionnel et de l’Apprentissage, démissionne",
+     "url": "https://www.20minutes.fr/politique/4272828-20261231-proche-macron-sabrina-roubache-ministre-enseignement-professionnel-apprentissage-demissionne?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-30T23:49:16+00:00",
+     "snippet": "Dix mois après son retour au gouvernement, Sabrina Roubache a démissionné ce mercredi. Cette proche d’Emmanuel Macron souhaite retrouver sa vie de cheffe d’entreprise et de mère de famille"
+    },
+    {
+     "id": "2019aebca941",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "La ministre déléguée chargée de l’apprentissage, Sabrina Roubache, a présenté sa démission",
+     "url": "https://www.la-croix.com/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261231",
+     "published_at": "2026-12-31T07:25:22+00:00",
+     "snippet": "Sabrina Roubache, ministre déléguée à l’enseignement professionnel et à l’apprentissage, a remis sa démission mercredi 30 décembre, acceptée par Emmanuel Macron."
+    },
+    {
+     "id": "36547a4dde8b",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "\"Je vais retrouver ma liberté de parole\" : sur TF1, Sabrina Roubache justifie sa démission du gouvernement",
+     "url": "https://www.tf1info.fr/politique/video-je-vais-retrouver-ma-liberte-de-parole-sur-tf1-sabrina-roubache-justifie-sa-demission-du-gouvernement-2485714.html",
+     "published_at": "2026-12-31T07:27:06+00:00",
+     "snippet": "Sabrina Roubache, ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, a présenté sa démission du gouvernement mercredi. \"Rester pour rester ne me ressemble pas\", justifie-t-elle sur TF1, affirmant avoir rempli \"tous les objectifs fixés par le président de la République\"."
+    },
+    {
+     "id": "3726b93cc9fd",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Ma mission est terminée\": Sabrina Roubache explique sa démission du gouvernement et assure avoir fini \"absolument toute\" sa feuille de route",
+     "url": "https://www.bfmtv.com/politique/gouvernement/ma-mission-est-terminee-sabrina-roubache-explique-sa-demission-du-gouvernement-et-assure-avoir-fini-absolument-toute-sa-feuille-de-route_AV-202612310203.html",
+     "published_at": "2026-12-31T08:05:44+00:00",
+     "snippet": "La désormais ex-ministre déléguée à l'Enseignement professionnel a remis mercredi 30 décembre sa lettre de démission au président de la République. Elle se dit ce jeudi matin \"à l'aise\" avec son choix, jugeant avoir rempli toute la mission confiée par Emmanuel Macron le 26 février dernier."
+    },
+    {
+     "id": "381918713a69",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Fidèle du couple Macron, la ministre Sabrina Roubache quitte le gouvernement pour « revenir à la vraie vie »",
+     "url": "https://www.lopinion.fr/politique/fidele-du-couple-macron-la-ministre-sabrina-roubache-quitte-le-gouvernement-pour-revenir-a-la-vraie-vie",
+     "published_at": "2026-12-31T07:36:49+00:00",
+     "snippet": "Actuellement ministre déléguée à l’Enseignement professionnel, Sabrina Roubache se retire de la vie politique pour se consacrer à sa carrière professionnelle et à « sa vie de maman »"
+    },
+    {
+     "id": "6d69309d19a2",
+     "name": "France 3 Régions",
+     "kind": "media",
+     "title": "\"Je retourne à ma vie civile, à mon métier de chef d'entreprise et à ma vie de maman\" : Sabrina Roubache démissionne du gouvernement",
+     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/bouches-du-rhone/marseille/je-retourne-a-ma-vie-civile-a-mon-metier-de-chef-d-entreprise-et-a-ma-vie-de-maman-sabrina-roubache-demissionne-du-gouvernement-3473558.html",
+     "published_at": "2026-12-31T07:32:01+00:00",
+     "snippet": "La ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, proche d'Emmanuel Macron et de son épouse, a remis sa démission du gouvernement ce mercredi. Après dix années passées au service du chef de l'État. Elle retourne à sa vie d'avant la politique."
+    },
+    {
+     "id": "8684f82fd0b7",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Démission de Sabrina Roubache : dix mois au gouvernement et un départ sur fond de mouvement lycéen",
+     "url": "https://www.humanite.fr/politique/apprentissage/demission-de-sabrina-roubache-dix-mois-au-gouvernement-et-un-depart-sur-fond-de-mouvement-lyceen",
+     "published_at": "2026-12-31T10:07:26+00:00",
+     "snippet": "La ministre déléguée chargée de l'Enseignement professionnel a quitté le gouvernement Lecornu le 30 décembre, invoquant le souhait de retrouver la vie civile après dix ans d'engagement politique. Un retrait qui devance un remaniement attendu et intervient alors que la ministre s'était faite très discrète sur la mobilisation des lycéens."
+    },
+    {
+     "id": "87019760737a",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "« Ma mission est terminée » : Sabrina Roubache, les raisons de son départ du gouvernement",
+     "url": "https://www.parismatch.com/ma-mission-est-terminee-sabrina-roubache-raisons-son-depart-gouvernement-7BGSoByo73vEyaxaY6el1K",
+     "published_at": "2026-12-31T06:50:15+00:00",
+     "snippet": "La ministre déléguée chargée de l’Enseignement et de la Formation professionnels et de l’Apprentissage estime avoir « accompli sa mission auprès des jeunes » dont elle avait la charge pour justifier son départ."
+    },
+    {
+     "id": "9c45ec447815",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "La ministre Sabrina Roubache, proche d’Emmanuel Macron, quitte le gouvernement",
+     "url": "https://www.huffingtonpost.fr/politique/article/la-ministre-sabrina-roubache-proche-d-emmanuel-macron-quitte-le-gouvernement_381020.html",
+     "published_at": "2026-12-31T07:43:20+00:00",
+     "snippet": "Nommée en février 2026 au ministère délégué à l’Enseignement professionnel et à l’Apprentissage, cette Marseillaise passée par l’Assemblée nationale va retourner à sa vie d’avant."
+    },
+    {
+     "id": "9ef83a60d75c",
+     "name": "Sud Ouest",
+     "kind": "media",
+     "title": "Gouvernement : la ministre de l’Enseignement professionnel et de l’Apprentissage, Sabrina Roubache, démissionne",
+     "url": "https://www.sudouest.fr/politique/education/gouvernement-la-ministre-de-l-enseignement-professionnel-et-de-l-apprentissage-sabrina-roubache-demissionne-32069251.php",
+     "published_at": "2026-12-31T05:55:04+00:00",
+     "snippet": "Sabrina Roubache, ministre déléguée à l’Enseignement professionnel et à l’Apprentissage, proche d’Emmanuel Macron et de son épouse, a présenté mercredi sa démission, qui sera effective ce jeudi"
+    },
+    {
+     "id": "a32801b8a1ab",
+     "name": "LCP",
+     "kind": "media",
+     "title": "La ministre Sabrina Roubache a démissionné du gouvernement",
+     "url": "https://lcp.fr/actualites/la-ministre-sabrina-roubache-a-demissionne-du-gouvernement-447462",
+     "published_at": "2026-12-31T16:38:17+00:00",
+     "snippet": "Par Anne-Charlotte Dusseaulx , le Jeudi 31 décembre 2026 à 14:24 Sabrina Roubache, ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, et proche d'Emmanuel Macron et de son épouse, a présenté mercredi sa démission, qui a été acceptée. \"Je retourne aujourd'hui à ma vie civile, à mon métier de chef d'entreprise et à ma vie de maman\", y écrit-elle notamment. Elle a remis sa lettre de démission mercredi 30 décembre. Sabrina Roubache, ministre déléguée à l'Enseignement professionnel et à l'Apprentissage, et proche d'Emmanuel Macron et de son épouse, va retourner à sa vie d'avant "
+    },
+    {
+     "id": "b2b0e4c657b3",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Pourquoi Sabrina Roubache, macroniste de la première heure, a démissionné du gouvernement",
+     "url": "https://www.lefigaro.fr/marseille/pourquoi-sabrina-roubache-macroniste-de-la-premiere-heure-a-demissionne-du-gouvernement-20261231",
+     "published_at": "2026-12-31T15:22:45+00:00",
+     "snippet": "Fidèle historique du président, la ministre déléguée à l’Enseignement professionnel et à l’Apprentissage a annoncé son départ, officiellement pour retrouver son activité professionnelle."
+    },
+    {
+     "id": "b5c26b5c2f0f",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "La ministre déléguée chargée de l’Apprentissage, Sabrina Roubache, a présenté sa démission",
+     "url": "https://www.lefigaro.fr/politique/la-ministre-deleguee-chargee-de-l-apprentissage-sabrina-roubache-a-presente-sa-demission-20261230",
+     "published_at": "2026-12-30T22:09:59+00:00",
+     "snippet": "Dans une lettre de démission remise mercredi, elle remercie Emmanuel Macron pour la «confiance» qu’il lui a accordée depuis dix ans et annonce retourner «à la vie civile, à (son) métier de chef d’entreprise et à (sa) vie de maman»."
+    },
+    {
+     "id": "d7fea6acdeb2",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Démission surprise de Sabrina Roubache, ministre atypique qui devance le remaniement",
+     "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
+     "published_at": "2026-12-31T09:51:43+00:00",
+     "snippet": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre."
+    }
+   ]
+  },
   {
    "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
    "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
@@ -94,7 +326,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 25.99,
+   "score": 25.97,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -291,7 +523,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.0,
+   "score": 20.99,
    "sources": [
     {
      "id": "040a920a4020",
@@ -461,7 +693,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.0,
+   "score": 18.99,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -755,7 +987,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.56,
+   "score": 17.55,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -1404,7 +1636,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.71,
+   "score": 11.7,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -1577,7 +1809,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.71,
+   "score": 11.7,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2284,7 +2516,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.1,
+   "score": 7.09,
    "sources": [
     {
      "id": "252550e4dccc",
