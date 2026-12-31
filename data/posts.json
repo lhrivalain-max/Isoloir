@@ -1,6 +1,222 @@
 {
- "generated_at": "2026-12-31T09:16:19+00:00",
+ "generated_at": "2026-12-31T17:00:03+00:00",
  "posts": [
+  {
+   "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
+   "chapo": "Les deux sites étaient toujours inaccessibles mercredi 30 décembre. Le pirate dit avoir volé des données, ce que l'Assemblée n'a pas confirmé. Une enquête est ouverte et Sébastien Lecornu promet d'aller plus vite pour protéger l'État.",
+   "points": [
+    {
+     "text": "Dans la nuit du 29 au 30 décembre, la page d'accueil des deux sites a été remplacée par un écran noir signé du pirate. On appelle cela un « défaçage ». Les documents des députés n'étaient plus consultables mercredi matin.",
+     "sources": [
+      "60b4e4d8df09",
+      "040cb76c1a2a",
+      "c307118fe25f"
+     ]
+    },
+    {
+     "text": "Le pirate se fait appeler 0xRuby. Selon FrenchBreaches, un site qui suit les fuites de données, c'est aussi lui qui a visé le cadastre, géré par les impôts, dans la nuit du 23 au 24 décembre.",
+     "sources": [
+      "5d2a48cd03a3",
+      "040cb76c1a2a"
+     ]
+    },
+    {
+     "text": "Il dit vendre 35 millions d'enregistrements pris dans les bases du Parlement. Des données personnelles de députés pourraient en faire partie.",
+     "sources": [
+      "ab68a1dd08e6",
+      "d491656efb79"
+     ]
+    },
+    {
+     "text": "Ce vol n'est pas prouvé. L'Assemblée n'a pas confirmé de fuite, selon LCP.",
+     "sources": [
+      "659f0d3cdf44"
+     ]
+    },
+    {
+     "text": "Le parquet de Paris a ouvert une enquête.",
+     "sources": [
+      "b8ff281b7044",
+      "60b4e4d8df09"
+     ]
+    },
+    {
+     "text": "Sébastien Lecornu parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent ». Dès janvier, il fixera des priorités à chaque ministre. La sécurité passera avant la création de nouveaux services en ligne.",
+     "sources": [
+      "55999d8a0884",
+      "3f958015924b"
+     ]
+    },
+    {
+     "text": "Le Premier ministre prévient aussi les Français : l'État coupera certains services dès qu'une attaque est repérée. Il demande d'accepter ces « interruptions temporaires ».",
+     "sources": [
+      "d95d6db078c7",
+      "aa63a3c2c38b"
+     ]
+    },
+    {
+     "text": "Une loi sur la cybersécurité a été promulguée le 23 décembre. Elle concerne 18 000 organismes et entreprises. Il manque encore des textes pour l'appliquer : ils sont attendus dans les prochaines semaines.",
+     "sources": [
+      "24fb31ae032d"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si des données ont vraiment été volées, qui se cache derrière ce pseudonyme et quand les sites reviendront.",
+     "sources": [
+      "659f0d3cdf44",
+      "b8ff281b7044"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 13,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
+    "source": "Cloudwatt (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
+     "nom": "",
+     "auteur": "Cloudwatt",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+     "date": "2013-01-08",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 444,
+   "section": "institutions",
+   "reviewed_at": "2026-12-30T15:55:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 17.11,
+   "sources": [
+    {
+     "id": "040cb76c1a2a",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
+     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T06:49:00+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque. Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l'AFP. Le site affiche désormais une page noire et le message \"Defaced by 0xRuby\" (\"défiguré par 0xRuby) ainsi qu'un dessin d'un personnage aux cheveux roses et plusieurs liens. Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l'attaque, il s'agirait du même pirate qui a visé la Direction générale des Finances publique"
+    },
+    {
+     "id": "24fb31ae032d",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Cyberattaque : le site de l'Assemblée nationale piraté, Sébastien Lecornu veut \"accélérer\" la sécurisation des systèmes",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-30T11:31:03+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été victime d'une cyberattaque dans la nuit de mardi à mercredi et n'est plus accessible ce mercredi matin. Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l’État\"."
+    },
+    {
+     "id": "3f958015924b",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+     "published_at": "2026-12-30T11:25:07+00:00",
+     "snippet": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doit désormais passer avant le développement de nouvelles fonctionnalités."
+    },
+    {
+     "id": "55999d8a0884",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
+     "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T13:04:00+00:00",
+     "snippet": "Face à \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", le Premier ministre Sébastien Lecornu a promis d'«accélérer» la sécurisation des systèmes informatiques de l’État. Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l’État. «Nous allons encore accélérer», a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait «à chaque ministre ses priorité"
+    },
+    {
+     "id": "5d2a48cd03a3",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+     "published_at": "2026-12-30T07:30:02+00:00",
+     "snippet": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
+    },
+    {
+     "id": "60b4e4d8df09",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-30T11:52:33+00:00",
+     "snippet": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker."
+    },
+    {
+     "id": "659f0d3cdf44",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
+     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+     "published_at": "2026-12-30T14:42:46+00:00",
+     "snippet": "Par Ivan Valerio , le Mercredi 30 décembre 2026 à 07:00 Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre. L’Assemblée nationale victime d’une cyberattaque. Dans la nuit du 29 au 30 décembre, le site Internet de l’institution a fait l’objet d’un piratage. Plus précisément, il s'agit d'un \"défaçage\", sa page d'accueil avait été remplacée par un écran noir comportant une signature de l'action. Depuis envi"
+    },
+    {
+     "id": "aa63a3c2c38b",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu",
+     "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964",
+     "published_at": "2026-12-30T12:22:48+00:00",
+     "snippet": "Le Premier ministre a pris la parole ce mercredi 30 décembre sur la série de piratages qui touche l'État. Il assume de couper des services en ligne dès qu'une attaque est détectée et annonce plusieurs mesures, dont des priorités fixées à chaque ministre en janvier."
+    },
+    {
+     "id": "ab68a1dd08e6",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Cyberattaque du site de l'Assemblée nationale : qui est 0xRuby, le hacker qui revendique le vol de milliers de données ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-portrait-de-ox-ruby-l-auteur-du-piratage-du-site-de-l-assemblee-nationale-5989176",
+     "published_at": "2026-12-30T12:03:00+00:00",
+     "snippet": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par Ox Ruby. Selon Frenchbreaches, le pirate a proposé à la vente des bases de données issues des deux sites : 35 millions d'enregistrements issus des bases parlementaires."
+    },
+    {
+     "id": "b8ff281b7044",
+     "name": "Ouest-France",
+     "kind": "media",
+     "title": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs, une enquête ouverte",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "published_at": "2026-12-30T11:54:04+00:00",
+     "snippet": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d’enregistrements du cadastre français. Le parquet de Paris a ouvert une enquête."
+    },
+    {
+     "id": "c307118fe25f",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
+     "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
+     "published_at": "2026-12-30T06:52:21+00:00",
+     "snippet": "Le site du Palais-Bourbon était inaccessible ce mercredi 30 décembre au matin. L’auteur présumé de l’attaque pourrait également être impliqué dans une récente fuite de données cadastrales."
+    },
+    {
+     "id": "d491656efb79",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
+     "published_at": "2026-12-30T09:25:39+00:00",
+     "snippet": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
+    },
+    {
+     "id": "d95d6db078c7",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
+     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
+     "published_at": "2026-12-30T11:55:33+00:00",
+     "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
+    }
+   ]
+  },
   {
    "headline": "Vidéos, faux soutiens, manipulations : l'intelligence artificielle s'installe dans la campagne",
    "chapo": "Pour la première fois en France, des contenus faits avec l'intelligence artificielle pourraient jouer un grand rôle dans une présidentielle. À moins de quatre mois du vote, plusieurs médias font le point, en cette fin décembre, sur ses usages et ses risques.",
@@ -93,7 +309,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.89,
+   "score": 17.6,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -224,222 +440,6 @@
    ]
   },
   {
-   "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
-   "chapo": "Les deux sites étaient toujours inaccessibles mercredi 30 décembre. Le pirate dit avoir volé des données, ce que l'Assemblée n'a pas confirmé. Une enquête est ouverte et Sébastien Lecornu promet d'aller plus vite pour protéger l'État.",
-   "points": [
-    {
-     "text": "Dans la nuit du 29 au 30 décembre, la page d'accueil des deux sites a été remplacée par un écran noir signé du pirate. On appelle cela un « défaçage ». Les documents des députés n'étaient plus consultables mercredi matin.",
-     "sources": [
-      "60b4e4d8df09",
-      "040cb76c1a2a",
-      "c307118fe25f"
-     ]
-    },
-    {
-     "text": "Le pirate se fait appeler 0xRuby. Selon FrenchBreaches, un site qui suit les fuites de données, c'est aussi lui qui a visé le cadastre, géré par les impôts, dans la nuit du 23 au 24 décembre.",
-     "sources": [
-      "5d2a48cd03a3",
-      "040cb76c1a2a"
-     ]
-    },
-    {
-     "text": "Il dit vendre 35 millions d'enregistrements pris dans les bases du Parlement. Des données personnelles de députés pourraient en faire partie.",
-     "sources": [
-      "ab68a1dd08e6",
-      "d491656efb79"
-     ]
-    },
-    {
-     "text": "Ce vol n'est pas prouvé. L'Assemblée n'a pas confirmé de fuite, selon LCP.",
-     "sources": [
-      "659f0d3cdf44"
-     ]
-    },
-    {
-     "text": "Le parquet de Paris a ouvert une enquête.",
-     "sources": [
-      "b8ff281b7044",
-      "60b4e4d8df09"
-     ]
-    },
-    {
-     "text": "Sébastien Lecornu parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent ». Dès janvier, il fixera des priorités à chaque ministre. La sécurité passera avant la création de nouveaux services en ligne.",
-     "sources": [
-      "55999d8a0884",
-      "3f958015924b"
-     ]
-    },
-    {
-     "text": "Le Premier ministre prévient aussi les Français : l'État coupera certains services dès qu'une attaque est repérée. Il demande d'accepter ces « interruptions temporaires ».",
-     "sources": [
-      "d95d6db078c7",
-      "aa63a3c2c38b"
-     ]
-    },
-    {
-     "text": "Une loi sur la cybersécurité a été promulguée le 23 décembre. Elle concerne 18 000 organismes et entreprises. Il manque encore des textes pour l'appliquer : ils sont attendus dans les prochaines semaines.",
-     "sources": [
-      "24fb31ae032d"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si des données ont vraiment été volées, qui se cache derrière ce pseudonyme et quand les sites reviendront.",
-     "sources": [
-      "659f0d3cdf44",
-      "b8ff281b7044"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 13,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
-    "source": "Cloudwatt (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
-     "nom": "",
-     "auteur": "Cloudwatt",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
-     "date": "2013-01-08",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 444,
-   "section": "institutions",
-   "reviewed_at": "2026-12-30T15:55:04+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 20.31,
-   "sources": [
-    {
-     "id": "040cb76c1a2a",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
-     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-30T06:49:00+00:00",
-     "snippet": "Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque. Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l'AFP. Le site affiche désormais une page noire et le message \"Defaced by 0xRuby\" (\"défiguré par 0xRuby) ainsi qu'un dessin d'un personnage aux cheveux roses et plusieurs liens. Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l'attaque, il s'agirait du même pirate qui a visé la Direction générale des Finances publique"
-    },
-    {
-     "id": "24fb31ae032d",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Cyberattaque : le site de l'Assemblée nationale piraté, Sébastien Lecornu veut \"accélérer\" la sécurisation des systèmes",
-     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-30T11:31:03+00:00",
-     "snippet": "Le site internet de l'Assemblée nationale a été victime d'une cyberattaque dans la nuit de mardi à mercredi et n'est plus accessible ce mercredi matin. Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l’État\"."
-    },
-    {
-     "id": "3f958015924b",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
-     "published_at": "2026-12-30T11:25:07+00:00",
-     "snippet": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doit désormais passer avant le développement de nouvelles fonctionnalités."
-    },
-    {
-     "id": "55999d8a0884",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
-     "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-30T13:04:00+00:00",
-     "snippet": "Face à \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", le Premier ministre Sébastien Lecornu a promis d'«accélérer» la sécurisation des systèmes informatiques de l’État. Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l’État. «Nous allons encore accélérer», a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait «à chaque ministre ses priorité"
-    },
-    {
-     "id": "5d2a48cd03a3",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
-     "published_at": "2026-12-30T07:30:02+00:00",
-     "snippet": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
-    },
-    {
-     "id": "60b4e4d8df09",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-30T11:52:33+00:00",
-     "snippet": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker."
-    },
-    {
-     "id": "659f0d3cdf44",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
-     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
-     "published_at": "2026-12-30T14:42:46+00:00",
-     "snippet": "Par Ivan Valerio , le Mercredi 30 décembre 2026 à 07:00 Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre. L’Assemblée nationale victime d’une cyberattaque. Dans la nuit du 29 au 30 décembre, le site Internet de l’institution a fait l’objet d’un piratage. Plus précisément, il s'agit d'un \"défaçage\", sa page d'accueil avait été remplacée par un écran noir comportant une signature de l'action. Depuis envi"
-    },
-    {
-     "id": "aa63a3c2c38b",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu",
-     "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964",
-     "published_at": "2026-12-30T12:22:48+00:00",
-     "snippet": "Le Premier ministre a pris la parole ce mercredi 30 décembre sur la série de piratages qui touche l'État. Il assume de couper des services en ligne dès qu'une attaque est détectée et annonce plusieurs mesures, dont des priorités fixées à chaque ministre en janvier."
-    },
-    {
-     "id": "ab68a1dd08e6",
-     "name": "France Inter",
-     "kind": "media",
-     "title": "Cyberattaque du site de l'Assemblée nationale : qui est 0xRuby, le hacker qui revendique le vol de milliers de données ?",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-portrait-de-ox-ruby-l-auteur-du-piratage-du-site-de-l-assemblee-nationale-5989176",
-     "published_at": "2026-12-30T12:03:00+00:00",
-     "snippet": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par Ox Ruby. Selon Frenchbreaches, le pirate a proposé à la vente des bases de données issues des deux sites : 35 millions d'enregistrements issus des bases parlementaires."
-    },
-    {
-     "id": "b8ff281b7044",
-     "name": "Ouest-France",
-     "kind": "media",
-     "title": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs, une enquête ouverte",
-     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "published_at": "2026-12-30T11:54:04+00:00",
-     "snippet": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d’enregistrements du cadastre français. Le parquet de Paris a ouvert une enquête."
-    },
-    {
-     "id": "c307118fe25f",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
-     "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
-     "published_at": "2026-12-30T06:52:21+00:00",
-     "snippet": "Le site du Palais-Bourbon était inaccessible ce mercredi 30 décembre au matin. L’auteur présumé de l’attaque pourrait également être impliqué dans une récente fuite de données cadastrales."
-    },
-    {
-     "id": "d491656efb79",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
-     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
-     "published_at": "2026-12-30T09:25:39+00:00",
-     "snippet": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
-    },
-    {
-     "id": "d95d6db078c7",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
-     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
-     "published_at": "2026-12-30T11:55:33+00:00",
-     "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
-    }
-   ]
-  },
-  {
    "headline": "Lisnard et Knafo : un soutien du candidat refuse le rapprochement à cause de l'AfD",
    "chapo": "David Lisnard dit du bien de Sarah Knafo, l'eurodéputée du parti d'Éric Zemmour. Mais Guillaume Kasbarian, qui soutient le maire de Cannes, a fixé une « ligne rouge », rapporte BFMTV en cette fin décembre. Où en est-on ?",
    "points": [
@@ -539,7 +539,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.59,
+   "score": 15.66,
    "sources": [
     {
      "id": "244771f1a185",
@@ -742,7 +742,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.93,
+   "score": 11.73,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -915,7 +915,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.93,
+   "score": 11.73,
    "sources": [
     {
      "id": "202b4661375f",
@@ -1091,7 +1091,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.81,
+   "score": 9.69,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -1272,7 +1272,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.02,
+   "score": 8.08,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -1449,7 +1449,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.02,
+   "score": 8.08,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -1622,7 +1622,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.93,
+   "score": 7.11,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -1789,7 +1789,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.85,
+   "score": 6.13,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -1961,7 +1961,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.96,
+   "score": 6.41,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -2143,7 +2143,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.42,
+   "score": 5.91,
    "sources": [
     {
      "id": "073a7da29117",
@@ -2313,7 +2313,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.62,
+   "score": 5.17,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -2466,7 +2466,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.21,
+   "score": 2.96,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -2591,7 +2591,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.21,
+   "score": 2.96,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -2718,7 +2718,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.43,
+   "score": 4.15,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -2875,7 +2875,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.02,
+   "score": 3.76,
    "sources": [
     {
      "id": "3438404275a9",
@@ -3024,7 +3024,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.8,
+   "score": 3.56,
    "sources": [
     {
      "id": "0c997f987037",
@@ -3160,7 +3160,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.39,
+   "score": 3.17,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -3301,7 +3301,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 1.9,
+   "score": 1.78,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -3374,794 +3374,6 @@
      "url": "https://www.tf1info.fr/international/bientot-un-camembert-100-americain-une-loi-promulguee-par-trump-menace-les-appellations-d-origine-protegees-europeennes-2484661.html",
      "published_at": "2026-12-24T18:58:29+00:00",
      "snippet": "Cette loi permet de faire de nos AOP des appellations génériques. Le secteur laitier américain a dénoncé leur \"utilisation abusive\" par l'Union européenne \"pour bloquer les produits américains\". Un brie de Meaux pourrait ainsi côtoyer un brie américain sur les étalages."
-    }
-   ]
-  },
-  {
-   "headline": "François Hollande relaie une vidéo faite avec l'IA où il retourne à l'Élysée, sans se déclarer candidat",
-   "chapo": "L'ancien président a partagé vendredi 25 décembre un clip inspiré du film « Retour vers le futur ». Il y remonte le temps pour sauver la France. Il n'a pas annoncé de candidature pour 2027.",
-   "points": [
-    {
-     "text": "François Hollande a publié la vidéo sur X et Instagram, sous forme de vœux de Noël. Elle dure une minute trente et s'intitule « Retour pour un meilleur futur ». Elle a été réalisée à l'aide de l'intelligence artificielle.",
-     "sources": [
-      "51707657fd79",
-      "a0bf7d76b737",
-      "60f50e536ba9"
-     ]
-    },
-    {
-     "text": "Le député de Corrèze y conduit une voiture futuriste dans Paris. Il traverse une faille temporelle où défilent des 49.3 et des déclarations de Marine Le Pen et de Jean-Luc Mélenchon. Il arrive à l'Élysée en mai 2017, à la fin de son mandat. RFI situe plutôt la scène en 2016.",
-     "sources": [
-      "f03b988b45aa",
-      "3a92a26eb856"
-     ]
-    },
-    {
-     "text": "Il y rencontre le président qu'il était. Il lui dit que « les extrêmes sont aux portes du pouvoir » et lui demande de travailler dur pendant dix ans.",
-     "sources": [
-      "694d71dbee02",
-      "51707657fd79"
-     ]
-    },
-    {
-     "text": "Le clip vient d'un compte X nommé « Un meilleur futur », qui l'a mis en ligne dans la nuit du 24 au 25 décembre. L'entourage de François Hollande parle du cadeau d'un ami. Selon 20 Minutes, ce compte a été créé en 2022, a changé deux fois de nom et avait moins de 400 abonnés.",
-     "sources": [
-      "b675f3907159",
-      "f03b988b45aa",
-      "3a92a26eb856"
-     ]
-    },
-    {
-     "text": "Pour accompagner la vidéo, il a écrit : « En 2027, travaillons ensemble pour un meilleur futur ». L'Obs le décrit comme toujours pas déclaré candidat.",
-     "sources": [
-      "694d71dbee02",
-      "1f83aa4189cd"
-     ]
-    },
-    {
-     "text": "Le politologue Bruno Cautrès y voit « quasiment une prédéclaration de candidature ». Il l'a dit sur Europe 1.",
-     "sources": [
-      "f6c0dff105db"
-     ]
-    },
-    {
-     "text": "François Kalfon, eurodéputé PS qui soutient Raphaël Glucksmann, ironise : « Il fait son cinéma en quelque sorte ».",
-     "sources": [
-      "99c742c67128",
-      "6a1c28b29ee2"
-     ]
-    },
-    {
-     "text": "Mi-décembre, à Sarcelles, François Hollande a parlé de décisions à prendre à la fin de janvier. Il a promis de ne pas gêner Raphaël Glucksmann si celui-ci peut arriver au second tour. Sinon, il verra.",
-     "sources": [
-      "694d71dbee02",
-      "60f50e536ba9"
-     ]
-    },
-    {
-     "text": "Pierre Moscovici, ancien ministre socialiste, a jugé début décembre que ce doute n'aidait pas la candidature de Raphaël Glucksmann. Le premier tour est fixé au 11 avril.",
-     "sources": [
-      "b675f3907159"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 10
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg/1280px-Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
-    "source": "Lukasz Kobus / European Union, 2024 / EC - Audiovisual Servi (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg/1280px-Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
-     "nom": "",
-     "auteur": "Lukasz Kobus / European Union, 2024 / EC - Audiovisual Servi",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Hollande_%26_Jean-Claude_Juncker_-_2024.jpg",
-     "date": "2024-01-31",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 423,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-26T16:25:10+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.44,
-   "sources": [
-    {
-     "id": "1f83aa4189cd",
-     "name": "L'Obs",
-     "kind": "media",
-     "title": "Présidentielle : François Hollande publie une vidéo IA de vœux « Retour vers le futur »",
-     "url": "https://www.nouvelobs.com/politique/20261226.OBS310286/presidentielle-francois-hollande-publie-une-video-ia-de-v-ux-retour-vers-le-futur.html",
-     "published_at": "2026-12-26T11:05:20+00:00",
-     "snippet": "Un ancien président de retour vers son passé : le toujours pas déclaré candidat a reposté une vidéo où il retourne en 2017... parler à son moi passé."
-    },
-    {
-     "id": "3a92a26eb856",
-     "name": "RFI",
-     "kind": "media",
-     "title": "«Retour pour un meilleur futur»: à quatre mois de la présidentielle, François Hollande relaye une vidéo énigmatique",
-     "url": "https://www.rfi.fr/fr/france/20261225-retour-pour-un-meilleur-futur-%C3%A0-quatre-mois-de-la-pr%C3%A9sidentielle-fran%C3%A7ois-hollande-relaye-une-vid%C3%A9o-%C3%A9nigmatique",
-     "published_at": "2026-12-25T21:06:13+00:00",
-     "snippet": "Ce 25 décembre 2026, François Hollande a partagé, sur le réseau social X, une vidéo réalisée grâce à l'intelligence artificielle directement inspirée du film Retour vers le futur. Dans ce clip publié dans la nuit du 24 au 25 décembre par un mystérieux compte baptisé « Un meilleur futur », l'ancien président se met en scène… face à lui-même, dix ans plus tôt. L'entourage de François Hollande assure à la chaîne BFMTV qu'il s'agit d'un « cadeau d'un ami de l'ancien président ». Mais certaines voient, dans cette vidéo énigmatique, les traits d'un clip de campagne pour la présidentielle 2027."
-    },
-    {
-     "id": "51707657fd79",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "\"Je viens de 2026 et la situation est critique\" : François Hollande partage une vidéo de vœux aux allures de clip de campagne pour la présidentielle",
-     "url": "https://www.franceinfo.fr/elections/je-viens-de-2026-et-la-situation-est-critique-francois-hollande-partage-une-video-de-v-ux-aux-allures-de-clip-de-campagne-pour-la-presidentielle_8344331.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-25T14:15:38+00:00",
-     "snippet": "Alors qu'il ne s'est pas encore prononcé sur une possible candidature à l'élection présidentielle, l'ancien chef de l'Etat a republié une vidéo de lui reprenant les codes de la saga \"Retour vers le futur\"."
-    },
-    {
-     "id": "60f50e536ba9",
-     "name": "Challenges",
-     "kind": "media",
-     "title": "« Retour pour un meilleur futur » : François Hollande publie une vidéo de vœux aux allures de clip de campagne présidentielle",
-     "url": "https://www.challenges.fr/politique/retour-pour-un-meilleur-futur-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-presidentielle_647792",
-     "published_at": "2026-12-25T15:09:00+00:00",
-     "snippet": "L’ancien président de la République François Hollande (2012-2017) a publié, vendredi 25 décembre, une vidéo sur le réseau social X. Officiellement présenté comme des vœux de Noël, celle-ci tient plus d’une annonce officieuse de candidature à l’élection présidentielle."
-    },
-    {
-     "id": "694d71dbee02",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pour Noël, François Hollande relaie une vidéo aux airs de déclaration de candidature",
-     "url": "https://www.ici.fr/infos/politique/presidentielle-2027-pour-noel-francois-hollande-relaie-une-video-aux-airs-de-declaration-de-candidature-4174317?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-25T15:57:52+00:00",
-     "snippet": "François Hollande a partagé ce vendredi une vidéo réalisée par intelligence artificielle, où l'ancien président est appelé à sauver la France. Le clip a tout d'une déclaration de candidature, alors que le député de Corrèze n'a toujours pas annoncé s'il sera dans la course pour 2027."
-    },
-    {
-     "id": "6a1c28b29ee2",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Ralliement d'Amine Kessaci à Raphaël Glucksmann : \"Avec quelqu'un comme Kessaci, qui a subi ce qu'il a subi, on ne ment pas\", assure François Kalfon, eurodéputé PS",
-     "url": "https://www.franceinfo.fr/politique/raphael-glucksmann/ralliement-d-amine-kessaci-a-raphael-glucksmann-avec-quelqu-un-comme-kessaci-qui-a-subi-ce-qu-il-a-subi-on-ne-ment-pas-assure-francois-kalfon-eurodepute-ps_8340623.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-22T20:46:08+00:00",
-     "snippet": "Invité du \"Duel\" politique d'\"Avant le 20h\" face à Olivier Becht, député apparenté EPR et candidat \"Sans étiquette\" à la présidentielle, François Kalfon est revenu sur le soutien du militant anti-narcotrafic Amine Kessaci au candidat Raphaël Glucksmann, en réaction à l'alliance entre Marine Tondelier et Jean-Luc Mélenchon."
-    },
-    {
-     "id": "99c742c67128",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Vidéo de vœux de François Hollande: \"Il fait son cinéma en quelque sorte\", ironise François Kalfon, soutien de Raphaël Glucksmann",
-     "url": "https://www.bfmtv.com/politique/video-video-de-v-ux-de-francois-hollande-il-fait-son-cinema-en-quelque-sorte-ironise-francois-kalfon-soutien-de-raphael-glucksmann_VN-202612250251.html",
-     "published_at": "2026-12-25T17:24:36+00:00",
-     "snippet": "L'ancien président de la République, François Hollande, qui ne s'est toujours pas déclaré candidat à l'élection présidentielle de 2027, a publié dans la nuit du réveillon de Noël, une vidéo qui a tout d'un clip de campagne."
-    },
-    {
-     "id": "a0bf7d76b737",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Présidentielle 2027 : François Hollande publie une vidéo de vœux aux allures de clip de campagne",
-     "url": "https://www.liberation.fr/politique/presidentielle-2027-francois-hollande-publie-une-video-de-voeux-aux-allures-de-clip-de-campagne-20261225_E3NSIVMDC5HOVAQ5VEEKOYGC54/",
-     "published_at": "2026-12-25T14:14:52+00:00",
-     "snippet": "Dans un court métrage généré par IA et partagé ce vendredi 25 décembre sur les réseaux sociaux par l’ancien président socialiste, il se met en scène dans une mission de sauvetage de la France."
-    },
-    {
-     "id": "b675f3907159",
-     "name": "Linternaute",
-     "kind": "media",
-     "title": "François Hollande : l'ancien président relaie une vidéo IA inspirée de \"Retour vers le futur\", aux allures de clip de campagne",
-     "url": "https://www.linternaute.com/actualite/politique/11338541-francois-hollande-l-ancien-president-relaie-une-video-ia-inspiree-de-retour-vers-le-futur-aux-allures-de-clip-de-campagne/",
-     "published_at": "2026-12-26T12:01:03+00:00",
-     "snippet": "François Hollande a partagé vendredi 25 décembre une vidéo générée par IA et inspirée de \"Retour vers le futur\", dans laquelle il remonte le temps pour sauver la France. Sans se déclarer candidat à la présidentielle de 2027, l'ancien président socialiste continue ainsi d'entretenir le doute."
-    },
-    {
-     "id": "f03b988b45aa",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "« Retour pour un meilleur futur »… Et si la vidéo de vœux de François Hollande était un clip de campagne ?",
-     "url": "https://www.20minutes.fr/politique/4272098-20261225-retour-meilleur-futur-si-video-voeux-francois-hollande-clip-campagne?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-25T13:03:56+00:00",
-     "snippet": "Ce vendredi, François Hollande a partagé une vidéo conçue par IA et parodiant « Retour vers le futur ». « Le seul moyen de s’en sortir, c’est que tu travailles dur pendant les dix prochaines années », le voit-on dire à son double de 2017…"
-    },
-    {
-     "id": "f6c0dff105db",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Présidentielle 2027 : «l'IA devient un véritable élément de cette campagne» souligne Bruno Cautrès",
-     "url": "https://www.europe1.fr/societe/presidentielle-2027-lia-devient-un-veritable-element-de-cette-campagne-souligne-bruno-cautres-1264057?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-26T12:18:14+00:00",
-     "snippet": "François Hollande a relayé une vidéo générée par intelligence artificielle dans laquelle il met en scène son retour, dix ans après son renoncement à briguer un second mandat. Sur Europe 1, le politologue Bruno Cautrès y voit « quasiment une prédéclaration de candidature à l'élection présidentielle » de 2027. François Hollande prépare-t-il son retour dans la course à l'Élysée ? Si l'ancien président de la République n'a pas encore officialisé de candidature pour 2027, une vidéo réalisée grâce à l 'intelligence artificielle et relayée par l'intéressé nourrit les interrogations sur ses ambitions."
-    }
-   ]
-  },
-  {
-   "headline": "Édouard Philippe se dit prêt à se retirer s'il n'a « pas de chance de gagner » fin février",
-   "chapo": "Le candidat Horizons l'a déclaré dans un entretien avec Gaspard G, relayé cette semaine par TF1 Info. Il est entre 6 et 8 % dans le dernier sondage Toluna Harris Interactive.",
-   "points": [
-    {
-     "text": "Édouard Philippe fera le point fin février ou début mars. S'il pense alors ne pas pouvoir gagner et favoriser un duel entre Jean-Luc Mélenchon et Marine Le Pen, il dit : « je prendrai mes responsabilités ». TF1 Info y lit un engagement à se retirer.",
-     "sources": [
-      "7d1d9f5170d6"
-     ]
-    },
-    {
-     "text": "Il espère que ses concurrents feront de même. Il refuse en revanche une primaire, qui serait selon lui une façon d'exister pour des candidats bas dans les sondages.",
-     "sources": [
-      "7d1d9f5170d6"
-     ]
-    },
-    {
-     "text": "Le sondage du 15 au 17 décembre le place entre 6 et 8 % au premier tour. Marine Le Pen est entre 31 et 32 %, Jean-Luc Mélenchon entre 18 et 19 %, David Lisnard entre 17 et 18 %. TF1 Info donne à Édouard Philippe un score bien plus haut, 16,5 % au mieux, d'après son propre sondage.",
-     "sources": [
-      "a48c75def44f",
-      "e333f7d134ae",
-      "7d1d9f5170d6"
-     ]
-    },
-    {
-     "text": "Mercredi 23 décembre, sur RCF Notre-Dame, il a accusé des rivaux d'éviter le sujet des retraites. Il estime que « nous sommes au début d'une crise financière ».",
-     "sources": [
-      "5a86f3f73ca7"
-     ]
-    },
-    {
-     "text": "Il veut porter l'âge légal de départ à la retraite à 65 ans, avec 45 années de cotisation. La réforme se ferait en moins de dix ans, avec des départs anticipés pour un tiers des Français.",
-     "sources": [
-      "123ec22955f8"
-     ]
-    },
-    {
-     "text": "Il propose aussi de mettre fin aux 35 heures obligatoires. Chaque employeur fixerait le temps de travail, dans la limite européenne de 48 heures.",
-     "sources": [
-      "123ec22955f8"
-     ]
-    },
-    {
-     "text": "Dans son camp, certains le trouvent trop « techno » et voudraient le voir plus accessible, écrit Le HuffPost. L'Express rappelle qu'il se décrit lui-même comme un « faux calme ».",
-     "sources": [
-      "3f111e73af09",
-      "0d4bc2ad80ec"
-     ]
-    },
-    {
-     "text": "Il veut « monter le son et accélérer » dès janvier. Son entourage promet un virage social, selon L'Opinion.",
-     "sources": [
-      "3f111e73af09",
-      "7f98bc37f76d"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 8,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%C3%89douard_Philippe_-_2021_%2851560524221%29.jpg/1280px-%C3%89douard_Philippe_-_2021_%2851560524221%29.jpg",
-    "source": "Jérémy Barande (CC BY-SA 2.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_-_2021_(51560524221).jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/%C3%89douard_Philippe_-_2021_%2851560524221%29.jpg/1280px-%C3%89douard_Philippe_-_2021_%2851560524221%29.jpg",
-     "nom": "",
-     "auteur": "Jérémy Barande",
-     "licence": "CC BY-SA 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Philippe_-_2021_(51560524221).jpg",
-     "date": "2021-10-06",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 425,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-26T16:24:33+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.21,
-   "sources": [
-    {
-     "id": "0d4bc2ad80ec",
-     "name": "L'Express",
-     "kind": "media",
-     "title": "Edouard Philippe, le candidat qui ne veut pas séduire : \"Il ne sait pas porter de masque\"",
-     "url": "https://www.lexpress.fr/politique/edouard-philippe-le-candidat-qui-ne-veut-pas-seduire-il-ne-sait-pas-porter-de-masque-THWCSQ2HPFC7PC7M3UHSGDKGSQ/",
-     "published_at": "2026-12-26T15:00:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "123ec22955f8",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ?",
-     "url": "https://www.cnews.fr/france/2026-12-24/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-edouard",
-     "published_at": "2026-12-24T05:03:00+00:00",
-     "snippet": "A moins de quatre mois du premier tour de l'élection présidentielle, le bloc central accuse le coup dans les sondages. Pour autant, Edouard Philippe et Gabriel Attal sont encore dans la course et pourraient se livrer bataille jusqu'au bout. Voici cinq éléments majeurs sur lesquels leur programme diffère. Si près si loin. Si sur de nombreux points, Edouard Philippe et Gabriel Attal, les deux candidats principaux du bloc central, se rejoignent, ils proposent cependant des mesures bien différentes sur nombre de sujets essentiels. Retraites, temps de travail, institutions... Voici les principaux s"
-    },
-    {
-     "id": "3f111e73af09",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Le style d’Édouard Philippe, « techno » et trop froid, est-il un frein dans sa campagne présidentielle ?",
-     "url": "https://www.huffingtonpost.fr/politique/article/le-style-d-edouard-philippe-techno-et-trop-froid-est-il-un-frein-dans-sa-campagne-presidentielle_377530.html",
-     "published_at": "2026-12-26T09:36:00+00:00",
-     "snippet": "Le candidat Horizons, à la peine dans les sondages après avoir longtemps été l’un des favoris pour 2027, espère reprendre du poil de la bête en janvier."
-    },
-    {
-     "id": "5a86f3f73ca7",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Nous sommes au début d'une crise financière» : Edouard Philippe accuse ses rivaux d'esquiver les retraites",
-     "url": "https://www.capital.fr/votre-retraite/nous-sommes-au-debut-d-une-crise-financiere-edouard-philippe-accuse-ses-rivaux-d-esquiver-les-retraites-1532894",
-     "published_at": "2026-12-25T15:21:58+00:00",
-     "snippet": "En pleine campagne pour la présidentielle, Édouard Philippe était l’invité de RCF Notre-Dame, mercredi 23 décembre. Il dit toujours redouter une crise financière. Et prévient : il faut s'attaquer à la question des retraites."
-    },
-    {
-     "id": "7d1d9f5170d6",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Présidentielle 2027 : dans \"Les Dossiers\" de Gaspard G, Édouard Philippe assure qu'il \"prendra ses responsabilités\" s'il n'a \"pas de chances de gagner\"",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/presidentielle-2027-dans-les-dossiers-de-gaspard-g-edouard-philippe-assure-qu-il-prendra-ses-responsabilites-s-il-n-a-pas-de-chances-de-gagner-2484600.html",
-     "published_at": "2026-12-24T12:35:48+00:00",
-     "snippet": "Dans ce nouvel épisode des \"Dossiers\", en partenariat avec TF1info, Gaspard G a reçu le candidat Horizons à l'élection présidentielle, Édouard Philippe. Dans cet entretien immersif retraçant sa trajectoire, l'ancien Premier ministre revient sur sa campagne et les perspectives à moins de quatre mois du scrutin. Édouard Philippe réaffirme qu'il évaluera \"fin février, début mars\" s'il est en mesure de se maintenir dans la compétition."
-    },
-    {
-     "id": "7f98bc37f76d",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Edouard Philippe, une trêve de Noël et ça repart ?",
-     "url": "https://www.lopinion.fr/politique/edouard-philippe-une-treve-de-noel-et-ca-repart",
-     "published_at": "2026-12-20T18:45:00+00:00",
-     "snippet": "Pour la dernière fois de sa campagne présidentielle, Edouard Philippe va bénéficier de quelques jours de repos. En chute continue dans les sondages depuis le mois d'octobre, le maire du Havre va pouvoir réfléchir à ce qu'il faut changer. Son entourage promet un virage social pour le mois de janvier"
-    },
-    {
-     "id": "a48c75def44f",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Édouard Philippe refuse de croire que \"c'est plié\" malgré des sondages en baisse qui le situent entre 6 % et 8 % au premier tour",
-     "url": "https://www.lindependant.fr/2026/12/22/presidentielle-2027-edouard-philippe-refuse-de-croire-que-cest-plie-malgre-des-sondages-en-baisse-qui-le-situent-entre-6-et-8-au-premier-tour-13715493.php",
-     "published_at": "2026-12-22T06:23:28+00:00",
-     "snippet": "En déplacement à Colmar ce lundi 21 décembre 2026, Édouard Philippe refuse de voir l'élection présidentielle 2027 jouée d'avance malgré des enquêtes qui le situent entre 6 % et 8 % au premier tour. L'ancien Premier..."
-    },
-    {
-     "id": "e333f7d134ae",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-derriere-marine-le-pen-selon-un-sondage",
-     "published_at": "2026-12-21T12:00:00+00:00",
-     "snippet": "Dans la dernière enquête Toluna Harris Interactive pour M6, RTL et L’Express, Jean-Luc Mélenchon et David Lisnard sont presque à égalité. L’article Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage est apparu en premier sur Valeurs actuelles ."
-    }
-   ]
-  },
-  {
-   "headline": "Après un repas filmé avec Bruno Retailleau, la militante Fadella Ouidef porte plainte contre CNews",
-   "chapo": "Cette habitante de Marseille avait reçu le candidat LR pour une émission de David Pujadas. Elle dénonce une insulte entendue lundi soir sur CNews, puis une vague de cyberharcèlement. La chaîne conteste. Le Parisien a révélé l'affaire, reprise samedi 26 décembre par Libération.",
-   "points": [
-    {
-     "text": "La plainte vise une injure publique et une provocation à la haine, en raison de l'origine et de la religion. L'Arcom, l'autorité qui surveille les télévisions, a aussi été saisie. Libération mentionne en plus le cyberharcèlement. Fadella Ouidef a 41 ans.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "Pendant l'émission « 100 % Politique », on entend une insulte en arrière-plan. Les médias ne sont pas d'accord sur la possibilité d'identifier qui parle : selon Le Parisien, on ne le sait pas à l'image.",
-     "sources": [
-      "be5fd826f25f",
-      "78dc04f9b6ee"
-     ]
-    },
-    {
-     "text": "CNews réfute toute injure liée à l'origine ou à la religion. La chaîne évoque une erreur technique, un micro resté ouvert. L'émission n'est plus disponible en ligne.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Fadella Ouidef dit recevoir depuis des menaces, des insultes et des appels à la haine sur Instagram et X. Elle a restreint l'accès à ses comptes.",
-     "sources": [
-      "be5fd826f25f"
-     ]
-    },
-    {
-     "text": "Le repas a été diffusé sur YouTube dans « Devine qui vient dîner ». Dans cette émission, des Français reçoivent un candidat à la présidentielle sans connaître son nom à l'avance.",
-     "sources": [
-      "93dc3c8d85de",
-      "eebd2c698bee",
-      "60f92d776931"
-     ]
-    },
-    {
-     "text": "À table, elle a interrogé Bruno Retailleau sur ses déclarations concernant l'Algérie. Il a répondu avoir « toujours séparé le peuple algérien, l'Algérie, du régime algérien ». Il a aussi redit vouloir interdire le voile à l'université.",
-     "sources": [
-      "93dc3c8d85de"
-     ]
-    },
-    {
-     "text": "L'émission n'avait pas précisé que Fadella Ouidef est conseillère d'arrondissement à Marseille, dans la majorité de gauche. David Pujadas dit l'avoir appris après le tournage et reconnaît un « défaut de transparence ».",
-     "sources": [
-      "424b7a0be59b",
-      "eb03c994a322"
-     ]
-    },
-    {
-     "text": "L'équipe de Bruno Retailleau affirme qu'elle ne savait rien de ses engagements au moment du tournage, selon Boulevard Voltaire.",
-     "sources": [
-      "eb03c994a322"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/2026-12-22_12-59-02_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-02_MeetingLR-Belfort.jpg",
-     "date": "2026-12-22",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 424,
-   "section": "institutions",
-   "reviewed_at": "2026-12-26T16:24:55+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.16,
-   "sources": [
-    {
-     "id": "424b7a0be59b",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Bruno Retailleau invité à dîner chez une élue de gauche : David Pujadas s’explique",
-     "url": "https://www.lejdd.fr/politique/bruno-retailleau-invite-a-diner-chez-une-elue-de-gauche-david-pujadas-sexplique-192108",
-     "published_at": "2026-12-23T15:05:01+00:00",
-     "snippet": "Présentée comme une mère de famille marseillaise engagée à gauche dans l’émission «Devine qui vient dîner», Fadela Ouidef est également conseillère d’arrondissement. David Pujadas affirme l’avoir découvert après le tournage et reconnaît un « défaut de transparence »."
-    },
-    {
-     "id": "60f92d776931",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "\"Fossé identitaire\" : Bruno Retailleau invité à partager un repas avec une famille pour une émission, l'édito de Christophe Barbier",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-election-presidentielle-2027-fosse-identitaire-bruno-retailleau-invite-a-partager-un-repas-avec-une-famille-pour-une-emission-l-edito-de-christophe-barbier-2483934.html",
-     "published_at": "2026-12-21T13:36:18+00:00",
-     "snippet": "Le président LR et candidat à la présidentielle Bruno Retailleau a partagé un repas avec une famille musulmane à Marseille. Il était l'invité de l'émission politique de David Pujadas \"Devine qui vient dîner\". Christophe Barbier, éditorialiste politique LCI, fait le point."
-    },
-    {
-     "id": "78dc04f9b6ee",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Insultée sur CNews après une émission où elle dinait avec Bruno Retailleau, une militante porte plainte pour cyberharcèlement",
-     "url": "https://www.liberation.fr/societe/police-justice/il-aurait-du-leur-chier-a-la-gueule-insultee-sur-cnews-apres-une-emission-ou-elle-dinait-avec-bruno-retailleau-une-militante-porte-plainte-pour-cyberharcelement-20261226_5JQ4LT533RAQRL2CJSEEAH3MN4/",
-     "published_at": "2026-12-26T13:24:13+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "93dc3c8d85de",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Pas lui ! », Bruno Retailleau, invité surprise d’une famille musulmane à Marseille",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-pas-lui-bruno-retailleau-invite-surprise-dune-famille-musulmane-a-marseille",
-     "published_at": "2026-12-20T12:00:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "be5fd826f25f",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Ce n’est pas admissible » : la militante Fadella Ouidef, qui a reçu Bruno Retailleau, dénonce une vague de cyberharcèlement",
-     "url": "https://www.leparisien.fr/faits-divers/ce-nest-pas-admissible-la-militante-fadella-ouidef-qui-a-recu-bruno-retailleau-denonce-une-vague-de-cyberharcelement-25-12-2026-JAZX466UZFEMDJHXFGC7M5K4TQ.php",
-     "published_at": "2026-12-25T18:00:33+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "eb03c994a322",
-     "name": "Boulevard Voltaire",
-     "kind": "media",
-     "title": "Retailleau sur LCI : une élue de gauche derrière la mère de famille algérienne",
-     "url": "https://www.bvoltaire.fr/retailleau-sur-lci-une-elue-de-gauche-derriere-la-mere-de-famille-algerienne/",
-     "published_at": "2026-12-23T17:40:12+00:00",
-     "snippet": "Sur les écrans, les militants de gauche se présentent parfois sous les traits de simples citoyens..."
-    },
-    {
-     "id": "eebd2c698bee",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Putain, pas lui »… La famille qui reçoit Retailleau à dîner pas emballée",
-     "url": "https://www.20minutes.fr/politique/4271096-20261219-presidentielle-2027-putain-famille-recoit-retailleau-diner-emballe?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-19T13:34:17+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
-   "headline": "David Lisnard recule dans deux baromètres des réseaux sociaux, derrière Mélenchon et Le Pen",
-   "chapo": "Le maire de Cannes passe de la première à la troisième place du baromètre de BFMTV et Backbone publié vendredi 25 décembre. L'agence Jin mesure aussi une baisse de près de dix points des contenus qui lui sont favorables.",
-   "points": [
-    {
-     "text": "David Lisnard obtient 21,6 sur 100 dans l'indice de BFMTV et Backbone. Jean-Luc Mélenchon est premier avec 29,9, Marine Le Pen deuxième avec 23,3. La semaine précédente, le candidat de Nouvelle Énergie les devançait tous les deux.",
-     "sources": [
-      "69bebe1cb55b"
-     ]
-    },
-    {
-     "text": "En une semaine, les mentions de son nom baissent de 47 %, les réactions à ses contenus de 52 % et les vues de 50 %. Backbone parle d'une visibilité dominée par les attaques et les critiques.",
-     "sources": [
-      "69bebe1cb55b"
-     ]
-    },
-    {
-     "text": "L'agence Jin a étudié la période du 8 au 22 décembre. 33,4 % des contenus en ligne qui parlent de lui sont favorables, contre 43,3 % quinze jours plus tôt. Début novembre, il dépassait 62 %.",
-     "sources": [
-      "5bdc54d3d630",
-      "60b4d46f88b7"
-     ]
-    },
-    {
-     "text": "Dominique de Villepin a la part la plus élevée de contenus favorables, avec 59,37 %. Marine Le Pen est à 55 %, Raphaël Glucksmann à 48 %, Gabriel Attal à 38,2 %. Jean-Luc Mélenchon est proche de 50 %.",
-     "sources": [
-      "5bdc54d3d630",
-      "60b4d46f88b7"
-     ]
-    },
-    {
-     "text": "Sur un point, David Lisnard fait mieux que tous les autres : il a gagné 39 000 abonnés en une semaine, selon BFMTV.",
-     "sources": [
-      "69bebe1cb55b"
-     ]
-    },
-    {
-     "text": "Ces notes ne mesurent pas les intentions de vote. Celle de Jin additionne le nombre d'abonnés, les publications, les interactions, les citations dans la presse et sur X, et la présence dans les réponses des assistants d'IA.",
-     "sources": [
-      "60b4d46f88b7"
-     ]
-    },
-    {
-     "text": "Dans le sondage Toluna Harris Interactive, il est entre 17 et 18 %. C'est un point de plus, après des hausses de cinq à six points. Jean-Luc Mélenchon est entre 18 et 19 %, Marine Le Pen entre 31 et 32 %. L'enquête date du 15 au 17 décembre, avant la fin de la période étudiée par Jin.",
-     "sources": [
-      "067b92b70df0",
-      "e333f7d134ae"
-     ]
-    },
-    {
-     "text": "Pour sa campagne en ligne, une équipe de sept personnes a créé une application qui recense les mentions du candidat dans les médias. Elle a aussi conçu un robot conversationnel pour ses militants, raconte Le Canard enchaîné.",
-     "sources": [
-      "f58cdc73d2f4"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Lisnard_-_2013.jpg/1280px-David_Lisnard_-_2013.jpg",
-    "source": "Frantogian (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard_-_2013.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/David_Lisnard_-_2013.jpg/1280px-David_Lisnard_-_2013.jpg",
-     "nom": "Lisnard",
-     "auteur": "Frantogian",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard_-_2013.jpg",
-     "date": "2013-10-16",
-     "focus_y": 0.3
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/M%C3%A9lenchon_2027_-_55263196110.jpg/1280px-M%C3%A9lenchon_2027_-_55263196110.jpg",
-     "nom": "Mélenchon",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55263196110.jpg",
-     "date": "2025-12-04",
-     "focus_y": 0.4
-    }
-   ],
-   "id": 426,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-26T16:24:17+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.16,
-   "sources": [
-    {
-     "id": "067b92b70df0",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard se talonnent pour accéder au second tour, selon un nouveau sondage",
-     "url": "https://www.cnews.fr/france/2026-12-20/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-se-talonnent-pour-acceder",
-     "published_at": "2026-12-20T10:24:53+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "5bdc54d3d630",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : après une ascension spectaculaire, David Lisnard voit son influence en ligne reculer",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-apres-une-ascension-spectaculaire-david-lisnard-voit-son-influence-en-ligne-reculer-25-12-2026-S37YNIYJCNBX7D4RHFSB4K6HNM.php",
-     "published_at": "2026-12-25T18:00:33+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "60b4d46f88b7",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : après avoir affolé les compteurs sur les réseaux sociaux, David Lisnard voit sa dynamique retomber",
-     "url": "https://www.ladepeche.fr/2026/12/25/presidentielle-2027-apres-avoir-affole-les-compteurs-sur-les-reseaux-sociaux-david-lisnard-voit-sa-dynamique-retomber-13719865.php",
-     "published_at": "2026-12-25T16:41:48+00:00",
-     "snippet": "Après plusieurs semaines de forte exposition sur les réseaux sociaux, David Lisnard montre des signes de ralentissement. Selon un baromètre de l'agence Jin, la part des contenus positifs associés au maire de Cannes a..."
-    },
-    {
-     "id": "69bebe1cb55b",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Présidentielle 2027: David Lisnard décroche de notre baromètre des réseaux et retrouve la troisième place derrière Jean-Luc Mélenchon et Marine Le Pen",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-decroche-de-notre-barometre-des-reseaux-et-retrouve-la-troisieme-place-derriere-jean-luc-melenchon-et-marine-le-pen_AN-202612250016.html",
-     "published_at": "2026-12-25T07:30:00+00:00",
-     "snippet": "Alors qu'il avait pris la tête de notre classement, établi en partenariat avec Backbone, le maire de Cannes retrouve la troisième place, derrière Jean-Luc Mélenchon et Marine Le Pen. Il est, cette semaine, le seul candidat à enregistrer une baisse notable."
-    },
-    {
-     "id": "e333f7d134ae",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage",
-     "url": "https://www.valeursactuelles.com/politique/presidentielle-2027-jean-luc-melenchon-et-david-lisnard-au-coude-a-coude-derriere-marine-le-pen-selon-un-sondage",
-     "published_at": "2026-12-21T12:00:00+00:00",
-     "snippet": "Dans la dernière enquête Toluna Harris Interactive pour M6, RTL et L’Express, Jean-Luc Mélenchon et David Lisnard sont presque à égalité. L’article Présidentielle 2027 : Jean-Luc Mélenchon et David Lisnard au coude-à-coude derrière Marine Le Pen, selon un sondage est apparu en premier sur Valeurs actuelles ."
-    },
-    {
-     "id": "f58cdc73d2f4",
-     "name": "Le Canard enchaîné",
-     "kind": "media",
-     "title": "Présidentielle 2027 L’IA sauve la mise de candidats fauchés",
-     "url": "https://www.lecanardenchaine.fr/technologie-sciences/55710-l-ia-sauve-la-mise-de-candidats-fauches",
-     "published_at": "2026-12-25T10:55:00+00:00",
-     "snippet": "A l’approche de l'élection, l’IA devient l’arme secrète des ambitieux en manque de moyens. De David Lisnard à Eric Zemmour, en passant par Gabriel Attal, chacun veut son robot de campagne pour cibler les électeurs indécis."
-    }
-   ]
-  },
-  {
-   "headline": "Saint-Denis : accusé de sexisme au conseil municipal, le maire LFI Bally Bagayoko répond",
-   "chapo": "Le 17 décembre, il a demandé plusieurs fois à une élue d'opposition de couper son micro. La vidéo circule sur les réseaux sociaux. Le maire s'est expliqué vendredi 25 décembre.",
-   "points": [
-    {
-     "text": "L'échange a opposé Bally Bagayoko à Elsa Marcel, avocate et élue de Révolution permanente, un parti d'extrême gauche. Il lui reprochait de ne pas respecter les règles de prise de parole. Elle a répondu : « Je ne suis pas votre élève ».",
-     "sources": [
-      "e5559eac5ea7",
-      "9e9a75345f82",
-      "ea3e7c5d5fa2"
-     ]
-    },
-    {
-     "text": "Le débat portait sur un animateur de centre de loisirs, suspendu par l'ancienne municipalité socialiste. Elsa Marcel intervenait sur sa réintégration.",
-     "sources": [
-      "e5559eac5ea7"
-     ]
-    },
-    {
-     "text": "L'élue socialiste Katy Bontinck a dénoncé une « attitude paternaliste envers les élues femmes de l'opposition ». Elle rappelle une phrase du maire sur un « joli sourire », en juin, qu'elle juge sexiste.",
-     "sources": [
-      "9e9a75345f82"
-     ]
-    },
-    {
-     "text": "Elsa Marcel refuse ce soutien. Elle accuse le PS d'instrumentaliser l'affaire et critique aussi l'ancien maire socialiste, Mathieu Hanotin.",
-     "sources": [
-      "9e9a75345f82"
-     ]
-    },
-    {
-     "text": "Sur X, Bally Bagayoko a écrit : « Aucun élu n'a à obéir au maire ». Il ajoute que tous doivent respecter les règles communes, et que la liberté d'expression vaut aussi pour les autres élus.",
-     "sources": [
-      "e5559eac5ea7"
-     ]
-    },
-    {
-     "text": "La députée LFI Nadège Abomangoli affirme que la vidéo diffusée par l'opposition est tronquée. Selon elle, le maire a demandé à l'élue de couper elle-même son micro, sans le faire à sa place.",
-     "sources": [
-      "9e9a75345f82"
-     ]
-    },
-    {
-     "text": "Bally Bagayoko est maire depuis mars 2026, avec une majorité LFI-PCF. Révolution permanente a deux élus au conseil municipal et refuse tout accord électoral avec LFI, les Écologistes ou le PS.",
-     "sources": [
-      "e5559eac5ea7",
-      "ea3e7c5d5fa2"
-     ]
-    },
-    {
-     "text": "À la mi-décembre, la Région Île-de-France, dirigée par la droite, avait suspendu 100 000 euros d'aide à la commune. Elle lui reproche des propos sur la violence pendant le mouvement lycéen. Le maire dénonce une posture politicienne.",
-     "sources": [
-      "678b33ba1df7"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 4,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bally_Bagayoko_en_2026.png/1280px-Bally_Bagayoko_en_2026.png",
-    "source": "Télé Matin (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Bally_Bagayoko_en_2026.png",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Bally_Bagayoko_en_2026.png/1280px-Bally_Bagayoko_en_2026.png",
-     "nom": "",
-     "auteur": "Télé Matin",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Bally_Bagayoko_en_2026.png",
-     "date": "2026-03-24",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 427,
-   "section": "institutions",
-   "reviewed_at": "2026-12-26T16:23:52+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.1,
-   "sources": [
-    {
-     "id": "678b33ba1df7",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Bally Bagayoko : la région Île-de-France retire temporairement une subvention de 100.000 euros à Saint-Denis après les propos du maire LFI",
-     "url": "https://www.cnews.fr/france/2026-12-17/bally-bagayoko-la-region-ile-de-france-retire-temporairement-une-subvention-de",
-     "published_at": "2026-12-17T07:00:23+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "9e9a75345f82",
-     "name": "actu.fr",
-     "kind": "media",
-     "title": "\"Il est de plus en plus autoritaire\" : l'opposition municipale de Saint-Denis accuse Bally Bagayoko de sexisme",
-     "url": "https://actu.fr/ile-de-france/saint-denis_93066/il-est-de-plus-en-plus-autoritaire-l-opposition-municipale-de-saint-denis-accuse-bally-bagayoko-de-sexisme_65220751.html",
-     "published_at": "2026-12-24T16:38:01+00:00",
-     "snippet": "Le maire insoumis de Saint-Denis est accusé par l'opposition d'avoir fait preuve de sexisme et de paternalisme lors du dernier conseil municipal."
-    },
-    {
-     "id": "e5559eac5ea7",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "LFI rattrapé par son extrême gauche à Saint-Denis : le maire Bally Bagayoko accusé de sexisme et de paternalisme par Révolution permanente",
-     "url": "https://www.ladepeche.fr/2026/12/25/lfi-rattrape-par-son-extreme-gauche-a-saint-denis-le-maire-bally-bagayoko-accuse-de-sexisme-et-de-paternalisme-par-revolution-permanente-13719612.php",
-     "published_at": "2026-12-25T10:31:22+00:00",
-     "snippet": "Le maire LFI de Saint-Denis, Bally Bagayoko, fait face à des critiques acerbes de l'opposition, notamment de Révolution permanente, lors du conseil municipal du 17 décembre. L'élue Elsa Marcel l'a accusé de ne pas..."
-    },
-    {
-     "id": "ea3e7c5d5fa2",
-     "name": "Libération",
-     "kind": "media",
-     "title": "«Je n’ai pas à vous obéir comme ça» : à Saint-Denis, de vifs échanges entre Bally Bagayoko et des élues lors d’un conseil municipal",
-     "url": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
-     "published_at": "2026-12-25T10:47:18+00:00",
-     "snippet": "Le 17 décembre, l’édile à la tête d’une majorité LFI-PCF a notamment demandé à plusieurs reprises à l’élue Révolution permanente Elsa Marcel de couper son micro. «Je ne suis pas votre élève», a-t-elle rétorqué."
     }
    ]
   }
