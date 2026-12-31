@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-31T17:07:09+00:00",
+ "generated_at": "2026-12-31T17:07:24+00:00",
  "posts": [
   {
    "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
@@ -185,6 +185,176 @@
      "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
      "published_at": "2026-12-22T13:00:00+00:00",
      "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Essais nucléaires : le Conseil constitutionnel valide une indemnisation plus large des victimes",
+   "chapo": "La décision a été rendue mercredi 30 décembre. Des malades de Polynésie et d'Algérie pourront être indemnisés plus facilement. Le gouvernement contestait cette loi, votée le 1er décembre par le Parlement.",
+   "points": [
+    {
+     "text": "Le Conseil constitutionnel a validé l'essentiel de la loi. C'est le Premier ministre, Sébastien Lecornu, qui lui avait demandé de la vérifier avant sa promulgation.",
+     "sources": [
+      "dd157e668250",
+      "261e604a3865",
+      "261c339c885a"
+     ]
+    },
+    {
+     "text": "Le changement principal concerne la preuve. Toute personne qui a passé au moins six mois en Polynésie entre le 2 juillet 1966 et le 31 décembre 1974 sera considérée comme exposée aux rayonnements. Elle devra avoir une maladie inscrite sur une liste officielle.",
+     "sources": [
+      "daf63b1f382f",
+      "c6f624ae06db"
+     ]
+    },
+    {
+     "text": "Aujourd'hui, la règle vient de la loi Morin de 2010. Une dose minimale de rayonnement, un millisievert, pèse dans l'examen des dossiers. Ce seuil disparaît.",
+     "sources": [
+      "c6f624ae06db",
+      "daf63b1f382f"
+     ]
+    },
+    {
+     "text": "La loi concerne aussi les malades qui ont séjourné près des sites d'essais du Sahara algérien. Les proches d'une victime pourront demander réparation pour leur propre préjudice.",
+     "sources": [
+      "dd157e668250",
+      "5c27a9fa4932"
+     ]
+    },
+    {
+     "text": "Le gouvernement craignait d'indemniser des maladies sans lien avec les essais. Il estime le coût à 2,3 milliards d'euros sur dix ans. Les députés qui ont porté le texte contestent ce chiffre.",
+     "sources": [
+      "daf63b1f382f"
+     ]
+    },
+    {
+     "text": "Le Conseil a rejeté cet argument. Il rappelle que la règle ne vaut que pour les maladies de la liste. Il ajoute que le Parlement a pu juger qu'aucune dose n'est sans risque.",
+     "sources": [
+      "daf63b1f382f",
+      "dd157e668250"
+     ]
+    },
+    {
+     "text": "Un passage est supprimé : la liste des maladies devait être fixée sur proposition d'une commission. Pour le Conseil, cette décision revient au gouvernement seul.",
+     "sources": [
+      "c6f624ae06db",
+      "dd157e668250"
+     ]
+    },
+    {
+     "text": "La France a fait 17 essais au Sahara entre 1960 et 1966, puis 193 en Polynésie entre 1966 et 1996. Parmi ces derniers, 46 ont eu lieu dans l'atmosphère.",
+     "sources": [
+      "dd157e668250",
+      "daf63b1f382f"
+     ]
+    },
+    {
+     "text": "L'Humanité y voit un revers pour l'exécutif, Reporterre une victoire pour les victimes. La députée polynésienne Mereana Reid Arbelot parle d'« une grande satisfaction » pour les familles.",
+     "sources": [
+      "5c27a9fa4932",
+      "040a920a4020",
+      "c6f624ae06db"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : quand la loi sera promulguée et quand paraîtront les décrets nécessaires pour l'appliquer.",
+     "sources": [
+      "c6f624ae06db"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 7,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Freiburg_im_Breisgau-_Demo_gegen_Frankreichs_Nuklearwaffen-Tests_auf_dem_Mururoa-Atoll_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._17014.jpeg",
+    "source": "Marlis Decker (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Demo_gegen_Frankreichs_Nuklearwaffen-Tests_auf_dem_Mururoa-Atoll_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._17014.jpeg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Freiburg_im_Breisgau-_Demo_gegen_Frankreichs_Nuklearwaffen-Tests_auf_dem_Mururoa-Atoll_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._17014.jpeg",
+     "nom": "",
+     "auteur": "Marlis Decker",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Freiburg_im_Breisgau-_Demo_gegen_Frankreichs_Nuklearwaffen-Tests_auf_dem_Mururoa-Atoll_-_LABW_-_Staatsarchiv_Freiburg_W_140_Nr._17014.jpeg",
+     "date": "5 Septembe",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 450,
+   "section": "institutions",
+   "reviewed_at": "2026-12-31T17:07:23+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 21.0,
+   "sources": [
+    {
+     "id": "040a920a4020",
+     "name": "Reporterre",
+     "kind": "media",
+     "title": "Le Conseil constitutionnel valide une meilleure indemnisation des victimes d'essais nucléaires",
+     "url": "https://reporterre.net/Le-Conseil-constitutionnel-valide-une-meilleure-indemnisation-des-victimes-d-essais-nucleaires",
+     "published_at": "2026-12-31T16:38:25+00:00",
+     "snippet": "C'est une victoire à l'arraché pour les victimes des essais nucléaires français en Algérie et en Polynésie. Le Conseil constitutionnel a validé, le 30 décembre, l'essentiel de la loi élargissant leur indemnisation. A notamment été confirmé le principe d'une présomption irréfragable d'exposition à la radioactivité pour les personnes ayant séjourné dans certaines zones et à certaines périodes. Une disposition particulièrement contestée par le gouvernement, qui avait saisi le Conseil le 11 (…) Lire la suite - En bref / Nucléaire"
+    },
+    {
+     "id": "261c339c885a",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+     "url": "https://www.lemonde.fr/sante/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-l-indemnisation-des-victimes-des-essais-nucleaires-francais_6826641_1651302.html",
+     "published_at": "2026-12-30T20:02:13+00:00",
+     "snippet": "Les membres du Conseil ont notamment validé la disposition la plus critiquée par le gouvernement, à savoir le principe d’une présomption incontestable d’exposition aux rayonnements issus des essais nucléaires pour les personnes ayant séjourné dans certaines zones et à certaines périodes."
+    },
+    {
+     "id": "261e604a3865",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Le Conseil constitutionnel valide l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français",
+     "url": "https://www.europe1.fr/societe/le-conseil-constitutionnel-valide-lessentiel-de-la-loi-elargissant-lindemnisation-des-victimes-des-essais-nucleaires-francais-1266253?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T20:38:00+00:00",
+     "snippet": "Le Conseil constitutionnel a validé mercredi l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires français en Algérie et en Polynésie française. Saisis par le Premier ministre Sébastien Lecornu, les Sages ont notamment confirmé le principe de présomption irréfragable d'exposition aux rayonnements, rejetant ainsi les craintes du gouvernement. Le Conseil constitutionnel a validé mercredi l'essentiel de la loi élargissant l'indemnisation des victimes des essais nucléaires menés par la France en Algérie et en Polynésie française entre 1960 et 1996, entérinant un tex"
+    },
+    {
+     "id": "5c27a9fa4932",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "L’indemnisation des victimes d’essais nucléaires validée par le Conseil constitutionnel",
+     "url": "https://www.humanite.fr/politique/algerie/lindemnisation-des-victimes-dessais-nucleaires-validee-par-le-conseil-constitutionnel",
+     "published_at": "2026-12-31T10:30:00+00:00",
+     "snippet": "L'exécutif n'en voulait pas mais la loi élargissant l’indemnisation des victimes des essais nucléaires (en Algérie et en Polynésie française) votée le 1er décembre a bien été validée par le Conseil constitutionnel. Le texte permet aux malades, victimes et ayants droit d'obtenir réparation du préjudice."
+    },
+    {
+     "id": "c6f624ae06db",
+     "name": "Outremers 360",
+     "kind": "media",
+     "title": "Essais nucléaires en Polynésie : « L'essentiel est préservé», la réforme de la loi Morin passe le filtre du Conseil constitutionnel",
+     "url": "https://outremers360.com/bassin-atlantique-appli/essais-nucleaires-en-polynesie-lessentiel-est-preserve-la-reforme-de-la-loi-morin-passe-le-filtre-du-conseil-constitutionnel",
+     "published_at": "2026-12-31T09:32:25+00:00",
+     "snippet": "Le Conseil constitutionnel a validé ce mercredi la présomption irréfragable d’exposition, principe remis en cause par Paris, et qui est au cœur de la nouvelle loi d’indemnisation des victimes du nucléaire. Les Sages ont tout de même jugé non conforme à la Constitution..."
+    },
+    {
+     "id": "daf63b1f382f",
+     "name": "Sud Ouest",
+     "kind": "media",
+     "title": "Feu vert du Conseil constitutionnel à une indemnisation plus large des victimes des essais nucléaires français, un revers pour le gouvernement",
+     "url": "https://www.sudouest.fr/ile-de-france/paris/feu-vert-du-conseil-constitutionnel-a-une-indemnisation-plus-large-des-victimes-des-essais-nucleaires-francais-un-revers-pour-le-gouvernement-32069753.php",
+     "published_at": "2026-12-31T07:36:37+00:00",
+     "snippet": "Les Sages ont validé l’essentiel de la loi réformant l’indemnisation des victimes des essais nucléaires français, infligeant un revers au gouvernement"
+    },
+    {
+     "id": "dd157e668250",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Essais nucléaires français : le Conseil constitutionnel valide l’essentiel de la loi élargissant l’indemnisation des victimes",
+     "url": "https://www.la-croix.com/societe/essais-nucleaires-francais-le-conseil-constitutionnel-valide-l-essentiel-de-la-loi-elargissant-lindemnisation-des-victimes-20261231",
+     "published_at": "2026-12-31T07:18:09+00:00",
+     "snippet": "Le Conseil constitutionnel a validé mercredi 30 décembre l’essentiel de la loi réformant l’indemnisation des victimes des essais nucléaires français menés en Algérie et en Polynésie française."
     }
    ]
   },
