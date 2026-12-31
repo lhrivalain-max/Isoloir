@@ -1,120 +1,136 @@
 {
- "generated_at": "2026-12-31T17:06:27+00:00",
+ "generated_at": "2026-12-31T17:06:39+00:00",
  "posts": [
   {
-   "headline": "Marine Le Pen améliorerait la situation du pays pour 33 % des Français, elle l'aggraverait pour 46 %",
-   "chapo": "Le sondage Odoxa-Backbone pour Le Figaro a été publié jeudi 31 décembre. Aucun des candidats cités ne convainc une majorité de Français. Il ne mesure pas les intentions de vote.",
+   "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
+   "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
    "points": [
     {
-     "text": "L'institut a demandé ce que deviendrait le pays selon le candidat élu. Marine Le Pen obtient le meilleur score : 33 % des Français pensent qu'elle améliorerait la situation. Mais 46 % pensent qu'elle la détériorerait et 20 % qu'elle ne changerait rien.",
+     "text": "Marc Fesneau s'est exprimé mardi 29 décembre sur TF1. Il dirige le groupe des députés MoDem. Il espère une solution « avant fin janvier », à un peu plus de trois mois du premier tour, prévu le 11 avril.",
      "sources": [
-      "a9a36d44abd4",
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Interrogé sur François Hollande et Xavier Bertrand, il répond que les deux « font partie du champ » étudié. Il précise que d'autres noms sont possibles. Aucun des deux n'est candidat pour l'instant.",
+     "sources": [
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Xavier Bertrand, président de la région Hauts-de-France, pourrait se déclarer en janvier, selon Le Figaro. Le journal affirme qu'il a déjà trouvé un local de campagne à Paris. « Les jeux ne sont pas faits », dit-il.",
+     "sources": [
+      "4f576f77d610",
       "815cd0166a14"
      ]
     },
     {
-     "text": "David Lisnard est deuxième : 25 % pensent qu'il améliorerait la situation.",
+     "text": "François Hollande n'a pas dit s'il serait candidat. Il assure seulement qu'il entrera pleinement dans la campagne en 2027.",
      "sources": [
-      "815cd0166a14",
-      "6549cb3ec9fa",
-      "6a9d63e04924"
+      "beac86aa93bc"
      ]
     },
     {
-     "text": "Jean-Luc Mélenchon, Bruno Retailleau et Raphaël Glucksmann sont chacun à 16 %. Pour Jean-Luc Mélenchon, 66 % des personnes interrogées s'attendent à une détérioration.",
+     "text": "Le MoDem écarte David Lisnard, troisième dans les sondages. Marc Fesneau le juge flou sur les retraites et proche de Marine Le Pen sur bien des sujets.",
      "sources": [
-      "815cd0166a14",
-      "6549cb3ec9fa"
+      "59076e0cd969",
+      "d0c965eed7ce"
      ]
     },
     {
-     "text": "Avec Édouard Philippe ou Gabriel Attal, rien ne changerait, selon 51 % et 54 % des sondés. Tous deux ont été Premiers ministres d'Emmanuel Macron.",
+     "text": "François Bayrou refuse le projet du maire de Cannes, qu'il juge « ultralibéral ». Il ne veut pas confier la Sécurité sociale au privé. David Lisnard lui a répondu : « Il faut partir maintenant ».",
      "sources": [
-      "6549cb3ec9fa"
+      "81b9853c3b4d",
+      "eb05fb6b58e5"
      ]
     },
     {
-     "text": "Les Français jugent sévèrement l'année écoulée : 88 % estiment que 2026 a été mauvaise pour la France. Pour eux-mêmes, 55 % disent pourtant avoir passé une bonne année.",
+     "text": "Le centre est divisé. Hervé Morin, du Nouveau Centre, soutient David Lisnard. Hervé Marseille, de l'UDI, attend janvier pour y voir plus clair.",
      "sources": [
-      "a9a36d44abd4"
+      "72836e805db8"
      ]
     },
     {
-     "text": "La sécheresse et les canicules de l'été sont l'événement qui les a le plus marqués, avec 39 %. Les violences du 17 octobre, pendant les mobilisations lycéennes, suivent avec 36 %.",
+     "text": "François Bayrou, lui, ne sera pas candidat. Selon Le Canard enchaîné, il pense qu'un autre nom apparaîtra au plus tard début février.",
      "sources": [
-      "a9a36d44abd4"
+      "44f054f5ee99",
+      "81b9853c3b4d"
      ]
     },
     {
-     "text": "Le pouvoir d'achat et la sécurité arrivent en tête des attentes pour 2027. La moitié des sondés, 50 %, espère une hausse du pouvoir d'achat, 38 % une baisse de l'insécurité et 34 % un recul de la pauvreté.",
+     "text": "Ce qu'on ne sait pas encore : qui le MoDem soutiendra. Marc Fesneau cherche un candidat capable d'atteindre environ 20 %, et regrette qu'il y en ait trop autour de 10 % ou moins.",
      "sources": [
-      "6a9d63e04924",
-      "6549cb3ec9fa"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas : combien de personnes ont été interrogées et à quelles dates. La page de l'institut que nous avons lue ne le précise pas.",
-     "sources": [
-      "a9a36d44abd4"
+      "d0c965eed7ce"
      ]
     }
    ],
    "coverage": {
-    "articles": 4,
-    "outlets": 4
+    "articles": 10,
+    "outlets": 8
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marine_Le_Pen_-.jpg/1280px-Marine_Le_Pen_-.jpg",
-    "source": "Elekes Andor (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_-.jpg",
-    "focus_y": 0.25,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+    "source": "European Commission Audiovisual Center (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+    "focus_y": 0.3,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marine_Le_Pen_-.jpg/1280px-Marine_Le_Pen_-.jpg",
-     "nom": "Le Pen",
-     "auteur": "Elekes Andor",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+     "nom": "",
+     "auteur": "European Commission Audiovisual Center",
      "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_-.jpg",
-     "date": "2026-03-23",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/M%C3%A9lenchon_2027_-_55263536365.jpg/1280px-M%C3%A9lenchon_2027_-_55263536365.jpg",
-     "nom": "Mélenchon",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55263536365.jpg",
-     "date": "2026-05-03",
-     "focus_y": 0.4
+     "page": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+     "date": "2024-01-31",
+     "focus_y": 0.3
     }
    ],
-   "id": 453,
+   "id": 452,
    "section": "presidentielle",
-   "reviewed_at": "2026-12-31T17:06:25+00:00",
+   "reviewed_at": "2026-12-31T17:06:38+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.0,
+   "score": 26.0,
    "sources": [
     {
-     "id": "6549cb3ec9fa",
-     "name": "Le Parisien",
+     "id": "44f054f5ee99",
+     "name": "Le Canard enchaîné",
      "kind": "media",
-     "title": "Sondage présidentielle 2027 : un tiers des Français pensent que Marine Le Pen pourrait « améliorer » la situation du pays",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-tiers-des-francais-pensent-que-marine-le-pen-pourrait-ameliorer-la-situation-du-pays-selon-un-sondage-31-12-2026-CDKYH3F4NJHULFCNVRB3BCFNDQ.php",
-     "published_at": "2026-12-31T16:38:15+00:00",
+     "title": "Présidentielle 2027 Hollande, Cazeneuve et Bertrand au centre des attentions de Bayrou",
+     "url": "https://www.lecanardenchaine.fr/politique/55666-francois-hollande-bernard-cazeneuve-et-xavier-bertrand-au-centre-des-attentions-de-bayrou",
+     "published_at": "2026-12-15T20:00:00+00:00",
      "snippet": ""
     },
     {
-     "id": "6a9d63e04924",
-     "name": "Le JDD",
+     "id": "4f576f77d610",
+     "name": "Le Figaro",
      "kind": "media",
-     "title": "Présidentielle : Le Pen et Lisnard jugés les plus aptes à redresser la France, selon un sondage",
-     "url": "https://www.lejdd.fr/politique/presidentielle-le-pen-et-lisnard-juges-les-plus-aptes-a-redresser-la-france-selon-un-sondage-192558",
-     "published_at": "2026-12-31T08:56:26+00:00",
-     "snippet": "Après une véritable annus horribilis en 2026, les Français placent le pouvoir d’achat et la sécurité en tête de leurs attentes pour l’année à venir. À quatre mois de la présidentielle, Marine Le Pen et David Lisnard sont les deux candidats jugés les plus capables de redresser le pays, selon un sondage Odoxa-Backbone."
+     "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
+     "published_at": "2026-12-30T17:30:59+00:00",
+     "snippet": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon."
+    },
+    {
+     "id": "59076e0cd969",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
+     "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
+     "published_at": "2026-12-29T09:19:00+00:00",
+     "snippet": "A quelques mois de la présidentielle, David Lisnard essuie les critiques du MoDem. Après le député Richard Ramos, Marc Fesneau a vivement contesté ses propositions sur les retraites et pointé des convergences idéologiques avec Marine Le Pen."
+    },
+    {
+     "id": "72836e805db8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
+     "published_at": "2026-12-27T18:28:50+00:00",
+     "snippet": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène."
     },
     {
      "id": "815cd0166a14",
@@ -126,13 +142,49 @@
      "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
     },
     {
-     "id": "a9a36d44abd4",
-     "name": "Odoxa",
-     "kind": "institution",
-     "title": "88% des Français pensent que 2026 a été une mauvaise année… Et ils sont nombreux à penser que le futur Président dégradera encore la situation",
-     "url": "https://www.odoxa.fr/sondage/88-des-francais-pensent-que-2026-a-ete-une-mauvaise-annee-et-ils-sont-nombreux-a-penser-que-le-futur-president-degradera-encore-la-situation/",
-     "published_at": "2026-12-31T08:00:00+00:00",
-     "snippet": "Sondage Odoxa pour Le Figaro et Backbone, publié le 31 décembre 2026."
+     "id": "81b9853c3b4d",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+     "published_at": "2026-12-14T21:20:50+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "beac86aa93bc",
+     "name": "Libération",
+     "kind": "media",
+     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
+     "published_at": "2026-12-28T16:00:39+00:00",
+     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
+    },
+    {
+     "id": "ccca1e6bfd0c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
+     "published_at": "2026-12-29T09:51:28+00:00",
+     "snippet": "Le vice-président du Modem juge, ce mardi 29 décembre, que les deux candidats pas encore déclarés dans la course à l'Élysée \"font partie du champ\" de personnalités qui pourraient recevoir l'aval du parti de François Bayrou."
+    },
+    {
+     "id": "d0c965eed7ce",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+     "published_at": "2026-12-29T20:53:46+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "eb05fb6b58e5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
+     "published_at": "2026-12-22T13:00:00+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -349,6 +401,141 @@
      "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
      "published_at": "2026-12-30T11:55:33+00:00",
      "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
+    }
+   ]
+  },
+  {
+   "headline": "Marine Le Pen améliorerait la situation du pays pour 33 % des Français, elle l'aggraverait pour 46 %",
+   "chapo": "Le sondage Odoxa-Backbone pour Le Figaro a été publié jeudi 31 décembre. Aucun des candidats cités ne convainc une majorité de Français. Il ne mesure pas les intentions de vote.",
+   "points": [
+    {
+     "text": "L'institut a demandé ce que deviendrait le pays selon le candidat élu. Marine Le Pen obtient le meilleur score : 33 % des Français pensent qu'elle améliorerait la situation. Mais 46 % pensent qu'elle la détériorerait et 20 % qu'elle ne changerait rien.",
+     "sources": [
+      "a9a36d44abd4",
+      "815cd0166a14"
+     ]
+    },
+    {
+     "text": "David Lisnard est deuxième : 25 % pensent qu'il améliorerait la situation.",
+     "sources": [
+      "815cd0166a14",
+      "6549cb3ec9fa",
+      "6a9d63e04924"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon, Bruno Retailleau et Raphaël Glucksmann sont chacun à 16 %. Pour Jean-Luc Mélenchon, 66 % des personnes interrogées s'attendent à une détérioration.",
+     "sources": [
+      "815cd0166a14",
+      "6549cb3ec9fa"
+     ]
+    },
+    {
+     "text": "Avec Édouard Philippe ou Gabriel Attal, rien ne changerait, selon 51 % et 54 % des sondés. Tous deux ont été Premiers ministres d'Emmanuel Macron.",
+     "sources": [
+      "6549cb3ec9fa"
+     ]
+    },
+    {
+     "text": "Les Français jugent sévèrement l'année écoulée : 88 % estiment que 2026 a été mauvaise pour la France. Pour eux-mêmes, 55 % disent pourtant avoir passé une bonne année.",
+     "sources": [
+      "a9a36d44abd4"
+     ]
+    },
+    {
+     "text": "La sécheresse et les canicules de l'été sont l'événement qui les a le plus marqués, avec 39 %. Les violences du 17 octobre, pendant les mobilisations lycéennes, suivent avec 36 %.",
+     "sources": [
+      "a9a36d44abd4"
+     ]
+    },
+    {
+     "text": "Le pouvoir d'achat et la sécurité arrivent en tête des attentes pour 2027. La moitié des sondés, 50 %, espère une hausse du pouvoir d'achat, 38 % une baisse de l'insécurité et 34 % un recul de la pauvreté.",
+     "sources": [
+      "6a9d63e04924",
+      "6549cb3ec9fa"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas : combien de personnes ont été interrogées et à quelles dates. La page de l'institut que nous avons lue ne le précise pas.",
+     "sources": [
+      "a9a36d44abd4"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 4,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marine_Le_Pen_-.jpg/1280px-Marine_Le_Pen_-.jpg",
+    "source": "Elekes Andor (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_-.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Marine_Le_Pen_-.jpg/1280px-Marine_Le_Pen_-.jpg",
+     "nom": "Le Pen",
+     "auteur": "Elekes Andor",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_-.jpg",
+     "date": "2026-03-23",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/M%C3%A9lenchon_2027_-_55263536365.jpg/1280px-M%C3%A9lenchon_2027_-_55263536365.jpg",
+     "nom": "Mélenchon",
+     "auteur": "jlm2017.fr",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55263536365.jpg",
+     "date": "2026-05-03",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 453,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-31T17:06:25+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.0,
+   "sources": [
+    {
+     "id": "6549cb3ec9fa",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Sondage présidentielle 2027 : un tiers des Français pensent que Marine Le Pen pourrait « améliorer » la situation du pays",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-tiers-des-francais-pensent-que-marine-le-pen-pourrait-ameliorer-la-situation-du-pays-selon-un-sondage-31-12-2026-CDKYH3F4NJHULFCNVRB3BCFNDQ.php",
+     "published_at": "2026-12-31T16:38:15+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "6a9d63e04924",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle : Le Pen et Lisnard jugés les plus aptes à redresser la France, selon un sondage",
+     "url": "https://www.lejdd.fr/politique/presidentielle-le-pen-et-lisnard-juges-les-plus-aptes-a-redresser-la-france-selon-un-sondage-192558",
+     "published_at": "2026-12-31T08:56:26+00:00",
+     "snippet": "Après une véritable annus horribilis en 2026, les Français placent le pouvoir d’achat et la sécurité en tête de leurs attentes pour l’année à venir. À quatre mois de la présidentielle, Marine Le Pen et David Lisnard sont les deux candidats jugés les plus capables de redresser le pays, selon un sondage Odoxa-Backbone."
+    },
+    {
+     "id": "815cd0166a14",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : La ministre déléguée à l’Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
+     "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
+     "published_at": "2026-12-31T08:08:46+00:00",
+     "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
+    },
+    {
+     "id": "a9a36d44abd4",
+     "name": "Odoxa",
+     "kind": "institution",
+     "title": "88% des Français pensent que 2026 a été une mauvaise année… Et ils sont nombreux à penser que le futur Président dégradera encore la situation",
+     "url": "https://www.odoxa.fr/sondage/88-des-francais-pensent-que-2026-a-ete-une-mauvaise-annee-et-ils-sont-nombreux-a-penser-que-le-futur-president-degradera-encore-la-situation/",
+     "published_at": "2026-12-31T08:00:00+00:00",
+     "snippet": "Sondage Odoxa pour Le Figaro et Backbone, publié le 31 décembre 2026."
     }
    ]
   },
@@ -674,7 +861,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.63,
+   "score": 15.62,
    "sources": [
     {
      "id": "244771f1a185",
@@ -1924,7 +2111,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.13,
+   "score": 6.12,
    "sources": [
     {
      "id": "0cace929d00d",
