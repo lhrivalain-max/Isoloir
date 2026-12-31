@@ -1,222 +1,6 @@
 {
- "generated_at": "2026-12-30T17:05:18+00:00",
+ "generated_at": "2026-12-31T09:16:19+00:00",
  "posts": [
-  {
-   "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
-   "chapo": "Les deux sites étaient toujours inaccessibles mercredi 30 décembre. Le pirate dit avoir volé des données, ce que l'Assemblée n'a pas confirmé. Une enquête est ouverte et Sébastien Lecornu promet d'aller plus vite pour protéger l'État.",
-   "points": [
-    {
-     "text": "Dans la nuit du 29 au 30 décembre, la page d'accueil des deux sites a été remplacée par un écran noir signé du pirate. On appelle cela un « défaçage ». Les documents des députés n'étaient plus consultables mercredi matin.",
-     "sources": [
-      "60b4e4d8df09",
-      "040cb76c1a2a",
-      "c307118fe25f"
-     ]
-    },
-    {
-     "text": "Le pirate se fait appeler 0xRuby. Selon FrenchBreaches, un site qui suit les fuites de données, c'est aussi lui qui a visé le cadastre, géré par les impôts, dans la nuit du 23 au 24 décembre.",
-     "sources": [
-      "5d2a48cd03a3",
-      "040cb76c1a2a"
-     ]
-    },
-    {
-     "text": "Il dit vendre 35 millions d'enregistrements pris dans les bases du Parlement. Des données personnelles de députés pourraient en faire partie.",
-     "sources": [
-      "ab68a1dd08e6",
-      "d491656efb79"
-     ]
-    },
-    {
-     "text": "Ce vol n'est pas prouvé. L'Assemblée n'a pas confirmé de fuite, selon LCP.",
-     "sources": [
-      "659f0d3cdf44"
-     ]
-    },
-    {
-     "text": "Le parquet de Paris a ouvert une enquête.",
-     "sources": [
-      "b8ff281b7044",
-      "60b4e4d8df09"
-     ]
-    },
-    {
-     "text": "Sébastien Lecornu parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent ». Dès janvier, il fixera des priorités à chaque ministre. La sécurité passera avant la création de nouveaux services en ligne.",
-     "sources": [
-      "55999d8a0884",
-      "3f958015924b"
-     ]
-    },
-    {
-     "text": "Le Premier ministre prévient aussi les Français : l'État coupera certains services dès qu'une attaque est repérée. Il demande d'accepter ces « interruptions temporaires ».",
-     "sources": [
-      "d95d6db078c7",
-      "aa63a3c2c38b"
-     ]
-    },
-    {
-     "text": "Une loi sur la cybersécurité a été promulguée le 23 décembre. Elle concerne 18 000 organismes et entreprises. Il manque encore des textes pour l'appliquer : ils sont attendus dans les prochaines semaines.",
-     "sources": [
-      "24fb31ae032d"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si des données ont vraiment été volées, qui se cache derrière ce pseudonyme et quand les sites reviendront.",
-     "sources": [
-      "659f0d3cdf44",
-      "b8ff281b7044"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 13,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
-    "source": "Cloudwatt (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
-     "nom": "",
-     "auteur": "Cloudwatt",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
-     "date": "2013-01-08",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 444,
-   "section": "institutions",
-   "reviewed_at": "2026-12-30T15:55:04+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 33.37,
-   "sources": [
-    {
-     "id": "040cb76c1a2a",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
-     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-30T06:49:00+00:00",
-     "snippet": "Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque. Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l'AFP. Le site affiche désormais une page noire et le message \"Defaced by 0xRuby\" (\"défiguré par 0xRuby) ainsi qu'un dessin d'un personnage aux cheveux roses et plusieurs liens. Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l'attaque, il s'agirait du même pirate qui a visé la Direction générale des Finances publique"
-    },
-    {
-     "id": "24fb31ae032d",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Cyberattaque : le site de l'Assemblée nationale piraté, Sébastien Lecornu veut \"accélérer\" la sécurisation des systèmes",
-     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-30T11:31:03+00:00",
-     "snippet": "Le site internet de l'Assemblée nationale a été victime d'une cyberattaque dans la nuit de mardi à mercredi et n'est plus accessible ce mercredi matin. Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l’État\"."
-    },
-    {
-     "id": "3f958015924b",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
-     "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
-     "published_at": "2026-12-30T11:25:07+00:00",
-     "snippet": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doit désormais passer avant le développement de nouvelles fonctionnalités."
-    },
-    {
-     "id": "55999d8a0884",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
-     "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-30T13:04:00+00:00",
-     "snippet": "Face à \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", le Premier ministre Sébastien Lecornu a promis d'«accélérer» la sécurisation des systèmes informatiques de l’État. Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l’État. «Nous allons encore accélérer», a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait «à chaque ministre ses priorité"
-    },
-    {
-     "id": "5d2a48cd03a3",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
-     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
-     "published_at": "2026-12-30T07:30:02+00:00",
-     "snippet": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
-    },
-    {
-     "id": "60b4e4d8df09",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
-     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-30T11:52:33+00:00",
-     "snippet": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker."
-    },
-    {
-     "id": "659f0d3cdf44",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
-     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
-     "published_at": "2026-12-30T14:42:46+00:00",
-     "snippet": "Par Ivan Valerio , le Mercredi 30 décembre 2026 à 07:00 Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre. L’Assemblée nationale victime d’une cyberattaque. Dans la nuit du 29 au 30 décembre, le site Internet de l’institution a fait l’objet d’un piratage. Plus précisément, il s'agit d'un \"défaçage\", sa page d'accueil avait été remplacée par un écran noir comportant une signature de l'action. Depuis envi"
-    },
-    {
-     "id": "aa63a3c2c38b",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu",
-     "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964",
-     "published_at": "2026-12-30T12:22:48+00:00",
-     "snippet": "Le Premier ministre a pris la parole ce mercredi 30 décembre sur la série de piratages qui touche l'État. Il assume de couper des services en ligne dès qu'une attaque est détectée et annonce plusieurs mesures, dont des priorités fixées à chaque ministre en janvier."
-    },
-    {
-     "id": "ab68a1dd08e6",
-     "name": "France Inter",
-     "kind": "media",
-     "title": "Cyberattaque du site de l'Assemblée nationale : qui est 0xRuby, le hacker qui revendique le vol de milliers de données ?",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-portrait-de-ox-ruby-l-auteur-du-piratage-du-site-de-l-assemblee-nationale-5989176",
-     "published_at": "2026-12-30T12:03:00+00:00",
-     "snippet": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par Ox Ruby. Selon Frenchbreaches, le pirate a proposé à la vente des bases de données issues des deux sites : 35 millions d'enregistrements issus des bases parlementaires."
-    },
-    {
-     "id": "b8ff281b7044",
-     "name": "Ouest-France",
-     "kind": "media",
-     "title": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs, une enquête ouverte",
-     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
-     "published_at": "2026-12-30T11:54:04+00:00",
-     "snippet": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d’enregistrements du cadastre français. Le parquet de Paris a ouvert une enquête."
-    },
-    {
-     "id": "c307118fe25f",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
-     "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
-     "published_at": "2026-12-30T06:52:21+00:00",
-     "snippet": "Le site du Palais-Bourbon était inaccessible ce mercredi 30 décembre au matin. L’auteur présumé de l’attaque pourrait également être impliqué dans une récente fuite de données cadastrales."
-    },
-    {
-     "id": "d491656efb79",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
-     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
-     "published_at": "2026-12-30T09:25:39+00:00",
-     "snippet": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
-    },
-    {
-     "id": "d95d6db078c7",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
-     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
-     "published_at": "2026-12-30T11:55:33+00:00",
-     "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
-    }
-   ]
-  },
   {
    "headline": "Vidéos, faux soutiens, manipulations : l'intelligence artificielle s'installe dans la campagne",
    "chapo": "Pour la première fois en France, des contenus faits avec l'intelligence artificielle pourraient jouer un grand rôle dans une présidentielle. À moins de quatre mois du vote, plusieurs médias font le point, en cette fin décembre, sur ses usages et ses risques.",
@@ -309,7 +93,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 34.32,
+   "score": 20.89,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -440,6 +224,222 @@
    ]
   },
   {
+   "headline": "Les sites de l'Assemblée nationale et des élections législatives piratés dans la nuit",
+   "chapo": "Les deux sites étaient toujours inaccessibles mercredi 30 décembre. Le pirate dit avoir volé des données, ce que l'Assemblée n'a pas confirmé. Une enquête est ouverte et Sébastien Lecornu promet d'aller plus vite pour protéger l'État.",
+   "points": [
+    {
+     "text": "Dans la nuit du 29 au 30 décembre, la page d'accueil des deux sites a été remplacée par un écran noir signé du pirate. On appelle cela un « défaçage ». Les documents des députés n'étaient plus consultables mercredi matin.",
+     "sources": [
+      "60b4e4d8df09",
+      "040cb76c1a2a",
+      "c307118fe25f"
+     ]
+    },
+    {
+     "text": "Le pirate se fait appeler 0xRuby. Selon FrenchBreaches, un site qui suit les fuites de données, c'est aussi lui qui a visé le cadastre, géré par les impôts, dans la nuit du 23 au 24 décembre.",
+     "sources": [
+      "5d2a48cd03a3",
+      "040cb76c1a2a"
+     ]
+    },
+    {
+     "text": "Il dit vendre 35 millions d'enregistrements pris dans les bases du Parlement. Des données personnelles de députés pourraient en faire partie.",
+     "sources": [
+      "ab68a1dd08e6",
+      "d491656efb79"
+     ]
+    },
+    {
+     "text": "Ce vol n'est pas prouvé. L'Assemblée n'a pas confirmé de fuite, selon LCP.",
+     "sources": [
+      "659f0d3cdf44"
+     ]
+    },
+    {
+     "text": "Le parquet de Paris a ouvert une enquête.",
+     "sources": [
+      "b8ff281b7044",
+      "60b4e4d8df09"
+     ]
+    },
+    {
+     "text": "Sébastien Lecornu parle d'une vague de cyberattaques « d'une ampleur et d'une intensité sans précédent ». Dès janvier, il fixera des priorités à chaque ministre. La sécurité passera avant la création de nouveaux services en ligne.",
+     "sources": [
+      "55999d8a0884",
+      "3f958015924b"
+     ]
+    },
+    {
+     "text": "Le Premier ministre prévient aussi les Français : l'État coupera certains services dès qu'une attaque est repérée. Il demande d'accepter ces « interruptions temporaires ».",
+     "sources": [
+      "d95d6db078c7",
+      "aa63a3c2c38b"
+     ]
+    },
+    {
+     "text": "Une loi sur la cybersécurité a été promulguée le 23 décembre. Elle concerne 18 000 organismes et entreprises. Il manque encore des textes pour l'appliquer : ils sont attendus dans les prochaines semaines.",
+     "sources": [
+      "24fb31ae032d"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si des données ont vraiment été volées, qui se cache derrière ce pseudonyme et quand les sites reviendront.",
+     "sources": [
+      "659f0d3cdf44",
+      "b8ff281b7044"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 13,
+    "outlets": 11
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
+    "source": "Cloudwatt (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Datacenter_Cloudwatt.jpg/1280px-Datacenter_Cloudwatt.jpg",
+     "nom": "",
+     "auteur": "Cloudwatt",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Datacenter_Cloudwatt.jpg",
+     "date": "2013-01-08",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 444,
+   "section": "institutions",
+   "reviewed_at": "2026-12-30T15:55:04+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 20.31,
+   "sources": [
+    {
+     "id": "040cb76c1a2a",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Le site de l'Assemblée nationale inaccessible après une cyberattaque",
+     "url": "https://www.europe1.fr/societe/le-site-de-lassemblee-nationale-inaccessible-apres-une-cyberattaque-1265713?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T06:49:00+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque. Le site internet de l'Assemblée nationale a été modifié et rendu inaccessible après une cyberattaque, a constaté mercredi matin un journaliste de l'AFP. Le site affiche désormais une page noire et le message \"Defaced by 0xRuby\" (\"défiguré par 0xRuby) ainsi qu'un dessin d'un personnage aux cheveux roses et plusieurs liens. Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l'attaque, il s'agirait du même pirate qui a visé la Direction générale des Finances publique"
+    },
+    {
+     "id": "24fb31ae032d",
+     "name": "ici (France Bleu)",
+     "kind": "media",
+     "title": "Cyberattaque : le site de l'Assemblée nationale piraté, Sébastien Lecornu veut \"accélérer\" la sécurisation des systèmes",
+     "url": "https://www.ici.fr/infos/faits-divers-justice/cyberattaque-le-site-de-l-assemblee-nationale-inaccessible-apres-un-piratage-dans-la-nuit-de-mardi-a-mercredi-4696236?at_medium=lien_RSS&at_locale=56",
+     "published_at": "2026-12-30T11:31:03+00:00",
+     "snippet": "Le site internet de l'Assemblée nationale a été victime d'une cyberattaque dans la nuit de mardi à mercredi et n'est plus accessible ce mercredi matin. Sébastien Lecornu promet d'\"accélérer\" la \"sécurisation des systèmes informatiques existants de l’État\"."
+    },
+    {
+     "id": "3f958015924b",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Cyberattaques : Sébastien Lecornu va sommer ses ministres d’accélérer la «sécurisation des systèmes informatiques de l’État»",
+     "url": "https://www.lefigaro.fr/secteur/high-tech/cyberattaques-sebastien-lecornu-va-sommer-ses-ministres-d-accelerer-la-securisation-des-systemes-informatiques-de-l-etat-20261230",
+     "published_at": "2026-12-30T11:25:07+00:00",
+     "snippet": "Matignon va fixer pour chaque ministère, dès janvier, des priorités pour sécuriser les outils des administrations, qui doit désormais passer avant le développement de nouvelles fonctionnalités."
+    },
+    {
+     "id": "55999d8a0884",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Face à une vague de cyberattaques «sans précédent», Lecornu veut «accélérer»",
+     "url": "https://www.europe1.fr/politique/face-a-une-vague-de-cyberattaques-sans-precedent-lecornu-veut-accelerer-1265986?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T13:04:00+00:00",
+     "snippet": "Face à \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", le Premier ministre Sébastien Lecornu a promis d'«accélérer» la sécurisation des systèmes informatiques de l’État. Le Premier ministre, Sébastien Lecornu, a évoqué mercredi \"une vague de cyberattaques d’une ampleur et d’une intensité sans précédent\", après celle qui a frappé l'Assemblée nationale dans la nuit, promettant d'\"accélérer\" la sécurisation des systèmes informatiques de l’État. «Nous allons encore accélérer», a-t-il annoncé sur X, ajoutant que, dès janvier, il fixerait «à chaque ministre ses priorité"
+    },
+    {
+     "id": "5d2a48cd03a3",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Cyberattaque : les sites de l’Assemblée nationale et des élections législatives inaccessibles mercredi matin",
+     "url": "https://www.lemonde.fr/pixels/article/2026/12/30/cyberattaque-les-sites-de-l-assemblee-nationale-et-des-elections-legislatives-inaccessibles-mercredi-matin_6826564_4408996.html",
+     "published_at": "2026-12-30T07:30:02+00:00",
+     "snippet": "Selon le site spécialisé dans les fuites de données FrenchBreaches, qui a repéré l’attaque, il s’agirait du même pirate qui a visé la direction générale des finances publiques lors d’un autre piratage, dans la nuit du 23 au 24 décembre."
+    },
+    {
+     "id": "60b4e4d8df09",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Une enquête ouverte après le piratage des sites de l'Assemblée nationale et des élections législatives",
+     "url": "https://www.franceinfo.fr/internet/securite-sur-internet/cyberattaques/une-enquete-ouverte-apres-le-piratage-des-sites-de-l-assemblee-nationale-et-des-elections-legislatives_8349896.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-30T11:52:33+00:00",
+     "snippet": "Dans la nuit de mardi à mercredi, les deux sites ont subi une attaque par \"défaçage\", qui a modifié leur page d'accueil avec un message signé du hacker."
+    },
+    {
+     "id": "659f0d3cdf44",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque, une enquête a été ouverte",
+     "url": "https://lcp.fr/actualites/le-site-internet-de-l-assemblee-nationale-victime-d-une-cyberattaque-une-enquete-a-ete",
+     "published_at": "2026-12-30T14:42:46+00:00",
+     "snippet": "Par Ivan Valerio , le Mercredi 30 décembre 2026 à 07:00 Le site de l'Assemblée nationale a été la cible d’une cyberattaque dans la nuit de ce mercredi 30 décembre, détournant son site et le rendant inaccessible. L’auteur présumé serait le pirate ayant revendiqué le récent vol de données du cadastre. L’Assemblée nationale victime d’une cyberattaque. Dans la nuit du 29 au 30 décembre, le site Internet de l’institution a fait l’objet d’un piratage. Plus précisément, il s'agit d'un \"défaçage\", sa page d'accueil avait été remplacée par un écran noir comportant une signature de l'action. Depuis envi"
+    },
+    {
+     "id": "aa63a3c2c38b",
+     "name": "Capital",
+     "kind": "media",
+     "title": "Cadastre, amendes : «il faudra encore accepter ces interruptions» de sites publics, prévient Sébastien Lecornu",
+     "url": "https://www.capital.fr/economie-politique/cadastre-amendes-il-faudra-encore-accepter-ces-interruptions-de-sites-publics-previent-sebastien-lecornu-1532964",
+     "published_at": "2026-12-30T12:22:48+00:00",
+     "snippet": "Le Premier ministre a pris la parole ce mercredi 30 décembre sur la série de piratages qui touche l'État. Il assume de couper des services en ligne dès qu'une attaque est détectée et annonce plusieurs mesures, dont des priorités fixées à chaque ministre en janvier."
+    },
+    {
+     "id": "ab68a1dd08e6",
+     "name": "France Inter",
+     "kind": "media",
+     "title": "Cyberattaque du site de l'Assemblée nationale : qui est 0xRuby, le hacker qui revendique le vol de milliers de données ?",
+     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/le-portrait-de-ox-ruby-l-auteur-du-piratage-du-site-de-l-assemblee-nationale-5989176",
+     "published_at": "2026-12-30T12:03:00+00:00",
+     "snippet": "Le site de l'Assemblée nationale et celui des élections législatives ont été piratés dans la nuit du 29 au 30 décembre par Ox Ruby. Selon Frenchbreaches, le pirate a proposé à la vente des bases de données issues des deux sites : 35 millions d'enregistrements issus des bases parlementaires."
+    },
+    {
+     "id": "b8ff281b7044",
+     "name": "Ouest-France",
+     "kind": "media",
+     "title": "Cyberattaque : les sites internet de l’Assemblée nationale et des élections législatives piratés par des hackeurs, une enquête ouverte",
+     "url": "https://www.ouest-france.fr/societe/cyberattaque/cyberattaque-le-site-de-lassemblee-nationale-et-des-elections-legislatives-pirates-par-des-hackeurs-9fd71974-041c-11f2-a857-f1736a6d7287?utm_source=fluxpublicactu&utm_medium=fluxrss&utm_campaign=banquedecontenu",
+     "published_at": "2026-12-30T11:54:04+00:00",
+     "snippet": "Les sites internet de l’Assemblée nationale et des élections législatives ont tous deux été piratés dans la nuit du 29 au 30 décembre 2026. Ils sont actuellement inaccessibles. Selon le site spécialisé French Breaches, il s’agirait du même hacker que celui ayant revendiqué, quelques heures plus tôt, le vol de 81 millions d’enregistrements du cadastre français. Le parquet de Paris a ouvert une enquête."
+    },
+    {
+     "id": "c307118fe25f",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Le site Internet de l'Assemblée nationale victime d'une cyberattaque dans la nuit, les documents parlementaires inaccessibles ce mercredi matin",
+     "url": "https://www.ladepeche.fr/2026/12/30/le-site-internet-de-lassemblee-nationale-victime-dune-cyberattaque-dans-la-nuit-les-documents-parlementaires-inaccessibles-ce-mercredi-matin-13724866.php",
+     "published_at": "2026-12-30T06:52:21+00:00",
+     "snippet": "Le site du Palais-Bourbon était inaccessible ce mercredi 30 décembre au matin. L’auteur présumé de l’attaque pourrait également être impliqué dans une récente fuite de données cadastrales."
+    },
+    {
+     "id": "d491656efb79",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Cyberattaque : le site de l’Assemblée nationale visé, des données personnelles de députés potentiellement dans la nature",
+     "url": "https://www.liberation.fr/politique/le-site-de-lassemblee-nationale-vise-par-une-cyberattaque-quelques-jours-apres-celui-du-fisc-20261230_TQNMMS76YNBXLEQ7VF7ZRQTOKU/",
+     "published_at": "2026-12-30T09:25:39+00:00",
+     "snippet": "Selon le site spécialisé FrenchBreaches, le piratage est revendiqué par le même hacker qui s’en est pris au fisc – via le service cadastral – dans la nuit du 23 au 24 décembre."
+    },
+    {
+     "id": "d95d6db078c7",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Cyberattaques : Lecornu prévient qu’il va falloir «accepter des interruptions temporaires» de services de l’Etat",
+     "url": "https://www.liberation.fr/economie/economie-numerique/cyberattaques-lecornu-previent-quil-va-falloir-accepter-des-interruptions-temporaires-de-services-de-letat-20261230_EMFJOWPNRJBW7FERBW25ARW2UE/",
+     "published_at": "2026-12-30T11:55:33+00:00",
+     "snippet": "Face à la «vague de cyberattaques d’une ampleur sans précédent» subie par la France, le Premier ministre défend une stratégie consistant à désactiver les services numériques touchés afin d’éviter une propagation des dysfonctionnements."
+    }
+   ]
+  },
+  {
    "headline": "Lisnard et Knafo : un soutien du candidat refuse le rapprochement à cause de l'AfD",
    "chapo": "David Lisnard dit du bien de Sarah Knafo, l'eurodéputée du parti d'Éric Zemmour. Mais Guillaume Kasbarian, qui soutient le maire de Cannes, a fixé une « ligne rouge », rapporte BFMTV en cette fin décembre. Où en est-on ?",
    "points": [
@@ -539,7 +539,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 30.56,
+   "score": 18.59,
    "sources": [
     {
      "id": "244771f1a185",
@@ -742,7 +742,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.88,
+   "score": 13.93,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -915,7 +915,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.88,
+   "score": 13.93,
    "sources": [
     {
      "id": "202b4661375f",
@@ -1091,7 +1091,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.28,
+   "score": 10.81,
    "sources": [
     {
      "id": "0901624b2dae",
@@ -1272,7 +1272,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.91,
+   "score": 9.02,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -1449,7 +1449,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.91,
+   "score": 9.02,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -1622,7 +1622,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.48,
+   "score": 7.93,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -1789,7 +1789,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.04,
+   "score": 6.85,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -1961,7 +1961,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.5,
+   "score": 6.96,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -2143,7 +2143,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.84,
+   "score": 6.42,
    "sources": [
     {
      "id": "073a7da29117",
@@ -2313,7 +2313,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.86,
+   "score": 5.62,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -2466,7 +2466,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.92,
+   "score": 3.21,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -2591,7 +2591,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.92,
+   "score": 3.21,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -2718,7 +2718,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.17,
+   "score": 4.43,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -2875,7 +2875,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.68,
+   "score": 4.02,
    "sources": [
     {
      "id": "3438404275a9",
@@ -3024,7 +3024,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.43,
+   "score": 3.8,
    "sources": [
     {
      "id": "0c997f987037",
@@ -3160,7 +3160,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.95,
+   "score": 3.39,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -3301,7 +3301,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.21,
+   "score": 1.9,
    "sources": [
     {
      "id": "12ed382ae8ae",
@@ -3473,7 +3473,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.17,
+   "score": 5.44,
    "sources": [
     {
      "id": "1f83aa4189cd",
@@ -3661,7 +3661,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.77,
+   "score": 4.21,
    "sources": [
     {
      "id": "0d4bc2ad80ec",
@@ -3823,7 +3823,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.58,
+   "score": 3.16,
    "sources": [
     {
      "id": "424b7a0be59b",
@@ -3983,7 +3983,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.58,
+   "score": 3.16,
    "sources": [
     {
      "id": "067b92b70df0",
@@ -4125,7 +4125,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.39,
+   "score": 2.1,
    "sources": [
     {
      "id": "678b33ba1df7",
@@ -4162,820 +4162,6 @@
      "url": "https://www.liberation.fr/politique/je-nai-pas-a-vous-obeir-comme-ca-a-saint-denis-de-vifs-echanges-entre-bally-bagayoko-et-des-elues-lors-dun-conseil-municipal-20261225_IQLIEIOEYNGFNMKESXN4LEH47A/",
      "published_at": "2026-12-25T10:47:18+00:00",
      "snippet": "Le 17 décembre, l’édile à la tête d’une majorité LFI-PCF a notamment demandé à plusieurs reprises à l’élue Révolution permanente Elsa Marcel de couper son micro. «Je ne suis pas votre élève», a-t-elle rétorqué."
-    }
-   ]
-  },
-  {
-   "headline": "Cancer du pancréas : Macron annonce un accord pour que le Rasonque arrive en France dès janvier",
-   "chapo": "Jeudi 24 décembre, le laboratoire américain Revolution Medicines s'est engagé à ouvrir un accès accéléré à son médicament. L'Europe l'a autorisé le 16 novembre, mais il reste indisponible en France. Une malade, Valérie Paecht, avait porté plainte contre le Premier ministre.",
-   "points": [
-    {
-     "text": "Emmanuel Macron a annoncé l'accord sur X, en s'adressant à Valérie Paecht. Le médicament doit encore recevoir l'avis de la Haute Autorité de santé, qui évalue les traitements. L'Assurance maladie pourra ensuite le payer. Le président espère une arrivée « dès janvier ».",
-     "sources": [
-      "e1afa81cb9fb",
-      "aa44bd2476a1",
-      "884b24a0a621"
-     ]
-    },
-    {
-     "text": "Le Rasonque ne guérit pas, il prolonge la vie. Dans un essai, la moitié des malades traités ont vécu plus de 12,4 mois, contre 6,7 mois avec une chimiothérapie, selon TF1 Info. Capital parle, lui, de 13,2 mois en moyenne. C'est un comprimé à prendre chaque jour. Il s'adresse aux adultes déjà traités une première fois et dont le cancer s'est étendu à d'autres organes.",
-     "sources": [
-      "d4d5729b65cc",
-      "7dd6fa7c19e1",
-      "e75605b6e43c"
-     ]
-    },
-    {
-     "text": "Pourquoi cette attente ? En France, un médicament est d'abord évalué, puis son prix est négocié. Le laboratoire avait choisi cette voie classique et déposé son dossier le 20 novembre. Un « accès précoce » permet un remboursement immédiat à 100 %, mais seul le laboratoire peut le demander.",
-     "sources": [
-      "d4d5729b65cc",
-      "884b24a0a621",
-      "10808544ba1e"
-     ]
-    },
-    {
-     "text": "Le comprimé est déjà vendu en Allemagne, en Autriche et en Italie, et aux États-Unis depuis fin août. Le Leem, qui défend les laboratoires pharmaceutiques, affirme que 60 % des nouveaux médicaments sont accessibles et remboursables en France, contre 93 % en Allemagne.",
-     "sources": [
-      "7dd6fa7c19e1",
-      "76711dfe177d"
-     ]
-    },
-    {
-     "text": "Valérie Paecht, 65 ans, dirigeait les services de la métropole de Toulon. Sa pétition a dépassé 62 000 signatures. Celle de l'association Espoir Pancréas en compte plus de 70 000. Le 21 décembre, elle a porté plainte contre Sébastien Lecornu et la ministre de la Santé, Stéphanie Rist, pour « non-assistance à personne en péril ». Elle a saisi la Cour de justice de la République, la seule qui juge les ministres.",
-     "sources": [
-      "b8419b58dbe3",
-      "7dd6fa7c19e1",
-      "064cd1906760",
-      "d4d5729b65cc"
-     ]
-    },
-    {
-     "text": "Depuis l'annonce, elle dit retirer sa plainte. Elle raconte aussi que Jean-Louis Borloo lui a offert une première boîte, venue d'Allemagne.",
-     "sources": [
-      "064cd1906760",
-      "76711dfe177d"
-     ]
-    },
-    {
-     "text": "Le prix varie selon les médias. Capital et France 3 parlent de 40 000 euros par mois. La Croix, La Dépêche du Midi et RFI écrivent environ 40 000 dollars, soit 37 300 € selon La Croix, sans préciser pour quelle durée. Le nombre de malades concernés varie aussi : 3 000 pour France 3, entre 5 000 et 8 000 selon Le Parisien, cité par Capital. En 2023, 13 375 personnes sont mortes de ce cancer en France métropolitaine.",
-     "sources": [
-      "e75605b6e43c",
-      "76711dfe177d",
-      "aa44bd2476a1",
-      "884b24a0a621",
-      "b8419b58dbe3",
-      "10808544ba1e"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : la date exacte d'arrivée. La Haute Autorité de santé a avancé son évaluation au 30 décembre. Emmanuel Macron n'a pas précisé quelle procédure rapide serait utilisée.",
-     "sources": [
-      "884b24a0a621",
-      "f00ffcf063a1",
-      "7dd6fa7c19e1"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 11
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/EuCo_October_2026_Macron_national_briefing_02.jpg/1280px-EuCo_October_2026_Macron_national_briefing_02.jpg",
-     "nom": "",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:EuCo_October_2026_Macron_national_briefing_02.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 419,
-   "section": "institutions",
-   "reviewed_at": "2026-12-25T18:52:21+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 5.57,
-   "sources": [
-    {
-     "id": "064cd1906760",
-     "name": "ici (France Bleu)",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce \"l’engagement pour un accès accéléré\" au nouveau traitement Rasonque",
-     "url": "https://www.ici.fr/provence-alpes-cote-d-azur/var-83/toulon/cancer-du-pancreas-emmanuel-macron-annonce-l-engagement-pour-un-acces-accelere-au-nouveau-traitement-rasonque-6763393?at_medium=lien_RSS&at_locale=56",
-     "published_at": "2026-12-24T16:24:19+00:00",
-     "snippet": "Emmanuel Macron annonce ce jeudi sur X avoir obtenu du laboratoire américain qui développe le daraxonrasib (Rasonque) un \"engagement pour un accès accéléré\" en France à ce médicament, qui allonge la durée de vie des patients atteints d'un cancer du pancréas."
-    },
-    {
-     "id": "10808544ba1e",
-     "name": "RFI",
-     "kind": "media",
-     "title": "France: le traitement Rasonque contre le cancer du pancréas «disponible en janvier»",
-     "url": "https://www.rfi.fr/fr/france/20261225-france-le-traitement-rasonque-contre-le-cancer-du-pancr%C3%A9as-disponible-en-janvier",
-     "published_at": "2026-12-25T10:15:43+00:00",
-     "snippet": "Très attendu par les patients atteints d'un cancer du pancréas métastatique, le Rasonque pourrait être disponible en France dès janvier. Emmanuel Macron a annoncé jeudi 24 décembre avoir obtenu du laboratoire américain Revolution Medicines un engagement pour accélérer l'accès à ce médicament, autorisé depuis la mi-novembre dans l'Union européenne."
-    },
-    {
-     "id": "76711dfe177d",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "\"C'est le plus beau cadeau de Noël\" : atteinte du cancer du pancréas, Valérie Paecht va pouvoir commencer un nouveau traitement enfin commercialisé en France",
-     "url": "https://france3-regions.franceinfo.fr/provence-alpes-cote-d-azur/var/toulon/jean-louis-borloo-m-a-offert-ma-premiere-boite-atteinte-du-cancer-du-pancreas-la-varoise-valerie-paecht-va-pouvoir-commencer-un-nouveau-traitement-enfin-commercialise-en-france-3471545.html",
-     "published_at": "2026-12-25T15:21:21+00:00",
-     "snippet": "Invitée du ICI 12/13 Provence-Alpes-Côte d'Azur, Valérie Paecht a \"respectueusement\" remercié le président de la République Emmanuel Macron, après l'annonce d'un accord entre la France et un laboratoire américain pour commercialiser un nouveau médicament déjà disponible dans d'autres pays européens."
-    },
-    {
-     "id": "7dd6fa7c19e1",
-     "name": "BFM Business",
-     "kind": "media",
-     "title": "Il est disponible en Allemagne et en Italie... mais pas en France: Emmanuel Macron annonce enfin un accord pour un \"accès accéléré\" au nouveau traitement Rasonque contre le cancer du pancréas",
-     "url": "https://www.bfmtv.com/economie/entreprises/il-est-disponible-en-allemagne-et-en-italie-mais-pas-en-france-emmanuel-macron-annonce-enfin-un-accord-pour-un-acces-accelere-au-nouveau-traitement-rasonque-contre-le-cancer-du-pancreas_AD-202612240418.html",
-     "published_at": "2026-12-24T16:10:56+00:00",
-     "snippet": "Le président de la République Emmanuel Macron vient d'annoncer, ce jeudi 24 décembre, un accord trouvé avec le laboratoire Revolution Medicines pour \"un accès accéléré\" en France au Rasonque, ce nouveau traitement prometteur contre le cancer du pancréas."
-    },
-    {
-     "id": "884b24a0a621",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce l’arrivée prochaine du Rasonque en France",
-     "url": "https://www.la-croix.com/medicament-contre-le-cancer-du-pancreas-sous-pression-le-laboratoire-s-engage-a-accelerer-un-acces-espere-des-janvier-20261224",
-     "published_at": "2026-12-24T17:42:31+00:00",
-     "snippet": "Sous pression de l’exécutif, le laboratoire américain Revolution Medicines s’est engagé jeudi 24 décembre à ouvrir un accès accéléré au Rasonque, un traitement innovant contre le cancer du pancréas, en France dès janvier."
-    },
-    {
-     "id": "aa44bd2476a1",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour «un accès accéléré» au nouveau traitement Rasonque en France",
-     "url": "https://www.cnews.fr/france/2026-12-24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au",
-     "published_at": "2026-12-24T17:17:11+00:00",
-     "snippet": "Emmanuel Macron a annoncé que le laboratoire américain Revolution Medicines qui fabrique le Rasonque (daraxonrasib), s'est engagé à «un accès accéléré» à ce nouveau traitement contre le cancer du pancréas, jusqu'ici indisponible en France. Enfin une victoire face au cancer du pancréas ? Les malades devraient rapidement avoir accès au Rasonque - sous réserve de l'avis de la Haute Autorité de santé -, fabriqué par le laboratoire américain Revolution Medicines, qui s'est engagé à proposer un «accès accéléré» au traitement, a annoncé le président de la République. «L’engagement du laboratoire vien"
-    },
-    {
-     "id": "b8419b58dbe3",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Cancer : Emmanuel Macron annonce à la veille de Noël la bonne nouvelle pour Valérie Paecht qui attend un traitement innovant",
-     "url": "https://www.ladepeche.fr/2026/12/25/cancer-emmanuel-macron-annonce-a-la-veille-de-noel-la-bonne-nouvelle-pour-valerie-paecht-qui-attend-un-traitement-innovant-13719579.php",
-     "published_at": "2026-12-25T07:27:48+00:00",
-     "snippet": "Emmanuel Macron a annoncé, à la veille de Noël, un accord avec le laboratoire américain Revolution Medicines pour un accès accéléré en France au Rasonque, traitement contre le cancer du pancréas. Valérie Paecht, 65..."
-    },
-    {
-     "id": "d4d5729b65cc",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron promet \"un accès accéléré\" au Rasonque, traitement novateur au cœur du combat de Valérie Paecht",
-     "url": "https://www.tf1info.fr/sante/cancer-du-pancreas-emmanuel-macron-promet-un-acces-accelere-au-rasonque-traitement-prometteur-au-c-ur-du-combat-de-valerie-paecht-2484644.html",
-     "published_at": "2026-12-24T16:10:57+00:00",
-     "snippet": "Atteinte d'une récidive d'un cancer du pancréas, Valérie Paecht se bat pour le Rasonque, traitement prometteur autorisé en Europe mais toujours pas commercialisé en France. Sa pétition a dépassé les 60.000 signatures. Emmanuel Macron dit, ce jeudi 24 décembre, avoir obtenu du laboratoire \"un accès accéléré\"."
-    },
-    {
-     "id": "e1afa81cb9fb",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord pour « un accès accéléré » au médicament Rasonque en France",
-     "url": "https://www.lemonde.fr/sante/article/2026/12/24/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-pour-un-acces-accelere-au-medicament-rasonque-en-france_6825113_1651302.html",
-     "published_at": "2026-12-24T16:40:19+00:00",
-     "snippet": "Le traitement à base de daraxonrasib était autorisé depuis la mi-novembre dans l’Union européenne, mais pas encore en France. Le 22 décembre, une patiente française a saisi la Cour de justice de la République à ce sujet, pour non-assistance à personne en péril."
-    },
-    {
-     "id": "e75605b6e43c",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Un scandale sanitaire» : son traitement coûte 40 000 euros par mois, elle porte plainte contre Sébastien Lecornu",
-     "url": "https://www.capital.fr/economie-politique/un-scandale-sanitaire-son-traitement-coute-40-000-euros-par-mois-elle-porte-plainte-contre-sebastien-lecornu-1532871",
-     "published_at": "2026-12-24T06:06:14+00:00",
-     "snippet": "Une patiente âgée de 65 ans a décidé de déposer plainte contre Sébastien Lecornu et la ministre de la Santé devant la Cour de justice de la République. Elle reproche à la France de ne pas autoriser un traitement contre le cancer du pancréas, pourtant disponible en Europe."
-    },
-    {
-     "id": "f00ffcf063a1",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Cancer du pancréas : Emmanuel Macron annonce un accord trouvé pour «un accès accéléré» au nouveau traitement Rasonque en France",
-     "url": "https://www.europe1.fr/sante/cancer-du-pancreas-emmanuel-macron-annonce-un-accord-trouve-pour-un-acces-accelere-au-nouveau-traitement-rasonque-en-france-1263625?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-25T06:01:58+00:00",
-     "snippet": "Sous la pression des patients et après plusieurs interventions de l’exécutif, Emmanuel Macron a annoncé avoir obtenu du laboratoire américain Revolution Medicines un engagement pour un accès accéléré à son traitement innovant contre le cancer du pancréas. Le chef de l’État espère une mise à disposition du daraxonrasib dès janvier, après une évaluation avancée de la Haute Autorité de santé au 30 décembre. Un joli cadeau de Noël pour Valérie Paecht. La perspective de bénéficier en France du traitement innovant contre le cancer du pancréas s'est éclaircie jeudi pour les patients français. Sous pr"
-    }
-   ]
-  },
-  {
-   "headline": "Cyberattaques : Macron demande à l'Iran de cesser ses « actions hostiles », Téhéran dément",
-   "chapo": "Jeudi 24 décembre, Emmanuel Macron a parlé au téléphone avec le président iranien, Massoud Pezeshkian. Il lui a demandé d'arrêter les « actions hostiles » contre la France. Paris accuse l'Iran d'avoir piraté en octobre les frigos d'environ 700 supermarchés. L'Iran nie.",
-   "points": [
-    {
-     "text": "Emmanuel Macron a raconté l'appel sur X. Il y condamne des actes qui, écrit-il, « contreviennent aux règles les plus élémentaires des relations entre États ». Il veut qu'ils cessent.",
-     "sources": [
-      "0ec4d45e8dc7",
-      "d4fc70502e18",
-      "32b3b1a71929"
-     ]
-    },
-    {
-     "text": "L'attaque remonte à la nuit du 11 au 12 octobre. Des pirates ont visé les appareils qui règlent le froid dans environ 700 sites de la grande distribution. La température a monté et beaucoup de marchandises ont été perdues. Plusieurs médias comptent une quinzaine de départs de feu ; la procureure de Paris, citée par L'Indépendant, parle d'une vingtaine.",
-     "sources": [
-      "0f5402e276be",
-      "2fe0beada5b8",
-      "835edb57c930"
-     ]
-    },
-    {
-     "text": "Les pirates commandaient les appareils à distance, par internet. Ils lançaient des dégivrages sans limite de durée et coupaient les alertes de température, détaille L'Indépendant.",
-     "sources": [
-      "835edb57c930"
-     ]
-    },
-    {
-     "text": "Paris a désigné un responsable : une unité de pirates informatiques liée aux Gardiens de la révolution, la puissante force armée iranienne. Le ministre des Affaires étrangères, Jean-Noël Barrot, l'a dit officiellement le 9 novembre. Les services français avancent un « faisceau d'indices », dont des traces de farsi dans les outils de l'attaque.",
-     "sources": [
-      "200631c4aa93",
-      "32b3b1a71929",
-      "835edb57c930"
-     ]
-    },
-    {
-     "text": "Massoud Pezeshkian a démenti pendant l'appel. Il juge les accusations « dénuées de tout fondement ». Il assure que son pays n'a jamais cherché à mener de telles attaques et ne le fera pas.",
-     "sources": [
-      "0f5402e276be",
-      "d4fc70502e18",
-      "17ddc92f1b6c"
-     ]
-    },
-    {
-     "text": "La France n'est pas seule touchée. Début novembre, des incidents du même type ont été signalés dans au moins onze autres pays européens, et la Belgique a elle aussi évoqué une piste iranienne. L'Indépendant parle de neuf pays et précise que la presse spécialisée y voit plutôt la main de groupes prorusses.",
-     "sources": [
-      "852edce8816c",
-      "2fe0beada5b8",
-      "835edb57c930"
-     ]
-    },
-    {
-     "text": "Le président iranien s'en est aussi pris à Jean-Noël Barrot, selon La Croix. Il lui reproche des déclarations qui compliquent le dialogue. Dimanche, à Jérusalem, le ministre avait refusé toute levée des sanctions tant que l'Iran n'aurait pas renoncé à l'arme nucléaire.",
-     "sources": [
-      "32b3b1a71929"
-     ]
-    },
-    {
-     "text": "La discussion continue malgré tout. Emmanuel Macron veut poursuivre les négociations sur le Moyen-Orient. Il demande que les bateaux circulent librement dans le détroit d'Ormuz et que les inspections de l'AIEA, l'agence internationale de l'énergie atomique, reprennent en Iran.",
-     "sources": [
-      "17ddc92f1b6c",
-      "852edce8816c",
-      "2fe0beada5b8"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : quels actes précis visait Emmanuel Macron. Son message parle d'« actions hostiles » sans les nommer.",
-     "sources": [
-      "0f5402e276be",
-      "d4fc70502e18"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 9,
-    "outlets": 9
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Macron_October_2026.jpg/1280px-Macron_October_2026.jpg",
-    "source": "Sophie Hugon / European Council (Attribution)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Macron_October_2026.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Macron_October_2026.jpg/1280px-Macron_October_2026.jpg",
-     "nom": "Macron",
-     "auteur": "Sophie Hugon / European Council",
-     "licence": "Attribution",
-     "page": "https://commons.wikimedia.org/wiki/File:Macron_October_2026.jpg",
-     "date": "2026-10-16",
-     "focus_y": 0.3
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Masoud_Pezeshkian_Moscow_2026.jpg/1280px-Masoud_Pezeshkian_Moscow_2026.jpg",
-     "nom": "Pezeshkian",
-     "auteur": "Autor: Sergey Bobylev/RIA Novosti",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian_Moscow_2026.jpg",
-     "date": "2026-10-26",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 418,
-   "section": "institutions",
-   "reviewed_at": "2026-12-25T18:52:30+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.56,
-   "sources": [
-    {
-     "id": "0ec4d45e8dc7",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Emmanuel Macron affirme avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France",
-     "url": "https://www.cnews.fr/monde/2026-12-24/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de",
-     "published_at": "2026-12-24T13:57:07+00:00",
-     "snippet": "Emmanuel Macron a indiqué ce jeudi après-midi, dans un post sur X, avoir demandé au président iranien Massoud Pezeshkian de cesser les «actions hostiles» contre la France. Le président français hausse le ton face à Téhéran. Emmanuel Macron a demandé jeudi à son homologue iranien, Massoud Pezeshkian, de mettre fin aux «actions hostiles» visant la France. «Je lui ai fait part de notre condamnation la plus ferme des actions hostiles de l'Iran à l'encontre de la France, qui contreviennent aux règles les plus élémentaires des relations entre États et doivent impérativement cesser», a écrit le chef "
-    },
-    {
-     "id": "0f5402e276be",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Macron affirme avoir demandé au président iranien de cesser les «actions hostiles» contre la France, Téhéran réfute «fermement» ses accusations",
-     "url": "https://www.lefigaro.fr/international/emmanuel-macron-affirme-avoir-demande-au-president-iranien-massoud-pezeshkian-de-cesser-les-actions-hostiles-contre-la-france-20261224",
-     "published_at": "2026-12-24T17:47:28+00:00",
-     "snippet": "Le chef de l’État a également, dit-il, «rappelé notre attachement à la poursuite des négociations, sous l’égide des médiateurs régionaux, afin de trouver une solution durable à la crise au Moyen-Orient»."
-    },
-    {
-     "id": "17ddc92f1b6c",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Emmanuel Macron annonce avoir demandé au président iranien de faire cesser \"impérativement\" les \"actions hostiles\" contre la France",
-     "url": "https://www.franceinfo.fr/monde/iran/emmanuel-macron-annonce-avoir-demande-au-president-iranien-de-faire-cesser-imperativement-les-actions-hostiles-contre-la-france_8342969.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-24T18:29:28+00:00",
-     "snippet": "Le chef de l'Etat s'est entretenu avec le président iranien, Massoud Pezeshkian, évoquant notamment la situation dans le détroit d'Ormuz."
-    },
-    {
-     "id": "200631c4aa93",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Emmanuel Macron dit avoir demandé au président iranien, Massoud Pezeshkian, de faire cesser les « actions hostiles » envers la France",
-     "url": "https://www.lemonde.fr/international/article/2026/12/24/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-envers-la-france_6825098_3210.html",
-     "published_at": "2026-12-24T14:45:55+00:00",
-     "snippet": "Paris avait attribué à une unité relevant des gardiens de la révolution la responsabilité de la cyberattaque ayant ciblé, dans la nuit du 11 au 12 octobre, des contrôleurs de réfrigération de supermarchés."
-    },
-    {
-     "id": "2fe0beada5b8",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Emmanuel Macron a demandé au président iranien de cesser les \"actions hostiles\" contre la France",
-     "url": "https://www.bfmtv.com/politique/elysee/emmanuel-macron-a-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france_AD-202612240372.html",
-     "published_at": "2026-12-24T18:55:08+00:00",
-     "snippet": "Sur X, le chef de l'État a déclaré ce jeudi 24 décembre avoir demandé au président iranien, Massoud Pezeshkian, de cesser \"les actions hostiles contre la France\", mais aussi avoir rappelé \"notre attachement à la poursuite des négociations (…) afin de trouver une solution durable à la crise au Moyen-Orient\"."
-    },
-    {
-     "id": "32b3b1a71929",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Emmanuel Macron demande au président iranien de cesser les « actions hostiles » contre la France, Téhéran dément",
-     "url": "https://www.la-croix.com/macron-dit-avoir-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-20261224",
-     "published_at": "2026-12-24T18:44:15+00:00",
-     "snippet": "Emmanuel Macron a haussé le ton jeudi 24 décembre face à l’Iran, réclamant à son président Massoud Pezeshkian la cessation d’« actions hostiles ». Lequel a dit avoir rejeté « fermement les allégations » des autorités françaises."
-    },
-    {
-     "id": "835edb57c930",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Guerre au Moyen-Orient : Emmanuel Macron demande à l'Iran de cesser ses \"actions hostiles\" contre la France après les cyberattaques ayant visé des frigos de supermarché",
-     "url": "https://www.lindependant.fr/2026/12/24/guerre-au-moyen-orient-emmanuel-macron-demande-a-liran-de-cesser-ses-actions-hostiles-contre-la-france-apres-les-cyberattaques-ayant-vise-des-frigos-13718941.php",
-     "published_at": "2026-12-24T14:30:03+00:00",
-     "snippet": "Emmanuel Macron a sommé Massoud Pezeshkian de mettre fin aux actions hostiles de Téhéran contre la France, un échange qui survient après la cyberattaque d'octobre contre des supermarchés et qui a aussi abordé le..."
-    },
-    {
-     "id": "852edce8816c",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Emmanuel Macron dit avoir demandé au président iranien de cesser les « actions hostiles » contre la France",
-     "url": "https://www.leparisien.fr/politique/emmanuel-macron-dit-avoir-demande-au-president-iranien-de-cesser-les-actions-hostiles-contre-la-france-24-12-2026-LKQQR4MX5VDQDHWJE44TINOZIE.php",
-     "published_at": "2026-12-24T19:36:39+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d4fc70502e18",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Macron demande à l'Iran de faire cesser les \"actions hostiles\" contre la France, Téhéran dément",
-     "url": "https://www.tf1info.fr/international/macron-demande-au-president-iranien-de-faire-cesser-les-actions-hostiles-contre-la-france-2484640.html",
-     "published_at": "2026-12-24T14:44:39+00:00",
-     "snippet": "Le chef d'État français a demandé à mettre fin \"impérativement\" aux \"actions hostiles de l'Iran à l'encontre de la France\". En octobre, un groupe iranien avait mené une importante cyberattaque contre des centaines de réfrigérateurs de supermarchés. De son côté, le président iranien a de nouveau nié toute implication de son pays dans de tels agissements."
-    }
-   ]
-  },
-  {
-   "headline": "Présidentielle avancée aux 11 et 25 avril : vacances, procurations, frais de campagne, ce qui reste à régler",
-   "chapo": "L'Élysée a annoncé mercredi 23 décembre que l'élection aurait lieu une semaine plus tôt que prévu. Les deux tours tomberont pendant les vacances de deux zones scolaires sur trois. La France insoumise (LFI) évalue le surcoût pour sa campagne entre 1,4 et 2 millions d'euros.",
-   "points": [
-    {
-     "text": "Le premier tour passe du 18 au 11 avril, le second du 2 mai au 25 avril. L'Élysée veut éviter un second tour au lendemain des défilés du 1er-Mai.",
-     "sources": [
-      "096d80ae6543",
-      "8313f0337ff6",
-      "d0322a75b374"
-     ]
-    },
-    {
-     "text": "Les zones A et C seront en vacances au premier tour, les zones A et B au second. Avec l'ancien calendrier, une seule zone l'aurait été le 2 mai.",
-     "sources": [
-      "9f9619b34042",
-      "4781d3b87aff"
-     ]
-    },
-    {
-     "text": "On ne peut pas voter sur son lieu de vacances : chaque électeur a un seul bureau de vote. En cas d'absence, il peut donner procuration à une autre personne, qui vote à sa place dans ce bureau. Celle-ci ne peut avoir qu'une procuration, rappelle BFMTV.",
-     "sources": [
-      "8313f0337ff6"
-     ]
-    },
-    {
-     "text": "Le sénateur centriste Hervé Marseille prépare une proposition de loi pour voter depuis son lieu de vacances. Il juge lui-même les délais trop courts pour cette élection. À la place, il demande le retour de la double procuration, permise pendant le Covid.",
-     "sources": [
-      "9f9619b34042",
-      "8313f0337ff6"
-     ]
-    },
-    {
-     "text": "Les échéances avancent aussi. Il faut s'inscrire sur les listes électorales au plus tard le 5 mars, sauf cas particuliers. Les candidats ont jusqu'à cette même date pour réunir leurs 500 parrainages d'élus, au lieu du 12 mars.",
-     "sources": [
-      "096d80ae6543",
-      "c5ad7e287f7a"
-     ]
-    },
-    {
-     "text": "Le député LFI Hadrien Clouet accuse le président de vouloir « limiter la participation aux élections ». Le HuffPost nuance le risque : au second tour des législatives de 2024, le premier jour des vacances d'été, la participation avait atteint 66,7 %. Le politologue Roland Cayrol s'attend à une influence « légère ».",
-     "sources": [
-      "4781d3b87aff",
-      "afe6b36a2d34"
-     ]
-    },
-    {
-     "text": "LFI dit avoir déjà imprimé 1,5 million d'affiches et 18 millions de tracts avec les anciennes dates, et devoir déplacer des meetings. Le parti demande de relever le plafond des dépenses, fixé à 16,8 millions d'euros par candidat au premier tour. Un porte-parole de Marine Le Pen souhaite que l'État prenne en charge les frais déjà engagés.",
-     "sources": [
-      "d0322a75b374",
-      "9f9619b34042"
-     ]
-    },
-    {
-     "text": "Des jeunes perdent leur vote, car ils auront 18 ans trop tard. 20 Minutes estime que 15 000 à 16 000 d'entre eux ne pourront pas voter du tout. À peu près autant ne pourront voter qu'au second tour.",
-     "sources": [
-      "6b8166a257db"
-     ]
-    },
-    {
-     "text": "Rien n'est encore publié au Journal officiel. Le décret qui convoque les électeurs doit paraître avant le 31 janvier. D'ici là, l'annonce n'a pas d'effet juridique, explique l'avocat Romain Ruiz sur BFMTV.",
-     "sources": [
-      "096d80ae6543",
-      "50d573825b78"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 8,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
-    "focus_y": 0.6,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/2022-04-24_19-55-03_election-pres-Belfort.jpg/1280px-2022-04-24_19-55-03_election-pres-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2022-04-24_19-55-03_election-pres-Belfort.jpg",
-     "date": "2022-04-24",
-     "focus_y": 0.6
-    }
-   ],
-   "id": 420,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:52:04+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.05,
-   "sources": [
-    {
-     "id": "096d80ae6543",
-     "name": "Dernières Nouvelles d'Alsace",
-     "kind": "media",
-     "title": "Présidentielle 2027. Dates de l'élection avancées : tout ce qui change pour les candidats et les électeurs",
-     "url": "https://www.dna.fr/elections/2026/12/24/dates-de-l-election-avancees-tout-ce-qui-change-pour-les-candidats-et-les-electeurs",
-     "published_at": "2026-12-24T07:45:00+00:00",
-     "snippet": "Les deux tours de l'élection présidentielle auront finalement lieu les 11 et 25 avril prochains. Convocation des électeurs, recueil des parrainages, inscription sur les listes électorales... voici tout ce que cela change pour la campagne électorale."
-    },
-    {
-     "id": "4781d3b87aff",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Avec un second tour pendant les vacances, l’abstention pèsera-t-elle sur le scrutin ?",
-     "url": "https://www.huffingtonpost.fr/politique/article/presidentielle-2027-avec-un-second-tour-pendant-les-vacances-l-abstention-pesera-t-elle-sur-le-scrutin_377786.html",
-     "published_at": "2026-12-24T11:56:43+00:00",
-     "snippet": "Le second tour de la présidentielle se tiendra le 25 avril 2027, soit pendant les vacances scolaires des zones A et B."
-    },
-    {
-     "id": "50d573825b78",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Dates de l'élection présidentielle modifiées: \"Pour l'instant, cette annonce n'a pas d'effet juridique\", explique Romain Ruiz, avocat pénaliste",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-dates-de-l-election-presidentielle-modifiees-pour-l-instant-cette-annonce-n-a-pas-d-effet-juridique-explique-romain-ruiz-avocat-penaliste_VN-202612240423.html",
-     "published_at": "2026-12-24T16:18:19+00:00",
-     "snippet": "Après plusieurs semaines de tractations, les dates de l'élection présidentielle sont officiellement modifiées, annonce le gouvernement. Elles passeront du 18 avril au 11 avril pour le premier tour et du 2 mai au 25 avril pour le second tour."
-    },
-    {
-     "id": "6b8166a257db",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Avec le changement de dates, près de 16.000 jeunes privés de vote ? On vérifie",
-     "url": "https://www.20minutes.fr/politique/4271976-20261224-presidentielle-2027-changement-dates-pres-16-000-jeunes-prives-vote-verifie?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-24T15:10:42+00:00",
-     "snippet": "En avançant les dates de l’élection présidentielle 2027, l’Élysée a provoqué beaucoup de déçus chez les jeunes qui atteindront la majorité seulement la semaine suivant le premier ou le second tour"
-    },
-    {
-     "id": "8313f0337ff6",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Changement des dates de la présidentielle: peut-on voter depuis son lieu de vacances?",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/changement-des-dates-de-la-presidentielle-peut-on-voter-depuis-son-lieu-de-vacances_AV-202612240438.html",
-     "published_at": "2026-12-24T16:49:55+00:00",
-     "snippet": "Les nouvelles dates de l'élection présidentielle, les 11 et 25 avril, chevauchent les vacances scolaires des trois zones, qui s'étalent du 3 avril au 2 mai. Certaines personnalités politiques s'inquiètent du risque d'abstention d'électeurs qui seraient alors partis en vacances."
-    },
-    {
-     "id": "9f9619b34042",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "Présidentielle avancée : dépenses de campagne, vacances, procurations… les questions en suspens",
-     "url": "https://www.lopinion.fr/politique/presidentielle-avancee-depenses-de-campagne-vacances-procurations-les-questions-en-suspens",
-     "published_at": "2026-12-24T12:34:35+00:00",
-     "snippet": "A moins de quatre mois du scrutin, ce revirement de l’Elysée laisse en effet plusieurs dossiers stratégiques en suspens, impliquant les finances de campagne et le taux de participation"
-    },
-    {
-     "id": "afe6b36a2d34",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DÉCRYPTAGE. Présidentielle 2027 : quels candidats pourraient être avantagés par le changement de dates ?",
-     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-quels-candidats-pourraient-etre-avantages-par-le-changement-de-dates-13718652.php",
-     "published_at": "2026-12-25T10:31:02+00:00",
-     "snippet": "L'avancée des dates de l'élection présidentielle (11 et 25 avril) officialisée mercredi 23 décembre n'est pas sans conséquence. La question est désormais de savoir si cela peut profiter à l'un des candidats. Tentative..."
-    },
-    {
-     "id": "c5ad7e287f7a",
-     "name": "Le Club des juristes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé",
-     "url": "https://www.leclubdesjuristes.com/droit/presidentielle-2027-les-enjeux-juridiques-dun-scrutin-avance-19231/",
-     "published_at": "2026-12-24T13:42:45+00:00",
-     "snippet": "Le Président de la République a demandé, le 9 décembre, un nouvel examen des dates de l’élection présidentielle, annoncées par le gouvernement le 1er juillet pour les 18 avril et 2 mai 2027 . Selon un communiqué paru le 23 décembre, il a finalement « après une nouvelle consultation des forces politiques » décidé de retenir les dates des 11 avril et 25 avril 2027. Le même communiqué indique que le décret convoquant les électeurs « interviendra fin janvier 2027 » . The post Présidentielle 2027 : les enjeux juridiques d’un scrutin avancé appeared first on Le Club des Juristes ."
-    },
-    {
-     "id": "d0322a75b374",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : LFI chiffre le surcoût du changement de date entre 1,4 et 2 millions d’euros",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lfi-chiffre-le-surcout-du-changement-de-date-entre-14-et-2-millions-deuros-25-12-2026-RB7OR4THXZF27DSRCZ24PARYKM.php",
-     "published_at": "2026-12-25T11:41:41+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
-   "headline": "Popularité : Lisnard est le moins rejeté, Le Pen et Bardella les plus appréciés, selon Elabe",
-   "chapo": "Le baromètre Elabe pour Les Échos, publié jeudi 24 décembre, mesure l'image des personnalités politiques. Il ne dit pas pour qui les Français veulent voter. Toutes les personnalités testées ont plus d'opinions négatives que positives.",
-   "points": [
-    {
-     "text": "Marine Le Pen et Jordan Bardella ont le plus d'opinions positives : 34 % chacun. Mais 55 % des personnes interrogées ont une mauvaise image de la première, et 53 % du second.",
-     "sources": [
-      "ad9455eb9c68",
-      "9aef79348d0f"
-     ]
-    },
-    {
-     "text": "David Lisnard, maire de Cannes et candidat, prend la tête du classement avec 27 % d'avis positifs et 41 % d'avis négatifs. Elabe classe selon le rapport entre les deux : environ 1,5 avis négatif pour un avis positif, le meilleur résultat.",
-     "sources": [
-      "ad9455eb9c68",
-      "d7ccdd5560ce",
-      "9aef79348d0f"
-     ]
-    },
-    {
-     "text": "Sa bonne image a gagné 16 points entre janvier et décembre, la plus forte hausse de l'année. Sa mauvaise image a aussi monté, de 9 points. Et 32 % des Français n'ont toujours pas d'avis sur lui, selon Midi Libre.",
-     "sources": [
-      "efd4355d3408"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon a 70 % d'opinions négatives, juste derrière Éric Zemmour (71 %). Son image s'améliore pourtant sur un an : 19 % d'avis positifs, soit 6 points de plus, et 6 points d'avis négatifs en moins.",
-     "sources": [
-      "efd4355d3408",
-      "dca9fdf497b4"
-     ]
-    },
-    {
-     "text": "À gauche, il arrive premier. 52 % des sympathisants de gauche ont une bonne image de lui, 14 points de plus qu'en janvier. François Ruffin suit à 48 %, puis Raphaël Glucksmann et Fabien Roussel à 42 %.",
-     "sources": [
-      "dca9fdf497b4",
-      "9aef79348d0f"
-     ]
-    },
-    {
-     "text": "Édouard Philippe perd 4 points en un mois et tombe à 23 % d'opinions positives, après une baisse de 3 points le mois précédent. Teddy Riner est sixième du classement, avec une mauvaise image chez la moitié des personnes interrogées.",
-     "sources": [
-      "ad9455eb9c68"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 5,
-    "outlets": 5
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
-    "source": "Elekes Andor (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Marine_Le_Pen_in_2026.jpg/1280px-Marine_Le_Pen_in_2026.jpg",
-     "nom": "Le Pen",
-     "auteur": "Elekes Andor",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marine_Le_Pen_in_2026.jpg",
-     "date": "2026-03-23",
-     "focus_y": 0.25
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/M%C3%A9lenchon_2027_-_55262934103.jpg/1280px-M%C3%A9lenchon_2027_-_55262934103.jpg",
-     "nom": "Mélenchon",
-     "auteur": "jlm2017.fr",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:M%C3%A9lenchon_2027_-_55262934103.jpg",
-     "date": "2026-05-11",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 421,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:51:43+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.53,
-   "sources": [
-    {
-     "id": "9aef79348d0f",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Sondage présidentielle 2027 : 70 % des Français ont une mauvaise opinion de Jean-Luc Mélenchon, selon cette nouvelle étude",
-     "url": "https://www.leparisien.fr/elections/presidentielle/sondage-presidentielle-2027-70-des-francais-ont-une-mauvaise-opinion-de-jean-luc-melenchon-selon-cette-nouvelle-etude-24-12-2026-AUJCZCNL2BF67N7QYV44YJ2LYU.php",
-     "published_at": "2026-12-24T11:47:24+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "ad9455eb9c68",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Sondage : David Lisnard gagne en popularité, Mélenchon rejeté par 70 % des Français",
-     "url": "https://www.lejdd.fr/politique/sondage-david-lisnard-gagne-en-popularite-melenchon-rejete-par-70-des-francais-192135",
-     "published_at": "2026-12-24T12:11:53+00:00",
-     "snippet": "Avec 27 % d’opinions favorables et 41 % de jugements négatifs, David Lisnard affiche un meilleur équilibre entre adhésion et rejet que ses principaux concurrents, selon le baromètre Elabe pour Les Échos. À l’inverse, Jean-Luc Mélenchon suscite une forte défiance."
-    },
-    {
-     "id": "d7ccdd5560ce",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard en tête d'un classement politique, Jean-Luc Mélenchon parmi les personnalités les plus rejetées",
-     "url": "https://www.ladepeche.fr/2026/12/24/presidentielle-2027-david-lisnard-en-tete-dun-classement-politique-jean-luc-melenchon-parmi-les-personnalites-les-plus-rejetees-13719055.php",
-     "published_at": "2026-12-24T17:04:08+00:00",
-     "snippet": "Le maire de Cannes devance Jordan Bardella, Marine Le Pen et Édouard Philippe dans le dernier Observatoire politique Elabe pour Les Échos. David Lisnard affiche le meilleur rapport entre opinions positives et..."
-    },
-    {
-     "id": "dca9fdf497b4",
-     "name": "Valeurs actuelles",
-     "kind": "media",
-     "title": "Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche",
-     "url": "https://www.valeursactuelles.com/politique/sondage-jean-luc-melenchon-candidat-le-plus-populaire-a-gauche",
-     "published_at": "2026-12-25T11:00:00+00:00",
-     "snippet": "Un leadership incontesté qui contraste toutefois avec une défiance nationale persistante : 70 % des Français conservent une mauvaise image de lui. L’article Sondage : Jean-Luc Mélenchon, candidat le plus populaire à gauche est apparu en premier sur Valeurs actuelles ."
-    },
-    {
-     "id": "efd4355d3408",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "SONDAGE Présidentielle 2027 : Mélenchon a amélioré son image en 2026, Lisnard progresse encore… les enseignements de ce dernier baromètre",
-     "url": "https://www.midilibre.fr/2026/12/24/sondage-presidentielle-2027-melenchon-a-ameliore-son-image-en-2026-lisnard-progresse-encore-les-enseignements-de-ce-dernier-barometre-13718754.php",
-     "published_at": "2026-12-24T12:31:02+00:00",
-     "snippet": "Selon le bilan de l’Observatoire politique Elabe pour Les Echos, daté du 24 décembre 2026, toutes les personnalités évaluées suscitent davantage d’opinions négatives que positives. David Lisnard enregistre toutefois..."
-    }
-   ]
-  },
-  {
-   "headline": "Bruno Retailleau veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution",
-   "chapo": "Le candidat des Républicains à la présidentielle l'a dit dans un entretien au Figaro publié mercredi 23 décembre. Il veut permettre des traditions comme les crèches de Noël dans l'espace public. Un porte-parole du Parti communiste juge l'idée ridicule.",
-   "points": [
-    {
-     "text": "Bruno Retailleau, président des Républicains et candidat, veut faire écrire dans la Constitution que la France est un pays de tradition judéo-chrétienne. La Constitution fixe les règles de fonctionnement du pays.",
-     "sources": [
-      "196bef4097c8",
-      "4643b79d4229"
-     ]
-    },
-    {
-     "text": "Le but est de permettre dans l'espace public des « initiatives culturelles, artistiques ou festives » de « caractère traditionnel », comme les crèches de Noël. Leur installation dans des mairies fait polémique depuis plusieurs années, rappelle La Croix.",
-     "sources": [
-      "5842a257c2e1"
-     ]
-    },
-    {
-     "text": "Il lie cette mesure à deux fractures qu'il dit vouloir réparer, l'une démocratique, l'autre culturelle. Il estime que « des minorités bruyantes imposent leurs choix à la majorité silencieuse » et accuse une « gauche woke ».",
-     "sources": [
-      "196bef4097c8"
-     ]
-    },
-    {
-     "text": "Les médias n'y voient pas la même chose. La Croix parle d'un vrai virage dans la conception de la laïcité. L'Humanité lui reproche de présenter la laïcité comme un héritage du christianisme, et d'aller « sur les terres de l'extrême droite ».",
-     "sources": [
-      "5842a257c2e1",
-      "ed70916fbea6"
-     ]
-    },
-    {
-     "text": "Guillaume Roubaud-Quashie, porte-parole du Parti communiste, a répondu sur BFMTV : « C'est ridicule ». Pour L'Humanité, la proposition est une « vieille rengaine de la droite ».",
-     "sources": [
-      "4643b79d4229",
-      "ed70916fbea6"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 4,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-    "source": "Thomas Bresson (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/2026-12-22_12-59-22_MeetingLR-Belfort.jpg/1280px-2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-     "nom": "",
-     "auteur": "Thomas Bresson",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026-12-22_12-59-22_MeetingLR-Belfort.jpg",
-     "date": "2026-12-22",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 422,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-25T18:51:34+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.02,
-   "sources": [
-    {
-     "id": "196bef4097c8",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Bruno Retailleau au Figaro : « La nouvelle année ouvrira une nouvelle séquence »",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/bruno-retailleau-au-figaro-la-nouvelle-annee-ouvrira-une-nouvelle-sequence-20261223",
-     "published_at": "2026-12-23T17:00:00+00:00",
-     "snippet": "ENTRETIEN - Le président des Républicains, qui veut « inscrire nos racines judéo-chrétiennes dans la Constitution », juge urgent de réparer une double fracture, démocratique et culturelle, entretenue par une « gauche woke »."
-    },
-    {
-     "id": "4643b79d4229",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "\"C'est ridicule\": Guillaume Roubaud-Quashie, porte-parole du Parti communiste Français, réagit à la proposition de Bruno Retailleau d'inscrire dans la Constitution \"nos racines judéo-chrétiennes\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/video-c-est-ridicule-guillaume-roubaud-quashie-porte-parole-du-parti-communiste-francais-reagit-a-la-proposition-de-bruno-retailleau-d-inscrire-dans-la-constitution-nos-racines-judeo-chretiennes_VN-202612240214.html",
-     "published_at": "2026-12-24T08:47:10+00:00",
-     "snippet": "Le président des Républicains et candidat à l'élection présidentielle de 2027, Bruno Retailleau, propose d'inscrire dans la Constitution que la France est un pays de tradition judéo-chrétienne"
-    },
-    {
-     "id": "5842a257c2e1",
-     "name": "La Croix",
-     "kind": "media",
-     "title": "Inscrire les racines judéo-chrétiennes de la France dans la Constitution, la proposition de Bruno Retailleau décryptée",
-     "url": "https://www.la-croix.com/politique/inscrire-les-racines-judeo-chretiennes-de-la-france-dans-la-constitution-la-proposition-de-bruno-retailleau-decryptee-20261224",
-     "published_at": "2026-12-24T17:00:32+00:00",
-     "snippet": "Le candidat Les Républicains à l’élection présidentielle 2027 veut inscrire les « racines judéo-chrétiennes » de la France dans la Constitution pour permettre dans l’espace public des « initiatives culturelles, artistiques ou festives » qui présentent un « caractère traditionnel », telles que les crèches de Noël. Ce faisant, son programme présidentiel engage un vrai virage dans la conception de la laïcité."
-    },
-    {
-     "id": "ed70916fbea6",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "« Racines judéo-chrétiennes » dans la Constitution : pourquoi Bruno Retailleau dégaine cette vieille rengaine de la droite à la veille de Noël",
-     "url": "https://www.humanite.fr/politique/bruno-retailleau/racines-judeo-chretiennes-dans-la-constitution-pourquoi-bruno-retailleau-degaine-cette-vieille-rengaine-de-la-droite-a-la-veille-de-noel",
-     "published_at": "2026-12-24T13:56:48+00:00",
-     "snippet": "À la veille de Noël, le candidat des Républicains à la présidentielle de 2027 s’en prend à la « gauche woke ». Pour livrer son « combat culturel » sur les terres de l’extrême droite, il va jusqu’à faire de la laïcité un héritage du christianisme."
     }
    ]
   }
