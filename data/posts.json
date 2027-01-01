@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T09:05:44+00:00",
+ "generated_at": "2027-01-01T17:00:50+00:00",
  "posts": [
   {
    "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
@@ -94,7 +94,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.61,
+   "score": 13.03,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -290,7 +290,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.02,
+   "score": 20.05,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -523,7 +523,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.61,
+   "score": 10.52,
    "sources": [
     {
      "id": "040a920a4020",
@@ -693,7 +693,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.41,
+   "score": 9.52,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -855,7 +855,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.2,
+   "score": 6.01,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -987,7 +987,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.26,
+   "score": 11.82,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -1212,7 +1212,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.89,
+   "score": 11.49,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -1433,7 +1433,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.79,
+   "score": 10.51,
    "sources": [
     {
      "id": "244771f1a185",
@@ -1636,7 +1636,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.84,
+   "score": 7.88,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -1809,7 +1809,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.84,
+   "score": 7.88,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2004,7 +2004,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.96,
+   "score": 7.32,
    "sources": [
     {
      "id": "0a9429f63927",
@@ -2212,7 +2212,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.1,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -2389,7 +2389,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.64,
+   "score": 6.1,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -2562,7 +2562,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.84,
+   "score": 5.37,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -2729,7 +2729,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.04,
+   "score": 4.64,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -2901,7 +2901,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.5,
+   "score": 5.14,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -3083,7 +3083,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.08,
+   "score": 4.74,
    "sources": [
     {
      "id": "073a7da29117",
@@ -3253,7 +3253,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.44,
+   "score": 4.15,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -3406,7 +3406,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.54,
+   "score": 2.37,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -3531,7 +3531,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.54,
+   "score": 2.37,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -3568,752 +3568,6 @@
      "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
      "published_at": "2026-12-23T14:51:27+00:00",
      "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
-    }
-   ]
-  },
-  {
-   "headline": "120 élus et personnalités soutiennent Dominique de Villepin et demandent aux maires de le parrainer",
-   "chapo": "Leur tribune est parue dimanche 27 décembre dans La Tribune Dimanche. L'ancien Premier ministre est crédité de 2 % dans un sondage du 20 décembre. Il lui faut 500 parrainages d'élus pour être candidat.",
-   "points": [
-    {
-     "text": "La liste réunit 63 élus et responsables politiques et 57 membres de la société civile. 20 Minutes y compte 29 maires en exercice, Le Parisien 31.",
-     "sources": [
-      "b5dc0d61f61a",
-      "d598db3e5e46",
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Parmi les signataires figurent Pascal Gentil, double médaillé olympique de taekwondo, l'historien Michel Fourcade et l'actrice Awa Sagna. Laurent de Gaulle, petit-neveu du général et maire de Valmondois, dans le Val-d'Oise, a aussi signé.",
-     "sources": [
-      "b5dc0d61f61a",
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Pour eux, Dominique de Villepin est « le seul à pouvoir incarner cette alternative » face à des candidats qui divisent les Français. Ils veulent un président arbitre. Ils citent cinq priorités : la justice sociale, la réussite pour tous, l'écologie, la démocratie et le service public.",
-     "sources": [
-      "b5dc0d61f61a",
-      "7e06bfb4f2c3",
-      "ce2a5d1549ac"
-     ]
-    },
-    {
-     "text": "Le texte vise trois « radicalités » sans nommer de parti. La première ne parlerait que de liberté, la deuxième que d'égalité, la troisième que d'identité.",
-     "sources": [
-      "ce2a5d1549ac",
-      "d598db3e5e46"
-     ]
-    },
-    {
-     "text": "Un parrainage est la signature d'un élu qui permet à un candidat de se présenter. Dominique de Villepin a jusqu'au 5 mars pour en réunir 500. Il disait il y a quelques semaines avoir dépassé les 300 promesses. En 2012, il n'avait pas atteint le seuil.",
-     "sources": [
-      "e5cce097a0b5"
-     ]
-    },
-    {
-     "text": "Il n'est pas le seul à chercher des signatures. Le JDD écrivait le 20 décembre qu'Éric Zemmour n'aurait que 350 promesses. Près d'un maire sur deux déclare ne vouloir parrainer personne.",
-     "sources": [
-      "5ef02d05d626"
-     ]
-    },
-    {
-     "text": "La famille de Gaulle, elle, ne parle pas d'une seule voix. Selon Le Figaro, des descendants du général soutiennent Dominique de Villepin, d'autres Bruno Retailleau, et d'autres ont rejoint le RN.",
-     "sources": [
-      "2580c2d2d297"
-     ]
-    },
-    {
-     "text": "Dominique de Villepin est candidat depuis le 20 novembre, sous l'étiquette de son parti, La France humaniste. Il a été Premier ministre de Jacques Chirac.",
-     "sources": [
-      "b5dc0d61f61a"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-    "source": "Georges Seguin (Okki) (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg/1280px-Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-     "nom": "",
-     "auteur": "Georges Seguin (Okki)",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Dominique_de_Villepin_20100330_Salon_du_livre_de_Paris_8.jpg",
-     "date": "2010-03-30",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 429,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-27T15:34:48+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.67,
-   "sources": [
-    {
-     "id": "2580c2d2d297",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Chez les de Gaulle, tout le monde est libre de faire de la politique » : du RN à Dominique de Villepin, les descendants du général éparpillés",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/chez-les-de-gaulle-tout-le-monde-est-libre-de-faire-de-la-politique-du-rn-a-dominique-de-villepin-les-descendants-du-general-eparpilles-20261227",
-     "published_at": "2026-12-27T07:00:00+00:00",
-     "snippet": "RÉCIT - Symbole de l’éclatement de la droite et de la tentation d’un rapprochement avec le Rassemblement national, les descendants du général de Gaulle engagés en politique se dispersent et soutiennent Bruno Retailleau ou Dominique de Villepin, quand d’autres ont adhéré au RN."
-    },
-    {
-     "id": "5ef02d05d626",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Zemmour, Villepin, Polony… le casse-tête des 500 parrainages",
-     "url": "https://www.lejdd.fr/politique/presidentielle-2027-zemmour-villepin-polony-le-casse-tete-des-500-parrainages-191746",
-     "published_at": "2026-12-20T07:45:05+00:00",
-     "snippet": "TRI SÉLECTIF. À moins de trois mois de la clôture du recueil des signatures, plusieurs prétendants à l’Élysée peinent à réunir les 500 parrainages requis. Éric Zemmour ne disposerait que de 350 promesses, alors que près d’un maire sur deux déclare refuser de parrainer un candidat."
-    },
-    {
-     "id": "7e06bfb4f2c3",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
-     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
-     "published_at": "2026-12-27T11:12:02+00:00",
-     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
-    },
-    {
-     "id": "b5dc0d61f61a",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin\" en 2027",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
-     "published_at": "2026-12-27T09:05:31+00:00",
-     "snippet": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentielle. Ils défendent \"le seul à pouvoir incarner\" une \"alternative\" face à des candidats qui \"opposent les Français entre eux\"."
-    },
-    {
-     "id": "ce2a5d1549ac",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "OPINION. « Nous souhaitons la victoire de Dominique de Villepin », par 120 personnalités politiques et de la société civile",
-     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/49271353137571/opinion-nous-souhaitons-la-victoire-de-dominique-de-villepin-par-120-personnalites-politiques-et-de-la-societe-civile",
-     "published_at": "2026-12-26T18:15:59+00:00",
-     "snippet": "Plus de 100 personnalités issues de divers horizons affichent leur soutien en faveur de la candidature de Dominique de Villepin à l’élection présidentielle."
-    },
-    {
-     "id": "d598db3e5e46",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
-     "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-27T13:06:52+00:00",
-     "snippet": "À quelques mois de l’élection présidentielle, 63 élus et 57 membres de la société civile appellent à soutenir l’ancien Premier ministre et invitent les maires à le parrainer dans « La Tribune »"
-    },
-    {
-     "id": "e5cce097a0b5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : un petit-neveu de De Gaulle, un médaillé olympique, un historien… 120 personnalités appellent à voter Dominique de Villepin",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-un-petit-neveu-de-de-gaulle-un-medaille-olympique-un-historien-120-personnalites-appellent-a-voter-dominique-de-villepin-27-12-2026-HBPHHWJ3IJET7BR6YGBZDG5X3Y.php",
-     "published_at": "2026-12-27T15:12:10+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
-   "headline": "Distancé par David Lisnard, Bruno Retailleau reste candidat et se donne quelques semaines pour décider",
-   "chapo": "Le candidat LR est loin derrière le maire de Cannes dans les sondages. Dimanche 27 décembre, Le Parisien explique pourquoi il ne s'est pas encore rallié. Ses proches parlent d'une décision fin janvier ou en février.",
-   "points": [
-    {
-     "text": "Bruno Retailleau ne renonce pas pour l'instant. Le 24 décembre, dans Le Figaro, il a annoncé « une nouvelle séquence » pour la nouvelle année. Il a ajouté qu'il défendrait son projet.",
-     "sources": [
-      "96e0b060e898",
-      "a6799db236ab"
-     ]
-    },
-    {
-     "text": "Le 17 décembre, à Valence, il s'est donné un mois et demi pour trancher. Selon 20 Minutes, son entourage n'attend rien avant la fin de janvier, ou février.",
-     "sources": [
-      "c23d85722fa1",
-      "b900cd9d5eab"
-     ]
-    },
-    {
-     "text": "Il veut un seul candidat pour la droite et le centre. « Je ne serai pas l'homme de la division », a-t-il promis. Il attend la même chose de ses rivaux s'il repasse devant eux.",
-     "sources": [
-      "c23d85722fa1",
-      "9b9c7f57920e"
-     ]
-    },
-    {
-     "text": "Dans le baromètre Ifop, il oscille entre 2 et 4 % cet automne, contre 8 à 17 % pour David Lisnard. Or il faut 5 % des voix pour être bien remboursé de ses frais de campagne.",
-     "sources": [
-      "9b9c7f57920e",
-      "b900cd9d5eab"
-     ]
-    },
-    {
-     "text": "Ses proches veulent d'abord vérifier que David Lisnard ne s'effondre pas dans les sondages. Bruno Retailleau aimerait aussi que son rival précise son projet et reprenne des points du sien.",
-     "sources": [
-      "a6799db236ab",
-      "96e0b060e898"
-     ]
-    },
-    {
-     "text": "Les places aux élections législatives comptent aussi : LR craint de disparaître. Dans le camp Lisnard, un proche répond « Pas question de négocier ». Pour lui, un ralliement se fait sans conditions.",
-     "sources": [
-      "a6799db236ab"
-     ]
-    },
-    {
-     "text": "Les deux hommes étaient dans le même parti jusqu'en mars, et Bruno Retailleau dit être resté son ami. En avril, il pensait que c'était David Lisnard qui le rejoindrait.",
-     "sources": [
-      "a6799db236ab",
-      "c23d85722fa1",
-      "96e0b060e898"
-     ]
-    },
-    {
-     "text": "D'autres décisions sont attendues à droite et au centre. Édouard Philippe se donne jusqu'à fin février. Le JDD juge le mois de janvier décisif, le politologue Roland Cayrol attend plutôt les vrais choix en février.",
-     "sources": [
-      "3438404275a9",
-      "5f170f91ebf2",
-      "b900cd9d5eab"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg/1280px-2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg",
-    "source": "More pictures and videos: connect@epp.eu (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:2026_European_People%27s_Party_(EPP)_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia,_30-31_January_-_124.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg/1280px-2026_European_People%27s_Party_%28EPP%29_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia%2C_30-31_January_-_124.jpg",
-     "nom": "",
-     "auteur": "More pictures and videos: connect@epp.eu",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:2026_European_People%27s_Party_(EPP)_Leaders%E2%80%99_Retreat_in_Zagreb_Croatia,_30-31_January_-_124.jpg",
-     "date": "2026-01-30",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 433,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-27T15:44:03+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.32,
-   "sources": [
-    {
-     "id": "3438404275a9",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "Présidentielle : face à l’ascension de Lisnard, le bloc central joue sa survie",
-     "url": "https://www.lejdd.fr/politique/presidentielle-face-a-lascension-de-lisnard-le-bloc-central-joue-sa-survie-192324",
-     "published_at": "2026-12-27T07:37:03+00:00",
-     "snippet": "COULISSES. David Lisnard creuse l’écart dans les sondages, Édouard Philippe se donne trois mois pour revenir dans la course, Bruno Retailleau piétine et Xavier Bertrand comme François Hollande guettent une ouverture. Pour les prétendants de la droite et du centre, janvier s’annonce décisif."
-    },
-    {
-     "id": "5f170f91ebf2",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DÉCRYPTAGE. Présidentielle 2027 : ralliement ou désistement de Gabriel Attal et Bruno Retailleau, candidature de François Hollande contrariée... Que peuvent changer les nouvelles dates ?",
-     "url": "https://www.ladepeche.fr/2026/12/25/decryptage-presidentielle-2027-ralliement-ou-desistement-de-gabriel-attal-et-bruno-retailleau-candidature-de-francois-hollande-contrariee-que-peuvent-13718743.php",
-     "published_at": "2026-12-25T09:10:25+00:00",
-     "snippet": "Alors que tout le monde s'interroge sur les conséquences du changement de dates du scrutin présidentiel, le politologue Roland Cayrol estime que ce calendrier ne modifie pas les équilibres politiques. Il confirme,..."
-    },
-    {
-     "id": "96e0b060e898",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : pourquoi Bruno Retailleau n’a pas rejoint David Lisnard",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-pourquoi-bruno-retailleau-na-pas-rejoint-david-lisnard-27-12-2026-PYKEHXFJ65CQNCLOATLSSFDDIY.php",
-     "published_at": "2026-12-27T11:19:32+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "9b9c7f57920e",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "En Vendée, Bruno Retailleau y croit, malgré des intentions de vote au plus bas… Mais il n'écarte pas une alliance avec David Lisnard",
-     "url": "https://france3-regions.franceinfo.fr/pays-de-la-loire/vendee/en-vendee-bruno-retailleau-y-croit-malgre-des-intentions-de-vote-au-plus-bas-mais-il-n-ecarte-pas-une-alliance-avec-david-lisnard-3469133.html",
-     "published_at": "2026-12-19T19:46:42+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "a6799db236ab",
-     "name": "RMC",
-     "kind": "media",
-     "title": "Présidentielle: Bruno Retailleau va-t-il se rallier à David Lisnard dès le début de l'année 2027?",
-     "url": "https://rmc.bfmtv.com/actualites/politique/presidentielle-bruno-retailleau-va-t-il-se-rallier-a-david-lisnard-des-le-debut-de-l-annee-2027_AV-202612240102.html",
-     "published_at": "2026-12-24T06:45:55+00:00",
-     "snippet": "Alors que l'élection présidentielle approche et que le maire de Cannes prend l'ascendant à droite selon les enquêtes d'opinion, l'ancien ministre de l'Intérieur déclare au Figaro vouloir éviter \"un second tour RN-LFI\". Chez LR, la question d'une alliance se pose désormais pour le début d'année 2027."
-    },
-    {
-     "id": "b900cd9d5eab",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ?",
-     "url": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-27T07:32:38+00:00",
-     "snippet": "Les candidats de la droite et du centre sont en plein doute, fortement affaiblis par la dynamique autour de David Lisnard dans les sondages"
-    },
-    {
-     "id": "c23d85722fa1",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : devancé dans les sondages par David Lisnard, Bruno Retailleau n'exclut pas de retirer sa candidature",
-     "url": "https://www.ladepeche.fr/2026/12/19/presidentielle-2027-devance-dans-les-sondages-par-david-lisnard-bruno-retailleau-nexclut-pas-de-retirer-sa-candidature-13711821.php",
-     "published_at": "2026-12-19T12:21:59+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
-   "headline": "Sébastien Lecornu passera le 31 décembre en Guyane, avec les militaires qui luttent contre l'orpaillage illégal",
-   "chapo": "Matignon a annoncé ce déplacement dimanche 27 décembre. Le Premier ministre ira à Camopi, à Cayenne puis à Maripasoula. Il y rencontrera les forces de l'opération Harpie, qui traque les chercheurs d'or clandestins.",
-   "points": [
-    {
-     "text": "La journée commencera à Camopi, une commune isolée à la frontière avec le Brésil. Sébastien Lecornu y verra des légionnaires du 3e régiment étranger d'infanterie et des gendarmes. Une présentation de la lutte contre l'orpaillage est prévue sur un poste avancé.",
-     "sources": [
-      "cf2884ca7844",
-      "127f56993f7c"
-     ]
-    },
-    {
-     "text": "Il dînera à Maripasoula, sur le fleuve Maroni, face au Suriname. Il y sera avec le 9e régiment d'infanterie de marine. Un discours et une remise de décorations sont au programme.",
-     "sources": [
-      "6df95c0e2b01",
-      "127f56993f7c"
-     ]
-    },
-    {
-     "text": "L'orpaillage illégal, c'est l'extraction d'or sans autorisation. L'opération Harpie le combat depuis 2008. Elle coûte 70 millions d'euros par an et mobilise chaque jour environ 300 gendarmes et militaires en forêt.",
-     "sources": [
-      "764fdf7370f4",
-      "6df95c0e2b01"
-     ]
-    },
-    {
-     "text": "Le prix de l'or attire les clandestins. Le gramme valait 35 euros en 2017, il en vaut 120 en 2026.",
-     "sources": [
-      "764fdf7370f4",
-      "932abcfab614"
-     ]
-    },
-    {
-     "text": "Chaque année, cette activité détruit 150 hectares de forêt et 100 kilomètres de cours d'eau en Guyane. Les orpailleurs utilisent du mercure, un métal très toxique, pour séparer l'or de la terre.",
-     "sources": [
-      "6df95c0e2b01",
-      "932abcfab614"
-     ]
-    },
-    {
-     "text": "À Cayenne, il ira voir ceux qui travaillent la nuit du réveillon : les pompiers, les soignants de l'hôpital Andrée-Rosemon, les policiers et les gendarmes.",
-     "sources": [
-      "0c997f987037",
-      "cf2884ca7844"
-     ]
-    },
-    {
-     "text": "Il doit aussi échanger avec des élus guyanais, au siège des pompiers du département. Les sujets de cette rencontre n'ont pas été détaillés.",
-     "sources": [
-      "cf2884ca7844",
-      "127f56993f7c"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 6
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-    "source": "Polish presidency of the Council of the EU 2025 (Public domain)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-    "focus_y": 0.45,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Informal_meeting_of_defence_ministers_S._Lecornu.jpg/1280px-Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-     "nom": "",
-     "auteur": "Polish presidency of the Council of the EU 2025",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:Informal_meeting_of_defence_ministers_S._Lecornu.jpg",
-     "date": "2025-04-03",
-     "focus_y": 0.45
-    }
-   ],
-   "id": 428,
-   "section": "institutions",
-   "reviewed_at": "2026-12-27T15:35:05+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.14,
-   "sources": [
-    {
-     "id": "0c997f987037",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre, auprès des militaires qui luttent contre l’orpaillage illégal",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/27/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal_6825875_823448.html",
-     "published_at": "2026-12-27T12:04:39+00:00",
-     "snippet": "Le cabinet du premier ministre a précisé les différentes rencontres prévues avec des régiments mobilisés dans le cadre de l’opération « Harpie », ainsi qu’un déplacement à Cayenne auprès des pompiers et soignants le soir du réveillon."
-    },
-    {
-     "id": "127f56993f7c",
-     "name": "Outremers 360",
-     "kind": "media",
-     "title": "Le Premier ministre Sébastien Lecornu passera le réveillon de la Saint-Sylvestre en Guyane auprès des troupes engagées contre l'orpaillage illégal",
-     "url": "https://outremers360.com/bassin-atlantique-appli/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-de-la-saint-sylvestre-en-guyane-aupres-des-troupes-engagees-contre-lorpaillage-illegal",
-     "published_at": "2026-12-27T10:00:34+00:00",
-     "snippet": "Sébastien Lecornu effectuera un déplacement en Guyane le jeudi 31 décembre 2026. Au programme de cette journée dédiée aux forces de l'ordre, aux services de secours et aux soignants de la nuit de Saint-Sylvestre : visite de la base opérationnelle avancée du 3e régiment..."
-    },
-    {
-     "id": "6df95c0e2b01",
-     "name": "20 Minutes",
-     "kind": "media",
-     "title": "Réveillon du Nouvel An : Sébastien Lecornu en Guyane auprès des militaires engagés contre l’orpaillage illégal",
-     "url": "https://www.20minutes.fr/politique/4272201-20261227-reveillon-nouvel-an-sebastien-lecornu-guyane-aupres-militaires-engages-contre-orpaillage-illegal?at_medium=display&at_campaign=149",
-     "published_at": "2026-12-27T11:28:37+00:00",
-     "snippet": "Le Premier ministre passera la nuit du 31 décembre auprès des forces armées et des services de secours en Guyane. Un déplacement placé sous le signe de la lutte contre l’orpaillage illégal, alors que la flambée des cours de l’or aggrave ce fléau"
-    },
-    {
-     "id": "764fdf7370f4",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Sébastien Lecornu se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal",
-     "url": "https://www.lefigaro.fr/politique/sebastien-lecornu-se-rendra-en-guyane-le-31-decembre-aupres-des-militaires-qui-luttent-contre-l-orpaillage-illegal-20261227",
-     "published_at": "2026-12-27T11:00:22+00:00",
-     "snippet": "Lancée en 2008 et dotée de 70 millions d’euros par an, l’opération Harpie mobilise quotidiennement quelque 300 gendarmes et militaires en forêt."
-    },
-    {
-     "id": "932abcfab614",
-     "name": "Le Républicain lorrain",
-     "kind": "media",
-     "title": "Politique. Sébastien Lecornu réveillonnera en Guyane avec les militaires engagés contre l'orpaillage illégal",
-     "url": "https://www.republicain-lorrain.fr/politique/2026/12/27/sebastien-lecornu-reveillonnera-en-guyane-avec-les-militaires-engages-contre-l-orpaillage-illegal",
-     "published_at": "2026-12-27T10:47:00+00:00",
-     "snippet": "Le Premier ministre passera le réveillon avec les forces engagées dans l'opération Harpie, alors que la flambée du cours de l'or accentue la pression sur les forêts et les cours d'eau guyanais."
-    },
-    {
-     "id": "cf2884ca7844",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Sébastien Lecornu passera le réveillon du 31 décembre en Guyane auprès des militaires mobilisés contre l'extraction illégale d'or",
-     "url": "https://www.tf1info.fr/politique/le-premier-ministre-sebastien-lecornu-passera-le-reveillon-du-31-decembre-en-guyane-aupres-des-militaires-mobilises-contre-l-extraction-illegale-d-or-2485042.html",
-     "published_at": "2026-12-27T13:15:16+00:00",
-     "snippet": "Le Premier ministre se rendra en Guyane le 31 décembre auprès des militaires qui luttent contre l'orpaillage illégal dans le cadre de l'opération Harpie. Une rencontre avec des soignants, des pompiers et des forces de l'ordre mobilisés pour le Nouvel An est également prévue."
-    }
-   ]
-  },
-  {
-   "headline": "Mélenchon et Le Pen mis sur le même plan : 140 militants socialistes critiquent Raphaël Glucksmann",
-   "chapo": "Leur tribune est parue samedi 26 décembre dans Libération. Ils reprochent à leur candidat une phrase de son meeting du 6 décembre, à Paris. Ils y voient une « erreur stratégique » et une « faute morale ».",
-   "points": [
-    {
-     "text": "Le 6 décembre, Raphaël Glucksmann a refusé un « second tour suicidaire » entre Jean-Luc Mélenchon et Marine Le Pen. Il avait ajouté : « C'est fureur contre fureur, meute contre meute, Poutine contre Poutine. »",
-     "sources": [
-      "7e06bfb4f2c3",
-      "1d20183a4d81"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann, eurodéputé, est le candidat du PS et de Place publique. Les 140 signataires sont donc de son propre camp. On y trouve des conseillers municipaux, départementaux et régionaux, et d'anciens maires.",
-     "sources": [
-      "2684a6d15d81",
-      "a192fc7ac9d7"
-     ]
-    },
-    {
-     "text": "Ils estiment que cette comparaison peut plaire aux électeurs du centre, mais qu'elle blesse ceux de La France insoumise. Ils rappellent que des électeurs de gauche ont plusieurs fois voté pour faire barrage à l'extrême droite.",
-     "sources": [
-      "1d20183a4d81"
-     ]
-    },
-    {
-     "text": "Ils craignent aussi que la gauche se divise encore plus. Selon eux, les élus des différents partis de gauche votent la plupart du temps de la même façon.",
-     "sources": [
-      "2684a6d15d81",
-      "93861beb38fe"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann s'était expliqué après les premières critiques. Il avait dit que la menace principale était l'arrivée au pouvoir de l'extrême droite. Il n'était pas revenu sur son parallèle.",
-     "sources": [
-      "2684a6d15d81"
-     ]
-    },
-    {
-     "text": "Manuel Bompard, coordinateur de La France insoumise, a salué la tribune sur X. Le député Génération.s Benjamin Lucas, qui soutient Jean-Luc Mélenchon, l'a jugée « salutaire et nécessaire ».",
-     "sources": [
-      "1d20183a4d81"
-     ]
-    },
-    {
-     "text": "Dimanche 27 décembre, Raphaël Glucksmann a mis en garde contre des candidats qui voudraient soumettre la France à Vladimir Poutine. La Dépêche du Midi y voit une allusion à Marine Le Pen et à Jean-Luc Mélenchon.",
-     "sources": [
-      "7e06bfb4f2c3"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 6,
-    "outlets": 5
-   },
-   "image": {
-    "url": "https://live.staticflickr.com/65535/53654869427_7ef58441f4_b.jpg",
-    "source": "Mathieu Delmestre / Parti socialiste (Public domain)",
-    "article_url": "https://www.flickr.com/photos/partisocialiste/53654869427/",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://live.staticflickr.com/65535/53654869427_7ef58441f4_b.jpg",
-     "nom": "",
-     "auteur": "Mathieu Delmestre / Parti socialiste",
-     "licence": "Public domain",
-     "page": "https://www.flickr.com/photos/partisocialiste/53654869427/",
-     "date": "2024-04-13",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 431,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-27T15:54:55+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.8,
-   "sources": [
-    {
-     "id": "1d20183a4d81",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "« Une faute morale » : Raphaël Glucksmann critiqué par des militants socialistes après avoir mis « un signe égal entre LFI et l’extrême droite »",
-     "url": "https://www.leparisien.fr/elections/presidentielle/une-faute-morale-raphael-glucksmann-critique-par-des-militants-socialistes-apres-avoir-mis-un-signe-egal-entre-lfi-et-lextreme-droite-26-12-2026-EPD6UFZDRFGBRMTQA2LEFJFPLY.php",
-     "published_at": "2026-12-26T18:14:52+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "2684a6d15d81",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "Dans une tribune parue dans « Libération », 140 militants socialistes dénoncent « la faute morale » de Raphaël Glucksmann",
-     "url": "https://www.huffingtonpost.fr/politique/article/dans-une-tribune-parue-dans-liberation-140-militants-socialistes-denoncent-la-faute-morale-de-raphael-glucksmann_378844.html",
-     "published_at": "2026-12-26T17:32:28+00:00",
-     "snippet": "En mettant sur le même plan Jean-Luc Mélenchon et Marine Le Pen lors de son meeting, le candidat du PS et de Place publique à la présidentielle a déclenché l’indignation dans son propre camp."
-    },
-    {
-     "id": "7e06bfb4f2c3",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : Sébastien Lecornu va passer le 31 décembre en Guyane avec les gendarmes qui luttent contre l'orpaillage illégal",
-     "url": "https://www.ladepeche.fr/2026/12/27/direct-presidentielle-2027-teddy-riner-defend-la-legitimite-de-sa-candidature-au-cours-dun-premier-meeting-de-campagne-en-guadeloupe-13720915.php",
-     "published_at": "2026-12-27T11:12:02+00:00",
-     "snippet": "Suivez les derniers échos de la campagne de la présidentielle 2027, en direct toute la journée sur ladepeche.fr, ce dimanche 27 décembre 2026."
-    },
-    {
-     "id": "93861beb38fe",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Nous, socialistes, n’accepterons jamais que la gauche radicale soit mise sur le même plan que l’extrême droite",
-     "url": "https://www.liberation.fr/idees-et-debats/tribunes/nous-socialistes-naccepterons-jamais-que-la-gauche-radicale-soit-mise-sur-le-meme-plan-que-lextreme-droite-20261226_F2G4X7SDWVBIZDDIRYZGBMCOA4/",
-     "published_at": "2026-12-26T06:20:00+00:00",
-     "snippet": "Mettre un signe égal entre LFI et l’extrême droite comme l’a fait Raphaël Glucksmann le 6 décembre dernier à la Villette, c’est contribuer à saper le front républicain : c’est prendre le risque de fracturer davantage un camp déjà divisé et de préparer, au nom de la conquête du centre, un renoncement au rassemblement du bloc de gauche sur le temps long, dénoncent 140 militant·e·s socialistes."
-    },
-    {
-     "id": "a192fc7ac9d7",
-     "name": "Le JDD",
-     "kind": "media",
-     "title": "«Faute morale» : Glucksmann ulcère 140 militants socialistes en renvoyant dos à dos Mélenchon et Le Pen",
-     "url": "https://www.lejdd.fr/politique/faute-morale-glucksmann-ulcere-140-militants-socialistes-en-renvoyant-dos-a-dos-melenchon-et-le-pen-192360",
-     "published_at": "2026-12-27T13:53:59+00:00",
-     "snippet": "En fustigeant tout à la fois La France insoumise et le Rassemblement national lors de son meeting parisien du 6 décembre, Raphaël Glucksmann s’est attiré les critiques de 140 militants du PS. Dans une tribune, ils dénoncent une « erreur stratégique » et une « faute morale »."
-    }
-   ]
-  },
-  {
-   "headline": "Camembert, brie, munster : une loi américaine vise 53 noms de produits européens, Paris veut une réponse",
-   "chapo": "Donald Trump a promulgué cette loi agricole mercredi 23 décembre. Elle soutient les producteurs américains qui utilisent des noms protégés en Europe. Dimanche 27 décembre, le gouvernement français a demandé une réponse européenne.",
-   "points": [
-    {
-     "text": "Le texte est une grande loi d'aide à l'agriculture, la « Farm Bill ». Une de ses clauses liste 53 noms de produits, dont camembert, brie, parmesan et feta. Washington les considère comme des noms communs, que tout le monde peut utiliser.",
-     "sources": [
-      "48368aefd97a",
-      "12ed382ae8ae",
-      "8a2424749d99"
-     ]
-    },
-    {
-     "text": "En Europe, une appellation d'origine protégée, ou AOP, réserve un nom à un produit fabriqué dans une zone précise. Il faut aussi suivre un cahier des charges. Treize appellations européennes sont reprises telles quelles dans la loi, dont le munster et le neufchâtel.",
-     "sources": [
-      "48368aefd97a",
-      "fc8fb42a2b44",
-      "983db8160b26"
-     ]
-    },
-    {
-     "text": "L'enjeu se joue surtout hors d'Europe. Un fromage américain pourrait être vendu sous le nom d'un fromage français au Pérou, en Australie ou en Asie. L'Union européenne, elle, continue de protéger ses appellations sur son territoire.",
-     "sources": [
-      "48368aefd97a",
-      "fd1bc1fe9dd3",
-      "fc8fb42a2b44"
-     ]
-    },
-    {
-     "text": "Aux États-Unis, ces copies existent déjà. La marque française Président, du groupe Lactalis, y vend un camembert et des bries fabriqués sur place. Pour Libération et La Tribune, qui reprennent la même analyse, la loi confirme ici une situation ancienne.",
-     "sources": [
-      "fc8fb42a2b44",
-      "983db8160b26"
-     ]
-    },
-    {
-     "text": "Environ 30 % de la production de brie de Meaux part aux États-Unis, selon Yohann Barbe, président de la Fédération française des producteurs de lait. Il craint des copies moins chères, faites avec moins de règles.",
-     "sources": [
-      "fd1bc1fe9dd3",
-      "12ed382ae8ae"
-     ]
-    },
-    {
-     "text": "Il demande à la Commission européenne de surtaxer les produits américains. Il accuse les États-Unis de « nous voler notre gastronomie ».",
-     "sources": [
-      "8a2424749d99",
-      "2a0373d97524"
-     ]
-    },
-    {
-     "text": "Éléonore Caroit, ministre déléguée aux Affaires étrangères, a appelé dimanche sur CNews à une réplique européenne. L'Italie avait écrit dès début novembre au commissaire européen à l'Agriculture pour demander des mesures.",
-     "sources": [
-      "12ed382ae8ae",
-      "e31d41b231c7",
-      "8a2424749d99"
-     ]
-    },
-    {
-     "text": "Les exportateurs américains de produits laitiers saluent la loi. Ils reprochent à l'Union européenne de se servir de ses appellations pour bloquer leurs produits.",
-     "sources": [
-      "fd1bc1fe9dd3"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 3,
-    "outlets": 3
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Camembert_%283736082228%29.jpg/1280px-Camembert_%283736082228%29.jpg",
-    "source": "Maurizio Pesce from Milan, Italia (CC BY 2.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Camembert_(3736082228).jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Camembert_%283736082228%29.jpg/1280px-Camembert_%283736082228%29.jpg",
-     "nom": "",
-     "auteur": "Maurizio Pesce from Milan, Italia",
-     "licence": "CC BY 2.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Camembert_(3736082228).jpg",
-     "date": "2009-05-17",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 432,
-   "section": "institutions",
-   "reviewed_at": "2026-12-27T15:32:20+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 1.57,
-   "sources": [
-    {
-     "id": "12ed382ae8ae",
-     "name": "BFM Business",
-     "kind": "media",
-     "title": "Bientôt des camemberts et du brie américains: le gouvernement appelle à une \"réponse européenne\" (les agriculteurs français réclament déjà des surtaxes)",
-     "url": "https://www.bfmtv.com/economie/entreprises/agriculture/bientot-des-camemberts-et-du-brie-americains-le-gouvernement-appelle-a-une-reponse-europeenne-les-agriculteurs-francais-reclament-deja-des-surtaxes_AD-202612270144.html",
-     "published_at": "2026-12-27T13:52:37+00:00",
-     "snippet": "Une loi américaine sur l'agriculture autorise depuis le 23 décembre les agriculteurs locaux à utiliser des noms pourtant protégés par des AOP. Sont notamment concernés des fromages français et italiens, le chorizo espagnol ou le jambon allemand, de quoi pousser le gouvernement à réclamer une réponse européenne."
-    },
-    {
-     "id": "2a0373d97524",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "AOP : la nouvelle loi agricole de Donald Trump inquiète les producteurs français",
-     "url": "https://www.latribune.fr/article/economie/32591935228135/aop-la-nouvelle-loi-agricole-de-donald-trump-inquiete-les-producteurs-francais",
-     "published_at": "2026-12-25T18:01:15+00:00",
-     "snippet": "Une loi américaine souhaite permettre l’utilisation de plusieurs dizaines de dénominations alimentaires, dont le camembert, le Munster et le parmesan, par les producteurs américains à l’export. Une offensive qui inquiète les filières européennes et pousse les producteurs français à réclamer une riposte de Bruxelles."
-    },
-    {
-     "id": "48368aefd97a",
-     "name": "France 3 Régions",
-     "kind": "media",
-     "title": "\"Ils porteraient nos noms, sans être nos fromages\" : les AOP d'Auvergne bientôt copiés par les Américains et vendus à l'étranger ?",
-     "url": "https://france3-regions.franceinfo.fr/auvergne-rhone-alpes/puy-de-dome/clermont-ferrand/ils-porteraient-nos-noms-sans-etre-nos-fromages-les-aop-d-auvergne-bientot-copies-par-les-americains-et-vendus-a-l-etranger-3471785.html",
-     "published_at": "2026-12-26T16:43:56+00:00",
-     "snippet": "Nos fromages AOP bientôt concurrencés par des copies « made in USA » ? C'est le scénario redouté après la signature du nouveau « Farm Bill » par Donald Trump. Le texte incite Washington à contester les protections de 53 appellations européennes. Parmi elles, les AOP à pâte persillée comme le Bleu d'Auvergne. Le syndicat monte au créneau."
-    },
-    {
-     "id": "8a2424749d99",
-     "name": "Paris Match",
-     "kind": "media",
-     "title": "Loi américaine sur les appellations européennes protégées : la guerre du fromage entre la France et les États-Unis",
-     "url": "https://www.parismatch.com/loi-americaine-sur-appellations-europeennes-protegees-guerre-fromage-entre-france-etats-unis-5Kb4CdWA66lwac1v0Yoh4V",
-     "published_at": "2026-12-25T11:05:11+00:00",
-     "snippet": "Le président de la Fédération française des producteurs de lait enjoint à la Commission européenne de riposter en surtaxant les produits américains après une loi sur les appellations européennes protégées."
-    },
-    {
-     "id": "983db8160b26",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "Brie de Meaux, jambon de la Forêt-Noire... Pourquoi les AOP européennes sont visées par une loi américaine ?",
-     "url": "https://www.latribune.fr/article/economie/agroconso/41583817041517/de-la-brie-de-meaux-au-jambon-de-la-foret-noire-pourquoi-les-aop-europeennes-sont-visees-par-une-loi-americaine",
-     "published_at": "2026-12-27T11:20:19+00:00",
-     "snippet": "Promulguée par le président américain mercredi 23 décembre, une loi sur l'agriculture autorise les producteurs américains à utiliser des dénominations alimentaires, comme le camembert, et menace la protection internationale des appellations traditionnelles européennes."
-    },
-    {
-     "id": "e31d41b231c7",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Hamza la Douane à l'Élysée : «Il ne méritait pas de stage et ne l'a pas eu», tempère Éléonore Caroit",
-     "url": "https://www.europe1.fr/societe/hamza-la-douane-a-lelysee-il-ne-meritait-pas-de-stage-et-ne-la-pas-eu-tempere-eleonore-caroit-1264231?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-27T10:59:47+00:00",
-     "snippet": "Invitée du Grand Rendez-vous Europe 1-CNews-Les Échos, Éléonore Caroit relativise la polémique autour de la réception à l'Élysée d'Hamza la Douane. La ministre déléguée aux Affaires étrangères regrette l'ampleur médiatique prise par cette affaire et rappelle que l'adolescent n'a obtenu aucun stage. Une polémique dont Éléonore Caroit regrette l'ampleur. Reçu à l' Élysée à la demande d' Emmanuel Macron, qui l'avait rencontré quelques jours auparavant sur les Champs-Élysées, Hamza la Douane souhaitait obtenir un stage au palais présidentiel. Interrogée dans le Grand Rendez-vous Europe 1-CNews-Les"
-    },
-    {
-     "id": "fc8fb42a2b44",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Brie, camembert, jambon de la Forêt-Noire… Comment les appellations d’origine protégée sont visées par une loi américaine",
-     "url": "https://www.liberation.fr/environnement/agriculture/brie-camembert-jambon-de-la-foret-noire-comment-les-appellations-dorigine-protegee-sont-visees-par-une-loi-americaine-20261227_Q5IOT43WTBBBJDF4WMR4I7QSP4/",
-     "published_at": "2026-12-27T11:18:43+00:00",
-     "snippet": "Des producteurs dans toute l’Europe s’alarment d’une loi américaine promulguée par Donald Trump le 23 décembre. Ils craignent que ces derniers leur fassent concurrence, sans pour autant se plier au même cahier des charges."
-    },
-    {
-     "id": "fd1bc1fe9dd3",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Bientôt un camembert 100% américain ? Une loi menace les appellations d'origine protégées européennes",
-     "url": "https://www.tf1info.fr/international/bientot-un-camembert-100-americain-une-loi-promulguee-par-trump-menace-les-appellations-d-origine-protegees-europeennes-2484661.html",
-     "published_at": "2026-12-24T18:58:29+00:00",
-     "snippet": "Cette loi permet de faire de nos AOP des appellations génériques. Le secteur laitier américain a dénoncé leur \"utilisation abusive\" par l'Union européenne \"pour bloquer les produits américains\". Un brie de Meaux pourrait ainsi côtoyer un brie américain sur les étalages."
     }
    ]
   }
