@@ -1,6 +1,206 @@
 {
- "generated_at": "2027-01-01T17:00:50+00:00",
+ "generated_at": "2027-01-01T17:31:48+00:00",
  "posts": [
+  {
+   "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
+   "chapo": "Le grand magasin parisien a fermé pour de bon dimanche 27 décembre. Jeudi, l'élu communiste a demandé que le préfet réquisitionne le bâtiment pour en faire, un temps, de l'hébergement d'urgence.",
+   "points": [
+    {
+     "text": "Ian Brossat, sénateur communiste de Paris, a fait cette demande le 31 décembre sur franceinfo. Une réquisition permet à l'État d'utiliser un lieu qui ne lui appartient pas.",
+     "sources": [
+      "6f9e9d0a32a1",
+      "7319061530f3",
+      "61b8cab6a62f"
+     ]
+    },
+    {
+     "text": "Son argument : des milliers de mètres carrés sont vides alors que des personnes dorment dehors, « y compris des familles ».",
+     "sources": [
+      "6f9e9d0a32a1"
+     ]
+    },
+    {
+     "text": "Ce serait provisoire. À long terme, il veut que le bâtiment reste un commerce et ne devienne pas un hôtel de luxe.",
+     "sources": [
+      "61b8cab6a62f",
+      "7319061530f3"
+     ]
+    },
+    {
+     "text": "Le BHV était ouvert depuis 1856, en face de la mairie de Paris. Près de 650 salariés travaillaient dans ce magasin et dans celui de Parly 2, dans les Yvelines, fermé le même jour.",
+     "sources": [
+      "873ae6abf892",
+      "4406c13cc805"
+     ]
+    },
+    {
+     "text": "Pourquoi cette fermeture ? Le magasin avait des impayés. Des marques et des clients étaient partis après l'arrivée, fin 2025, de Shein, le géant chinois de la mode à bas prix.",
+     "sources": [
+      "5dfe98b64cdd",
+      "c541bf930d39"
+     ]
+    },
+    {
+     "text": "Ian Brossat met en cause l'ancien patron, Frédéric Merlin. Celui-ci accuse notamment la mairie, qui a fermé la rue de Rivoli aux voitures. Ariel Weil, maire socialiste de Paris Centre, rejette cette explication.",
+     "sources": [
+      "61b8cab6a62f",
+      "d187844a5ffc"
+     ]
+    },
+    {
+     "text": "Le président actuel, Karl-Stéphane Cottendin, sera jugé le 20 septembre pour « travail dissimulé ». Il est présumé innocent. La direction se dit sereine et s'expliquera à l'audience.",
+     "sources": [
+      "4a9c86a80552",
+      "a266774989b3",
+      "f425a90adafe"
+     ]
+    },
+    {
+     "text": "Les murs appartiennent à Brookfield, un fonds d'investissement canadien. Le 11 janvier, le tribunal doit se prononcer sur la liquidation du BHV, c'est-à-dire la fin de l'entreprise.",
+     "sources": [
+      "4a9c86a80552",
+      "5dfe98b64cdd"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le préfet va accepter. Les articles que nous avons lus ne donnent pas sa réponse.",
+     "sources": [
+      "6f9e9d0a32a1",
+      "7319061530f3"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
+    "source": "Marianne Casamance (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
+     "nom": "",
+     "auteur": "Marianne Casamance",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
+     "date": "2012-03-22",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 458,
+   "section": "institutions",
+   "reviewed_at": "2027-01-01T17:31:46+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 27.0,
+   "sources": [
+    {
+     "id": "4406c13cc805",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+     "published_at": "2026-12-27T18:09:48+00:00",
+     "snippet": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures."
+    },
+    {
+     "id": "4a9c86a80552",
+     "name": "France 24",
+     "kind": "media",
+     "title": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
+     "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
+     "published_at": "2026-12-29T17:13:35+00:00",
+     "snippet": "Le président du BHV, Karl-Stéphane Cottendin, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a déclaré mardi le parquet de Paris. Lui et le BHV, qui a fermé définitivement ses portes dimanche dernier, sont suspectés d'avoir \"eu recours à plusieurs solutions de travail temporaire, notamment la plate-forme Yoojo\" lors du déménagement d'une partie du magasin."
+    },
+    {
+     "id": "5dfe98b64cdd",
+     "name": "France 24",
+     "kind": "media",
+     "title": "Liquidation judiciaire du BHV : \"un immense gâchis\", déplore la direction du magasin",
+     "url": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin",
+     "published_at": "2026-12-18T16:21:53+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "61b8cab6a62f",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "BHV : le sénateur communiste Ian Brossat appelle à réquisitionner le grand magasin pour de «l’hébergement d’urgence»",
+     "url": "https://www.lefigaro.fr/societes/bhv-le-senateur-communiste-ian-brossat-appelle-a-requisitionner-le-grand-magasin-pour-de-l-hebergement-d-urgence-20261231",
+     "published_at": "2026-12-31T14:47:06+00:00",
+     "snippet": "«Je suis favorable à la réquisition provisoire […] par le préfet pour en faire de l’hébergement d’urgence», a lancé Ian Brossat. Sur le plus long terme, le sénateur a toutefois dit souhaiter que ce bâtiment reste «dédié au commerce»."
+    },
+    {
+     "id": "6f9e9d0a32a1",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
+     "url": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-31T08:27:37+00:00",
+     "snippet": "\"On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides\", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivement fermé dimanche."
+    },
+    {
+     "id": "7319061530f3",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence»",
+     "url": "https://www.liberation.fr/societe/logement/fermeture-du-bhv-ian-brossat-demande-la-requisition-provisoire-du-batiment-pour-y-faire-de-lhebergement-durgence-20261231_NL2YWVIVORBAVHMYVDZ2SXJ2PY/",
+     "published_at": "2026-12-31T12:03:12+00:00",
+     "snippet": "Après la fermeture du grand magasin parisien dimanche, le sénateur et conseiller municipal communiste a estimé ce jeudi 31 décembre sur France Info que la préfecture devrait prendre cette mesure, en attendant la réouverture d’un nouveau commerce."
+    },
+    {
+     "id": "873ae6abf892",
+     "name": "France 24",
+     "kind": "media",
+     "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+     "published_at": "2026-12-27T11:17:54+00:00",
+     "snippet": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée."
+    },
+    {
+     "id": "a266774989b3",
+     "name": "Challenges",
+     "kind": "media",
+     "title": "« Travail dissimulé » et « obstacle » à l’inspection du travail : dans la tourmente, le président du BHV sera jugé le 20 septembre",
+     "url": "https://www.challenges.fr/entreprise/commerce-et-distribution/travail-dissimule-et-obstacle-a-linspection-du-travail-dans-la-tourmente-le-president-du-bhv-sera-juge-le-20-septembre_647832",
+     "published_at": "2026-12-29T16:42:00+00:00",
+     "snippet": "Karl-Stéphane Cottendin, président du BHV qui a fermé définitivement ses portes dimanche 27 décembre, sera jugé en correctionnelle le 20 septembre pour « travail dissimulé », a indiqué mardi le parquet de Paris, sollicité par l’AFP, confirmant une information de Libération."
+    },
+    {
+     "id": "c541bf930d39",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+     "url": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
+     "published_at": "2026-12-25T18:45:20+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d187844a5ffc",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre",
+     "published_at": "2026-12-27T11:20:19+00:00",
+     "snippet": "Le maire socialiste de Paris Centre s’insurge contre la fermeture définitive, ce dimanche 27 décembre, du magasin BHV, emblématique enseigne commerciale de la capitale."
+    },
+    {
+     "id": "f425a90adafe",
+     "name": "Capital",
+     "kind": "media",
+     "title": "BHV : son président Karl-Stéphane Cottendin sera jugé en septembre pour travail dissimulé, 26 personnes concernées",
+     "url": "https://www.capital.fr/entreprises-marches/bhv-son-president-karl-stephane-cottendin-sera-juge-en-septembre-pour-travail-dissimule-26-personnes-concernees-1532955",
+     "published_at": "2026-12-29T21:52:36+00:00",
+     "snippet": "Karl-Stéphane Cottendin, président du BHV, et la société exploitante devront comparaître pour des faits présumés de travail dissimulé. « Nous sommes parfaitement sereins sur ce sujet », a déclaré la direction."
+    }
+   ]
+  },
   {
    "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
    "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
@@ -94,7 +294,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.03,
+   "score": 12.89,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -290,7 +490,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.05,
+   "score": 19.84,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -523,7 +723,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.52,
+   "score": 10.41,
    "sources": [
     {
      "id": "040a920a4020",
@@ -693,7 +893,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.52,
+   "score": 9.42,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -855,7 +1055,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.01,
+   "score": 5.95,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -987,7 +1187,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.82,
+   "score": 11.74,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -1212,7 +1412,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.49,
+   "score": 11.41,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -1433,7 +1633,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.51,
+   "score": 10.44,
    "sources": [
     {
      "id": "244771f1a185",
@@ -1636,7 +1836,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.88,
+   "score": 7.82,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -1809,7 +2009,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.88,
+   "score": 7.82,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2004,7 +2204,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.32,
+   "score": 7.28,
    "sources": [
     {
      "id": "0a9429f63927",
@@ -2212,7 +2412,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.1,
+   "score": 6.07,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -2389,7 +2589,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.1,
+   "score": 6.07,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -2562,7 +2762,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.37,
+   "score": 5.34,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -2729,7 +2929,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.64,
+   "score": 4.61,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -2901,7 +3101,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.14,
+   "score": 5.12,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -3083,7 +3283,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.74,
+   "score": 4.72,
    "sources": [
     {
      "id": "073a7da29117",
@@ -3253,7 +3453,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.15,
+   "score": 4.13,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -3406,7 +3606,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.37,
+   "score": 2.36,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -3531,7 +3731,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.37,
+   "score": 2.36,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
