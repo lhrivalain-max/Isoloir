@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:31:48+00:00",
+ "generated_at": "2027-01-01T17:32:10+00:00",
  "posts": [
   {
    "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
@@ -98,7 +98,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 27.0,
+   "score": 26.99,
    "sources": [
     {
      "id": "4406c13cc805",
@@ -389,6 +389,173 @@
    ]
   },
   {
+   "headline": "Soins dentaires, médicaments, chômage : ce qui change au 1er janvier",
+   "chapo": "Depuis vendredi 1er janvier 2027, l'Assurance maladie rembourse moins bien plusieurs soins. Une autre règle permet de suspendre l'allocation chômage en cas de soupçon de fraude.",
+   "points": [
+    {
+     "text": "Les soins chez le dentiste sont désormais remboursés à 50 % par l'Assurance maladie, contre 60 % avant. La baisse est la même pour les dispositifs médicaux, comme les prothèses.",
+     "sources": [
+      "8465057ec7e1",
+      "ee2e1091230a"
+     ]
+    },
+    {
+     "text": "Les transports sanitaires passent de 55 % à 50 %. Les médicaments jugés peu efficaces, comme le Gaviscon ou le Spasfon, passent de 15 % à 5 %. Ceux dont l'intérêt est jugé modéré passent de 30 % à 15 %.",
+     "sources": [
+      "8465057ec7e1"
+     ]
+    },
+    {
+     "text": "Les complémentaires santé, souvent appelées mutuelles, doivent payer la différence pour leurs assurés. Cela représente 1,5 milliard d'euros en 2027. Leurs tarifs risquent d'augmenter.",
+     "sources": [
+      "8465057ec7e1"
+     ]
+    },
+    {
+     "text": "Le gouvernement dit vouloir continuer à bien rembourser les médicaments innovants, notamment contre le cancer. Des syndicats, des associations de patients, des mutuelles et des dentistes critiquent la mesure.",
+     "sources": [
+      "8465057ec7e1"
+     ]
+    },
+    {
+     "text": "Autre changement : les ordonnances des médecins de secteur 3 ne sont plus remboursées. Ces médecins ont choisi de ne pas suivre les tarifs de l'Assurance maladie. Ils sont près de 1 000 en France.",
+     "sources": [
+      "28ce11129d11"
+     ]
+    },
+    {
+     "text": "La « taxe lapin » ne verra pas le jour. Elle devait faire payer les patients qui ne viennent pas à leur rendez-vous médical. Le Conseil constitutionnel l'a supprimée mercredi 30 décembre.",
+     "sources": [
+      "9b3efd189816",
+      "fcf9276cbef9",
+      "dadf91a39cd3"
+     ]
+    },
+    {
+     "text": "Pour le chômage, la règle s'applique depuis le 30 décembre. France Travail peut suspendre une allocation jusqu'à trois mois s'il a plusieurs indices sérieux de fraude.",
+     "sources": [
+      "d1796eddadfb",
+      "41c67b0a0fcb"
+     ]
+    },
+    {
+     "text": "La personne a 14 jours pour se défendre. Elle garde au moins l'équivalent du RSA. S'il n'y a pas de sanction à la fin, les sommes retenues lui sont rendues.",
+     "sources": [
+      "d1796eddadfb"
+     ]
+    },
+    {
+     "text": "D'autres prix changent aussi ce 1er janvier : le gaz, les cigarettes, le timbre et les transports en Île-de-France.",
+     "sources": [
+      "ee2e1091230a"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nettoyage_cabinet_dentaire_Menton.jpg/1280px-Nettoyage_cabinet_dentaire_Menton.jpg",
+    "source": "Enzo FUNKE (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Nettoyage_cabinet_dentaire_Menton.jpg",
+    "focus_y": 0.4,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Nettoyage_cabinet_dentaire_Menton.jpg/1280px-Nettoyage_cabinet_dentaire_Menton.jpg",
+     "nom": "",
+     "auteur": "Enzo FUNKE",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Nettoyage_cabinet_dentaire_Menton.jpg",
+     "date": "2026-12-14",
+     "focus_y": 0.4
+    }
+   ],
+   "id": 457,
+   "section": "institutions",
+   "reviewed_at": "2027-01-01T17:32:08+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 24.0,
+   "sources": [
+    {
+     "id": "28ce11129d11",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Médecins de secteur 3 : les médicaments et soins prescrits ne seront plus remboursés, le gouvernement veut réduire les dépenses de l'Assurance maladie",
+     "url": "https://www.ladepeche.fr/2026/12/30/medecins-de-secteur-3-les-medicaments-et-soins-prescrits-ne-seront-plus-rembourses-le-gouvernement-veut-reduire-les-depenses-de-lassurance-maladie-13725206.php",
+     "published_at": "2026-12-30T12:46:02+00:00",
+     "snippet": "À partir du 1er janvier 2027, consulter un médecin non conventionné, en secteur 3, pourrait coûter encore plus cher. En plus des honoraires, les patients ne pourront plus obtenir le remboursement des médicaments,..."
+    },
+    {
+     "id": "41c67b0a0fcb",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "La loi anti-fraude concernant les allocations chômage entre en vigueur",
+     "url": "https://www.franceinfo.fr/economie/emploi/chomage/la-loi-anti-fraude-concernant-les-allocations-chomage-entre-en-vigueur_8350577.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-30T22:36:51+00:00",
+     "snippet": "La loi adoptée en juin interdit le cumul de revenus issus d'activités illicites avec des allocations de chômage. Le montant des prestations peut être réduit à hauteur des revenus illicites perçus."
+    },
+    {
+     "id": "8465057ec7e1",
+     "name": "Sud Ouest",
+     "kind": "media",
+     "title": "Santé : plusieurs catégories de soins moins bien remboursées par l'Assurance maladie à partir du 1er janvier",
+     "url": "https://www.sudouest.fr/sante/sante-plusieurs-categories-de-soins-moins-bien-remboursees-par-l-assurance-maladie-a-partir-du-1er-janvier-32070140.php",
+     "published_at": "2026-12-31T10:08:37+00:00",
+     "snippet": "À partir du 1er janvier, l'Assurance maladie diminue ses remboursements sur les soins dentaires, les dispositifs médicaux et certains médicaments, transférant 1,5 milliard d’euros de charges aux complémentaires"
+    },
+    {
+     "id": "9b3efd189816",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Le Conseil constitutionnel valide l’essentiel des budgets de l’Etat et de la Sécurité sociale pour 2027",
+     "url": "https://www.lopinion.fr/economie/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-securite-sociale-pour-2027",
+     "published_at": "2026-12-30T19:34:01+00:00",
+     "snippet": "Les deux textes composant le budget 2027 ont été globalement validés par les Sages. Onze mesures ont tout de même été retoquées, dont la « taxe lapin », prévue par la loi de financement de la Sécurité sociale"
+    },
+    {
+     "id": "d1796eddadfb",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Loi anti-fraude : des allocations chômage pourront être suspendues jusqu'à trois mois en cas de suspicion",
+     "url": "https://www.tf1info.fr/vie-pro/loi-anti-fraude-des-allocations-chomage-pourront-etre-suspendues-jusqu-a-trois-mois-en-cas-de-suspicion-2485769.html",
+     "published_at": "2026-12-31T13:20:07+00:00",
+     "snippet": "La loi contre les fraudes sociales et fiscales, adoptée en juin, prévoyait notamment la possibilité de suspendre l'allocation chômage temporairement, dans certains cas. Cette suspension, qui ne peut excéder trois mois, entre désormais en vigueur, avec la parution d'un décret sur le sujet mardi. La décision ne pourra être prise qu'en cas d'\"indices sérieux de manœuvres frauduleuses\" de la part du bénéficiaire."
+    },
+    {
+     "id": "dadf91a39cd3",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Le Conseil constitutionnel valide l'essentiel des budgets de l'Etat et de la Sécurité sociale, mais censure la «taxe lapin»",
+     "url": "https://www.europe1.fr/politique/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-securite-sociale-mais-censure-la-taxe-lapin-1266196?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-30T18:26:50+00:00",
+     "snippet": "Le Conseil constitutionnel a validé l'essentiel du budget de l'État pour 2027, ainsi que la majorité du budget de la Sécurité sociale. Les Sages ont toutefois censuré certaines dispositions, dont la très controversée « taxe lapin », qui visait à sanctionner les patients ne se présentant pas à un rendez-vous médical sans prévenir. >> Plus d'informations à venir..."
+    },
+    {
+     "id": "ee2e1091230a",
+     "name": "L'Obs",
+     "kind": "media",
+     "title": "Impôts, prix des cigarettes et du timbre, DPE… Ce qui change au 1ᵉʳ janvier 2027",
+     "url": "https://www.nouvelobs.com/societe/20270101.OBS350043/impots-prix-des-cigarettes-et-du-timbre-dpe-ce-qui-change-au-1-janvier-2027.html",
+     "published_at": "2027-01-01T06:30:15+00:00",
+     "snippet": "Du prix du gaz à celui des titres de transport en Ile-de-France, en passant par des soins moins bien remboursés, le 1ᵉʳ janvier 2027 s’accompagne d’une série de changements qui concernent directement les Français."
+    },
+    {
+     "id": "fcf9276cbef9",
+     "name": "CNews",
+     "kind": "media",
+     "title": "Conseil constitutionnel : les Sages valident l'essentiel des budgets de l'État et de la Sécurité sociale pour 2027",
+     "url": "https://www.cnews.fr/france/2026-12-30/conseil-constitutionnel-les-sages-valident-lessentiel-des-budgets-de-letat-et-de",
+     "published_at": "2026-12-30T18:34:18+00:00",
+     "snippet": "L’essentiel des budgets de l’Etat et de la Sécurité sociale pour 2027 a été validé par le Conseil constitutionnel, saisi à onze reprises sur les deux textes, a indiqué ce mercredi la plus haute juridiction de France. Mission accomplie pour Sébastien Lecornu. Le Conseil constitutionnel a validé ce mercredi la quasi-totalité du budget de l’État pour 2027, ainsi que la majorité du budget de la Sécurité sociale, ne repoussant que quelques dispositions dans les deux textes, dans une décision constituant la dernière étape avant leurs promulgations. Les Sages, qui avaient été saisis sept fois concern"
+    }
+   ]
+  },
+  {
    "headline": "Sabrina Roubache démissionne du gouvernement et ne soutiendra aucun candidat à la présidentielle",
    "chapo": "La ministre déléguée à l'Enseignement professionnel et à l'Apprentissage a remis sa démission mercredi 30 décembre. Emmanuel Macron l'a acceptée. Cette proche du couple présidentiel part à la veille des derniers vœux du chef de l'État.",
    "points": [
@@ -490,7 +657,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.84,
+   "score": 19.83,
    "sources": [
     {
      "id": "18524032c9c5",
