@@ -1,6 +1,193 @@
 {
- "generated_at": "2026-12-31T17:08:10+00:00",
+ "generated_at": "2027-01-01T09:05:44+00:00",
  "posts": [
+  {
+   "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
+   "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
+   "points": [
+    {
+     "text": "Marc Fesneau s'est exprimé mardi 29 décembre sur TF1. Il dirige le groupe des députés MoDem. Il espère une solution « avant fin janvier », à un peu plus de trois mois du premier tour, prévu le 11 avril.",
+     "sources": [
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Interrogé sur François Hollande et Xavier Bertrand, il répond que les deux « font partie du champ » étudié. Il précise que d'autres noms sont possibles. Aucun des deux n'est candidat pour l'instant.",
+     "sources": [
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Xavier Bertrand, président de la région Hauts-de-France, pourrait se déclarer en janvier, selon Le Figaro. Le journal affirme qu'il a déjà trouvé un local de campagne à Paris. « Les jeux ne sont pas faits », dit-il.",
+     "sources": [
+      "4f576f77d610",
+      "815cd0166a14"
+     ]
+    },
+    {
+     "text": "François Hollande n'a pas dit s'il serait candidat. Il assure seulement qu'il entrera pleinement dans la campagne en 2027.",
+     "sources": [
+      "beac86aa93bc"
+     ]
+    },
+    {
+     "text": "Le MoDem écarte David Lisnard, troisième dans les sondages. Marc Fesneau le juge flou sur les retraites et proche de Marine Le Pen sur bien des sujets.",
+     "sources": [
+      "59076e0cd969",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "François Bayrou refuse le projet du maire de Cannes, qu'il juge « ultralibéral ». Il ne veut pas confier la Sécurité sociale au privé. David Lisnard lui a répondu : « Il faut partir maintenant ».",
+     "sources": [
+      "81b9853c3b4d",
+      "eb05fb6b58e5"
+     ]
+    },
+    {
+     "text": "Le centre est divisé. Hervé Morin, du Nouveau Centre, soutient David Lisnard. Hervé Marseille, de l'UDI, attend janvier pour y voir plus clair.",
+     "sources": [
+      "72836e805db8"
+     ]
+    },
+    {
+     "text": "François Bayrou, lui, ne sera pas candidat. Selon Le Canard enchaîné, il pense qu'un autre nom apparaîtra au plus tard début février.",
+     "sources": [
+      "44f054f5ee99",
+      "81b9853c3b4d"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : qui le MoDem soutiendra. Marc Fesneau cherche un candidat capable d'atteindre environ 20 %, et regrette qu'il y en ait trop autour de 10 % ou moins.",
+     "sources": [
+      "d0c965eed7ce"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+    "source": "European Commission Audiovisual Center (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+     "nom": "",
+     "auteur": "European Commission Audiovisual Center",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+     "date": "2024-01-31",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 452,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-31T17:06:38+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 15.61,
+   "sources": [
+    {
+     "id": "44f054f5ee99",
+     "name": "Le Canard enchaîné",
+     "kind": "media",
+     "title": "Présidentielle 2027 Hollande, Cazeneuve et Bertrand au centre des attentions de Bayrou",
+     "url": "https://www.lecanardenchaine.fr/politique/55666-francois-hollande-bernard-cazeneuve-et-xavier-bertrand-au-centre-des-attentions-de-bayrou",
+     "published_at": "2026-12-15T20:00:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4f576f77d610",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
+     "published_at": "2026-12-30T17:30:59+00:00",
+     "snippet": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon."
+    },
+    {
+     "id": "59076e0cd969",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
+     "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
+     "published_at": "2026-12-29T09:19:00+00:00",
+     "snippet": "A quelques mois de la présidentielle, David Lisnard essuie les critiques du MoDem. Après le député Richard Ramos, Marc Fesneau a vivement contesté ses propositions sur les retraites et pointé des convergences idéologiques avec Marine Le Pen."
+    },
+    {
+     "id": "72836e805db8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
+     "published_at": "2026-12-27T18:28:50+00:00",
+     "snippet": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène."
+    },
+    {
+     "id": "815cd0166a14",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : La ministre déléguée à l’Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
+     "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
+     "published_at": "2026-12-31T08:08:46+00:00",
+     "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
+    },
+    {
+     "id": "81b9853c3b4d",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+     "published_at": "2026-12-14T21:20:50+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "beac86aa93bc",
+     "name": "Libération",
+     "kind": "media",
+     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
+     "published_at": "2026-12-28T16:00:39+00:00",
+     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
+    },
+    {
+     "id": "ccca1e6bfd0c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
+     "published_at": "2026-12-29T09:51:28+00:00",
+     "snippet": "Le vice-président du Modem juge, ce mardi 29 décembre, que les deux candidats pas encore déclarés dans la course à l'Élysée \"font partie du champ\" de personnalités qui pourraient recevoir l'aval du parti de François Bayrou."
+    },
+    {
+     "id": "d0c965eed7ce",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+     "published_at": "2026-12-29T20:53:46+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "eb05fb6b58e5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
+     "published_at": "2026-12-22T13:00:00+00:00",
+     "snippet": ""
+    }
+   ]
+  },
   {
    "headline": "Sabrina Roubache démissionne du gouvernement et ne soutiendra aucun candidat à la présidentielle",
    "chapo": "La ministre déléguée à l'Enseignement professionnel et à l'Apprentissage a remis sa démission mercredi 30 décembre. Emmanuel Macron l'a acceptée. Cette proche du couple présidentiel part à la veille des derniers vœux du chef de l'État.",
@@ -103,7 +290,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 40.0,
+   "score": 24.02,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -234,193 +421,6 @@
    ]
   },
   {
-   "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
-   "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
-   "points": [
-    {
-     "text": "Marc Fesneau s'est exprimé mardi 29 décembre sur TF1. Il dirige le groupe des députés MoDem. Il espère une solution « avant fin janvier », à un peu plus de trois mois du premier tour, prévu le 11 avril.",
-     "sources": [
-      "ccca1e6bfd0c",
-      "d0c965eed7ce"
-     ]
-    },
-    {
-     "text": "Interrogé sur François Hollande et Xavier Bertrand, il répond que les deux « font partie du champ » étudié. Il précise que d'autres noms sont possibles. Aucun des deux n'est candidat pour l'instant.",
-     "sources": [
-      "ccca1e6bfd0c",
-      "d0c965eed7ce"
-     ]
-    },
-    {
-     "text": "Xavier Bertrand, président de la région Hauts-de-France, pourrait se déclarer en janvier, selon Le Figaro. Le journal affirme qu'il a déjà trouvé un local de campagne à Paris. « Les jeux ne sont pas faits », dit-il.",
-     "sources": [
-      "4f576f77d610",
-      "815cd0166a14"
-     ]
-    },
-    {
-     "text": "François Hollande n'a pas dit s'il serait candidat. Il assure seulement qu'il entrera pleinement dans la campagne en 2027.",
-     "sources": [
-      "beac86aa93bc"
-     ]
-    },
-    {
-     "text": "Le MoDem écarte David Lisnard, troisième dans les sondages. Marc Fesneau le juge flou sur les retraites et proche de Marine Le Pen sur bien des sujets.",
-     "sources": [
-      "59076e0cd969",
-      "d0c965eed7ce"
-     ]
-    },
-    {
-     "text": "François Bayrou refuse le projet du maire de Cannes, qu'il juge « ultralibéral ». Il ne veut pas confier la Sécurité sociale au privé. David Lisnard lui a répondu : « Il faut partir maintenant ».",
-     "sources": [
-      "81b9853c3b4d",
-      "eb05fb6b58e5"
-     ]
-    },
-    {
-     "text": "Le centre est divisé. Hervé Morin, du Nouveau Centre, soutient David Lisnard. Hervé Marseille, de l'UDI, attend janvier pour y voir plus clair.",
-     "sources": [
-      "72836e805db8"
-     ]
-    },
-    {
-     "text": "François Bayrou, lui, ne sera pas candidat. Selon Le Canard enchaîné, il pense qu'un autre nom apparaîtra au plus tard début février.",
-     "sources": [
-      "44f054f5ee99",
-      "81b9853c3b4d"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : qui le MoDem soutiendra. Marc Fesneau cherche un candidat capable d'atteindre environ 20 %, et regrette qu'il y en ait trop autour de 10 % ou moins.",
-     "sources": [
-      "d0c965eed7ce"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
-    "source": "European Commission Audiovisual Center (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
-     "nom": "",
-     "auteur": "European Commission Audiovisual Center",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
-     "date": "2024-01-31",
-     "focus_y": 0.3
-    }
-   ],
-   "id": 452,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-31T17:06:38+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 25.97,
-   "sources": [
-    {
-     "id": "44f054f5ee99",
-     "name": "Le Canard enchaîné",
-     "kind": "media",
-     "title": "Présidentielle 2027 Hollande, Cazeneuve et Bertrand au centre des attentions de Bayrou",
-     "url": "https://www.lecanardenchaine.fr/politique/55666-francois-hollande-bernard-cazeneuve-et-xavier-bertrand-au-centre-des-attentions-de-bayrou",
-     "published_at": "2026-12-15T20:00:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "4f576f77d610",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
-     "published_at": "2026-12-30T17:30:59+00:00",
-     "snippet": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon."
-    },
-    {
-     "id": "59076e0cd969",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
-     "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
-     "published_at": "2026-12-29T09:19:00+00:00",
-     "snippet": "A quelques mois de la présidentielle, David Lisnard essuie les critiques du MoDem. Après le député Richard Ramos, Marc Fesneau a vivement contesté ses propositions sur les retraites et pointé des convergences idéologiques avec Marine Le Pen."
-    },
-    {
-     "id": "72836e805db8",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
-     "published_at": "2026-12-27T18:28:50+00:00",
-     "snippet": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène."
-    },
-    {
-     "id": "815cd0166a14",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : La ministre déléguée à l’Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
-     "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
-     "published_at": "2026-12-31T08:08:46+00:00",
-     "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
-    },
-    {
-     "id": "81b9853c3b4d",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
-     "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
-     "published_at": "2026-12-14T21:20:50+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "beac86aa93bc",
-     "name": "Libération",
-     "kind": "media",
-     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
-     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
-     "published_at": "2026-12-28T16:00:39+00:00",
-     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
-    },
-    {
-     "id": "ccca1e6bfd0c",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
-     "published_at": "2026-12-29T09:51:28+00:00",
-     "snippet": "Le vice-président du Modem juge, ce mardi 29 décembre, que les deux candidats pas encore déclarés dans la course à l'Élysée \"font partie du champ\" de personnalités qui pourraient recevoir l'aval du parti de François Bayrou."
-    },
-    {
-     "id": "d0c965eed7ce",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
-     "published_at": "2026-12-29T20:53:46+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "eb05fb6b58e5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
-     "published_at": "2026-12-22T13:00:00+00:00",
-     "snippet": ""
-    }
-   ]
-  },
-  {
    "headline": "Essais nucléaires : le Conseil constitutionnel valide une indemnisation plus large des victimes",
    "chapo": "La décision a été rendue mercredi 30 décembre. Des malades de Polynésie et d'Algérie pourront être indemnisés plus facilement. Le gouvernement contestait cette loi, votée le 1er décembre par le Parlement.",
    "points": [
@@ -523,7 +523,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 20.99,
+   "score": 12.61,
    "sources": [
     {
      "id": "040a920a4020",
@@ -693,7 +693,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.99,
+   "score": 11.41,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -855,7 +855,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.99,
+   "score": 7.2,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -987,7 +987,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.55,
+   "score": 13.26,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -1212,7 +1212,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 17.07,
+   "score": 12.89,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -1433,7 +1433,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.62,
+   "score": 11.79,
    "sources": [
     {
      "id": "244771f1a185",
@@ -1636,7 +1636,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.7,
+   "score": 8.84,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -1809,7 +1809,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.7,
+   "score": 8.84,
    "sources": [
     {
      "id": "202b4661375f",
@@ -1904,56 +1904,75 @@
    ]
   },
   {
-   "headline": "Budget 2027 : indemnités de licenciement, « taxe lapin », solaire, le Conseil constitutionnel décide mercredi",
-   "chapo": "Les budgets de l'État et de la Sécurité sociale sont adoptés, mais plusieurs mesures sont contestées. Le Conseil constitutionnel vérifie si elles respectent la Constitution. Il doit rendre ses décisions mercredi 30 décembre.",
+   "headline": "Budget 2027 : le Conseil constitutionnel valide l'essentiel, mais supprime la « taxe lapin »",
+   "chapo": "La décision est tombée mercredi 30 décembre. Les budgets de l'État et de la Sécurité sociale ont été publiés le lendemain au Journal officiel. La France commence donc l'année avec un budget, une première depuis la dissolution de 2024.",
    "points": [
     {
-     "text": "Le Conseil a reçu onze recours, un record : sept sur le budget de l'État et quatre sur celui de la Sécurité sociale. Ils viennent de la gauche, de la droite, de députés macronistes, du RN et du gouvernement lui-même.",
+     "text": "Le Conseil constitutionnel, qui vérifie que les lois respectent la Constitution, avait reçu onze recours, un record. Il a retiré onze mesures : huit du budget de l'État et trois de celui de la Sécurité sociale. Le reste est validé.",
      "sources": [
-      "f3c6257c1cd3",
-      "5d4b6e6073f2"
+      "47d0d0995389",
+      "a27f4b4d71f0",
+      "88c56a04def6"
      ]
     },
     {
-     "text": "La mesure la plus critiquée touche les indemnités de licenciement et de rupture conventionnelle. Pour 2026, la partie sans impôt sur le revenu serait limitée à 48 060 euros.",
+     "text": "La mesure la plus critiquée est validée. Les indemnités de licenciement et de rupture conventionnelle touchées en 2026 seront soumises à l'impôt sur le revenu au-delà de 48 060 euros.",
      "sources": [
-      "fe7dcd4941c8",
-      "a45475258dab"
+      "9b3efd189816",
+      "15206bab2f56"
      ]
     },
     {
-     "text": "Le problème : elle s'appliquerait à des sommes déjà versées. Un salarié parti en 2025 et payé en 2026 pourrait devoir un impôt qu'il n'avait pas prévu. Même le Premier ministre a demandé au Conseil de vérifier ce point.",
+     "text": "Elle s'applique aussi à des départs déjà négociés. Pour le Conseil, ce n'est pas contraire à la Constitution : l'impôt sur les revenus de 2026 n'est fixé qu'à la fin de l'année. Une avocate en droit social dénonce un « sentiment d'injustice ».",
      "sources": [
-      "a45475258dab",
-      "0901624b2dae"
+      "ed12fe15e1c3",
+      "8bb09318fd29"
      ]
     },
     {
-     "text": "Autre mesure contestée : la fin anticipée de contrats solaires signés entre 2006 et 2010. L'État avait garanti pendant vingt ans un prix d'achat élevé de l'électricité. Il juge maintenant ces contrats trop chers.",
+     "text": "Environ 40 000 contribuables sont concernés, selon l'entourage du Premier ministre. Ceux qui ont des difficultés financières pourront demander à payer en plusieurs fois, sans frais.",
      "sources": [
-      "ed29f1e03b0f",
-      "86b271b30dbf"
+      "0a9429f63927"
      ]
     },
     {
-     "text": "La « taxe lapin » permettrait aux soignants de faire payer un patient qui manque son rendez-vous ou l'annule trop tard. Pour la gauche, elle risque de décourager les plus modestes de se soigner.",
+     "text": "La « taxe lapin » est supprimée. Elle devait faire payer les patients qui manquent un rendez-vous médical. Le Conseil juge l'objectif acceptable, mais la loi ne disait pas clairement à qui l'argent serait versé.",
      "sources": [
-      "0901624b2dae",
-      "8e2cc36c5fa7"
+      "47d0d0995389",
+      "13e79a4c0623"
      ]
     },
     {
-     "text": "La gauche conteste aussi une nouvelle condition pour les étrangers venus d'un pays hors de l'Union européenne : vivre en France de façon régulière depuis au moins un an pour toucher les allocations familiales et les aides au logement. Les réfugiés ne sont pas concernés.",
+     "text": "L'État pourra mettre fin plus tôt à environ 220 000 contrats solaires signés entre 2006 et 2010. Ils garantissaient pendant vingt ans un prix d'achat élevé de l'électricité.",
      "sources": [
-      "34060e66e08c",
-      "66641609b9a4"
+      "55c599695051",
+      "9b3efd189816"
      ]
     },
     {
-     "text": "Les recours visent des mesures précises, pas tout le budget. Une fois les décisions rendues, Emmanuel Macron pourra faire entrer les deux textes en vigueur avant la fin de l'année.",
+     "text": "Les étrangers devront vivre en France depuis un an pour toucher certaines aides, comme les allocations familiales. Le Conseil accepte ce délai, mais rappelle qu'on ne peut pas les en exclure de façon excessive.",
      "sources": [
-      "8e2cc36c5fa7",
-      "86b271b30dbf"
+      "c29b5c89d973"
+     ]
+    },
+    {
+     "text": "Pour les retraités, l'abattement de 10 % sur les pensions sera limité à 1 000 euros par foyer, contre 4 439 euros jusqu'ici. Cette réduction du revenu pris en compte par l'impôt baisse donc pour une partie d'entre eux.",
+     "sources": [
+      "f1e838a555a1",
+      "13e79a4c0623"
+     ]
+    },
+    {
+     "text": "Le gouvernement veut ramener le déficit public à 5 % de la richesse produite en 2027, après 5,4 % en 2026. L'Humanité critique l'austérité imposée, selon elle, aux plus précaires.",
+     "sources": [
+      "88c56a04def6",
+      "5d895f6604ed"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si la règle sur les indemnités sera assouplie. Une sénatrice LR propose de ne l'appliquer qu'aux départs à partir de 2027, mais rien ne garantit que son texte sera examiné.",
+     "sources": [
+      "ed12fe15e1c3"
      ]
     }
    ],
@@ -1985,97 +2004,124 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.67,
+   "score": 7.96,
    "sources": [
     {
-     "id": "0901624b2dae",
-     "name": "CNews",
+     "id": "0a9429f63927",
+     "name": "Le Progrès",
      "kind": "media",
-     "title": "Budget 2027 : la gauche et la droite saisissent le Conseil constitutionnel et s’opposent à plusieurs mesures clés",
-     "url": "https://www.cnews.fr/france/2026-12-21/budget-2027-la-gauche-et-la-droite-saisissent-le-conseil-constitutionnel-et",
-     "published_at": "2026-12-21T21:35:44+00:00",
-     "snippet": ""
+     "title": "Impôts. La surtaxation liée aux indemnités de rupture de contrat pourra être « étalée dans le temps », assure Matignon",
+     "url": "https://www.leprogres.fr/economie/2026/12/31/la-surtaxation-liee-aux-indemnites-de-rupture-de-contrat-pourra-etre-etalee-dans-le-temps-assure-matignon",
+     "published_at": "2026-12-31T15:54:00+00:00",
+     "snippet": "Plusieurs milliers d’euros d’impôts supplémentaires pourraient être réclamés aux contribuables bénéficiaires d'indemnités de rupture conventionnelle de contrat en 2026."
     },
     {
-     "id": "34060e66e08c",
-     "name": "Le Monde",
+     "id": "13e79a4c0623",
+     "name": "L'Indépendant",
      "kind": "media",
-     "title": "La gauche saisit le Conseil constitutionnel sur le budget de la « Sécu » contre les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.lemonde.fr/politique/article/2026/12/22/la-gauche-saisit-le-conseil-constitutionnel-sur-le-budget-de-la-secu-contre-les-restrictions-des-prestations-familiales-aux-etrangers_6824481_823448.html",
-     "published_at": "2026-12-22T09:20:16+00:00",
-     "snippet": "Les députés et sénateurs des partis de gauche ont déposé lundi trois recours, notamment sur l’article restreignant l’accès à des prestations sociales pour les étrangers extracommunautaires, qu’ils considèrent comme ouvrant la voie à la « préférence nationale » portée par le Rassemblement national."
+     "title": "Budget 2027 : indemnités de licenciement et rupture conventionnelle, contrats de rachat d'électricité solaire, \"taxe lapin\"... Ce qu'a décidé le Conseil constitutionnel pour valider le texte",
+     "url": "https://www.lindependant.fr/2026/12/31/budget-2027-indemnites-de-licenciement-et-rupture-conventionnelle-contrats-de-rachat-delectricite-solaire-taxe-lapin-ce-qua-decide-le-conseil-13726115.php",
+     "published_at": "2026-12-31T07:24:00+00:00",
+     "snippet": "Les budgets de l'État et de la Sécurité sociale pour 2027, publiés ce jeudi au *Journal officiel*, marquent une première depuis 2024 en dotant la France d'un budget dès le 1er janvier. Le Conseil constitutionnel a..."
     },
     {
-     "id": "5d4b6e6073f2",
-     "name": "L'Est républicain",
+     "id": "15206bab2f56",
+     "name": "actu.fr",
      "kind": "media",
-     "title": "Finances publiques. Budgets 2027 : le Conseil constitutionnel, saisi onze fois, se prononcera mercredi",
-     "url": "https://www.estrepublicain.fr/politique/2026/12/28/budgets-2027-le-conseil-constitutionnel-saisi-onze-fois-se-prononcera-mercredi",
-     "published_at": "2026-12-28T14:32:00+00:00",
-     "snippet": "Les Sages doivent se prononcer mercredi sur la constitutionnalité des budgets de la Sécurité sociale et de l'État pour 2027, afin qu'ils puissent être promulgués avant la fin de l'année."
+     "title": "Budget 2027 : ruptures conventionnelles, taxe lapin… ce qui a été validé (ou censuré) par le Conseil constitutionnel",
+     "url": "https://actu.fr/politique/budget-2027-ruptures-conventionnelles-taxe-lapin-ce-qui-a-ete-valide-ou-censure-par-le-conseil-constitutionnel_65235689.html",
+     "published_at": "2026-12-30T19:11:25+00:00",
+     "snippet": "Les Sages se sont prononcés sur le Budget 2027 et ont validé la majorité des mesures du texte passé en force par 49.3, sauf quelques mesures."
     },
     {
-     "id": "66641609b9a4",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "« Préférence nationale » : la gauche saisit le Conseil constitutionnel sur les restrictions des prestations familiales aux étrangers",
-     "url": "https://www.humanite.fr/politique/allocations-familiales/preference-nationale-la-gauche-saisit-le-conseil-constitutionnel-sur-les-restrictions-des-prestations-familiales-aux-etrangers",
-     "published_at": "2026-12-22T18:28:02+00:00",
-     "snippet": "Les élus de gauche ont déposé trois recours devant le Conseil constitutionnel, ce lundi 21 décembre. Ils s’opposent notamment au conditionnement des allocations familiales pour les étrangers, qu’ils considèrent comme un gage donné à l’extrême droite."
-    },
-    {
-     "id": "86b271b30dbf",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Fiscalité sur les indemnités de licenciement, énergie solaire, \"taxe lapin\"... Le Conseil constitutionnel se prononcera ce mercredi sur le budget",
-     "url": "https://lcp.fr/actualites/fiscalite-sur-les-indemnites-de-licenciement-energie-solaire-taxe-lapin-le-conseil",
-     "published_at": "2026-12-29T12:54:12+00:00",
-     "snippet": "Par Raphaël Marchal , le Mardi 29 décembre 2026 à 13:09 Le Conseil constitutionnel doit rendre ce mercredi ses décisions sur le budget de l'État et celui de la Sécurité sociale, afin que les textes puissent être promulgués d'ici à la fin de l'année. Certaines mesures sont particulièrement ciblées par les auteurs des saisines. Pas de trêve des confiseurs pour le Conseil constitutionnel. L'institution de la rue de Montpensier rendra ce mercredi ses décisions sur les textes budgétaires, définitivement adoptés à l'issue d'une séquence rythmée par sept 49.3 et le rejet de quatorze motions de censur"
-    },
-    {
-     "id": "8e2cc36c5fa7",
-     "name": "Capital",
-     "kind": "media",
-     "title": "À peine adoptée, la taxe lapin sur les rendez-vous médicaux est déjà contestée devant le Conseil constitutionnel",
-     "url": "https://www.capital.fr/economie-politique/a-peine-adoptee-la-taxe-lapin-sur-les-rendez-vous-medicaux-est-deja-contestee-devant-le-conseil-constitutionnel-1532886",
-     "published_at": "2026-12-25T08:32:15+00:00",
-     "snippet": "Le budget 2027 a été adopté mais il fait encore largement débat. Il fait l’objet de plusieurs recours devant le Conseil constitutionnel. Notamment contre la «taxe lapin» dans le budget de la Sécurité sociale."
-    },
-    {
-     "id": "a45475258dab",
+     "id": "47d0d0995389",
      "name": "Le HuffPost",
      "kind": "media",
-     "title": "Cette disposition du budget est si décriée que même Lecornu demande au Conseil constitutionnel de se pencher dessus",
-     "url": "https://www.huffingtonpost.fr/politique/article/cette-disposition-du-budget-est-si-decriee-que-meme-lecornu-demande-au-conseil-constitutionnel-de-se-pencher-dessus_375708.html",
-     "published_at": "2026-12-19T14:56:10+00:00",
-     "snippet": ""
+     "title": "Onze mesures, dont la « taxe lapin », censurées du budget 2027 par le Conseil constitutionnel",
+     "url": "https://www.huffingtonpost.fr/politique/article/onze-mesures-dont-la-taxe-lapin-censurees-du-budget-2027-par-le-conseil-constitutionnel_380856.html",
+     "published_at": "2026-12-30T19:21:05+00:00",
+     "snippet": "Malgré un nombre record de saisines, les membres du Conseil constitutionnel ont approuvé le budget de la Sécurité sociale et celui de l’État pour 2027."
     },
     {
-     "id": "ed29f1e03b0f",
-     "name": "Midi Libre",
+     "id": "55c599695051",
+     "name": "La Tribune",
      "kind": "media",
-     "title": "Le prix d’achat de l’électricité photovoltaïque divisé par dix : colère des producteurs, le Conseil constitutionnel saisi",
-     "url": "https://www.midilibre.fr/2026/12/25/le-prix-dachat-de-lelectricite-photovoltaique-divise-par-dix-colere-des-producteurs-le-conseil-constitutionnel-saisi-13717109.php",
-     "published_at": "2026-12-25T14:08:29+00:00",
-     "snippet": "La loi de Finances 2027 prévoit de revenir sur le prix d’achat de l’électricité aux particuliers et industriels, de manière rétroactive. Ces contrats avaient été signés entre 2026 et 2010 pour une période de 20 ans."
+     "title": "Budget 2027 : les Sages valident le texte et maintiennent contre toute attente le tour de vis fiscal sur les indemnités de départ",
+     "url": "https://www.latribune.fr/article/economie/finances-publiques/28517457310696/budget-2027-les-sages-valident-le-texte-et-maintiennent-contre-toute-attente-le-tour-de-vis-fiscal-sur-les-indemnites-de-depart",
+     "published_at": "2026-12-31T01:12:00+00:00",
+     "snippet": "Coup de théâtre : alors que Sébastien Lecornu avait lui-même saisi les Sages pour faire tomber le durcissement fiscal rétroactif sur les indemnités de départ, la mesure a finalement été validée. Ce mercredi soir, le Premier ministre s'est félicité d'avoir enfin un budget au 1er janvier."
     },
     {
-     "id": "f3c6257c1cd3",
+     "id": "5d895f6604ed",
+     "name": "L'Humanité",
+     "kind": "media",
+     "title": "Après l’aval du Conseil constitutionnel, le budget 2027 publié au Journal officiel",
+     "url": "https://www.humanite.fr/politique/assemblee-nationale/apres-laval-du-conseil-constitutionnel-le-budget-2027-publie-au-journal-officiel",
+     "published_at": "2026-12-31T09:40:07+00:00",
+     "snippet": "Les budgets de l’Etat et de la Sécurité sociale pour 2027 entreront en vigueur ce vendredi 1er janvier, après leur publication au Journal officiel ce jeudi. La veille, le Conseil constitutionnel avait validé la quasi-totalité des deux textes, critiqués pour l'austérité qu'ils imposent aux plus précaires."
+    },
+    {
+     "id": "88c56a04def6",
      "name": "BFM Business",
      "kind": "media",
-     "title": "Fiscalité sur les indemnités de licenciements, \"taxe lapin\"... Face à un nombre record de 11 saisines, le Conseil constitutionnel rendra son verdict mercredi",
-     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/fiscalite-sur-les-indemnites-de-licenciements-taxe-lapin-face-a-un-nombre-record-de-11-saisines-le-conseil-constitutionnel-rendra-son-verdict-mercredi_AD-202612280367.html",
-     "published_at": "2026-12-28T15:39:15+00:00",
-     "snippet": "Après avoir fait l'objet de onze saisines de la part de parlementaires, le Conseil constitutionnel va se prononcer sur la constitutionnalité des budgets de l'État et de la Sécurité sociale."
+     "title": "Feu vert pour le gouvernement: le Conseil constitutionnel valide l'essentiel des budgets 2027 de l'État et de la Sécurité sociale",
+     "url": "https://www.bfmtv.com/economie/economie-social/finances-publiques/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale_AN-202612300467.html",
+     "published_at": "2026-12-30T18:28:31+00:00",
+     "snippet": "S'ils ont censuré la \"taxe lapin\", les Sages ont confirmé la constitutionnalité des mesures les plus controversées, comme le durcissement de la fiscalité des indemnités de licenciement. Les décisions du Conseil constitutionnel ouvrent la voie à une promulgation des budgets d'ici la fin de l'année."
     },
     {
-     "id": "fe7dcd4941c8",
+     "id": "8bb09318fd29",
+     "name": "Sud Ouest",
+     "kind": "media",
+     "title": "Le budget 2027 promulgué au Journal officiel",
+     "url": "https://www.sudouest.fr/economie/finances/budget-2027-le-texte-promulgue-au-journal-officiel-32069383.php",
+     "published_at": "2026-12-31T06:15:05+00:00",
+     "snippet": "Le Conseil constitutionnel a validé ce mercredi la quasi-totalité des deux textes"
+    },
+    {
+     "id": "9b3efd189816",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Le Conseil constitutionnel valide l’essentiel des budgets de l’Etat et de la Sécurité sociale pour 2027",
+     "url": "https://www.lopinion.fr/economie/le-conseil-constitutionnel-valide-lessentiel-des-budgets-de-letat-et-de-la-securite-sociale-pour-2027",
+     "published_at": "2026-12-30T19:34:01+00:00",
+     "snippet": "Les deux textes composant le budget 2027 ont été globalement validés par les Sages. Onze mesures ont tout de même été retoquées, dont la « taxe lapin », prévue par la loi de financement de la Sécurité sociale"
+    },
+    {
+     "id": "a27f4b4d71f0",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Budget 2027 : le Conseil constitutionnel valide l’essentiel du PLF et du PLFSS, en censurant onze mesures",
+     "url": "https://www.lemonde.fr/politique/article/2026/12/30/le-conseil-constitutionnel-valide-l-essentiel-des-budgets-de-l-etat-et-de-la-securite-sociale-onze-mesures-censurees_6826634_823448.html",
+     "published_at": "2026-12-30T18:20:48+00:00",
+     "snippet": "L’institution de la rue de Montpensier, saisie par le premier ministre et plusieurs parlementaires après l’adoption de ces textes par 49.3, à la fin de décembre, a retoqué plusieurs mesures sans toucher au cœur des deux textes."
+    },
+    {
+     "id": "c29b5c89d973",
+     "name": "La Croix",
+     "kind": "media",
+     "title": "Allocations familiales : pourquoi le Conseil constitutionnel a validé le délai d’un an imposé aux étrangers",
+     "url": "https://www.la-croix.com/politique/allocations-familiales-pourquoi-le-conseil-constitutionnel-a-valide-le-delai-d-un-an-impose-aux-etrangers-20261231",
+     "published_at": "2026-12-31T15:21:03+00:00",
+     "snippet": "Le Conseil constitutionnel a approuvé, le 30 décembre 2026, un délai de résidence d’un an pour que les étrangers puissent bénéficier de certaines aides, tout en rappelant l’interdiction de leur exclusion excessive. Une précision qui complique certains projets présidentiels de droite et d’extrême droite."
+    },
+    {
+     "id": "ed12fe15e1c3",
      "name": "Le Figaro",
      "kind": "media",
-     "title": "Budgets 2027 : le RN saisit le Conseil constitutionnel et espère obtenir la censure de certaines mesures",
-     "url": "https://www.lefigaro.fr/politique/budgets-2027-le-rn-saisit-le-conseil-constitutionnel-et-espere-obtenir-la-censure-de-certaines-mesures-20261223",
-     "published_at": "2026-12-23T13:01:49+00:00",
-     "snippet": "Les deux textes ont été définitivement adoptés vendredi au terme d’un laborieux parcours parlementaire et d’une succession de recours au 49.3, arme constitutionnelle permettant au gouvernement de faire adopter un texte sans vote, sauf motion de censure."
+     "title": "Ces salariés avaient négocié leur départ, ils devront payer plus d’impôts : le choc de la réforme des indemnités de rupture",
+     "url": "https://www.lefigaro.fr/vie-professionnelle/ces-salaries-avaient-negocie-leur-depart-ils-devront-payer-plus-d-impots-le-choc-de-la-reforme-des-indemnites-de-rupture-20261231",
+     "published_at": "2026-12-31T10:55:38+00:00",
+     "snippet": "À l’aube d’une nouvelle année, le Conseil constitutionnel a validé un nouveau plafond d’exonération fiscale de ces indemnités, suscitant l’indignation des avocats du secteur."
+    },
+    {
+     "id": "f1e838a555a1",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Le budget 2027 promulgué au Journal officiel avant le 1er janvier, une première depuis 2024",
+     "url": "https://www.tf1info.fr/politique/le-budget-2027-promulgue-au-journal-officiel-avant-le-1er-janvier-une-premiere-depuis-2004-2485703.html",
+     "published_at": "2026-12-31T07:48:33+00:00",
+     "snippet": "C'est désormais officiel, la France a un budget pour 2027. Les budgets de l'État et de la Sécurité sociale ont été promulgués au Journal officiel, au lendemain de leur validation en quasi-totalité par le Conseil constitutionnel. C'est la première fois depuis 2024 que l'adoption du budget ne passe pas par une loi spéciale."
     }
    ]
   },
@@ -2166,7 +2212,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.06,
+   "score": 6.64,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -2343,7 +2389,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.06,
+   "score": 6.64,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -2516,7 +2562,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.09,
+   "score": 5.84,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -2683,7 +2729,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.12,
+   "score": 5.04,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -2855,7 +2901,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.4,
+   "score": 5.5,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -3037,7 +3083,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.91,
+   "score": 5.08,
    "sources": [
     {
      "id": "073a7da29117",
@@ -3207,7 +3253,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.17,
+   "score": 4.44,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -3360,7 +3406,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.95,
+   "score": 2.54,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -3485,7 +3531,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.95,
+   "score": 2.54,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
@@ -3612,7 +3658,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.15,
+   "score": 3.67,
    "sources": [
     {
      "id": "2580c2d2d297",
@@ -3769,7 +3815,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.76,
+   "score": 3.32,
    "sources": [
     {
      "id": "3438404275a9",
@@ -3918,7 +3964,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.55,
+   "score": 3.14,
    "sources": [
     {
      "id": "0c997f987037",
@@ -4054,7 +4100,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.17,
+   "score": 2.8,
    "sources": [
     {
      "id": "1d20183a4d81",
@@ -4195,7 +4241,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 1.78,
+   "score": 1.57,
    "sources": [
     {
      "id": "12ed382ae8ae",
