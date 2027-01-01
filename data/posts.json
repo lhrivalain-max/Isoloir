@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:33:04+00:00",
+ "generated_at": "2027-01-01T17:33:15+00:00",
  "posts": [
   {
    "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
@@ -98,7 +98,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 26.98,
+   "score": 26.97,
    "sources": [
     {
      "id": "4406c13cc805",
@@ -509,6 +509,161 @@
      "url": "https://www.cnews.fr/france/2026-12-30/conseil-constitutionnel-les-sages-valident-lessentiel-des-budgets-de-letat-et-de",
      "published_at": "2026-12-30T18:34:18+00:00",
      "snippet": "L’essentiel des budgets de l’Etat et de la Sécurité sociale pour 2027 a été validé par le Conseil constitutionnel, saisi à onze reprises sur les deux textes, a indiqué ce mercredi la plus haute juridiction de France. Mission accomplie pour Sébastien Lecornu. Le Conseil constitutionnel a validé ce mercredi la quasi-totalité du budget de l’État pour 2027, ainsi que la majorité du budget de la Sécurité sociale, ne repoussant que quelques dispositions dans les deux textes, dans une décision constituant la dernière étape avant leurs promulgations. Les Sages, qui avaient été saisis sept fois concern"
+    }
+   ]
+  },
+  {
+   "headline": "Présidentielle dans 100 jours : les dates à retenir pour pouvoir voter",
+   "chapo": "Le premier tour aura lieu dimanche 11 avril et le second dimanche 25 avril. Il reste jusqu'au 5 mars pour s'inscrire sur les listes électorales. Cette année, les procurations ont aussi une date limite.",
+   "points": [
+    {
+     "text": "Vendredi 1er janvier, il restait 100 jours avant le premier tour. L'élection a été avancée d'une semaine le 23 décembre : elle était prévue les 18 avril et 2 mai.",
+     "sources": [
+      "bea8daffbba7",
+      "59d42e54a346"
+     ]
+    },
+    {
+     "text": "Pour s'inscrire, la date limite est le 5 mars. Cela se fait en ligne, sur place ou par courrier. Elle est repoussée au 1er avril dans certains cas : avoir 18 ans entre le 6 mars et le 24 avril, avoir déménagé récemment ou venir d'obtenir la nationalité française.",
+     "sources": [
+      "58fc6517a605"
+     ]
+    },
+    {
+     "text": "C'est nouveau : une procuration, qui permet à quelqu'un de voter à votre place, devra être demandée au plus tard le vendredi avant chaque tour. Ce sera le 9 avril, puis le 23 avril.",
+     "sources": [
+      "58fc6517a605"
+     ]
+    },
+    {
+     "text": "Les candidats ont eux aussi jusqu'au 5 mars, à 18 heures, pour déposer leurs 500 signatures d'élus au Conseil constitutionnel.",
+     "sources": [
+      "213ea60414bb"
+     ]
+    },
+    {
+     "text": "La liste officielle des candidats viendra ensuite. La date varie selon les médias : au plus tard le 9 mars pour TF1 Info, le 19 mars pour Le Parisien.",
+     "sources": [
+      "213ea60414bb",
+      "58fc6517a605"
+     ]
+    },
+    {
+     "text": "La campagne officielle commencera le 29 mars. Les candidats devront alors avoir le même temps de parole à la radio et à la télévision.",
+     "sources": [
+      "58fc6517a605"
+     ]
+    },
+    {
+     "text": "Pourquoi ces nouvelles dates ? Plusieurs candidats craignaient que des violences pendant les manifestations du 1er Mai perturbent le second tour, prévu le lendemain.",
+     "sources": [
+      "59d42e54a346"
+     ]
+    },
+    {
+     "text": "En janvier, les grands meetings s'enchaînent : Jean-Luc Mélenchon le 9 à Montpellier, Marine Le Pen le 16 à Vannes, Édouard Philippe le 24 à Arras et Raphaël Glucksmann le 31 à Toulouse.",
+     "sources": [
+      "bea8daffbba7"
+     ]
+    },
+    {
+     "text": "Selon un sondage Odoxa de décembre, 81 % des Français s'intéressent à la campagne. C'est neuf points de plus qu'il y a cinq ans. Marine Le Pen est en tête des sondages, mais Libération juge la course très indécise.",
+     "sources": [
+      "bea8daffbba7",
+      "421c4f8e1ac5"
+     ]
+    },
+    {
+     "text": "Le vote a toujours lieu un dimanche : c'est la règle depuis plus de 60 ans. Le mandat d'Emmanuel Macron se termine le 14 mai.",
+     "sources": [
+      "5af3d9ae510c",
+      "59d42e54a346"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 6
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Isoloirs_J1.jpg/1280px-Isoloirs_J1.jpg",
+    "source": "Jamain (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Isoloirs_J1.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Isoloirs_J1.jpg/1280px-Isoloirs_J1.jpg",
+     "nom": "",
+     "auteur": "Jamain",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Isoloirs_J1.jpg",
+     "date": "2022-04-10",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 455,
+   "section": "presidentielle",
+   "reviewed_at": "2027-01-01T17:33:14+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.0,
+   "sources": [
+    {
+     "id": "213ea60414bb",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Présidentielle 2027 : quand connaîtra-t-on la liste officielle des candidats ?",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-quand-connaitra-t-on-la-liste-officielle-des-candidats-2485929.html",
+     "published_at": "2027-01-01T09:44:46+00:00",
+     "snippet": "C’est l’événement politique de l’année 2027 en France. L’élection présidentielle se tiendra au printemps prochain. Avant le premier tour, le Conseil constitutionnel dévoilera la liste officielle des candidats."
+    },
+    {
+     "id": "421c4f8e1ac5",
+     "name": "Libération",
+     "kind": "media",
+     "title": "2027 : entre turbulences et surprises, une campagne présidentielle plus que jamais indécise",
+     "url": "https://www.liberation.fr/politique/elections/2027-entre-turbulences-et-surprises-une-campagne-presidentielle-plus-que-jamais-indecise-20270101_MANZ4Z3HGFGBJLXC23ETQSR5MU/",
+     "published_at": "2027-01-01T12:01:27+00:00",
+     "snippet": "L’irruption de David Lisnard dans le paysage démontre une fois de plus que les scénarios trop écrits à l’avance se produisent rarement. Alors que la vraie campagne va démarrer, revue des troupes et des enjeux majeurs de la bataille pour l’Elysée, cruciale pour l’avenir du pays."
+    },
+    {
+     "id": "58fc6517a605",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Parrainages, inscriptions sur les listes, procurations… Les dates clés de la présidentielle 2027",
+     "url": "https://www.leparisien.fr/elections/presidentielle/parrainages-inscriptions-sur-les-listes-procurations-les-dates-cles-de-la-presidentielle-2027-01-01-2027-NIWMIFANWJE2XFRTVW6HVVXTAI.php",
+     "published_at": "2027-01-01T13:01:42+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "59d42e54a346",
+     "name": "Linternaute",
+     "kind": "media",
+     "title": "Dates de la présidentielle 2027 : le calendrier chamboulé, les nouvelles dates et les nouveaux enjeux à retenir",
+     "url": "https://www.linternaute.com/actualite/politique/10561308-dates-de-la-presidentielle-2027-le-calendrier-chamboule-les-nouvelles-dates-et-les-nouveaux-enjeux-a-retenir/",
+     "published_at": "2026-12-31T10:59:29+00:00",
+     "snippet": "Les dates de l'élection présidentielle 2027 ont été annoncées par l'Elysée. Et le calendrier initial a été complètement revu avec une date de scrutin avancée d'une semaine pour chaque tour."
+    },
+    {
+     "id": "5af3d9ae510c",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Présidentielle 2027 : pourquoi vote-t-on toujours un dimanche de printemps en France ?",
+     "url": "https://www.europe1.fr/societe/presidentielle-2027-pourquoi-vote-t-on-toujours-un-dimanche-de-printemps-en-france-1260479?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2027-01-01T09:30:00+00:00",
+     "snippet": "En France, toutes les élections ont lieu un dimanche. Et l’élection présidentielle tombe toujours au printemps, en avril ou en mai. Mais pourquoi ces temporalités se sont inscrites dans l’histoire du vote ? C'est une tradition. En France, les scrutins ont toujours lieu le dimanche depuis plus de 60 ans. Le Code électoral oblige en effet les élections à se tenir le dernier jour de la semaine. Et l'élection présidentielle qui doit se tenir cette année ne dérogera bien évidemment pas à la règle. Pourquoi le dimanche ? Il y a deux raisons à ce choix. D’abord, pour aider les gens à aller voter : en"
+    },
+    {
+     "id": "bea8daffbba7",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Présidentielle 2027. Possible duel Le Pen-Mélenchon, recomposition politique... Où en est-on à 100 jours du premier tour ?",
+     "url": "https://www.leprogres.fr/elections/2027/01/01/possible-duel-le-pen-melenchon-recomposition-politique-ou-en-est-on-a-100-jours-du-premier-tour",
+     "published_at": "2027-01-01T07:15:00+00:00",
+     "snippet": "Un nombre de candidats record, la possibilité pour l’extrême droite d’accéder au pouvoir, une recomposition politique, un contexte géopolitique tendu : l'élection présidentielle de 2027, dont le premier tour aura lieu dans 100 jours, est déjà historique."
     }
    ]
   },
@@ -1204,7 +1359,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.42,
+   "score": 9.41,
    "sources": [
     {
      "id": "00646e1e6b70",
