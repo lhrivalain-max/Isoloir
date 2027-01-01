@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T17:32:10+00:00",
+ "generated_at": "2027-01-01T17:33:04+00:00",
  "posts": [
   {
    "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
@@ -98,7 +98,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 26.99,
+   "score": 26.98,
    "sources": [
     {
      "id": "4406c13cc805",
@@ -202,189 +202,146 @@
    ]
   },
   {
-   "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
-   "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
+   "headline": "Marine Le Pen n'a toujours pas de prêt bancaire pour financer sa campagne",
+   "chapo": "À moins de quatre mois du vote, le Rassemblement national cherche 10,7 millions d'euros. Son trésorier a écrit le 21 décembre à plusieurs dizaines de banques, a révélé Le Monde jeudi 31 décembre.",
    "points": [
     {
-     "text": "Marc Fesneau s'est exprimé mardi 29 décembre sur TF1. Il dirige le groupe des députés MoDem. Il espère une solution « avant fin janvier », à un peu plus de trois mois du premier tour, prévu le 11 avril.",
+     "text": "Le trésorier du RN, Kévin Pfeffer, demande un prêt à des banques françaises. Il leur rappelle qu'elles ont « un rôle essentiel à jouer dans la préservation du pluralisme politique ».",
      "sources": [
-      "ccca1e6bfd0c",
-      "d0c965eed7ce"
+      "4a5697e16184",
+      "9bf84a5a7719"
      ]
     },
     {
-     "text": "Interrogé sur François Hollande et Xavier Bertrand, il répond que les deux « font partie du champ » étudié. Il précise que d'autres noms sont possibles. Aucun des deux n'est candidat pour l'instant.",
+     "text": "La somme demandée est de 10,7 millions d'euros. C'est le maximum que l'État peut rembourser à un candidat présent au second tour.",
      "sources": [
-      "ccca1e6bfd0c",
-      "d0c965eed7ce"
+      "dfa8e63f9c7c",
+      "ab437610bd0a"
      ]
     },
     {
-     "text": "Xavier Bertrand, président de la région Hauts-de-France, pourrait se déclarer en janvier, selon Le Figaro. Le journal affirme qu'il a déjà trouvé un local de campagne à Paris. « Les jeux ne sont pas faits », dit-il.",
+     "text": "Pour être remboursé, il faut dépasser 5 % des voix et faire valider ses comptes de campagne. Le RN répond que Marine Le Pen est mesurée entre 30 et 35 % dans les sondages. Il propose aussi de se porter garant.",
      "sources": [
-      "4f576f77d610",
-      "815cd0166a14"
+      "ab437610bd0a",
+      "9bf84a5a7719"
      ]
     },
     {
-     "text": "François Hollande n'a pas dit s'il serait candidat. Il assure seulement qu'il entrera pleinement dans la campagne en 2027.",
+     "text": "Le 10 novembre, le parti annonçait l'accord de principe de deux banques européennes. Rien n'a été signé.",
      "sources": [
-      "beac86aa93bc"
+      "9bf84a5a7719"
      ]
     },
     {
-     "text": "Le MoDem écarte David Lisnard, troisième dans les sondages. Marc Fesneau le juge flou sur les retraites et proche de Marine Le Pen sur bien des sujets.",
+     "text": "Les banques craignent la réaction de leurs clients. La condamnation de la candidate les freine aussi. L'État, lui, a refusé de garantir le prêt.",
      "sources": [
-      "59076e0cd969",
-      "d0c965eed7ce"
+      "dfa8e63f9c7c",
+      "4a5697e16184"
      ]
     },
     {
-     "text": "François Bayrou refuse le projet du maire de Cannes, qu'il juge « ultralibéral ». Il ne veut pas confier la Sécurité sociale au privé. David Lisnard lui a répondu : « Il faut partir maintenant ».",
+     "text": "Marine Le Pen a été condamnée en appel le 7 juillet pour détournement de fonds publics. Elle conteste cette décision devant la Cour de cassation et reste présumée innocente. La réponse est attendue autour du 4 avril.",
      "sources": [
-      "81b9853c3b4d",
-      "eb05fb6b58e5"
+      "49b155e1eaf0"
      ]
     },
     {
-     "text": "Le centre est divisé. Hervé Morin, du Nouveau Centre, soutient David Lisnard. Hervé Marseille, de l'UDI, attend janvier pour y voir plus clair.",
+     "text": "Le RN ne peut pas se tourner vers des particuliers : la présidentielle est la seule élection où ces prêts sont interdits.",
      "sources": [
-      "72836e805db8"
+      "95dea150e718"
      ]
     },
     {
-     "text": "François Bayrou, lui, ne sera pas candidat. Selon Le Canard enchaîné, il pense qu'un autre nom apparaîtra au plus tard début février.",
+     "text": "En attendant, il avance l'argent lui-même. Marine Le Pen pourrait devoir adapter sa campagne et décaler certains événements. Ce qu'on ne sait pas encore : si une banque va accepter.",
      "sources": [
-      "44f054f5ee99",
-      "81b9853c3b4d"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : qui le MoDem soutiendra. Marc Fesneau cherche un candidat capable d'atteindre environ 20 %, et regrette qu'il y en ait trop autour de 10 % ou moins.",
-     "sources": [
-      "d0c965eed7ce"
+      "4a5697e16184",
+      "dfa8e63f9c7c"
      ]
     }
    ],
    "coverage": {
-    "articles": 10,
-    "outlets": 8
+    "articles": 7,
+    "outlets": 6
    },
    "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
-    "source": "European Commission Audiovisual Center (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
-    "focus_y": 0.3,
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg/1280px-Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg",
+    "source": "Vox España (CC0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg",
+    "focus_y": 0.25,
     "focus_x": 0.5
    },
    "libre": [
     {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg/1280px-Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg",
      "nom": "",
-     "auteur": "European Commission Audiovisual Center",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
-     "date": "2024-01-31",
-     "focus_y": 0.3
+     "auteur": "Vox España",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Cumbre_de_Madrid_8_de_Febrero_-_54314871995.jpg",
+     "date": "2025-02-08",
+     "focus_y": 0.25
     }
    ],
-   "id": 452,
+   "id": 456,
    "section": "presidentielle",
-   "reviewed_at": "2026-12-31T17:06:38+00:00",
+   "reviewed_at": "2027-01-01T17:33:03+00:00",
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.89,
+   "score": 19.0,
    "sources": [
     {
-     "id": "44f054f5ee99",
-     "name": "Le Canard enchaîné",
+     "id": "49b155e1eaf0",
+     "name": "RFI",
      "kind": "media",
-     "title": "Présidentielle 2027 Hollande, Cazeneuve et Bertrand au centre des attentions de Bayrou",
-     "url": "https://www.lecanardenchaine.fr/politique/55666-francois-hollande-bernard-cazeneuve-et-xavier-bertrand-au-centre-des-attentions-de-bayrou",
-     "published_at": "2026-12-15T20:00:00+00:00",
+     "title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+     "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
+     "published_at": "2026-12-29T18:21:35+00:00",
+     "snippet": "Avant un retour annoncé autour du 11 janvier, Marine Le Pen observe une diète médiatique en cette fin d'année. En 2026, la candidate du Rassemblement national a vu sa campagne marquée par les rebondissements judiciaires, et cela devrait continuer en 2027."
+    },
+    {
+     "id": "4a5697e16184",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Marine Le Pen n’a toujours pas décroché d’emprunt bancaire pour financer sa campagne",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/31/presidentielle-2027-marine-le-pen-n-a-toujours-pas-decroche-d-emprunt-bancaire-pour-financer-sa-campagne_6826981_3234.html",
+     "published_at": "2026-12-31T13:00:02+00:00",
+     "snippet": "Le trésorier du Rassemblement national, Kévin Pfeffer, vient d’envoyer un courrier à des dizaines de banques françaises pour solliciter un prêt. La situation pourrait contraindre la candidate à ajuster sa campagne et à décaler certains événements."
+    },
+    {
+     "id": "95dea150e718",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Elles ont toutes refusé »… Marine Le Pen cherche toujours une banque pour sa campagne",
+     "url": "https://www.20minutes.fr/politique/4252408-20261008-presidentielle-2027-elles-toutes-refuse-marine-pen-cherche-toujours-banque-campagne?at_medium=display&at_campaign=149",
+     "published_at": "2026-10-08T08:33:57+00:00",
      "snippet": ""
     },
     {
-     "id": "4f576f77d610",
-     "name": "Le Figaro",
+     "id": "9bf84a5a7719",
+     "name": "20 Minutes",
      "kind": "media",
-     "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
-     "published_at": "2026-12-30T17:30:59+00:00",
-     "snippet": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon."
+     "title": "Présidentielle 2027 : Toujours pas de financement pour la campagne de Marine Le Pen",
+     "url": "https://www.20minutes.fr/politique/4272942-20261231-presidentielle-2027-toujours-financement-campagne-marine-pen?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-31T15:31:43+00:00",
+     "snippet": "Le Rassemblement national a lancé un appel aux banques françaises pour financer la campagne de Marine Le Pen, à moins de quatre mois de l’élection présidentielle, selon « Le Monde »"
     },
     {
-     "id": "59076e0cd969",
-     "name": "Capital",
+     "id": "ab437610bd0a",
+     "name": "Reuters (via Boursorama)",
      "kind": "media",
-     "title": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
-     "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
-     "published_at": "2026-12-29T09:19:00+00:00",
-     "snippet": "A quelques mois de la présidentielle, David Lisnard essuie les critiques du MoDem. Après le député Richard Ramos, Marc Fesneau a vivement contesté ses propositions sur les retraites et pointé des convergences idéologiques avec Marine Le Pen."
-    },
-    {
-     "id": "72836e805db8",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
-     "published_at": "2026-12-27T18:28:50+00:00",
-     "snippet": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène."
-    },
-    {
-     "id": "815cd0166a14",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : La ministre déléguée à l’Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
-     "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
-     "published_at": "2026-12-31T08:08:46+00:00",
-     "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
-    },
-    {
-     "id": "81b9853c3b4d",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
-     "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
-     "published_at": "2026-12-14T21:20:50+00:00",
+     "title": "Les banques veulent des garanties pour les prêts aux candidats à la présidentielle de 2027, confirme Gavalda",
+     "url": "https://www.boursorama.com/bourse/actualites/les-banques-veulent-des-garanties-pour-les-prets-aux-candidats-a-la-presidentielle-de-2027-confirme-gavalda-d27dc07a4b448b99ff164ca6f705f465",
+     "published_at": "2026-07-31T11:07:00+00:00",
      "snippet": ""
     },
     {
-     "id": "beac86aa93bc",
-     "name": "Libération",
+     "id": "dfa8e63f9c7c",
+     "name": "Le JDD",
      "kind": "media",
-     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
-     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
-     "published_at": "2026-12-28T16:00:39+00:00",
-     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
-    },
-    {
-     "id": "ccca1e6bfd0c",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
-     "published_at": "2026-12-29T09:51:28+00:00",
-     "snippet": "Le vice-président du Modem juge, ce mardi 29 décembre, que les deux candidats pas encore déclarés dans la course à l'Élysée \"font partie du champ\" de personnalités qui pourraient recevoir l'aval du parti de François Bayrou."
-    },
-    {
-     "id": "d0c965eed7ce",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
-     "published_at": "2026-12-29T20:53:46+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "eb05fb6b58e5",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
-     "published_at": "2026-12-22T13:00:00+00:00",
-     "snippet": ""
+     "title": "Présidentielle 2027 : Marine Le Pen toujours sans banque pour financer sa campagne",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-marine-le-pen-toujours-sans-banque-pour-financer-sa-campagne-192612",
+     "published_at": "2027-01-01T11:35:33+00:00",
+     "snippet": "Le Rassemblement national a sollicité plusieurs dizaines d’établissements pour obtenir un prêt de 10,7 millions d’euros. Mais entre les réticences des clients, la condamnation de la candidate et le refus d’une garantie de l’État, les discussions restent dans l’impasse."
     }
    ]
   },
@@ -479,7 +436,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 24.0,
+   "score": 23.98,
    "sources": [
     {
      "id": "28ce11129d11",
@@ -784,6 +741,193 @@
      "url": "https://www.liberation.fr/politique/demission-surprise-de-la-ministre-sabrina-roubache-proche-du-chef-de-letat-20261231_5JKESKPPKNFBZC5XDGRBXMCZRM/",
      "published_at": "2026-12-31T09:51:43+00:00",
      "snippet": "La démission de cette Marseillaise fidèle d’Emmanuel Macron, qui n’était «pas très à l’aise» avec la gestion de la crise des lycéens, est «effective» à partir de ce jeudi 31 décembre."
+    }
+   ]
+  },
+  {
+   "headline": "Présidentielle : le MoDem veut choisir son candidat en janvier, Xavier Bertrand et François Hollande sont cités",
+   "chapo": "Le parti de François Bayrou n'a toujours pas de candidat. Son numéro 2, Marc Fesneau, promet une solution avant la fin janvier. Il refuse en revanche de soutenir David Lisnard.",
+   "points": [
+    {
+     "text": "Marc Fesneau s'est exprimé mardi 29 décembre sur TF1. Il dirige le groupe des députés MoDem. Il espère une solution « avant fin janvier », à un peu plus de trois mois du premier tour, prévu le 11 avril.",
+     "sources": [
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Interrogé sur François Hollande et Xavier Bertrand, il répond que les deux « font partie du champ » étudié. Il précise que d'autres noms sont possibles. Aucun des deux n'est candidat pour l'instant.",
+     "sources": [
+      "ccca1e6bfd0c",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "Xavier Bertrand, président de la région Hauts-de-France, pourrait se déclarer en janvier, selon Le Figaro. Le journal affirme qu'il a déjà trouvé un local de campagne à Paris. « Les jeux ne sont pas faits », dit-il.",
+     "sources": [
+      "4f576f77d610",
+      "815cd0166a14"
+     ]
+    },
+    {
+     "text": "François Hollande n'a pas dit s'il serait candidat. Il assure seulement qu'il entrera pleinement dans la campagne en 2027.",
+     "sources": [
+      "beac86aa93bc"
+     ]
+    },
+    {
+     "text": "Le MoDem écarte David Lisnard, troisième dans les sondages. Marc Fesneau le juge flou sur les retraites et proche de Marine Le Pen sur bien des sujets.",
+     "sources": [
+      "59076e0cd969",
+      "d0c965eed7ce"
+     ]
+    },
+    {
+     "text": "François Bayrou refuse le projet du maire de Cannes, qu'il juge « ultralibéral ». Il ne veut pas confier la Sécurité sociale au privé. David Lisnard lui a répondu : « Il faut partir maintenant ».",
+     "sources": [
+      "81b9853c3b4d",
+      "eb05fb6b58e5"
+     ]
+    },
+    {
+     "text": "Le centre est divisé. Hervé Morin, du Nouveau Centre, soutient David Lisnard. Hervé Marseille, de l'UDI, attend janvier pour y voir plus clair.",
+     "sources": [
+      "72836e805db8"
+     ]
+    },
+    {
+     "text": "François Bayrou, lui, ne sera pas candidat. Selon Le Canard enchaîné, il pense qu'un autre nom apparaîtra au plus tard début février.",
+     "sources": [
+      "44f054f5ee99",
+      "81b9853c3b4d"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : qui le MoDem soutiendra. Marc Fesneau cherche un candidat capable d'atteindre environ 20 %, et regrette qu'il y en ait trop autour de 10 % ou moins.",
+     "sources": [
+      "d0c965eed7ce"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+    "source": "European Commission Audiovisual Center (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+    "focus_y": 0.3,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Marc_Fesneau_2024.jpg/1280px-Marc_Fesneau_2024.jpg",
+     "nom": "",
+     "auteur": "European Commission Audiovisual Center",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Marc_Fesneau_2024.jpg",
+     "date": "2024-01-31",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 452,
+   "section": "presidentielle",
+   "reviewed_at": "2026-12-31T17:06:38+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 12.88,
+   "sources": [
+    {
+     "id": "44f054f5ee99",
+     "name": "Le Canard enchaîné",
+     "kind": "media",
+     "title": "Présidentielle 2027 Hollande, Cazeneuve et Bertrand au centre des attentions de Bayrou",
+     "url": "https://www.lecanardenchaine.fr/politique/55666-francois-hollande-bernard-cazeneuve-et-xavier-bertrand-au-centre-des-attentions-de-bayrou",
+     "published_at": "2026-12-15T20:00:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "4f576f77d610",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Je vais me battre, les jeux ne sont pas faits » : Xavier Bertrand, un futur candidat aux portes de la campagne",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/je-vais-me-battre-les-jeux-ne-sont-pas-faits-xavier-bertrand-un-futur-candidat-aux-portes-de-la-campagne-20261230",
+     "published_at": "2026-12-30T17:30:59+00:00",
+     "snippet": "RÉCIT - Entre la déroute des figures du bloc central et la percée de David Lisnard, le président de « Nous France » vise l’électorat orphelin qui refuse le duel Le Pen-Mélenchon."
+    },
+    {
+     "id": "59076e0cd969",
+     "name": "Capital",
+     "kind": "media",
+     "title": "«Plutôt proche de Marine Le Pen» : Marc Fesneau (MoDem) écarte David Lisnard et raille sa réforme des retraites",
+     "url": "https://www.capital.fr/economie-politique/plutot-proche-de-marine-le-pen-marc-fesneau-modem-ecarte-david-lisnard-et-raille-sa-reforme-des-retraites-1532939",
+     "published_at": "2026-12-29T09:19:00+00:00",
+     "snippet": "A quelques mois de la présidentielle, David Lisnard essuie les critiques du MoDem. Après le député Richard Ramos, Marc Fesneau a vivement contesté ses propositions sur les retraites et pointé des convergences idéologiques avec Marine Le Pen."
+    },
+    {
+     "id": "72836e805db8",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "François Bayrou, Hervé Morin, Bruno Le Maire… David Lisnard provoque la zizanie au centre",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/francois-bayrou-herve-morin-bruno-le-maire-david-lisnard-provoque-la-zizanie-au-centre-20261227",
+     "published_at": "2026-12-27T18:28:50+00:00",
+     "snippet": "RÉCIT - Toutes les grandes formations centristes ne partagent pas la même analyse sur la dynamique Lisnard. Entre les partisans engagés, les hostiles et ceux qui réfléchissent, la divergence de vues révèle surtout une difficulté d’appréhension du phénomène."
+    },
+    {
+     "id": "815cd0166a14",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle 2027 : La ministre déléguée à l’Enseignement professionnel a démissionné, elle annonce soutenir \"personne\"",
+     "url": "https://www.ladepeche.fr/2026/12/31/direct-presidentielle-2027-la-ministre-deleguee-a-lenseignement-professionnel-a-demissionne-emmanuel-macron-a-accepte-ce-depart-13726105.php",
+     "published_at": "2026-12-31T08:08:46+00:00",
+     "snippet": "Retrouvez dans ce direct les dernières informations de la campagne de la présidentielle 2027 de ce jeudi 31 décembre 2026 sur Ladepeche.fr."
+    },
+    {
+     "id": "81b9853c3b4d",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Présidentielle 2027: François Bayrou espère de \"nouveaux candidats\" au centre en janvier",
+     "url": "https://lcp.fr/actualites/presidentielle-2027-francois-bayrou-espere-de-nouveaux-candidats-au-centre-en-janvier",
+     "published_at": "2026-12-14T21:20:50+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "beac86aa93bc",
+     "name": "Libération",
+     "kind": "media",
+     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
+     "published_at": "2026-12-28T16:00:39+00:00",
+     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
+    },
+    {
+     "id": "ccca1e6bfd0c",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Qui le Modem va-t-il soutenir à la présidentielle? Marc Fesneau espère une \"solution\" \"dans le mois de janvier\" et n'écarte pas les options Xavier Bertrand et François Hollande",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/qui-le-modem-va-t-il-soutenir-a-la-presidentielle-marc-fesneau-espere-une-solution-dans-le-mois-de-janvier-et-n-ecarte-pas-les-options-xavier-bertrand-et-francois-hollande_AV-202612290207.html",
+     "published_at": "2026-12-29T09:51:28+00:00",
+     "snippet": "Le vice-président du Modem juge, ce mardi 29 décembre, que les deux candidats pas encore déclarés dans la course à l'Élysée \"font partie du champ\" de personnalités qui pourraient recevoir l'aval du parti de François Bayrou."
+    },
+    {
+     "id": "d0c965eed7ce",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « David Lisnard n’est pas la solution » à un duel entre Le Pen et Mélenchon, estime le Modem",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-nest-pas-la-solution-a-un-duel-entre-le-pen-et-melenchon-estime-le-modem-29-12-2026-H37WOXYZ5FCDJLE3KPX5YSX4TI.php",
+     "published_at": "2026-12-29T20:53:46+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "eb05fb6b58e5",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Ni extrêmes ni ultra » : anti-Lisnard assumé, François Bayrou à la recherche de « candidats nouveaux »",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/ni-extremes-ni-ultra-anti-lisnard-assume-francois-bayrou-a-la-recherche-de-candidats-nouveaux-20261222",
+     "published_at": "2026-12-22T13:00:00+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -1222,7 +1366,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.95,
+   "score": 5.94,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -1354,7 +1498,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.74,
+   "score": 11.73,
    "sources": [
     {
      "id": "03ad657e7732",
