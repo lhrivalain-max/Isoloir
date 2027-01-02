@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T18:11:08+00:00",
+ "generated_at": "2027-01-02T18:11:29+00:00",
  "posts": [
   {
    "headline": "Le remaniement du gouvernement est repoussé à fin février",
@@ -94,7 +94,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 28.0,
+   "score": 27.99,
    "sources": [
     {
      "id": "008b8c9f388d",
@@ -185,6 +185,184 @@
      "url": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101",
      "published_at": "2027-01-01T11:08:09+00:00",
      "snippet": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal."
+    }
+   ]
+  },
+  {
+   "headline": "Le trésorier de campagne de Bruno Retailleau soutient désormais David Lisnard",
+   "chapo": "Daniel Fasquelle, maire LR du Touquet, l'a annoncé samedi 2 janvier dans Le Figaro. Il demande à Bruno Retailleau de se ranger lui aussi derrière le maire de Cannes. Il a été remplacé dans la journée.",
+   "points": [
+    {
+     "text": "Daniel Fasquelle gérait l'argent de la campagne de Bruno Retailleau, candidat des Républicains (LR). Il rejoint David Lisnard, candidat de Nouvelle Énergie. « Je prends mes responsabilités », dit-il.",
+     "sources": [
+      "896893d35c78",
+      "a3aaaee345bb",
+      "afbccf387c12"
+     ]
+    },
+    {
+     "text": "Sa raison : David Lisnard « a nettement creusé l'écart dans les sondages ». Pour lui, c'est comme si la primaire de la droite avait déjà eu lieu.",
+     "sources": [
+      "6bfca0bc15e0",
+      "896893d35c78"
+     ]
+    },
+    {
+     "text": "L'écart est net. David Lisnard est mesuré entre 16,5 et 19,3 % au premier tour, Bruno Retailleau entre 2,9 et 4,7 %. Ces chiffres de l'AFP regroupent les sondages de neuf instituts sur moins d'un mois.",
+     "sources": [
+      "efad0c3c382e"
+     ]
+    },
+    {
+     "text": "Daniel Fasquelle veut éviter un second tour entre Marine Le Pen et Jean-Luc Mélenchon. Il pense que David Lisnard peut se qualifier si la droite se rassemble vite.",
+     "sources": [
+      "e8b717160e50",
+      "6bfca0bc15e0"
+     ]
+    },
+    {
+     "text": "Il ne compte pas quitter LR et garde des mots aimables pour Bruno Retailleau. Il juge sa campagne « digne » et ses idées « indispensables ».",
+     "sources": [
+      "036ce3405e09"
+     ]
+    },
+    {
+     "text": "Philippe Mouiller, sénateur des Deux-Sèvres, devient le nouveau trésorier. Il a été nommé samedi, juste après cette annonce.",
+     "sources": [
+      "efad0c3c382e",
+      "4e70e1a39c4b"
+     ]
+    },
+    {
+     "text": "Daniel Fasquelle a longtemps tenu les comptes de sa famille politique. Il était trésorier de la campagne de Valérie Pécresse à la présidentielle de 2022.",
+     "sources": [
+      "036ce3405e09"
+     ]
+    },
+    {
+     "text": "Il n'est pas le premier à LR : huit députés du groupe soutiennent déjà David Lisnard. Au Sénat, il peut compter sur quinze à vingt élus.",
+     "sources": [
+      "a3aaaee345bb"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : ce que fera Bruno Retailleau. Il reste candidat. Fin décembre, son entourage n'attendait pas de décision avant la fin de janvier, ou février.",
+     "sources": [
+      "b900cd9d5eab",
+      "efad0c3c382e"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 9,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Daniel_Fasquelle.jpg/1280px-Daniel_Fasquelle.jpg",
+    "source": "Ericwaltr (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Daniel_Fasquelle.jpg",
+    "focus_y": 0.25,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Daniel_Fasquelle.jpg/1280px-Daniel_Fasquelle.jpg",
+     "nom": "",
+     "auteur": "Ericwaltr",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Daniel_Fasquelle.jpg",
+     "date": "2013-04-23",
+     "focus_y": 0.25
+    }
+   ],
+   "id": 460,
+   "section": "presidentielle",
+   "reviewed_at": "2027-01-02T18:11:27+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 27.0,
+   "sources": [
+    {
+     "id": "036ce3405e09",
+     "name": "Boulevard Voltaire",
+     "kind": "media",
+     "title": "Daniel Fasquelle, vice-président LR et trésorier de Retailleau, rallie Lisnard",
+     "url": "https://www.bvoltaire.fr/daniel-fasquelle-vice-president-lr-et-tresorier-de-retailleau-rallie-lisnard/",
+     "published_at": "2027-01-02T08:35:12+00:00",
+     "snippet": "Le maire du Touquet, qui fut le trésorier de Pécresse, appelle Retailleau à se ranger derrière David Lisnard."
+    },
+    {
+     "id": "4e70e1a39c4b",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« Mon devoir d’homme de droite est d’aider David Lisnard à gagner » : le trésorier de campagne de Bruno Retailleau rallie le maire de Cannes pour la présidentielle",
+     "url": "https://www.nicematin.com/societe/politique/mon-devoir-d-homme-de-droite-est-d-aider-david-lisnard-a-gagner-le-tresorier-de-campagne-de-bruno-retailleau-rallie-le-maire-de-cannes-pour-la-presidentielle-10785035",
+     "published_at": "2027-01-02T12:52:03+00:00",
+     "snippet": "Daniel Fasquelle, maire du Touquet et trésorier de la campagne de Bruno Retailleau, a annoncé ce samedi 2 janvier son ralliement à David Lisnard, maire de Cannes et candidat à la présidentielle. Le sénateur Philippe Mouiller le remplace."
+    },
+    {
+     "id": "6bfca0bc15e0",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "\"Plus de temps à perdre\": le trésorier de Bruno Retailleau rejoint David Lisnard pour la campagne présidentielle",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/plus-de-temps-a-perdre-le-tresorier-de-bruno-retailleau-rejoint-david-lisnard-pour-la-campagne-presidentielle_AN-202701020174.html",
+     "published_at": "2027-01-02T12:45:35+00:00",
+     "snippet": "Bruno Retailleau nomme un nouveau trésorier pour sa campagne présidentielle après le ralliement de Daniel Fasquelle à David Lisnard."
+    },
+    {
+     "id": "896893d35c78",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "« Plus de temps à perdre, faisons bloc derrière David Lisnard… » : Daniel Fasquelle annonce son ralliement en appelant les LR à le suivre",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/plus-de-temps-a-perdre-faisons-bloc-derriere-david-lisnard-daniel-fasquelle-annonce-son-ralliement-en-appelant-les-lr-a-le-suivre-20270102",
+     "published_at": "2027-01-02T11:20:47+00:00",
+     "snippet": "INFO LE FIGARO - Trésorier de la campagne de Bruno Retailleau, le maire du Touquet demande au patron des Républicains de s’engager sans attendre derrière le candidat de Nouvelle Énergie."
+    },
+    {
+     "id": "a3aaaee345bb",
+     "name": "CNews",
+     "kind": "media",
+     "title": "«Je prends mes responsabilités» : le trésorier de campagne de Bruno Retailleau annonce son ralliement à David Lisnard",
+     "url": "https://www.cnews.fr/france/2027-01-02/je-prends-mes-responsabilites-le-tresorier-de-campagne-de-bruno-retailleau",
+     "published_at": "2027-01-02T10:50:42+00:00",
+     "snippet": "Le maire du Touquet et trésorier de la campagne de Bruno Retailleau, Daniel Fasquelle, a appelé ce samedi le candidat LR à la présidentielle à s’engager au côté de David Lisnard. Un soutien de taille pour David Lisnard. Ce samedi, Daniel Fasquelle, maire du Touquet (Pas-de-Calais) et trésorier de la campagne de Bruno Retailleau à la présidentielle a appelé à soutenir le maire de Cannes. «Mon devoir d’homme de droite est d’aider David Lisnard à gagner. Je prends mes responsabilités», a déclaré l’édile dans un entretien accordé à nos confrères du Figaro. Cet appel au rassemblement est plébiscité"
+    },
+    {
+     "id": "afbccf387c12",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Présidentielle 2027 : le trésorier de Retailleau se fait la malle chez Lisnard",
+     "url": "https://www.liberation.fr/politique/elections/presidentielle-2027-le-tresorier-de-retailleau-se-fait-la-malle-chez-lisnard-20270102_4NXIYEC6INBDVGBI22IAW3T7BM/",
+     "published_at": "2027-01-02T14:12:36+00:00",
+     "snippet": "Le maire du Touquet-Paris-Plage, Daniel Fasquelle, a annoncé sur X ce samedi 2 janvier lâcher un Bruno Retailleau à la peine dans les sondages pour rejoindre David Lisnard."
+    },
+    {
+     "id": "b900cd9d5eab",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Quel candidat pourrait jeter l’éponge en premier ?",
+     "url": "https://www.20minutes.fr/politique/4271848-20261227-presidentielle-2027-candidat-pourrait-jeter-eponge-premier?at_medium=display&at_campaign=149",
+     "published_at": "2026-12-27T07:32:38+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "e8b717160e50",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : le trésorier de la campagne de Retailleau annonce son ralliement à Lisnard",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-le-tresorier-de-la-campagne-de-retailleau-annonce-son-ralliement-a-lisnard-192651",
+     "published_at": "2027-01-02T12:45:50+00:00",
+     "snippet": "Daniel Fasquelle appelle Les Républicains à faire bloc derrière le candidat de Nouvelle Énergie afin d'empêcher le second tour qui se profile entre Marine Le Pen et Jean-Luc Mélenchon en avril prochain."
+    },
+    {
+     "id": "efad0c3c382e",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Bruno Retailleau vire le trésorier de sa campagne Daniel Fasquelle après l’annonce de son ralliement à David Lisnard",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-vire-le-tresorier-de-sa-campagne-daniel-fasquelle-apres-lannone-de-son-ralliement-a-david-lisnard-02-01-2027-BSF3QSNXLNAYTJCYQKGISTGD3A.php",
+     "published_at": "2027-01-02T16:01:48+00:00",
+     "snippet": ""
     }
    ]
   },
@@ -1163,7 +1341,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.38,
+   "score": 9.37,
    "sources": [
     {
      "id": "49b155e1eaf0",
