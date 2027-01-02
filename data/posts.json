@@ -1,6 +1,184 @@
 {
- "generated_at": "2027-01-02T18:09:59+00:00",
+ "generated_at": "2027-01-02T18:10:44+00:00",
  "posts": [
+  {
+   "headline": "Présidentielle : ce que les candidats ont dit dans leurs vœux pour 2027",
+   "chapo": "Jeudi 31 décembre, à 100 jours du premier tour, les candidats ont présenté leurs vœux aux Français, surtout sur les réseaux sociaux. Beaucoup en ont fait un message de campagne.",
+   "points": [
+    {
+     "text": "Marine Le Pen (RN) a publié une vidéo de plus de 3 min 30, assise à un bureau avec un drapeau français. Elle souhaite de « l'espérance » et décrit un pays « paralysé par le doute ».",
+     "sources": [
+      "73c85b63965f",
+      "d3fe76f1500f"
+     ]
+    },
+    {
+     "text": "Jean-Luc Mélenchon (LFI) n'a pas fait de discours. Il a diffusé un montage de son année 2026, avec une question : « Hâte de 2027 ? »",
+     "sources": [
+      "261e6d988ac2"
+     ]
+    },
+    {
+     "text": "David Lisnard (Nouvelle Énergie) a donné des mesures. Il veut baisser les cotisations sur les salaires et rendre obligatoire une part de capitalisation : une partie des cotisations serait placée pour payer votre propre retraite.",
+     "sources": [
+      "aec902f70b5a"
+     ]
+    },
+    {
+     "text": "Il ne donne aucun chiffre, ni sur la part qui serait placée, ni sur la baisse promise aux salariés.",
+     "sources": [
+      "aec902f70b5a"
+     ]
+    },
+    {
+     "text": "Édouard Philippe (Horizons) résume son programme en deux mots : « l'ordre et le progrès ». Gabriel Attal (Renaissance) se veut optimiste : « Et si en 2027 les choses se passaient bien ? »",
+     "sources": [
+      "261e6d988ac2"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann (Place publique) défend une « France libre dans une Europe libre ». Dominique de Villepin souhaite la justice, l'égalité « et, d'abord, la fraternité ».",
+     "sources": [
+      "261e6d988ac2",
+      "cd4cecc299fb"
+     ]
+    },
+    {
+     "text": "Fabien Roussel (PCF) appelle à « une année de changement ». Teddy Riner veut « réconcilier » les Français. Nicolas Dupont-Aignan (Debout la France) espère « un sursaut ».",
+     "sources": [
+      "b288f3c37f19"
+     ]
+    },
+    {
+     "text": "L'ancien Premier ministre Jean-Pierre Raffarin, membre d'Horizons, a préféré l'humour. Il souhaite « un casino » à David Lisnard, une datcha à Marine Le Pen et une cabane dans les arbres à Raphaël Glucksmann.",
+     "sources": [
+      "c95b6b89fae4",
+      "3becbd8af526"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 8,
+    "outlets": 7
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg/1280px-Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg",
+    "source": "Wyslijp16 (CC BY 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg/1280px-Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg",
+     "nom": "Mélenchon",
+     "auteur": "Wyslijp16",
+     "licence": "CC BY 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Rassemblement_contre_l%27extr%C3%AAme_droite_du_6_avril_2025_%C3%A0_Paris_%E2%80%94_19.jpg",
+     "date": "2025-04-06",
+     "focus_y": 0.45
+    },
+    {
+     "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Edouard_Philippe_3x4_crop.jpg",
+     "nom": "Philippe",
+     "auteur": "Wasasaq8",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_3x4_crop.jpg",
+     "date": "2024-11-09",
+     "focus_y": 0.25
+    },
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/D_Lisnard_11_nov_2024_Cannes.jpg/1280px-D_Lisnard_11_nov_2024_Cannes.jpg",
+     "nom": "Lisnard",
+     "auteur": "Abxbay",
+     "licence": "CC0",
+     "page": "https://commons.wikimedia.org/wiki/File:D_Lisnard_11_nov_2024_Cannes.jpg",
+     "date": "2024-11-11",
+     "focus_y": 0.3
+    }
+   ],
+   "id": 462,
+   "section": "presidentielle",
+   "reviewed_at": "2027-01-02T18:10:42+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 22.0,
+   "sources": [
+    {
+     "id": "261e6d988ac2",
+     "name": "Le Progrès",
+     "kind": "media",
+     "title": "Présidentielle 2027. « Une année historique » : les candidats affichent leurs ambitions lors de leurs vœux du Nouvel An",
+     "url": "https://www.leprogres.fr/elections/2027/01/01/une-annee-historique-les-candidats-affichent-leurs-ambitions-lors-de-leurs-voeux-du-nouvel-an",
+     "published_at": "2027-01-01T15:30:00+00:00",
+     "snippet": "À seulement quatre mois de l’élection présidentielle, les vœux du Nouvel An ont pris des allures de discours de campagne pour les différents prétendants à l’Élysée."
+    },
+    {
+     "id": "3becbd8af526",
+     "name": "20 Minutes",
+     "kind": "media",
+     "title": "« Une datcha » pour Le Pen, « un camping-car » pour Attal… Pour 2027, Raffarin adresse ses vœux avec un brin d’humour",
+     "url": "https://www.20minutes.fr/high-tech/by-the-web/4273080-20270102-casino-lisnard-camping-car-attal-2027-raffarin-adresse-voeux-brin-humour?at_medium=display&at_campaign=149",
+     "published_at": "2027-01-02T11:57:13+00:00",
+     "snippet": "L’ancien Premier ministre de Jacques Chirac n’a épargné aucun des principaux candidats à la présidentielle"
+    },
+    {
+     "id": "73c85b63965f",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«Hâte de 2027», «une année de renouveau», «une nouvelle page» : à quatre mois des présidentielles, les candidats se lancent dans la bataille des vœux",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/hate-de-2027-une-annee-de-renouveau-une-nouvelle-page-a-quatre-mois-des-presidentielles-les-candidats-se-lancent-dans-la-bataille-des-voeux-20270101",
+     "published_at": "2027-01-01T14:20:51+00:00",
+     "snippet": "Alors que l’élection présidentielle arrive à grands pas, l’exercice des vœux pour l’année à venir est l’occasion pour les prétendants à l’Élysée d’exprimer aux Français leurs aspirations et leurs espoirs."
+    },
+    {
+     "id": "aec902f70b5a",
+     "name": "Capital",
+     "kind": "media",
+     "title": "« Une part obligatoire de capitalisation » : ce que David Lisnard promet pour votre retraite dans ses vœux",
+     "url": "https://www.capital.fr/economie-politique/une-part-obligatoire-de-capitalisation-ce-que-david-lisnard-promet-pour-votre-retraite-dans-ses-voeux-1533006",
+     "published_at": "2027-01-01T09:07:46+00:00",
+     "snippet": "Dans ses vœux aux Français, publiés le 31 décembre, David Lisnard promet une part obligatoire de capitalisation pour les retraites et moins de cotisations sur les salaires. Le candidat à l'élection présidentielle ne donne toutefois aucun chiffre."
+    },
+    {
+     "id": "b288f3c37f19",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Du changement, « un sursaut »… Le Pen, Philippe, Hollande, ce que souhaitent les personnalités politiques pour 2027",
+     "url": "https://www.leparisien.fr/elections/presidentielle/du-changement-un-sursaut-le-pen-philippe-hollande-ce-que-souhaitent-les-personnalites-politiques-pour-2027-31-12-2026-M4X6WGYVDJFYXIYJPQSPIHDRDQ.php",
+     "published_at": "2026-12-31T20:37:50+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "c95b6b89fae4",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "La présidentielle a inspiré Jean-Pierre Raffarin pour ses vœux comme toujours piquants",
+     "url": "https://www.huffingtonpost.fr/politique/article/la-presidentielle-a-inspire-jean-pierre-raffarin-pour-ses-v-ux-comme-toujours-piquants_381945.html",
+     "published_at": "2027-01-01T15:20:11+00:00",
+     "snippet": "L’ancien Premier ministre n’a pas manqué Marine Le Pen, David Lisnard ou Gabriel Attal. Le tout avec une pointe d’humour bienveillant."
+    },
+    {
+     "id": "cd4cecc299fb",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "DIRECT. Présidentielle : Hollande, Philippe, Bardella, Arthaud... Ils formulent leurs vœux pour 2027",
+     "url": "https://www.leparisien.fr/elections/presidentielle/direct-presidentielle-2027-david-lisnard-et-edouard-philippe-en-deplacement-la-campagne-se-poursuit-alors-quemmanuel-macron-presente-ses-derniers-voeux-31-12-2026-E2C524GFW5C67CSG3YVX4XHMKU.php",
+     "published_at": "2026-12-31T12:35:16+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d3fe76f1500f",
+     "name": "Paris Match",
+     "kind": "media",
+     "title": "« Pour que vive la France, vive 2027 » : les vœux de Marine Le Pen aux allures de clip de campagne",
+     "url": "https://www.parismatch.com/pour-que-vive-france-vive-2027-vux-marine-pen-aux-allures-clip-campagne-5UstmgDJc3ciAJ0lhdPD6E",
+     "published_at": "2026-12-31T17:59:17+00:00",
+     "snippet": "ANALYSE - La candidate du Rassemblement national n’a pas fait dans la subtilité et a clairement adopté une posture présidentielle à l’occasion de ses vœux pour 2027."
+    }
+   ]
+  },
   {
    "headline": "Guyane : Sébastien Lecornu annonce 250 militaires de plus contre les chercheurs d'or clandestins",
    "chapo": "Le Premier ministre a passé le réveillon du 31 décembre en Guyane. Il promet aussi 300 millions d'euros pour les bases de l'armée et de l'argent pour les écoles. Des élus locaux demandent des garanties.",
@@ -90,7 +268,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.0,
+   "score": 13.99,
    "sources": [
     {
      "id": "008a636286e7",
@@ -242,7 +420,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.31,
+   "score": 15.3,
    "sources": [
     {
      "id": "0600bac0f4e8",
@@ -953,7 +1131,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.89,
+   "score": 8.88,
    "sources": [
     {
      "id": "213ea60414bb",
@@ -1113,7 +1291,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.15,
+   "score": 13.14,
    "sources": [
     {
      "id": "18524032c9c5",
