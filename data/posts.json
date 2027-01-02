@@ -1,6 +1,153 @@
 {
- "generated_at": "2027-01-02T17:04:02+00:00",
+ "generated_at": "2027-01-02T17:53:04+00:00",
  "posts": [
+  {
+   "headline": "Guyane : Sébastien Lecornu annonce 250 militaires de plus contre les chercheurs d'or clandestins",
+   "chapo": "Le Premier ministre a passé le réveillon du 31 décembre en Guyane. Il promet aussi 300 millions d'euros pour les bases de l'armée et de l'argent pour les écoles. Des élus locaux demandent des garanties.",
+   "points": [
+    {
+     "text": "Les 250 postes de militaires et les 300 millions d'euros sont prévus d'ici 2030. L'argent ira aux bâtiments et aux équipements de l'armée sur place.",
+     "sources": [
+      "a0bc9b036e34"
+     ]
+    },
+    {
+     "text": "Sébastien Lecornu est resté moins d'une journée. Il a rencontré des légionnaires à Camopi, à la frontière du Brésil, puis réveillonné à Maripasoula, face au Suriname.",
+     "sources": [
+      "d77b12bf0dc2",
+      "fad2ba75b5af"
+     ]
+    },
+    {
+     "text": "L'orpaillage illégal, c'est la recherche d'or sans autorisation. Il progresse parce que l'or vaut beaucoup plus cher : environ 120 euros le gramme en 2026, contre 35 euros en 2017 selon Outremers 360.",
+     "sources": [
+      "d77b12bf0dc2"
+     ]
+    },
+    {
+     "text": "À Camopi, un barrage sur la rivière doit être remis en place en janvier pour bloquer les pirogues des clandestins. Le maire, Laurent Yawalou, le réclamait au plus vite.",
+     "sources": [
+      "008a636286e7",
+      "a0bc9b036e34"
+     ]
+    },
+    {
+     "text": "Le Premier ministre juge bons les résultats de l'opération Harpie, qui lutte contre ces réseaux depuis 2008. Il veut que ses successeurs réfléchissent à une nouvelle version, car les clandestins s'adaptent.",
+     "sources": [
+      "d77b12bf0dc2"
+     ]
+    },
+    {
+     "text": "Dans une lettre aux Guyanais, il annonce aussi 65,6 millions d'euros pour les écoles, collèges et lycées, et quinze douaniers de plus en 2027.",
+     "sources": [
+      "a1e6155c8b61"
+     ]
+    },
+    {
+     "text": "Depuis le 1er janvier, les trois hôpitaux du territoire n'en forment plus qu'un, un centre hospitalier universitaire. Il doit éviter des transferts de malades, mais son budget est déjà sous pression, selon Le Monde.",
+     "sources": [
+      "d32757c7b523"
+     ]
+    },
+    {
+     "text": "Le Premier ministre défend aussi le bilan d'Emmanuel Macron : l'État aurait investi plus de 30 milliards d'euros en Guyane en deux mandats, hors Sécurité sociale.",
+     "sources": [
+      "d77b12bf0dc2"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : le détail de ces engagements. Jean-Paul Fereira, président de la Collectivité territoriale de Guyane, demande au gouvernement de les expliquer davantage.",
+     "sources": [
+      "a0bc9b036e34"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 6,
+    "outlets": 4
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maripasoula%2C_parc_amazonien_de_Guyane%2C_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg/1280px-Maripasoula%2C_parc_amazonien_de_Guyane%2C_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg",
+    "source": "Chapronmc (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Maripasoula,_parc_amazonien_de_Guyane,_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg",
+    "focus_y": 0.6,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Maripasoula%2C_parc_amazonien_de_Guyane%2C_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg/1280px-Maripasoula%2C_parc_amazonien_de_Guyane%2C_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg",
+     "nom": "",
+     "auteur": "Chapronmc",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Maripasoula,_parc_amazonien_de_Guyane,_lutte_contre_l%E2%80%99orpaillage_ill%C3%A9gal.jpg",
+     "date": "2018-06-02",
+     "focus_y": 0.6
+    }
+   ],
+   "id": 463,
+   "section": "institutions",
+   "reviewed_at": "2027-01-02T17:53:02+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 14.0,
+   "sources": [
+    {
+     "id": "008a636286e7",
+     "name": "La 1ère",
+     "kind": "media",
+     "title": "Le Premier ministre Sébastien Lecornu à Camopi, commune victime de l'orpaillage illégal",
+     "url": "https://la1ere.franceinfo.fr/guyane/le-premier-ministre-sebastien-lecornu-a-camopi-commune-victime-de-l-orpaillage-illegal-1772264.html",
+     "published_at": "2026-12-31T20:29:47+00:00",
+     "snippet": "Arrivé ce jeudi en fin de matinée en Guyane, Sébastien Lecornu s'est rendu en hélicoptère à Camopi pour son premier déplacement sur le territoire. Une étape consacrée à la lutte contre l'orpaillage illégal."
+    },
+    {
+     "id": "a0bc9b036e34",
+     "name": "La 1ère",
+     "kind": "media",
+     "title": "« Ce ne sont pas des promesses, ce sont des engagements » : en visite en Guyane, Sébastien Lecornu muscle la lutte militaire contre l'orpaillage illégal",
+     "url": "https://la1ere.franceinfo.fr/guyane/ce-ne-sont-pas-des-promesses-ce-sont-des-engagements-en-visite-en-guyane-sebastien-lecornu-muscle-la-lutte-militaire-contre-l-orpaillage-illegal-1772603.html",
+     "published_at": "2027-01-02T14:27:25+00:00",
+     "snippet": "En déplacement en Guyane Sébastien Lecornu a annoncé le déploiement de 250 militaires et 300 millions d'euros d'investissements pour contrer des réseaux d'orpaillage clandestin de plus en plus sophistiqués. Malgré la promesse d'un plan ferme incluant des aides pour les écoles, les élus locaux demandent des garanties rapides face à l'insécurité qui mine le quotidien du territoire. Retour sur la visite du premier ministre."
+    },
+    {
+     "id": "a1e6155c8b61",
+     "name": "La 1ère",
+     "kind": "media",
+     "title": "En Guyane pour le réveillon, Sébastien Lecornu veut réaffirmer les engagements de l'État",
+     "url": "https://la1ere.franceinfo.fr/guyane/sebastien-lecornu-passe-le-reveillon-du-nouvel-an-aupres-des-forces-armees-en-guyane-1772153.html",
+     "published_at": "2026-12-31T12:09:43+00:00",
+     "snippet": "Le Premier ministre, Sébastien Lecornu, est en visite officielle en Guyane ce jeudi 31 décembre. Pour le réveillon du Nouvel An, il a choisi de passer la soirée auprès des forces armées engagées dans la lutte contre l’orpaillage clandestin. Son déplacement prévoit plusieurs étapes, de Camopi à Cayenne, avant de rejoindre Maripasoula dans l’Ouest guyanais."
+    },
+    {
+     "id": "d32757c7b523",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "En Guyane, le centre hospitalier universitaire enfin opérationnel, mais déjà sous pression budgétaire",
+     "url": "https://www.lemonde.fr/societe/article/2026/12/31/en-guyane-le-centre-hospitalier-universitaire-enfin-operationnel-mais-deja-sous-pression-budgetaire_6826997_3224.html",
+     "published_at": "2026-12-31T15:00:00+00:00",
+     "snippet": "Dix-huit mois après la convention passée entre l’hôpital de Cayenne et l’université de Guyane, la fusion des trois établissements hospitaliers du territoire, vendredi 1ᵉʳ janvier, marque l’ultime étape de la création du CHU, entité réclamée de longue date pour renforcer l’offre locale de soins et réduire les nombreuses évacuations sanitaires."
+    },
+    {
+     "id": "d77b12bf0dc2",
+     "name": "Outremers 360",
+     "kind": "media",
+     "title": "Guyane : Sébastien Lecornu revendique « plus de 30 milliards d'euros » investis par l'État depuis 2017",
+     "url": "https://outremers360.com/bassin-atlantique-appli/guyane-sebastien-lecornu-revendique-plus-de-30-milliards-deuros-investis-par-letat-depuis-2017",
+     "published_at": "2027-01-01T09:46:25+00:00",
+     "snippet": "Aux confins de la Guyane, Sébastien Lecornu a rencontré jeudi des militaires chargés de la lutte contre l'orpaillage illégal, première étape d'une visite éclair dans ce département confronté à une forte insécurité, où il a passé le réveillon du Nouvel An avant..."
+    },
+    {
+     "id": "fad2ba75b5af",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«On sait ce que l’on perd, pas ce que l’on gagne»: en Guyane, Sébastien Lecornu défend son action",
+     "url": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101",
+     "published_at": "2027-01-01T11:08:09+00:00",
+     "snippet": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal."
+    }
+   ]
+  },
   {
    "headline": "François Hollande entretient le doute sur sa candidature, Boris Vallaud le voit rejoindre Raphaël Glucksmann",
    "chapo": "Dans ses vœux, jeudi 31 décembre, l'ancien président parle de « la place qui sera la mienne » en 2027. Vendredi, le chef des députés socialistes, Boris Vallaud, a assuré qu'il finirait par soutenir Raphaël Glucksmann.",
@@ -95,7 +242,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.66,
+   "score": 15.4,
    "sources": [
     {
      "id": "0600bac0f4e8",
@@ -295,7 +442,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.63,
+   "score": 13.4,
    "sources": [
     {
      "id": "4406c13cc805",
@@ -489,7 +636,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.12,
+   "score": 11.91,
    "sources": [
     {
      "id": "28ce11129d11",
@@ -651,7 +798,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.6,
+   "score": 9.43,
    "sources": [
     {
      "id": "49b155e1eaf0",
@@ -806,7 +953,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.09,
+   "score": 8.94,
    "sources": [
     {
      "id": "213ea60414bb",
@@ -966,7 +1113,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.35,
+   "score": 13.2,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -1189,7 +1336,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.67,
+   "score": 8.57,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -1386,7 +1533,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.01,
+   "score": 6.93,
    "sources": [
     {
      "id": "040a920a4020",
@@ -1556,7 +1703,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.34,
+   "score": 6.27,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -1718,7 +1865,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.0,
+   "score": 3.96,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -1850,7 +1997,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.89,
+   "score": 8.82,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -2075,7 +2222,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.65,
+   "score": 8.57,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -2296,7 +2443,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.91,
+   "score": 7.84,
    "sources": [
     {
      "id": "244771f1a185",
@@ -2499,7 +2646,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.93,
+   "score": 5.88,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -2672,7 +2819,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.93,
+   "score": 5.88,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2867,7 +3014,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.88,
+   "score": 5.84,
    "sources": [
     {
      "id": "0a9429f63927",
@@ -3075,7 +3222,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.9,
+   "score": 4.87,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -3252,7 +3399,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.9,
+   "score": 4.87,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -3425,7 +3572,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.32,
+   "score": 4.29,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -3592,7 +3739,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.73,
+   "score": 3.7,
    "sources": [
     {
      "id": "0cace929d00d",
