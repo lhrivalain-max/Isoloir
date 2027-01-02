@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T18:11:29+00:00",
+ "generated_at": "2027-01-02T18:11:49+00:00",
  "posts": [
   {
    "headline": "Le remaniement du gouvernement est repoussé à fin février",
@@ -281,7 +281,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 27.0,
+   "score": 26.99,
    "sources": [
     {
      "id": "036ce3405e09",
@@ -363,6 +363,195 @@
      "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-bruno-retailleau-vire-le-tresorier-de-sa-campagne-daniel-fasquelle-apres-lannone-de-son-ralliement-a-david-lisnard-02-01-2027-BSF3QSNXLNAYTJCYQKGISTGD3A.php",
      "published_at": "2027-01-02T16:01:48+00:00",
      "snippet": ""
+    }
+   ]
+  },
+  {
+   "headline": "Frappes en Iran : Emmanuel Macron demande l'arrêt des bombardements et envoie une frégate vers Chypre",
+   "chapo": "Les États-Unis et Israël ont de nouveau bombardé l'Iran dans la nuit de vendredi 1er à samedi 2 janvier. La France appelle les deux camps à négocier. Un conseil de défense est prévu dimanche à l'Élysée.",
+   "points": [
+    {
+     "text": "Les frappes ont repris après plusieurs mois de calme relatif. L'Iran a riposté contre des pays de la région. Le ministère iranien de la Santé compte au moins 97 morts et des centaines de blessés.",
+     "sources": [
+      "2fcac9ac937a",
+      "6630cef08df0"
+     ]
+    },
+    {
+     "text": "Emmanuel Macron a réagi samedi sur X. Pour lui, les opérations américaines et israéliennes « doivent cesser au plus vite ». Il demande aussi à l'Iran de ne pas étendre la guerre et de négocier sur son programme nucléaire.",
+     "sources": [
+      "9abe6dcc3940",
+      "265f4ff276ed"
+     ]
+    },
+    {
+     "text": "Il réunit dimanche 3 janvier un conseil de défense : le président y décide des questions militaires et de sécurité avec les principaux responsables concernés.",
+     "sources": [
+      "265f4ff276ed",
+      "b019550e52be"
+     ]
+    },
+    {
+     "text": "La France envoie la frégate Forbin, un navire de guerre spécialisé dans la défense contre les attaques aériennes. Elle doit aider à protéger Chypre, pays de l'Union européenne. Deux projectiles y ont été interceptés au-dessus d'une base britannique.",
+     "sources": [
+      "9abe6dcc3940",
+      "9dc366c9a859"
+     ]
+    },
+    {
+     "text": "Pour les Français présents dans la région, le ministère des Affaires étrangères a ouvert une cellule de crise. L'ambassade à Bagdad leur conseille de quitter l'Irak.",
+     "sources": [
+      "6630cef08df0",
+      "9dc366c9a859"
+     ]
+    },
+    {
+     "text": "En France, le ministre de l'Intérieur, Laurent Nuñez, demande aux forces de l'ordre d'être vigilantes autour des ambassades des trois pays. Il veut aussi maintenir une protection forte pour la communauté juive.",
+     "sources": [
+      "8555af1f4147"
+     ]
+    },
+    {
+     "text": "Plusieurs candidats à la présidentielle critiquent ces frappes. Marine Le Pen juge qu'on ne change pas un régime avec des bombes, tout en refusant que l'Iran ait l'arme nucléaire. Jean-Luc Mélenchon veut que la France marque « sans ambiguïté sa distance ».",
+     "sources": [
+      "957cc2ba84a8",
+      "8ebd3cf15a40"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann dénonce une attaque sans « cadre légal », mais veut lui aussi empêcher l'Iran d'avoir la bombe. Dominique de Villepin parle d'une « guerre de caprice ». Le communiste Fabien Roussel vise la « folie impérialiste de Trump ».",
+     "sources": [
+      "9abe6dcc3940",
+      "957cc2ba84a8"
+     ]
+    },
+    {
+     "text": "Cette guerre a commencé le 28 février 2026, avec de premières frappes américaines et israéliennes. Ce qu'on ne sait pas encore : combien de temps durera cette nouvelle phase. Washington dit qu'il ne s'arrêtera pas avant d'avoir atteint ses objectifs.",
+     "sources": [
+      "3b3c74f29ae3",
+      "9dc366c9a859"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Forbin-IMG_8405.jpg/1280px-Forbin-IMG_8405.jpg",
+    "source": "Rama (CC BY-SA 2.0 fr)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Forbin-IMG_8405.jpg",
+    "focus_y": 0.45,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Forbin-IMG_8405.jpg/1280px-Forbin-IMG_8405.jpg",
+     "nom": "",
+     "auteur": "Rama",
+     "licence": "CC BY-SA 2.0 fr",
+     "page": "https://commons.wikimedia.org/wiki/File:Forbin-IMG_8405.jpg",
+     "date": "2011-07-14",
+     "focus_y": 0.45
+    }
+   ],
+   "id": 459,
+   "section": "institutions",
+   "reviewed_at": "2027-01-02T18:11:47+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 26.0,
+   "sources": [
+    {
+     "id": "265f4ff276ed",
+     "name": "L'Opinion",
+     "kind": "media",
+     "title": "Guerre en Iran : Macron appelle les Etats-Unis et Israël à « cesser au plus vite » les opérations militaires",
+     "url": "https://www.lopinion.fr/international/guerre-en-iran-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-operations-militaires",
+     "published_at": "2027-01-02T14:02:59+00:00",
+     "snippet": "Emmanuel Macron doit tenir « un conseil de défense et de sécurité nationale consacré à la situation », dimanche 3 janvier. La cellule de crise du ministère des Affaires étrangères à Paris a été activée ce samedi"
+    },
+    {
+     "id": "2fcac9ac937a",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Iran : Emmanuel Macron appelle les États-Unis et Israël à \"cesser au plus vite\" les frappes et va réunir un Conseil de défense",
+     "url": "https://www.tf1info.fr/international/iran-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-frappes-2486095.html",
+     "published_at": "2027-01-02T13:53:43+00:00",
+     "snippet": "Emmanuel Macron a appelé samedi les États-Unis et Israël à \"cesser au plus vite\" les frappes en Iran. \"Les opérations militaires que les États-Unis et Israël mènent actuellement contre l'Iran ajoutent à l'instabilité au Moyen-Orient\", a déclaré sur X le président français. Ces bombardements ont fait au moins 97 morts et des centaines de blessés en Iran, selon le ministère de la Santé."
+    },
+    {
+     "id": "3b3c74f29ae3",
+     "name": "Le Dauphiné libéré",
+     "kind": "media",
+     "title": "Guerre au Moyen-Orient. Frappes en Iran : Trump promet une « victoire totale », Macron envoie une frégate de défense aérienne à Chypre",
+     "url": "https://www.ledauphine.com/defense-guerre-conflit/2027/01/02/les-etats-unis-et-israel-frappent-de-nouveau-l-iran-qui-annonce-une-riposte",
+     "published_at": "2027-01-02T15:37:00+00:00",
+     "snippet": "Les États-Unis et Israël ont relancé ce samedi, après des mois d'accalmie, la guerre contre l'Iran, avec des bombardements massifs visant jusqu'au sommet du pouvoir iranien, qui a lancé une vaste riposte dans la région. Suivez l'évolution de la situation en direct."
+    },
+    {
+     "id": "6630cef08df0",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Frappes en Iran: Emmanuel Macron appelle les États-Unis et Israël à \"cesser au plus vite\" les opérations militaires et exhorte Téhéran à \"entrer en négociation\"",
+     "url": "https://www.bfmtv.com/politique/elysee/frappes-en-iran-emmanuel-macron-appelle-les-etats-unis-et-israel-a-cesser-au-plus-vite-les-operations-militaires-et-exhorte-teheran-a-entrer-en-negociation_AN-202701020178.html",
+     "published_at": "2027-01-02T13:01:30+00:00",
+     "snippet": "Le président français annonce la tenue d'un conseil de défense et de sécurité nationale demain \"consacré à la situation\" au Moyen-Orient."
+    },
+    {
+     "id": "8555af1f4147",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Ambassades, communauté juive… Laurent Nuñez appelle les forces de sécurité intérieure à la «vigilance» après la reprise des hostilités au Moyen-Orient",
+     "url": "https://www.lefigaro.fr/actualite-france/ambassades-communaute-juive-laurent-nunez-appelle-les-forces-de-securite-interieure-a-la-vigilance-apres-la-reprise-des-hostilites-au-moyen-orient-20270102",
+     "published_at": "2027-01-02T15:13:47+00:00",
+     "snippet": "INFO LE FIGARO - Cette consigne préventive figure dans un message adressé samedi au préfet de police, aux directeurs de la gendarmerie et de la police et aux préfets, dans la foulée de la nouvelle offensive des États-Unis et d’Israël en Iran."
+    },
+    {
+     "id": "8ebd3cf15a40",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Frappes en Iran : en France, gauches et extrême droite condamnent Trump",
+     "url": "https://www.liberation.fr/politique/elections/frappes-en-iran-en-france-gauches-et-extreme-droite-condamnent-trump-20270102_MIBPNFS2WFCIJP326UY7NG66HI/",
+     "published_at": "2027-01-02T15:17:36+00:00",
+     "snippet": "Du RN à LFI, en passant par Dominique de Villepin et Marine Tondelier, les responsables politiques français ont fustigé ce samedi 2 janvier la reprise des bombardements américains au Moyen-Orient."
+    },
+    {
+     "id": "957cc2ba84a8",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "Marine Le Pen, Jean-Luc Mélenchon, Dominique de Villepin… la classe politique française critique les nouvelles frappes américaines en Iran",
+     "url": "https://www.nicematin.com/societe/politique/marine-le-pen-jean-luc-melenchon-dominique-de-villepin-la-classe-politique-francaise-critique-les-nouvelles-frappes-americaines-en-iran-10785047",
+     "published_at": "2027-01-02T15:07:00+00:00",
+     "snippet": "Du Rassemblement national à La France insoumise, plusieurs responsables politiques ont dénoncé ce samedi 2 janvier la reprise des bombardements contre l’Iran. La plupart visent directement Donald Trump."
+    },
+    {
+     "id": "9abe6dcc3940",
+     "name": "Le HuffPost",
+     "kind": "media",
+     "title": "Après la reprise des frappes au Moyen-Orient, Emmanuel Macron appelle tout le monde à la retenue",
+     "url": "https://www.huffingtonpost.fr/politique/article/apres-la-reprise-des-frappes-au-moyen-orient-emmanuel-macron-appelle-tout-le-monde-a-la-retenue_382307.html",
+     "published_at": "2027-01-02T15:35:53+00:00",
+     "snippet": "Le président de la République précise dans son message publié sur X qu’il tiendra un conseil de défense et de sécurité nationale dimanche."
+    },
+    {
+     "id": "9dc366c9a859",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "EN DIRECT - Guerre au Moyen-Orient : Emmanuel Macron annonce l'envoi d'une frégate pour \"la protection de Chypre et de l'Europe\"",
+     "url": "https://www.tf1info.fr/international/direct-guerre-iran-etats-unis-les-etats-unis-et-israel-frappent-l-iran-des-explosions-entendues-dans-plusieurs-villes-2486069.html",
+     "published_at": "2027-01-01T23:10:09+00:00",
+     "snippet": "Les États-Unis et Israël ont lancé de nouvelles frappes contre l'Iran, qui a riposté par des attaques de drones et de missiles sur des pays du Golfe. Alors que deux projectiles ont été interceptés samedi au-dessus de la base aérienne britannique d'Akrotiri, à Chypre, Emmanuel Macron annonce sur X l'envoi de la \"frégate de défense aérienne Forbin\". Suivez les dernières informations."
+    },
+    {
+     "id": "b019550e52be",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« Cesser au plus vite » : Emmanuel Macron appelle les États-Unis et Israël à arrêter les frappes en Iran, un conseil de défense prévu ce dimanche",
+     "url": "https://www.nicematin.com/societe/cesser-au-plus-vite-emmanuel-macron-appelle-les-etats-unis-et-israel-a-arreter-les-frappes-en-iran-un-conseil-de-defense-prevu-ce-dimanche-10785039",
+     "published_at": "2027-01-02T13:49:00+00:00",
+     "snippet": "Emmanuel Macron a appelé, ce samedi 2 janvier, les États-Unis et Israël à « cesser au plus vite » leurs frappes en Iran. Le chef de l’État exhorte aussi Téhéran à « ne pas étendre davantage la guerre » et à négocier, notamment sur son programme nucléaire."
     }
    ]
   },
@@ -468,7 +657,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 21.99,
+   "score": 21.98,
    "sources": [
     {
      "id": "261e6d988ac2",
@@ -633,7 +822,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.99,
+   "score": 13.98,
    "sources": [
     {
      "id": "008a636286e7",
@@ -985,7 +1174,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 13.32,
+   "score": 13.31,
    "sources": [
     {
      "id": "4406c13cc805",
