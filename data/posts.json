@@ -1,203 +1,6 @@
 {
- "generated_at": "2027-01-01T17:33:37+00:00",
+ "generated_at": "2027-01-02T09:08:19+00:00",
  "posts": [
-  {
-   "headline": "François Hollande entretient le doute sur sa candidature, Boris Vallaud le voit rejoindre Raphaël Glucksmann",
-   "chapo": "Dans ses vœux, jeudi 31 décembre, l'ancien président parle de « la place qui sera la mienne » en 2027. Vendredi, le chef des députés socialistes, Boris Vallaud, a assuré qu'il finirait par soutenir Raphaël Glucksmann.",
-   "points": [
-    {
-     "text": "François Hollande a publié une vidéo de 55 secondes sur X. Il y dit vouloir préparer « un meilleur futur », sans préciser s'il sera candidat. Il est aujourd'hui député socialiste de Corrèze.",
-     "sources": [
-      "0600bac0f4e8"
-     ]
-    },
-    {
-     "text": "Boris Vallaud lui a répondu vendredi 1er janvier sur RTL. Il n'a « pas de doute » : François Hollande se rangera derrière Raphaël Glucksmann. Il a travaillé avec le premier à l'Élysée et soutient le second.",
-     "sources": [
-      "c25349a00931"
-     ]
-    },
-    {
-     "text": "Raphaël Glucksmann a gagné la primaire socialiste en octobre. Les sondages lui donnent 10 à 12 % au premier tour.",
-     "sources": [
-      "c25349a00931"
-     ]
-    },
-    {
-     "text": "Le 27 décembre, dans un podcast de Paris Match, François Hollande allait déjà plus loin : « Je vais devoir prendre part à ce match ». Il se dit « en réserve de la République », c'est-à-dire disponible si le pays a besoin de lui.",
-     "sources": [
-      "c899911f5402",
-      "6616818da3ef",
-      "beac86aa93bc"
-     ]
-    },
-    {
-     "text": "Il assure n'avoir « aucune revanche à prendre ». Il approuve aussi Raphaël Glucksmann, qui refuse une alliance avec La France insoumise.",
-     "sources": [
-      "0c4e63073f53"
-     ]
-    },
-    {
-     "text": "Il s'est beaucoup montré pendant les fêtes. Le 25 décembre, une vidéo faite avec l'intelligence artificielle l'a mis en scène dans une parodie de « Retour vers le futur ». Le 28, il a détourné une scène de la série « La Flamme ».",
-     "sources": [
-      "6616818da3ef",
-      "7605285486c4",
-      "5164646dc630"
-     ]
-    },
-    {
-     "text": "Cette semaine, il dépasse Raphaël Glucksmann dans le baromètre des réseaux sociaux de BFMTV et Backbone. Ce classement mesure la présence en ligne, pas les intentions de vote.",
-     "sources": [
-      "c72a40fe31a0"
-     ]
-    },
-    {
-     "text": "Il a été président de 2012 à 2017. Il dit n'avoir pas besoin de le redevenir, et se demander comment être « décisif et utile » dans cette élection.",
-     "sources": [
-      "b72efc9df6d5",
-      "0600bac0f4e8"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : sa décision. Il parle de fin janvier ou de février. Les candidats ont jusqu'au 5 mars pour déposer leurs 500 signatures d'élus.",
-     "sources": [
-      "0c4e63073f53",
-      "b72efc9df6d5",
-      "213ea60414bb"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 10
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
-    "source": "Port!mimi!able (CC BY-SA 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
-     "nom": "",
-     "auteur": "Port!mimi!able",
-     "licence": "CC BY-SA 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
-     "date": "2026-09-06",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 454,
-   "section": "presidentielle",
-   "reviewed_at": "2027-01-01T17:33:35+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 31.0,
-   "sources": [
-    {
-     "id": "0600bac0f4e8",
-     "name": "CNews",
-     "kind": "media",
-     "title": "«La place qui sera la mienne» : François Hollande a-t-il encore annoncé sa candidature à la présidentielle sans le dire ?",
-     "url": "https://www.cnews.fr/france/2026-12-31/la-place-qui-sera-la-mienne-francois-hollande-t-il-encore-annonce-sa-candidature",
-     "published_at": "2026-12-31T17:45:03+00:00",
-     "snippet": "Dans une vidéo diffusée sur les réseaux sociaux ce jeudi, l’ancien président de la République François Hollande a laissé planer le doute sur une éventuelle candidature pour les présidentielles 2027. Il a fait part de son espoir de «préparer un meilleur futur» l’an prochain «à la place qui sera la mienne». Une prise de parole énigmatique qui relance le débat autour d’une potentielle candidature. Dans une vidéo de 55 secondes réalisée face caméra et relayée ce jeudi sur X, le député socialiste de Corrèze a adressé ses meilleurs vœux 2027 aux Français. 2027 s’ouvre avec une accumulation de crises"
-    },
-    {
-     "id": "0c4e63073f53",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Je ne peux pas rester spectateur de ce qui se prépare aujourd’hui\" François Hollande laisse encore planer le doute sur sa candidature",
-     "url": "https://www.ladepeche.fr/2026/12/28/presidentielle-2027-je-ne-peux-pas-rester-spectateur-de-ce-qui-se-prepare-aujourdhui-francois-hollande-laisse-encore-planer-le-doute-sur-sa-13722396.php",
-     "published_at": "2026-12-28T09:19:02+00:00",
-     "snippet": "Dans le podcast politique de Paris Match, Contrechamp, François Hollande continue d'entretenir le flou sur la place qu'il prendra pour la présidentielle. Même s'il affirme être \"en réserve de la République\", l'ancien..."
-    },
-    {
-     "id": "213ea60414bb",
-     "name": "TF1 Info",
-     "kind": "media",
-     "title": "Présidentielle 2027 : quand connaîtra-t-on la liste officielle des candidats ?",
-     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-quand-connaitra-t-on-la-liste-officielle-des-candidats-2485929.html",
-     "published_at": "2027-01-01T09:44:46+00:00",
-     "snippet": "C’est l’événement politique de l’année 2027 en France. L’élection présidentielle se tiendra au printemps prochain. Avant le premier tour, le Conseil constitutionnel dévoilera la liste officielle des candidats."
-    },
-    {
-     "id": "5164646dc630",
-     "name": "Europe 1",
-     "kind": "media",
-     "title": "Présidentielle 2027 : François Hollande toujours en embuscade dans cette campagne",
-     "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
-     "published_at": "2026-12-29T05:12:00+00:00",
-     "snippet": "François Hollande, candidat à l'élection présidentielle ? Pour son retour à l'Élysée, il a déjà le clip de campagne ou presque. Dans une parodie de «Retour vers le futur» diffusée sur ses réseaux sociaux, l'ancien chef de l'État est appelé à la rescousse pour sauver la France. Le député de Corrèze se dit désormais en «réserve de la République». Mais qu'est-ce qui pourrait le décider à se lancer ? Va-t-il participer à la course à l'Élysée ? Pour le moment, François Hollande semble surtout attendre que les autres candidats échouent. Il se donne jusqu'à la fin du mois de janvier, voire février po"
-    },
-    {
-     "id": "6616818da3ef",
-     "name": "L'Indépendant",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Je vais devoir prendre part à ce match\", François Hollande va-t-il bientôt annoncer sa candidature à l'élection ?",
-     "url": "https://www.lindependant.fr/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-francois-hollande-va-t-il-bientot-annoncer-sa-candidature-a-lelection-13722598.php",
-     "published_at": "2026-12-28T11:51:22+00:00",
-     "snippet": "À quelques mois de la présidentielle de 2027, François Hollande entretient le suspense sur sa candidature. Dans une interview pour Paris Match, il affirme vouloir \"prendre part à ce match\" sans préciser ses..."
-    },
-    {
-     "id": "7605285486c4",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : \"Il est trop tôt pour faire un choix\"... François Hollande détourne une scène de \"La Flamme\" et entretient le suspense sur sa possible candidature",
-     "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-il-est-trop-tot-pour-faire-un-choix-francois-hollande-detourne-une-scene-de-la-flamme-et-entretient-le-suspense-sur-sa-possible-13723630.php",
-     "published_at": "2026-12-29T09:56:02+00:00",
-     "snippet": "Dans une vidéo publiée lundi 28 décembre sur Instagram, François Hollande a détourné une scène culte de la série \"La Flamme\" pour évoquer avec humour son éventuelle candidature à l’élection présidentielle de 2027."
-    },
-    {
-     "id": "b72efc9df6d5",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php",
-     "published_at": "2026-12-29T14:22:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "beac86aa93bc",
-     "name": "Libération",
-     "kind": "media",
-     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
-     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
-     "published_at": "2026-12-28T16:00:39+00:00",
-     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
-    },
-    {
-     "id": "c25349a00931",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
-     "published_at": "2027-01-01T09:10:33+00:00",
-     "snippet": "L’ancien président de la République ne s’est toujours pas déclaré candidat mais multiplie les prises de parole et initiatives politiques, créant l’incertitude dans le camp social-démocrate."
-    },
-    {
-     "id": "c72a40fe31a0",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "LE BAROMÈTRE DES RÉSEAUX. Grand vainqueur des fêtes, Jean-Luc Mélenchon distance ses deux principaux rivaux et François Hollande double Raphaël Glucksmann",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-barometre-des-reseaux-grand-vainqueur-des-fetes-jean-luc-melenchon-distance-ses-deux-principaux-rivaux-et-francois-hollande-double-raphael-glucksmann_AN-202701010041.html",
-     "published_at": "2027-01-01T07:30:00+00:00",
-     "snippet": "L'actualité autour de Cuba profite au leader Insoumis cette semaine qui s'envole devant la candidate du RN et David Lisnard dont la dynamique de campagne s'affaiblit. Omniprésent sur les réseaux sociaux durant les fêtes, François Hollande réussit une belle percée dans notre classement établi en partenariat avec Backbone."
-    },
-    {
-     "id": "c899911f5402",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
-     "published_at": "2026-12-28T14:27:14+00:00",
-     "snippet": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle."
-    }
-   ]
-  },
   {
    "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
    "chapo": "Le grand magasin parisien a fermé pour de bon dimanche 27 décembre. Jeudi, l'élu communiste a demandé que le préfet réquisitionne le bâtiment pour en faire, un temps, de l'hébergement d'urgence.",
@@ -295,7 +98,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 26.97,
+   "score": 16.36,
    "sources": [
     {
      "id": "4406c13cc805",
@@ -399,6 +202,203 @@
    ]
   },
   {
+   "headline": "François Hollande entretient le doute sur sa candidature, Boris Vallaud le voit rejoindre Raphaël Glucksmann",
+   "chapo": "Dans ses vœux, jeudi 31 décembre, l'ancien président parle de « la place qui sera la mienne » en 2027. Vendredi, le chef des députés socialistes, Boris Vallaud, a assuré qu'il finirait par soutenir Raphaël Glucksmann.",
+   "points": [
+    {
+     "text": "François Hollande a publié une vidéo de 55 secondes sur X. Il y dit vouloir préparer « un meilleur futur », sans préciser s'il sera candidat. Il est aujourd'hui député socialiste de Corrèze.",
+     "sources": [
+      "0600bac0f4e8"
+     ]
+    },
+    {
+     "text": "Boris Vallaud lui a répondu vendredi 1er janvier sur RTL. Il n'a « pas de doute » : François Hollande se rangera derrière Raphaël Glucksmann. Il a travaillé avec le premier à l'Élysée et soutient le second.",
+     "sources": [
+      "c25349a00931"
+     ]
+    },
+    {
+     "text": "Raphaël Glucksmann a gagné la primaire socialiste en octobre. Les sondages lui donnent 10 à 12 % au premier tour.",
+     "sources": [
+      "c25349a00931"
+     ]
+    },
+    {
+     "text": "Le 27 décembre, dans un podcast de Paris Match, François Hollande allait déjà plus loin : « Je vais devoir prendre part à ce match ». Il se dit « en réserve de la République », c'est-à-dire disponible si le pays a besoin de lui.",
+     "sources": [
+      "c899911f5402",
+      "6616818da3ef",
+      "beac86aa93bc"
+     ]
+    },
+    {
+     "text": "Il assure n'avoir « aucune revanche à prendre ». Il approuve aussi Raphaël Glucksmann, qui refuse une alliance avec La France insoumise.",
+     "sources": [
+      "0c4e63073f53"
+     ]
+    },
+    {
+     "text": "Il s'est beaucoup montré pendant les fêtes. Le 25 décembre, une vidéo faite avec l'intelligence artificielle l'a mis en scène dans une parodie de « Retour vers le futur ». Le 28, il a détourné une scène de la série « La Flamme ».",
+     "sources": [
+      "6616818da3ef",
+      "7605285486c4",
+      "5164646dc630"
+     ]
+    },
+    {
+     "text": "Cette semaine, il dépasse Raphaël Glucksmann dans le baromètre des réseaux sociaux de BFMTV et Backbone. Ce classement mesure la présence en ligne, pas les intentions de vote.",
+     "sources": [
+      "c72a40fe31a0"
+     ]
+    },
+    {
+     "text": "Il a été président de 2012 à 2017. Il dit n'avoir pas besoin de le redevenir, et se demander comment être « décisif et utile » dans cette élection.",
+     "sources": [
+      "b72efc9df6d5",
+      "0600bac0f4e8"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : sa décision. Il parle de fin janvier ou de février. Les candidats ont jusqu'au 5 mars pour déposer leurs 500 signatures d'élus.",
+     "sources": [
+      "0c4e63073f53",
+      "b72efc9df6d5",
+      "213ea60414bb"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 10
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
+    "source": "Port!mimi!able (CC BY-SA 4.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
+    "focus_y": 0.35,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Fran%C3%A7ois_hollande_7.jpg/1280px-Fran%C3%A7ois_hollande_7.jpg",
+     "nom": "",
+     "auteur": "Port!mimi!able",
+     "licence": "CC BY-SA 4.0",
+     "page": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_hollande_7.jpg",
+     "date": "2026-09-06",
+     "focus_y": 0.35
+    }
+   ],
+   "id": 454,
+   "section": "presidentielle",
+   "reviewed_at": "2027-01-01T17:33:35+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 18.8,
+   "sources": [
+    {
+     "id": "0600bac0f4e8",
+     "name": "CNews",
+     "kind": "media",
+     "title": "«La place qui sera la mienne» : François Hollande a-t-il encore annoncé sa candidature à la présidentielle sans le dire ?",
+     "url": "https://www.cnews.fr/france/2026-12-31/la-place-qui-sera-la-mienne-francois-hollande-t-il-encore-annonce-sa-candidature",
+     "published_at": "2026-12-31T17:45:03+00:00",
+     "snippet": "Dans une vidéo diffusée sur les réseaux sociaux ce jeudi, l’ancien président de la République François Hollande a laissé planer le doute sur une éventuelle candidature pour les présidentielles 2027. Il a fait part de son espoir de «préparer un meilleur futur» l’an prochain «à la place qui sera la mienne». Une prise de parole énigmatique qui relance le débat autour d’une potentielle candidature. Dans une vidéo de 55 secondes réalisée face caméra et relayée ce jeudi sur X, le député socialiste de Corrèze a adressé ses meilleurs vœux 2027 aux Français. 2027 s’ouvre avec une accumulation de crises"
+    },
+    {
+     "id": "0c4e63073f53",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Je ne peux pas rester spectateur de ce qui se prépare aujourd’hui\" François Hollande laisse encore planer le doute sur sa candidature",
+     "url": "https://www.ladepeche.fr/2026/12/28/presidentielle-2027-je-ne-peux-pas-rester-spectateur-de-ce-qui-se-prepare-aujourdhui-francois-hollande-laisse-encore-planer-le-doute-sur-sa-13722396.php",
+     "published_at": "2026-12-28T09:19:02+00:00",
+     "snippet": "Dans le podcast politique de Paris Match, Contrechamp, François Hollande continue d'entretenir le flou sur la place qu'il prendra pour la présidentielle. Même s'il affirme être \"en réserve de la République\", l'ancien..."
+    },
+    {
+     "id": "213ea60414bb",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "Présidentielle 2027 : quand connaîtra-t-on la liste officielle des candidats ?",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/video-presidentielle-2027-quand-connaitra-t-on-la-liste-officielle-des-candidats-2485929.html",
+     "published_at": "2027-01-01T09:44:46+00:00",
+     "snippet": "C’est l’événement politique de l’année 2027 en France. L’élection présidentielle se tiendra au printemps prochain. Avant le premier tour, le Conseil constitutionnel dévoilera la liste officielle des candidats."
+    },
+    {
+     "id": "5164646dc630",
+     "name": "Europe 1",
+     "kind": "media",
+     "title": "Présidentielle 2027 : François Hollande toujours en embuscade dans cette campagne",
+     "url": "https://www.europe1.fr/politique/presidentielle-2027-francois-hollande-toujours-en-embuscade-dans-cette-campagne-1264867?at_medium=RSS%20feeds&amp;at_campaign=Flux%20Generique",
+     "published_at": "2026-12-29T05:12:00+00:00",
+     "snippet": "François Hollande, candidat à l'élection présidentielle ? Pour son retour à l'Élysée, il a déjà le clip de campagne ou presque. Dans une parodie de «Retour vers le futur» diffusée sur ses réseaux sociaux, l'ancien chef de l'État est appelé à la rescousse pour sauver la France. Le député de Corrèze se dit désormais en «réserve de la République». Mais qu'est-ce qui pourrait le décider à se lancer ? Va-t-il participer à la course à l'Élysée ? Pour le moment, François Hollande semble surtout attendre que les autres candidats échouent. Il se donne jusqu'à la fin du mois de janvier, voire février po"
+    },
+    {
+     "id": "6616818da3ef",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Je vais devoir prendre part à ce match\", François Hollande va-t-il bientôt annoncer sa candidature à l'élection ?",
+     "url": "https://www.lindependant.fr/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-francois-hollande-va-t-il-bientot-annoncer-sa-candidature-a-lelection-13722598.php",
+     "published_at": "2026-12-28T11:51:22+00:00",
+     "snippet": "À quelques mois de la présidentielle de 2027, François Hollande entretient le suspense sur sa candidature. Dans une interview pour Paris Match, il affirme vouloir \"prendre part à ce match\" sans préciser ses..."
+    },
+    {
+     "id": "7605285486c4",
+     "name": "La Dépêche du Midi",
+     "kind": "media",
+     "title": "Présidentielle 2027 : \"Il est trop tôt pour faire un choix\"... François Hollande détourne une scène de \"La Flamme\" et entretient le suspense sur sa possible candidature",
+     "url": "https://www.ladepeche.fr/2026/12/29/presidentielle-2027-il-est-trop-tot-pour-faire-un-choix-francois-hollande-detourne-une-scene-de-la-flamme-et-entretient-le-suspense-sur-sa-possible-13723630.php",
+     "published_at": "2026-12-29T09:56:02+00:00",
+     "snippet": "Dans une vidéo publiée lundi 28 décembre sur Instagram, François Hollande a détourné une scène culte de la série \"La Flamme\" pour évoquer avec humour son éventuelle candidature à l’élection présidentielle de 2027."
+    },
+    {
+     "id": "b72efc9df6d5",
+     "name": "Le Parisien",
+     "kind": "media",
+     "title": "Présidentielle 2027 : l’élection « est trop importante pour que j’en sois un spectateur », affirme François Hollande",
+     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-lelection-est-trop-importante-pour-que-jen-sois-un-spectateur-affirme-francois-hollande-29-12-2026-K22KJS2DIBF5DLSZFUBI4YBFEI.php",
+     "published_at": "2026-12-29T14:22:00+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "beac86aa93bc",
+     "name": "Libération",
+     "kind": "media",
+     "title": "«Je ne peux pas rester spectateur» : François Hollande entretient le suspense autour d’une possible candidature",
+     "url": "https://www.liberation.fr/politique/je-ne-peux-pas-rester-spectateur-francois-hollande-entretient-le-suspense-autour-dune-possible-candidature-20261228_6EAHWKEVCRCORIB4BMXKEXKR5E/",
+     "published_at": "2026-12-28T16:00:39+00:00",
+     "snippet": "Dans une interview à «Paris Match», dimanche 27 décembre, l’ancien chef de l’Etat, qui tente d’occuper le terrain pendant les fêtes, assure qu’il entrera de plain-pied dans la campagne présidentielle en 2027."
+    },
+    {
+     "id": "c25349a00931",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Présidentielle 2027 : François Hollande «finira par rejoindre» Raphaël Glucksmann, assure le député socialiste Boris Vallaud",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/candidats/presidentielle-2027-francois-hollande-finira-par-rejoindre-raphael-glucksmann-assure-le-depute-socialiste-boris-vallaud-20270101",
+     "published_at": "2027-01-01T09:10:33+00:00",
+     "snippet": "L’ancien président de la République ne s’est toujours pas déclaré candidat mais multiplie les prises de parole et initiatives politiques, créant l’incertitude dans le camp social-démocrate."
+    },
+    {
+     "id": "c72a40fe31a0",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "LE BAROMÈTRE DES RÉSEAUX. Grand vainqueur des fêtes, Jean-Luc Mélenchon distance ses deux principaux rivaux et François Hollande double Raphaël Glucksmann",
+     "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-barometre-des-reseaux-grand-vainqueur-des-fetes-jean-luc-melenchon-distance-ses-deux-principaux-rivaux-et-francois-hollande-double-raphael-glucksmann_AN-202701010041.html",
+     "published_at": "2027-01-01T07:30:00+00:00",
+     "snippet": "L'actualité autour de Cuba profite au leader Insoumis cette semaine qui s'envole devant la candidate du RN et David Lisnard dont la dynamique de campagne s'affaiblit. Omniprésent sur les réseaux sociaux durant les fêtes, François Hollande réussit une belle percée dans notre classement établi en partenariat avec Backbone."
+    },
+    {
+     "id": "c899911f5402",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Présidentielle 2027 : « Je vais devoir prendre part à ce match », affirme François Hollande sans pour autant annoncer sa candidature",
+     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-je-vais-devoir-prendre-part-a-ce-match-affirme-francois-hollande-sans-pour-autant-annoncer-sa-candidature_6826061_6205049.html",
+     "published_at": "2026-12-28T14:27:14+00:00",
+     "snippet": "« Je suis, d’une certaine manière, en réserve de la République », a encore affirmé l’ancien chef de l’Etat dans un podcast de « Paris Match », disant toutefois qu’il ne savait pas « encore quelle forme prendra » son engagement dans la présidentielle."
+    }
+   ]
+  },
+  {
    "headline": "Soins dentaires, médicaments, chômage : ce qui change au 1er janvier",
    "chapo": "Depuis vendredi 1er janvier 2027, l'Assurance maladie rembourse moins bien plusieurs soins. Une autre règle permet de suspendre l'allocation chômage en cas de soupçon de fraude.",
    "points": [
@@ -489,7 +489,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 23.98,
+   "score": 14.54,
    "sources": [
     {
      "id": "28ce11129d11",
@@ -651,7 +651,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.99,
+   "score": 11.52,
    "sources": [
     {
      "id": "49b155e1eaf0",
@@ -806,7 +806,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.0,
+   "score": 10.91,
    "sources": [
     {
      "id": "213ea60414bb",
@@ -966,7 +966,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 19.82,
+   "score": 15.0,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -1189,7 +1189,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 12.88,
+   "score": 9.75,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -1386,7 +1386,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.41,
+   "score": 7.87,
    "sources": [
     {
      "id": "040a920a4020",
@@ -1556,7 +1556,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.41,
+   "score": 7.12,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -1718,7 +1718,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.94,
+   "score": 4.5,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -1850,7 +1850,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.73,
+   "score": 9.68,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -2075,7 +2075,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.41,
+   "score": 9.41,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -2296,7 +2296,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.43,
+   "score": 8.61,
    "sources": [
     {
      "id": "244771f1a185",
@@ -2499,7 +2499,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.82,
+   "score": 6.46,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -2672,7 +2672,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.82,
+   "score": 6.46,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2867,7 +2867,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.28,
+   "score": 6.29,
    "sources": [
     {
      "id": "0a9429f63927",
@@ -3075,7 +3075,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.07,
+   "score": 5.24,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -3252,7 +3252,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.07,
+   "score": 5.24,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -3425,7 +3425,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.34,
+   "score": 4.61,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -3592,7 +3592,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.61,
+   "score": 3.98,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -3764,7 +3764,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.12,
+   "score": 4.54,
    "sources": [
     {
      "id": "117ca051e3d2",
@@ -3946,7 +3946,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.72,
+   "score": 4.19,
    "sources": [
     {
      "id": "073a7da29117",
@@ -4116,7 +4116,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.13,
+   "score": 3.66,
    "sources": [
     {
      "id": "004f5e312abc",
@@ -4269,7 +4269,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.36,
+   "score": 2.09,
    "sources": [
     {
      "id": "11b931d062ae",
@@ -4394,7 +4394,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 2.36,
+   "score": 2.09,
    "sources": [
     {
      "id": "1b87a6ed6e9d",
