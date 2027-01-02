@@ -1,6 +1,193 @@
 {
- "generated_at": "2027-01-02T18:10:44+00:00",
+ "generated_at": "2027-01-02T18:11:08+00:00",
  "posts": [
+  {
+   "headline": "Le remaniement du gouvernement est repoussé à fin février",
+   "chapo": "Sébastien Lecornu voulait changer certains ministres dès ce week-end. Vendredi 1er janvier, plusieurs médias ont appris qu'il attendrait la fin des travaux du Parlement, le 28 février.",
+   "points": [
+    {
+     "text": "Un remaniement, c'est un changement de ministres. Le Premier ministre a décidé d'attendre, en accord avec Emmanuel Macron.",
+     "sources": [
+      "53483af6882d",
+      "dc2480e97dac",
+      "29fd8c56a2fb"
+     ]
+    },
+    {
+     "text": "Première raison : il reste des lois à voter. Le gouvernement veut faire aboutir celle sur le logement, l'interdiction des réseaux sociaux aux moins de 15 ans et un texte contre les violences sexuelles.",
+     "sources": [
+      "dc2480e97dac",
+      "9b341356af93"
+     ]
+    },
+    {
+     "text": "Le Parlement s'arrêtera fin février pour laisser la place à la campagne présidentielle. Le remaniement aurait lieu à ce moment-là et serait plus large.",
+     "sources": [
+      "4f9a915abf5f",
+      "64a640cea98e"
+     ]
+    },
+    {
+     "text": "À quoi servirait-il ? À laisser partir les ministres qui veulent faire campagne, préparer les législatives ou travailler dans le privé, explique une source de l'exécutif à BFMTV.",
+     "sources": [
+      "b548c3bab0b4"
+     ]
+    },
+    {
+     "text": "Plusieurs ont déjà choisi leur candidat. Gérald Darmanin, Maud Bregeon, Benjamin Haddad et Mathieu Lefèvre soutiennent Édouard Philippe. David Amiel, Stéphanie Rist et Eléonore Caroit soutiennent Gabriel Attal.",
+     "sources": [
+      "4f9a915abf5f"
+     ]
+    },
+    {
+     "text": "Les ministres se retrouvent lundi 4 janvier pour un petit-déjeuner, puis le premier Conseil des ministres de l'année. Ils doivent y apprendre dans quelles conditions ils pourront participer à la campagne.",
+     "sources": [
+      "b548c3bab0b4",
+      "fad2ba75b5af"
+     ]
+    },
+    {
+     "text": "Le même jour, à 11 heures, Sébastien Lecornu réunit une cellule de crise sur les cyberattaques contre les services publics. Les députés reprennent leurs travaux mardi, avec un calendrier chargé.",
+     "sources": [
+      "008b8c9f388d"
+     ]
+    },
+    {
+     "text": "Le Premier ministre ne sera pas candidat à la présidentielle et ne s'engagera pas dans la campagne. Il espère cinq derniers mois sans crise : « C'est pas gagné », reconnaît-il en privé.",
+     "sources": [
+      "5de8c43b653e"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : la liste des ministres qui partiront. Selon franceinfo, Gérald Darmanin et Maud Bregeon risquent d'en faire partie. Sabrina Roubache, elle, a démissionné sans attendre.",
+     "sources": [
+      "dc2480e97dac",
+      "64a640cea98e"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 10,
+    "outlets": 9
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_%289093002%29.jpg/1280px-Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_%289093002%29.jpg",
+    "source": "U.S. Army photo by Sgt. Tyler Brock (Public domain)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_(9093002).jpg",
+    "focus_y": 0.2,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_%289093002%29.jpg/1280px-Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_%289093002%29.jpg",
+     "nom": "",
+     "auteur": "U.S. Army photo by Sgt. Tyler Brock",
+     "licence": "Public domain",
+     "page": "https://commons.wikimedia.org/wiki/File:Honoring_the_Legacy-_Scenes_from_the_International_D-Day_Remembrance_Ceremony_at_Utah_Beach_(9093002).jpg",
+     "date": "Taken on 6",
+     "focus_y": 0.2
+    }
+   ],
+   "id": 461,
+   "section": "institutions",
+   "reviewed_at": "2027-01-02T18:11:07+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 28.0,
+   "sources": [
+    {
+     "id": "008b8c9f388d",
+     "name": "LCP",
+     "kind": "media",
+     "title": "Cyberattaques, agenda législatif, présidentielle: les enjeux de la rentrée politique",
+     "url": "https://lcp.fr/actualites/cyberattaques-agenda-legislatif-presidentielle-les-enjeux-de-la-rentree-politique-447494",
+     "published_at": "2027-01-02T16:01:50+00:00",
+     "snippet": "Par Ivan Valerio , le Samedi 2 janvier 2027 à 08:34 A quatre mois de l'élection présidentielle, la rentrée politique de ce début janvier est marquée par une accélération de la campagne des candidats à l'Élysée. Sébastien Lecornu aborde, lui, les derniers mois du quinquennat d'Emmanuel Macron avec une nouvelle crise à gérer, après une série de cyberattaques. L'Assemblée va également débattre de ce sujet dès cette semaine. La trêve se termine. Même si certains candidats ont été bien présents pendant la période des fêtes de fin d'année, la vie politique reprend pleinement son cours ce lundi. Ce 4"
+    },
+    {
+     "id": "29fd8c56a2fb",
+     "name": "Le JDD",
+     "kind": "media",
+     "title": "Présidentielle 2027 : Sébastien Lecornu prépare un remaniement ministériel à la fin du mois de février",
+     "url": "https://www.lejdd.fr/politique/presidentielle-2027-sebastien-lecornu-prepare-un-remaniement-ministeriel-a-la-fin-du-mois-de-fevrier-192639",
+     "published_at": "2027-01-02T09:43:44+00:00",
+     "snippet": "Selon les informations de BFMTV, le Premier ministre procédera à des ajustements au sein de l'exécutif à la fin du mois de février, du fait de l'élection présidentielle en avril puis des législatives en juin."
+    },
+    {
+     "id": "4f9a915abf5f",
+     "name": "TF1 Info",
+     "kind": "media",
+     "title": "De retour de Guyane, Sébastien Lecornu devra patienter avant de remanier son gouvernement",
+     "url": "https://www.tf1info.fr/politique/elections/presidentielle/sebastien-lecornu-devrait-remanier-son-gouvernement-fin-fevrier-a-la-fin-des-travaux-parlementaires-2486015.html",
+     "published_at": "2027-01-01T18:44:28+00:00",
+     "snippet": "Après avoir réveillonné en Guyane avec les forces armées, Sébastien Lecornu retrouvera lundi ses ministres, dont certains soutiennent des candidats à la présidentielle. D'après nos informations, le Premier ministre devrait remanier son gouvernement d'ici la fin février. S'il avait souhaité agir dès ce week-end, il a finalement été décidé d'attendre la fin de la session parlementaire."
+    },
+    {
+     "id": "53483af6882d",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "Un remaniement du gouvernement Lecornu renvoyé à fin février",
+     "url": "https://www.lefigaro.fr/elections/presidentielles/un-remaniement-du-gouvernement-lecornu-renvoye-a-fin-fevrier-20270101",
+     "published_at": "2027-01-01T18:57:46+00:00",
+     "snippet": "Le chef du gouvernement a envisagé de remanier son gouvernement ce week-end, avant la rentrée de l’exécutif lundi. Il devra finalement patienter."
+    },
+    {
+     "id": "5de8c43b653e",
+     "name": "Nice-Matin",
+     "kind": "media",
+     "title": "« Le côté tranquille, je me le souhaite, mais c’est pas gagné » : Sébastien Lecornu espère cinq derniers mois sans crise à Matignon, mais doit déjà gérer les cyberattaques",
+     "url": "https://www.nicematin.com/societe/politique/le-cote-tranquille-je-me-le-souhaite-mais-c-est-pas-gagne-sebastien-lecornu-espere-cinq-derniers-mois-sans-crise-a-matignon-mais-doit-deja-gerer-les-cyberattaques-10784911",
+     "published_at": "2027-01-02T07:46:05+00:00",
+     "snippet": "À cinq mois de son départ probable de Matignon, après la présidentielle, Sébastien Lecornu espère éviter de nouvelles crises. Le Premier ministre réunira dès lundi une cellule interministérielle sur les cyberattaques qui ont frappé plusieurs services publics."
+    },
+    {
+     "id": "64a640cea98e",
+     "name": "L'Indépendant",
+     "kind": "media",
+     "title": "Remaniement : le changement du gouvernement Lecornu n'aura finalement lieu qu'à la fin du mois de février",
+     "url": "https://www.lindependant.fr/2027/01/02/remaniement-le-changement-du-gouvernement-lecornu-naura-finalement-lieu-qua-la-fin-du-mois-de-fevrier-13728445.php",
+     "published_at": "2027-01-02T08:38:25+00:00",
+     "snippet": "Le remaniement du gouvernement de Sébastien Lecornu, initialement prévu pour début janvier, est reporté à fin février. Cette décision vise à attendre la fin des travaux parlementaires, le 28 février, avant de..."
+    },
+    {
+     "id": "9b341356af93",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Les derniers chantiers de Sébastien Lecornu avant un remaniement repoussé à février",
+     "url": "https://www.lemonde.fr/politique/article/2027/01/02/les-derniers-chantiers-de-sebastien-lecornu-avant-un-remaniement-repousse-a-fevrier_6827482_823448.html",
+     "published_at": "2027-01-02T13:00:10+00:00",
+     "snippet": "Le gouvernement entend faire aboutir quelques derniers textes, comme l’interdiction des réseaux sociaux aux moins de 15 ans et la proposition de loi intégrale contre les violences sexuelles, avant de remanier une ultime fois son équipe après la fin de la session parlementaire."
+    },
+    {
+     "id": "b548c3bab0b4",
+     "name": "BFMTV",
+     "kind": "media",
+     "title": "Le Premier ministre Sébastien Lecornu prépare un remaniement gouvernemental à la fin du mois de février",
+     "url": "https://www.bfmtv.com/politique/gouvernement/le-premier-ministre-sebastien-lecornu-prepare-un-remaniement-gouvernemental-a-la-fin-du-mois-de-fevrier_AN-202701010312.html",
+     "published_at": "2027-01-01T17:43:57+00:00",
+     "snippet": "Le chef du gouvernement Sébastien Lecornu prépare un remaniement à la fin du mois de février, une fois que les travaux parlementaires seront terminés."
+    },
+    {
+     "id": "dc2480e97dac",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Pourquoi un éventuel remaniement du gouvernement attendra la fin du mois de février",
+     "url": "https://www.franceinfo.fr/politique/gouvernement-de-sebastien-lecornu/pourquoi-un-eventuel-remaniement-du-gouvernement-attendra-la-fin-du-mois-de-fevrier_8353295.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2027-01-02T07:16:44+00:00",
+     "snippet": "La démission de la ministre Sabrina Agresti-Roubache ne va pas entraîner d'autres départs dans l'immédiat."
+    },
+    {
+     "id": "fad2ba75b5af",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«On sait ce que l’on perd, pas ce que l’on gagne»: en Guyane, Sébastien Lecornu défend son action",
+     "url": "https://www.lefigaro.fr/politique/on-sait-ce-que-l-on-perd-pas-ce-que-l-on-gagne-en-guyane-sebastien-lecornu-defend-son-action-20270101",
+     "published_at": "2027-01-01T11:08:09+00:00",
+     "snippet": "Le Premier ministre a effectué une visite éclair en Guyane, où il a passé le réveillon du Nouvel An auprès des forces armées engagées dans la lutte contre l’orpaillage illégal."
+    }
+   ]
+  },
   {
    "headline": "Présidentielle : ce que les candidats ont dit dans leurs vœux pour 2027",
    "chapo": "Jeudi 31 décembre, à 100 jours du premier tour, les candidats ont présenté leurs vœux aux Français, surtout sur les réseaux sociaux. Beaucoup en ont fait un message de campagne.",
@@ -103,7 +290,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 22.0,
+   "score": 21.99,
    "sources": [
     {
      "id": "261e6d988ac2",
