@@ -1,206 +1,6 @@
 {
- "generated_at": "2027-01-02T09:08:19+00:00",
+ "generated_at": "2027-01-02T17:04:02+00:00",
  "posts": [
-  {
-   "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
-   "chapo": "Le grand magasin parisien a fermé pour de bon dimanche 27 décembre. Jeudi, l'élu communiste a demandé que le préfet réquisitionne le bâtiment pour en faire, un temps, de l'hébergement d'urgence.",
-   "points": [
-    {
-     "text": "Ian Brossat, sénateur communiste de Paris, a fait cette demande le 31 décembre sur franceinfo. Une réquisition permet à l'État d'utiliser un lieu qui ne lui appartient pas.",
-     "sources": [
-      "6f9e9d0a32a1",
-      "7319061530f3",
-      "61b8cab6a62f"
-     ]
-    },
-    {
-     "text": "Son argument : des milliers de mètres carrés sont vides alors que des personnes dorment dehors, « y compris des familles ».",
-     "sources": [
-      "6f9e9d0a32a1"
-     ]
-    },
-    {
-     "text": "Ce serait provisoire. À long terme, il veut que le bâtiment reste un commerce et ne devienne pas un hôtel de luxe.",
-     "sources": [
-      "61b8cab6a62f",
-      "7319061530f3"
-     ]
-    },
-    {
-     "text": "Le BHV était ouvert depuis 1856, en face de la mairie de Paris. Près de 650 salariés travaillaient dans ce magasin et dans celui de Parly 2, dans les Yvelines, fermé le même jour.",
-     "sources": [
-      "873ae6abf892",
-      "4406c13cc805"
-     ]
-    },
-    {
-     "text": "Pourquoi cette fermeture ? Le magasin avait des impayés. Des marques et des clients étaient partis après l'arrivée, fin 2025, de Shein, le géant chinois de la mode à bas prix.",
-     "sources": [
-      "5dfe98b64cdd",
-      "c541bf930d39"
-     ]
-    },
-    {
-     "text": "Ian Brossat met en cause l'ancien patron, Frédéric Merlin. Celui-ci accuse notamment la mairie, qui a fermé la rue de Rivoli aux voitures. Ariel Weil, maire socialiste de Paris Centre, rejette cette explication.",
-     "sources": [
-      "61b8cab6a62f",
-      "d187844a5ffc"
-     ]
-    },
-    {
-     "text": "Le président actuel, Karl-Stéphane Cottendin, sera jugé le 20 septembre pour « travail dissimulé ». Il est présumé innocent. La direction se dit sereine et s'expliquera à l'audience.",
-     "sources": [
-      "4a9c86a80552",
-      "a266774989b3",
-      "f425a90adafe"
-     ]
-    },
-    {
-     "text": "Les murs appartiennent à Brookfield, un fonds d'investissement canadien. Le 11 janvier, le tribunal doit se prononcer sur la liquidation du BHV, c'est-à-dire la fin de l'entreprise.",
-     "sources": [
-      "4a9c86a80552",
-      "5dfe98b64cdd"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : si le préfet va accepter. Les articles que nous avons lus ne donnent pas sa réponse.",
-     "sources": [
-      "6f9e9d0a32a1",
-      "7319061530f3"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 11,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
-    "source": "Marianne Casamance (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
-    "focus_y": 0.5,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
-     "nom": "",
-     "auteur": "Marianne Casamance",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
-     "date": "2012-03-22",
-     "focus_y": 0.5
-    }
-   ],
-   "id": 458,
-   "section": "institutions",
-   "reviewed_at": "2027-01-01T17:31:46+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 16.36,
-   "sources": [
-    {
-     "id": "4406c13cc805",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
-     "published_at": "2026-12-27T18:09:48+00:00",
-     "snippet": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures."
-    },
-    {
-     "id": "4a9c86a80552",
-     "name": "France 24",
-     "kind": "media",
-     "title": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
-     "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
-     "published_at": "2026-12-29T17:13:35+00:00",
-     "snippet": "Le président du BHV, Karl-Stéphane Cottendin, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a déclaré mardi le parquet de Paris. Lui et le BHV, qui a fermé définitivement ses portes dimanche dernier, sont suspectés d'avoir \"eu recours à plusieurs solutions de travail temporaire, notamment la plate-forme Yoojo\" lors du déménagement d'une partie du magasin."
-    },
-    {
-     "id": "5dfe98b64cdd",
-     "name": "France 24",
-     "kind": "media",
-     "title": "Liquidation judiciaire du BHV : \"un immense gâchis\", déplore la direction du magasin",
-     "url": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin",
-     "published_at": "2026-12-18T16:21:53+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "61b8cab6a62f",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "BHV : le sénateur communiste Ian Brossat appelle à réquisitionner le grand magasin pour de «l’hébergement d’urgence»",
-     "url": "https://www.lefigaro.fr/societes/bhv-le-senateur-communiste-ian-brossat-appelle-a-requisitionner-le-grand-magasin-pour-de-l-hebergement-d-urgence-20261231",
-     "published_at": "2026-12-31T14:47:06+00:00",
-     "snippet": "«Je suis favorable à la réquisition provisoire […] par le préfet pour en faire de l’hébergement d’urgence», a lancé Ian Brossat. Sur le plus long terme, le sénateur a toutefois dit souhaiter que ce bâtiment reste «dédié au commerce»."
-    },
-    {
-     "id": "6f9e9d0a32a1",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
-     "url": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-12-31T08:27:37+00:00",
-     "snippet": "\"On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides\", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivement fermé dimanche."
-    },
-    {
-     "id": "7319061530f3",
-     "name": "Libération",
-     "kind": "media",
-     "title": "Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence»",
-     "url": "https://www.liberation.fr/societe/logement/fermeture-du-bhv-ian-brossat-demande-la-requisition-provisoire-du-batiment-pour-y-faire-de-lhebergement-durgence-20261231_NL2YWVIVORBAVHMYVDZ2SXJ2PY/",
-     "published_at": "2026-12-31T12:03:12+00:00",
-     "snippet": "Après la fermeture du grand magasin parisien dimanche, le sénateur et conseiller municipal communiste a estimé ce jeudi 31 décembre sur France Info que la préfecture devrait prendre cette mesure, en attendant la réouverture d’un nouveau commerce."
-    },
-    {
-     "id": "873ae6abf892",
-     "name": "France 24",
-     "kind": "media",
-     "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
-     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
-     "published_at": "2026-12-27T11:17:54+00:00",
-     "snippet": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée."
-    },
-    {
-     "id": "a266774989b3",
-     "name": "Challenges",
-     "kind": "media",
-     "title": "« Travail dissimulé » et « obstacle » à l’inspection du travail : dans la tourmente, le président du BHV sera jugé le 20 septembre",
-     "url": "https://www.challenges.fr/entreprise/commerce-et-distribution/travail-dissimule-et-obstacle-a-linspection-du-travail-dans-la-tourmente-le-president-du-bhv-sera-juge-le-20-septembre_647832",
-     "published_at": "2026-12-29T16:42:00+00:00",
-     "snippet": "Karl-Stéphane Cottendin, président du BHV qui a fermé définitivement ses portes dimanche 27 décembre, sera jugé en correctionnelle le 20 septembre pour « travail dissimulé », a indiqué mardi le parquet de Paris, sollicité par l’AFP, confirmant une information de Libération."
-    },
-    {
-     "id": "c541bf930d39",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
-     "url": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
-     "published_at": "2026-12-25T18:45:20+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "d187844a5ffc",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
-     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre",
-     "published_at": "2026-12-27T11:20:19+00:00",
-     "snippet": "Le maire socialiste de Paris Centre s’insurge contre la fermeture définitive, ce dimanche 27 décembre, du magasin BHV, emblématique enseigne commerciale de la capitale."
-    },
-    {
-     "id": "f425a90adafe",
-     "name": "Capital",
-     "kind": "media",
-     "title": "BHV : son président Karl-Stéphane Cottendin sera jugé en septembre pour travail dissimulé, 26 personnes concernées",
-     "url": "https://www.capital.fr/entreprises-marches/bhv-son-president-karl-stephane-cottendin-sera-juge-en-septembre-pour-travail-dissimule-26-personnes-concernees-1532955",
-     "published_at": "2026-12-29T21:52:36+00:00",
-     "snippet": "Karl-Stéphane Cottendin, président du BHV, et la société exploitante devront comparaître pour des faits présumés de travail dissimulé. « Nous sommes parfaitement sereins sur ce sujet », a déclaré la direction."
-    }
-   ]
-  },
   {
    "headline": "François Hollande entretient le doute sur sa candidature, Boris Vallaud le voit rejoindre Raphaël Glucksmann",
    "chapo": "Dans ses vœux, jeudi 31 décembre, l'ancien président parle de « la place qui sera la mienne » en 2027. Vendredi, le chef des députés socialistes, Boris Vallaud, a assuré qu'il finirait par soutenir Raphaël Glucksmann.",
@@ -295,7 +95,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 18.8,
+   "score": 15.66,
    "sources": [
     {
      "id": "0600bac0f4e8",
@@ -399,6 +199,206 @@
    ]
   },
   {
+   "headline": "BHV fermé : le sénateur Ian Brossat veut y loger des sans-abri",
+   "chapo": "Le grand magasin parisien a fermé pour de bon dimanche 27 décembre. Jeudi, l'élu communiste a demandé que le préfet réquisitionne le bâtiment pour en faire, un temps, de l'hébergement d'urgence.",
+   "points": [
+    {
+     "text": "Ian Brossat, sénateur communiste de Paris, a fait cette demande le 31 décembre sur franceinfo. Une réquisition permet à l'État d'utiliser un lieu qui ne lui appartient pas.",
+     "sources": [
+      "6f9e9d0a32a1",
+      "7319061530f3",
+      "61b8cab6a62f"
+     ]
+    },
+    {
+     "text": "Son argument : des milliers de mètres carrés sont vides alors que des personnes dorment dehors, « y compris des familles ».",
+     "sources": [
+      "6f9e9d0a32a1"
+     ]
+    },
+    {
+     "text": "Ce serait provisoire. À long terme, il veut que le bâtiment reste un commerce et ne devienne pas un hôtel de luxe.",
+     "sources": [
+      "61b8cab6a62f",
+      "7319061530f3"
+     ]
+    },
+    {
+     "text": "Le BHV était ouvert depuis 1856, en face de la mairie de Paris. Près de 650 salariés travaillaient dans ce magasin et dans celui de Parly 2, dans les Yvelines, fermé le même jour.",
+     "sources": [
+      "873ae6abf892",
+      "4406c13cc805"
+     ]
+    },
+    {
+     "text": "Pourquoi cette fermeture ? Le magasin avait des impayés. Des marques et des clients étaient partis après l'arrivée, fin 2025, de Shein, le géant chinois de la mode à bas prix.",
+     "sources": [
+      "5dfe98b64cdd",
+      "c541bf930d39"
+     ]
+    },
+    {
+     "text": "Ian Brossat met en cause l'ancien patron, Frédéric Merlin. Celui-ci accuse notamment la mairie, qui a fermé la rue de Rivoli aux voitures. Ariel Weil, maire socialiste de Paris Centre, rejette cette explication.",
+     "sources": [
+      "61b8cab6a62f",
+      "d187844a5ffc"
+     ]
+    },
+    {
+     "text": "Le président actuel, Karl-Stéphane Cottendin, sera jugé le 20 septembre pour « travail dissimulé ». Il est présumé innocent. La direction se dit sereine et s'expliquera à l'audience.",
+     "sources": [
+      "4a9c86a80552",
+      "a266774989b3",
+      "f425a90adafe"
+     ]
+    },
+    {
+     "text": "Les murs appartiennent à Brookfield, un fonds d'investissement canadien. Le 11 janvier, le tribunal doit se prononcer sur la liquidation du BHV, c'est-à-dire la fin de l'entreprise.",
+     "sources": [
+      "4a9c86a80552",
+      "5dfe98b64cdd"
+     ]
+    },
+    {
+     "text": "Ce qu'on ne sait pas encore : si le préfet va accepter. Les articles que nous avons lus ne donnent pas sa réponse.",
+     "sources": [
+      "6f9e9d0a32a1",
+      "7319061530f3"
+     ]
+    }
+   ],
+   "coverage": {
+    "articles": 11,
+    "outlets": 8
+   },
+   "image": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
+    "source": "Marianne Casamance (CC BY-SA 3.0)",
+    "article_url": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
+    "focus_y": 0.5,
+    "focus_x": 0.5
+   },
+   "libre": [
+    {
+     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/BHV_-_Paris.jpg/1280px-BHV_-_Paris.jpg",
+     "nom": "",
+     "auteur": "Marianne Casamance",
+     "licence": "CC BY-SA 3.0",
+     "page": "https://commons.wikimedia.org/wiki/File:BHV_-_Paris.jpg",
+     "date": "2012-03-22",
+     "focus_y": 0.5
+    }
+   ],
+   "id": 458,
+   "section": "institutions",
+   "reviewed_at": "2027-01-01T17:31:46+00:00",
+   "ai_generated": true,
+   "human_reviewed": true,
+   "photo": null,
+   "score": 13.63,
+   "sources": [
+    {
+     "id": "4406c13cc805",
+     "name": "Le Monde",
+     "kind": "media",
+     "title": "Le BHV, emblématique grand magasin parisien, a fermé ses portes après 170 ans d’histoire",
+     "url": "https://www.lemonde.fr/economie/article/2026/12/27/le-bhv-emblematique-grand-magasin-parisien-a-ferme-ses-portes-apres-170-ans-d-histoire_6825863_3235.html",
+     "published_at": "2026-12-27T18:09:48+00:00",
+     "snippet": "L’établissement parisien, héritier du Bazar de l’Hôtel de Ville, fondé en 1856 au 52 rue de Rivoli, à Paris, et le BHV Parly 2, situé dans les Yvelines, ont fermé définitivement leurs portes dimanche à 19 heures."
+    },
+    {
+     "id": "4a9c86a80552",
+     "name": "France 24",
+     "kind": "media",
+     "title": "Le président du BHV jugé pour \"travail dissimulé\" en septembre 2027",
+     "url": "https://www.france24.com/fr/france/20261229-pr%C3%A9sident-bhv-grand-magasin-jug%C3%A9-travail-dissimul%C3%A9-septembre-2027-proc%C3%A8s-justice",
+     "published_at": "2026-12-29T17:13:35+00:00",
+     "snippet": "Le président du BHV, Karl-Stéphane Cottendin, sera jugé en correctionnelle le 20 septembre pour \"travail dissimulé\", a déclaré mardi le parquet de Paris. Lui et le BHV, qui a fermé définitivement ses portes dimanche dernier, sont suspectés d'avoir \"eu recours à plusieurs solutions de travail temporaire, notamment la plate-forme Yoojo\" lors du déménagement d'une partie du magasin."
+    },
+    {
+     "id": "5dfe98b64cdd",
+     "name": "France 24",
+     "kind": "media",
+     "title": "Liquidation judiciaire du BHV : \"un immense gâchis\", déplore la direction du magasin",
+     "url": "https://www.france24.com/fr/france/20261218-liquidation-judiciaire-du-bhv-un-immense-g%C3%A2chis-d%C3%A9plore-la-direction-du-magasin",
+     "published_at": "2026-12-18T16:21:53+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "61b8cab6a62f",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "BHV : le sénateur communiste Ian Brossat appelle à réquisitionner le grand magasin pour de «l’hébergement d’urgence»",
+     "url": "https://www.lefigaro.fr/societes/bhv-le-senateur-communiste-ian-brossat-appelle-a-requisitionner-le-grand-magasin-pour-de-l-hebergement-d-urgence-20261231",
+     "published_at": "2026-12-31T14:47:06+00:00",
+     "snippet": "«Je suis favorable à la réquisition provisoire […] par le préfet pour en faire de l’hébergement d’urgence», a lancé Ian Brossat. Sur le plus long terme, le sénateur a toutefois dit souhaiter que ce bâtiment reste «dédié au commerce»."
+    },
+    {
+     "id": "6f9e9d0a32a1",
+     "name": "franceinfo",
+     "kind": "media",
+     "title": "Ian Brossat se dit \"favorable à la réquisition provisoire\" du bâtiment du BHV \"par le préfet pour y faire de l'hébergement d'urgence\"",
+     "url": "https://www.franceinfo.fr/economie/commerce/ian-brossat-se-dit-favorable-a-la-requisition-provisoire-du-batiment-du-bhv-par-le-prefet-pour-y-faire-de-l-hebergement-d-urgence_8351033.html#xtor=RSS-3-%5Bpolitique%5D",
+     "published_at": "2026-12-31T08:27:37+00:00",
+     "snippet": "\"On ne peut pas avoir autant de gens qui dorment dehors, y compris des familles, et ne pas utiliser des bâtiments vides\", justifie le sénateur communiste, jeudi sur franceinfo. Le mythique magasin parisien a définitivement fermé dimanche."
+    },
+    {
+     "id": "7319061530f3",
+     "name": "Libération",
+     "kind": "media",
+     "title": "Fermeture du BHV : Ian Brossat demande «la réquisition provisoire» du bâtiment «pour y faire de l’hébergement d’urgence»",
+     "url": "https://www.liberation.fr/societe/logement/fermeture-du-bhv-ian-brossat-demande-la-requisition-provisoire-du-batiment-pour-y-faire-de-lhebergement-durgence-20261231_NL2YWVIVORBAVHMYVDZ2SXJ2PY/",
+     "published_at": "2026-12-31T12:03:12+00:00",
+     "snippet": "Après la fermeture du grand magasin parisien dimanche, le sénateur et conseiller municipal communiste a estimé ce jeudi 31 décembre sur France Info que la préfecture devrait prendre cette mesure, en attendant la réouverture d’un nouveau commerce."
+    },
+    {
+     "id": "873ae6abf892",
+     "name": "France 24",
+     "kind": "media",
+     "title": "\"C'est une page qui se tourne\" : le BHV, emblématique grand magasin parisien, ferme pour de bon",
+     "url": "https://www.france24.com/fr/france/20261227-c-est-une-page-qui-se-tourne-le-bhv-embl%C3%A9matique-grand-magasin-parisien-ferme-pour-de-bon",
+     "published_at": "2026-12-27T11:17:54+00:00",
+     "snippet": "Le BHV, grand magasin parisien situé en face de la mairie et apprécié entre autres pour son rayon bricolage, fermera ses portes dimanche à 19 h après 170 ans d'existence. Une décision définitive qui vient clore plusieurs années d'errance financière et de gestion décriée."
+    },
+    {
+     "id": "a266774989b3",
+     "name": "Challenges",
+     "kind": "media",
+     "title": "« Travail dissimulé » et « obstacle » à l’inspection du travail : dans la tourmente, le président du BHV sera jugé le 20 septembre",
+     "url": "https://www.challenges.fr/entreprise/commerce-et-distribution/travail-dissimule-et-obstacle-a-linspection-du-travail-dans-la-tourmente-le-president-du-bhv-sera-juge-le-20-septembre_647832",
+     "published_at": "2026-12-29T16:42:00+00:00",
+     "snippet": "Karl-Stéphane Cottendin, président du BHV qui a fermé définitivement ses portes dimanche 27 décembre, sera jugé en correctionnelle le 20 septembre pour « travail dissimulé », a indiqué mardi le parquet de Paris, sollicité par l’AFP, confirmant une information de Libération."
+    },
+    {
+     "id": "c541bf930d39",
+     "name": "Le Figaro",
+     "kind": "media",
+     "title": "«C’était l’âme du quartier» : à Paris, les derniers jours du BHV, naufragé de la rue de Rivoli",
+     "url": "https://www.lefigaro.fr/societes/c-etait-l-ame-du-quartier-a-paris-les-derniers-jours-du-bhv-naufrage-de-la-rue-de-rivoli-20261225",
+     "published_at": "2026-12-25T18:45:20+00:00",
+     "snippet": ""
+    },
+    {
+     "id": "d187844a5ffc",
+     "name": "La Tribune",
+     "kind": "media",
+     "title": "OPINION. « BHV : Chronique d’une mort annoncée », par Ariel Weil, maire de Paris centre",
+     "url": "https://www.latribune.fr/article/la-tribune-dimanche/opinions/17549825036417/opinion-bhv-chronique-d-une-mort-annoncee-par-ariel-wei-maire-de-paris-centre",
+     "published_at": "2026-12-27T11:20:19+00:00",
+     "snippet": "Le maire socialiste de Paris Centre s’insurge contre la fermeture définitive, ce dimanche 27 décembre, du magasin BHV, emblématique enseigne commerciale de la capitale."
+    },
+    {
+     "id": "f425a90adafe",
+     "name": "Capital",
+     "kind": "media",
+     "title": "BHV : son président Karl-Stéphane Cottendin sera jugé en septembre pour travail dissimulé, 26 personnes concernées",
+     "url": "https://www.capital.fr/entreprises-marches/bhv-son-president-karl-stephane-cottendin-sera-juge-en-septembre-pour-travail-dissimule-26-personnes-concernees-1532955",
+     "published_at": "2026-12-29T21:52:36+00:00",
+     "snippet": "Karl-Stéphane Cottendin, président du BHV, et la société exploitante devront comparaître pour des faits présumés de travail dissimulé. « Nous sommes parfaitement sereins sur ce sujet », a déclaré la direction."
+    }
+   ]
+  },
+  {
    "headline": "Soins dentaires, médicaments, chômage : ce qui change au 1er janvier",
    "chapo": "Depuis vendredi 1er janvier 2027, l'Assurance maladie rembourse moins bien plusieurs soins. Une autre règle permet de suspendre l'allocation chômage en cas de soupçon de fraude.",
    "points": [
@@ -489,7 +489,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 14.54,
+   "score": 12.12,
    "sources": [
     {
      "id": "28ce11129d11",
@@ -651,7 +651,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 11.52,
+   "score": 9.6,
    "sources": [
     {
      "id": "49b155e1eaf0",
@@ -806,7 +806,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 10.91,
+   "score": 9.09,
    "sources": [
     {
      "id": "213ea60414bb",
@@ -966,7 +966,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 15.0,
+   "score": 13.35,
    "sources": [
     {
      "id": "18524032c9c5",
@@ -1189,7 +1189,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.75,
+   "score": 8.67,
    "sources": [
     {
      "id": "44f054f5ee99",
@@ -1386,7 +1386,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.87,
+   "score": 7.01,
    "sources": [
     {
      "id": "040a920a4020",
@@ -1556,7 +1556,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 7.12,
+   "score": 6.34,
    "sources": [
     {
      "id": "00646e1e6b70",
@@ -1718,7 +1718,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.5,
+   "score": 4.0,
    "sources": [
     {
      "id": "6549cb3ec9fa",
@@ -1850,7 +1850,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.68,
+   "score": 8.89,
    "sources": [
     {
      "id": "03ad657e7732",
@@ -2075,7 +2075,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 9.41,
+   "score": 8.65,
    "sources": [
     {
      "id": "040cb76c1a2a",
@@ -2296,7 +2296,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 8.61,
+   "score": 7.91,
    "sources": [
     {
      "id": "244771f1a185",
@@ -2499,7 +2499,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.46,
+   "score": 5.93,
    "sources": [
     {
      "id": "28bc92f63fcd",
@@ -2672,7 +2672,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.46,
+   "score": 5.93,
    "sources": [
     {
      "id": "202b4661375f",
@@ -2867,7 +2867,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 6.29,
+   "score": 5.88,
    "sources": [
     {
      "id": "0a9429f63927",
@@ -3075,7 +3075,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.24,
+   "score": 4.9,
    "sources": [
     {
      "id": "2f70600a02e8",
@@ -3252,7 +3252,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 5.24,
+   "score": 4.9,
    "sources": [
     {
      "id": "012a2efd04ec",
@@ -3425,7 +3425,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 4.61,
+   "score": 4.32,
    "sources": [
     {
      "id": "252550e4dccc",
@@ -3592,7 +3592,7 @@
    "ai_generated": true,
    "human_reviewed": true,
    "photo": null,
-   "score": 3.98,
+   "score": 3.73,
    "sources": [
     {
      "id": "0cace929d00d",
@@ -3665,772 +3665,6 @@
      "url": "https://www.radiofrance.fr/franceinter/podcasts/l-invite-de-8h20-le-grand-entretien/le-grand-entretien-interactivite-du-lundi-28-decembre-2026-9652543",
      "published_at": "2026-12-28T07:22:10+00:00",
      "snippet": "Le porte-parole de la campagne de Marine Le Pen pour l'élection présidentielle réaffirme la position de la candidate du Rassemblement national sur l'aide à l'Ukraine. Le parti d'extrême droite souhaite couper les aides à l'Ukraine, sans se retirer des prêts déjà engagés."
-    }
-   ]
-  },
-  {
-   "headline": "Frappe américaine à Cuba : Macron dénonce une violation du droit international, les candidats aussi",
-   "chapo": "Les États-Unis ont bombardé lundi 28 décembre un site militaire du port de La Havane. En France, Emmanuel Macron appelle Washington à la retenue. De Jean-Luc Mélenchon à Marine Le Pen, les principaux candidats à la présidentielle condamnent l'attaque.",
-   "points": [
-    {
-     "text": "La frappe a visé une installation militaire et un chantier naval. Donald Trump affirme que Cuba y fabriquait et y testait des drones d'attaque. Il parle de 32 bombes larguées par des avions de combat.",
-     "sources": [
-      "117ca051e3d2",
-      "e2029a23d490"
-     ]
-    },
-    {
-     "text": "Cuba dément avoir acheté ou développé des armes pour attaquer les États-Unis. Le pays a annoncé la rupture de ses relations diplomatiques avec Washington. Selon son gouvernement, le bombardement a mis en danger environ 6 000 personnes.",
-     "sources": [
-      "b45588d19f29",
-      "785fd784d71e"
-     ]
-    },
-    {
-     "text": "Emmanuel Macron « déplore » une action « menée en violation du droit international ». Il demande aussi au régime cubain de répondre aux aspirations de son peuple à la liberté.",
-     "sources": [
-      "d63e9efac69a",
-      "966b5ed5cd40"
-     ]
-    },
-    {
-     "text": "À gauche, Raphaël Glucksmann juge l'attaque « inacceptable ». Jean-Luc Mélenchon veut que la France aille à l'ONU pour isoler Donald Trump. Le communiste Fabien Roussel et l'écologiste Marine Tondelier demandent aussi à la France d'agir.",
-     "sources": [
-      "7ca60a87e7b2",
-      "14cad2c6bf18"
-     ]
-    },
-    {
-     "text": "Marine Le Pen demande à la France de condamner les frappes et de protéger ses territoires des Caraïbes : la Guadeloupe, la Martinique, Saint-Martin et Saint-Barthélemy. Elle précise que cela « n'absout en rien la dictature communiste ».",
-     "sources": [
-      "966b5ed5cd40",
-      "fdac313b9e9e"
-     ]
-    },
-    {
-     "text": "Édouard Philippe veut que la France saisisse le Conseil de sécurité de l'ONU, dont elle est membre permanent. Dominique de Villepin réclame des sanctions contre Washington. David Lisnard propose une médiation internationale.",
-     "sources": [
-      "fdac313b9e9e",
-      "b45588d19f29"
-     ]
-    },
-    {
-     "text": "La France insoumise et le Parti communiste ont appelé à des rassemblements dès lundi soir, à Paris et dans plusieurs villes.",
-     "sources": [
-      "b04dbf5990da",
-      "b45588d19f29"
-     ]
-    },
-    {
-     "text": "Depuis le début de 2026, les États-Unis imposent à Cuba un blocus pétrolier presque total et de nouvelles sanctions. En janvier, ils avaient déjà capturé au Venezuela le président Nicolás Maduro.",
-     "sources": [
-      "e2029a23d490",
-      "966b5ed5cd40"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : s'il y aura d'autres frappes. Donald Trump dit ne pas en prévoir, mais il menace Cuba d'une attaque bien plus puissante en cas de riposte.",
-     "sources": [
-      "e2029a23d490",
-      "117ca051e3d2"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 10,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
-    "source": "The White House (Public domain)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/P20260615DT-1285.jpg/1280px-P20260615DT-1285.jpg",
-     "nom": "",
-     "auteur": "The White House",
-     "licence": "Public domain",
-     "page": "https://commons.wikimedia.org/wiki/File:P20260615DT-1285.jpg",
-     "date": "2026-06-15",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 434,
-   "section": "institutions",
-   "reviewed_at": "2026-12-28T15:39:13+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.54,
-   "sources": [
-    {
-     "id": "117ca051e3d2",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Les Etats-Unis mènent une attaque \"de précision\" contre Cuba: Donald Trump promet de nouvelles frappes en cas de riposte",
-     "url": "https://lcp.fr/actualites/les-etats-unis-menent-une-attaque-de-precision-contre-cuba-donald-trump-promet-de",
-     "published_at": "2026-12-28T13:31:46+00:00",
-     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 09:09 Donald Trump a annoncé ce lundi que les États-Unis ont mené une frappe militaire contre \"l'installation militaire et le chantier naval du port de La Havane\", à Cuba. La Russie dénonce des \"actes irresponsables\". Les États-Unis ont mené une frappe militaire contre Cuba, a annoncé ce lundi le président Donald Trump. \"Nous avons détruit l'installation militaire et le chantier naval du port de La Havane, où le régime cubain construisait, assemblait et testait divers drones d'attaque\", a annoncé le président américain dans une publication sur so"
-    },
-    {
-     "id": "14cad2c6bf18",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Frappes américaines contre Cuba: la classe politique française dénonce une \"agression\" qui \"piétine\" le droit international",
-     "url": "https://www.bfmtv.com/politique/frappes-americaines-contre-cuba-la-classe-politique-francaise-denonce-une-agression-qui-pietine-le-droit-international_AN-202612280188.html",
-     "published_at": "2026-12-28T11:04:11+00:00",
-     "snippet": "La gauche française a rapidement dénoncé les frappes américaines de Donald Trump contre Cuba, appelant d'une voix la France et l'Europe à prendre position et à demander d'urgence une réunion du conseil de sécurité de l'ONU."
-    },
-    {
-     "id": "785fd784d71e",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Emmanuel Macron déplore une « violation du droit international » après les frappes américaines à Cuba",
-     "url": "https://www.humanite.fr/-/-/emmanuel-macron-deplore-une-violation-du-droit-international-apres-les-frappes-americaines-a-cuba",
-     "published_at": "2026-12-28T11:58:02+00:00",
-     "snippet": "La diplomatie française a réagi à la mi-journée à l'agression militaire menée par les États-Unis contre Cuba, appelant Washington à la retenue tout en interpellant le régime de La Havane. Sur le réseau social X, Emmanuel Macron a condamné l'intervention américaine : « L’action militaire des États-Unis contre Cuba a été menée en violation du droit…"
-    },
-    {
-     "id": "7ca60a87e7b2",
-     "name": "LCP",
-     "kind": "media",
-     "title": "\"Attaque unilatérale\", \"folie meurtrière\", \"crime\": la classe politique française condamne l'attaque américaine contre Cuba",
-     "url": "https://lcp.fr/actualites/attaque-unilaterale-folie-meurtriere-crime-la-classe-politique-francaise-condamne-l",
-     "published_at": "2026-12-28T13:31:46+00:00",
-     "snippet": "Par Maxence Kagni , le Lundi 28 décembre 2026 à 11:15 Les premières réactions politiques françaises à l'attaque américaine contre Cuba sont très critiques à l'égard du président américain Donald Trump. Les candidats à l'élection présidentielle Raphaël Glucksmann, Jean-Luc Mélenchon, Marine Le Pen, Dominique de Villepin ou encore Édouard Philippe condamnent sans ambiguïté les frappes annoncées ce lundi matin. Il s'agit, selon Raphaël Glucksmann, d'une attaque \"inacceptable\", tandis que Jean-Luc Mélenchon dénonce une \"nouvelle agression militaire\" qui constitue un \"crime\". A droite, Edouard Phil"
-    },
-    {
-     "id": "966b5ed5cd40",
-     "name": "Le HuffPost",
-     "kind": "media",
-     "title": "L’attaque de Trump sur Cuba dénoncée par Macron et tous les candidats à la présidentielle",
-     "url": "https://www.huffingtonpost.fr/politique/article/l-attaque-de-trump-sur-cuba-denoncee-par-macron-et-tous-les-candidats-a-la-presidentielle_379799.html",
-     "published_at": "2026-12-28T14:34:21+00:00",
-     "snippet": "Malgré de profondes divergences sur les questions internationales, tous les candidats ont reconnu dans les frappes américaines une « violation du droit international »."
-    },
-    {
-     "id": "b04dbf5990da",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Attaques américaines contre Cuba : LFI appelle à un «rassemblement de solidarité» ce lundi soir à Paris",
-     "url": "https://www.lefigaro.fr/international/attaques-americaines-contre-cuba-lfi-appelle-a-un-rassemblement-de-solidarite-ce-lundi-soir-a-paris-20261228",
-     "published_at": "2026-12-28T11:46:21+00:00",
-     "snippet": "Après les frappes américaines revendiquées contre La Havane, La France insoumise appelle à un rassemblement ce lundi 28 décembre à 18 heures, place de la République à Paris."
-    },
-    {
-     "id": "b45588d19f29",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Conflit. Frappes américaines sur Cuba : LFI et le PCF appellent à des rassemblements dans de nombreuses villes de France ce lundi soir",
-     "url": "https://www.leprogres.fr/defense-guerre-conflit/2026/12/28/apres-plusieurs-jours-de-menaces-donald-trump-annonce-une-frappe-americaine-sur-le-port-de-la-havane",
-     "published_at": "2026-12-28T13:26:00+00:00",
-     "snippet": "Les États-Unis ont lancé une frappe « de précision » contre Cuba, a annoncé Donald Trump dans une publication sur son réseau social Truth Social, ce lundi. Suivez notre direct."
-    },
-    {
-     "id": "d63e9efac69a",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Attaques américaines à Cuba : Emmanuel Macron déplore une «violation du droit international» et appelle Washington à la «retenue»",
-     "url": "https://www.lefigaro.fr/politique/attaques-americaines-a-cuba-emmanuel-macron-deplore-une-violation-du-droit-international-et-appelle-washington-a-la-retenue-20261228",
-     "published_at": "2026-12-28T12:28:58+00:00",
-     "snippet": "Le président de la République s’est exprimé quelques heures après les frappes américaines qui ont visé le port de La Havane, à Cuba. Il y voit une violation du droit international et déplore une «ingérence militaire»."
-    },
-    {
-     "id": "e2029a23d490",
-     "name": "La Tribune",
-     "kind": "media",
-     "title": "Les États-Unis lancent une frappe « de précision » contre Cuba, Emmanuel Macron appelle à « la retenue »",
-     "url": "https://www.latribune.fr/article/economie/international/13545708391767/les-etats-unis-lancent-une-frappe-de-precision-contre-cuba-la-gauche-francaise-condamne-lintervention",
-     "published_at": "2026-12-28T09:08:38+00:00",
-     "snippet": "L'armée américaine a mené ce lundi une frappe de précision à Cuba, visant des installations militaires et des entrepôts de drones dans le port de La Havane. Dans la foulée, Donald Trump a affirmé ne pas prévoir d'autres bombardements."
-    },
-    {
-     "id": "fdac313b9e9e",
-     "name": "Euronews",
-     "kind": "media",
-     "title": "Cuba : d'Emmanuel Macron aux candidats à la présidentielle 2027, toutes les réactions françaises",
-     "url": "https://fr.euronews.com/2026/12/28/glucksmann-bompard-loiseau-premieres-reactions-francaises-a-la-frappe-americaine-sur-cuba",
-     "published_at": "2026-12-28T09:17:35+00:00",
-     "snippet": "Donald Trump a annoncé lundi matin que l'armée américaine avait lancé \"une frappe de précision contre Cuba\". Le président français et plusieurs candidats à la présidentielle française ont condamné cette action militaire."
-    }
-   ]
-  },
-  {
-   "headline": "Septennat, ordonnances, référendum : comment David Lisnard veut gouverner s'il est élu",
-   "chapo": "Le candidat de Nouvelle Énergie détaille sa méthode dans un entretien à la revue Le Grand Continent, publié lundi 28 décembre. Il veut revenir à un mandat de sept ans et réformer vite, dès l'été 2027.",
-   "points": [
-    {
-     "text": "David Lisnard veut un mandat présidentiel de sept ans, renouvelable une fois. Selon lui, le quinquennat « a dénaturé la présidence ».",
-     "sources": [
-      "f64d6aa6af96",
-      "bb8c61da67ea"
-     ]
-    },
-    {
-     "text": "Le mandat est passé de 7 à 5 ans avec une réforme portée par Jacques Chirac en 2000. Pour revenir en arrière, il faut modifier la Constitution. David Lisnard veut le faire par référendum, après un vote de l'Assemblée et du Sénat.",
-     "sources": [
-      "073a7da29117",
-      "40ecb77e7fde"
-     ]
-    },
-    {
-     "text": "Il compte gouverner « largement par ordonnances » dès l'été 2027. Une ordonnance permet au gouvernement d'écrire lui-même une loi, si le Parlement l'y autorise. Les premières porteraient sur les comptes publics et les règles des entreprises.",
-     "sources": [
-      "6078184de642",
-      "40ecb77e7fde"
-     ]
-    },
-    {
-     "text": "Si le Parlement bloque ou affaiblit ses grandes réformes, il les soumettra au référendum. Il veut aussi que les citoyens puissent en demander un. Le résultat ne compterait que si au moins la moitié des électeurs participent.",
-     "sources": [
-      "6078184de642",
-      "40ecb77e7fde"
-     ]
-    },
-    {
-     "text": "Et s'il est élu sans majorité à l'Assemblée ? Il dit qu'il en tirerait « toutes les conséquences ». Plusieurs médias y voient une possible démission, qu'il ne confirme pas clairement.",
-     "sources": [
-      "71d37f5bf761",
-      "8dafbf15b04a"
-     ]
-    },
-    {
-     "text": "Il veut interdire le Syndicat de la magistrature, un syndicat de juges qu'il accuse de ne pas être impartial. Il reste favorable au droit des magistrats de se syndiquer.",
-     "sources": [
-      "bb8c61da67ea",
-      "f64d6aa6af96"
-     ]
-    },
-    {
-     "text": "Il écarte une interdiction générale du voile dans la rue. Il veut en revanche l'interdire aux petites filles dans l'espace public.",
-     "sources": [
-      "71d37f5bf761",
-      "8dafbf15b04a"
-     ]
-    },
-    {
-     "text": "L'Humanité critique ce projet. Pour le journal, David Lisnard dénonce un président trop puissant, mais commence par renforcer ses pouvoirs et affaiblir le Parlement.",
-     "sources": [
-      "3fcb81693fef"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 8,
-    "outlets": 8
-   },
-   "image": {
-    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/David_Lisnard.png",
-    "source": "Gilles Traverso (CC BY-SA 3.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:David_Lisnard.png",
-    "focus_y": 0.25,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/David_Lisnard.png",
-     "nom": "",
-     "auteur": "Gilles Traverso",
-     "licence": "CC BY-SA 3.0",
-     "page": "https://commons.wikimedia.org/wiki/File:David_Lisnard.png",
-     "date": "2013-04-02",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 435,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-28T15:36:08+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 4.19,
-   "sources": [
-    {
-     "id": "073a7da29117",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "DIRECT. Présidentielle 2027 : David Lisnard souhaite rétablir le septennat présidentiel \"renouvelable une fois\" s'il est élu en avril prochain",
-     "url": "https://www.ladepeche.fr/2026/12/28/direct-presidentielle-2027-emmanuel-macron-va-presenter-ses-derniers-voeux-aux-francais-en-tant-que-president-ce-jeudi-31-decembre-13722366.php",
-     "published_at": "2026-12-28T13:03:21+00:00",
-     "snippet": "Retrouvez les échos de la campagne de la présidentielle 2027, pour la journée du lundi 28 décembre 2026 sur ladepeche.fr"
-    },
-    {
-     "id": "3fcb81693fef",
-     "name": "L'Humanité",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard veut en finir avec les contre-pouvoirs",
-     "url": "https://www.humanite.fr/politique/constitution/presidentielle-2027-david-lisnard-veut-en-finir-avec-les-contre-pouvoirs",
-     "published_at": "2026-12-28T13:18:00+00:00",
-     "snippet": "Gouverner par ordonnances, contourner le Parlement, s’affranchir des décisions des juges… Dans un entretien accordé au constitutionnaliste Benjamin Morel, dans le « Grand Continent », lundi 28 décembre, le candidat de Nouvelle Énergie détaille sa conception très personnelle de l’État de droit et les moyens constitutionnels de la faire prévaloir."
-    },
-    {
-     "id": "40ecb77e7fde",
-     "name": "Le Grand Continent",
-     "kind": "media",
-     "title": "Comment David Lisnard veut présider la France. Entretien exclusif",
-     "url": "https://legrandcontinent.eu/fr/2026/12/28/comment-david-lisnard-veut-presider-la-france-entretien-exclusif/",
-     "published_at": "2026-12-28T05:00:00+00:00",
-     "snippet": "Pour le dernier épisode de notre série d'entretiens présidentiels, nous avons longuement interrogé le maire de Cannes, candidat de Nouvelle Énergie L’article Comment David Lisnard veut présider la France. Entretien exclusif est apparu en premier sur Le Grand Continent ."
-    },
-    {
-     "id": "6078184de642",
-     "name": "Capital",
-     "kind": "media",
-     "title": "«Je gouvernerai largement par ordonnances dès l'été 2027» : les premières réformes que prépare David Lisnard",
-     "url": "https://www.capital.fr/economie-politique/je-gouvernerai-largement-par-ordonnances-des-l-ete-2027-les-premieres-reformes-que-prepare-david-lisnard-1532929",
-     "published_at": "2026-12-28T11:38:16+00:00",
-     "snippet": "Le candidat à l’élection présidentielle David Lisnard entend accélérer les réformes dès son arrivée au pouvoir. Dans un entretien accordé au «Grand Continent», le maire de Cannes annonce vouloir gouverner largement par ordonnances, recourir au référendum et reprendre en main la haute administration."
-    },
-    {
-     "id": "71d37f5bf761",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
-     "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
-     "published_at": "2026-12-28T08:19:11+00:00",
-     "snippet": "Le candidat Nouvelle Energie à la présidentielle David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain. Le maire de Cannes propose notamment le retour au septennat. Toujours bien placé dans les sondages, David Lisnard continue d’esquisser les grandes lignes de son programme. Dans un entretien accordé à la revue Le Grand Continent, le candidat Nouvelle Energie à la présidentielle a annoncé vouloir « revenir au septennat», estimant que quinquennat avait «dénaturé la présidence». Une mesure déjà portée par le maire de Cann"
-    },
-    {
-     "id": "8dafbf15b04a",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard se dit favorable au rétablissement du septennat, et promet de recourir « largement » aux ordonnances",
-     "url": "https://www.leparisien.fr/elections/presidentielle/presidentielle-2027-david-lisnard-se-dit-pour-retablir-le-septennat-et-promet-de-recourir-largement-aux-ordonnances-28-12-2026-YNLXBFLQNBGNRJTP4O3VVPZM7Y.php",
-     "published_at": "2026-12-28T13:31:39+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "bb8c61da67ea",
-     "name": "BFMTV",
-     "kind": "media",
-     "title": "Présidentielle 2027: David Lisnard souhaite le rétablissement du septennat, \"renouvelable une fois\"",
-     "url": "https://www.bfmtv.com/politique/elections/presidentielle/presidentielle-2027-david-lisnard-souhaite-le-retablissement-du-septennat-renouvelable-une-fois_AD-202612280154.html",
-     "published_at": "2026-12-28T08:01:44+00:00",
-     "snippet": "Le candidat Nouvelle Énergie David Lisnard a indiqué dans un long entretien être favorable au retour du septennat pour un mandat présidentiel, \"renouvelable une fois\"."
-    },
-    {
-     "id": "f64d6aa6af96",
-     "name": "Le Figaro",
-     "kind": "media",
-     "title": "Présidentielle 2027 : David Lisnard veut «rétablir le septennat, renouvelable une fois»",
-     "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-david-lisnard-veut-retablir-le-septennat-renouvelable-une-fois-20261228",
-     "published_at": "2026-12-28T12:55:16+00:00",
-     "snippet": "Dans un entretien paru ce lundi dans «Le Grand Continent», le candidat Nouvelle Énergie à l’élection présidentielle formule plusieurs propositions visant à réformer les institutions. À commencer par la fonction de président de la République."
-    }
-   ]
-  },
-  {
-   "headline": "Retraites : 60, 62 ou 65 ans, ce que proposent cinq candidats à la présidentielle",
-   "chapo": "David Lisnard a précisé son projet dans une vidéo diffusée dimanche 27 décembre : un départ à 65 ans, avec 43 ans et demi de cotisation. Jean-Luc Mélenchon, Marine Le Pen, Édouard Philippe et Gabriel Attal ont d'autres projets.",
-   "points": [
-    {
-     "text": "David Lisnard appelle cela une « dernière réforme » avant un nouveau système. Ensuite, chacun pourrait choisir son âge de départ, à condition d'avoir droit à une pension minimale. Il n'en a pas fixé le montant.",
-     "sources": [
-      "a0a2ca06fd6d"
-     ]
-    },
-    {
-     "text": "Édouard Philippe veut aussi 65 ans, mais avec 45 années de cotisation, en moins de dix ans. Environ un tiers des Français pourraient partir plus tôt.",
-     "sources": [
-      "123ec22955f8"
-     ]
-    },
-    {
-     "text": "Gabriel Attal veut supprimer l'âge légal. Seule la durée de cotisation compterait. On pourrait partir plus tôt avec une pension plus basse, ou plus tard avec une pension plus élevée.",
-     "sources": [
-      "123ec22955f8"
-     ]
-    },
-    {
-     "text": "Marine Le Pen propose un départ entre 60 et 62 ans, selon l'âge du premier emploi. Il faudrait avoir cotisé 40 à 42 ans. Elle veut supprimer la réforme Borne au 1er janvier 2028.",
-     "sources": [
-      "90436683e688",
-      "80eaa15672e7"
-     ]
-    },
-    {
-     "text": "Jean-Luc Mélenchon veut d'abord revenir à 62 ans, puis à 60 ans à taux plein pour 40 années de cotisation.",
-     "sources": [
-      "004f5e312abc"
-     ]
-    },
-    {
-     "text": "Aujourd'hui, les cotisations des actifs paient les pensions des retraités : c'est la répartition. Avec la capitalisation, chacun épargne pour sa propre retraite. David Lisnard et Marine Le Pen veulent en ajouter une part.",
-     "sources": [
-      "80eaa15672e7",
-      "a0a2ca06fd6d"
-     ]
-    },
-    {
-     "text": "Pour Mediapart, la gauche s'oppose sur ce sujet à la droite et à l'extrême droite. Le Monde relève que le projet de Marine Le Pen inquiète les professionnels du logement et de la formation, dont les fonds seraient mis à contribution.",
-     "sources": [
-      "5e47c6d52340",
-      "5c7a2050e583"
-     ]
-    },
-    {
-     "text": "La réforme Borne prévoyait de repousser le départ à 64 ans. Elle a été suspendue en 2025.",
-     "sources": [
-      "80eaa15672e7",
-      "90436683e688"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 7,
-    "outlets": 7
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg/1280px-1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg",
-    "source": "Elekes Andor (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:1st_Patriots%27_Grand_Assembly_-_Budapest_(36).jpg",
-    "focus_y": 0.3,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg/1280px-1st_Patriots%27_Grand_Assembly_-_Budapest_%2836%29.jpg",
-     "nom": "Le Pen",
-     "auteur": "Elekes Andor",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:1st_Patriots%27_Grand_Assembly_-_Budapest_(36).jpg",
-     "date": "2026-03-23",
-     "focus_y": 0.3
-    },
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Edouard_Philippe_en_2025.png/1280px-Edouard_Philippe_en_2025.png",
-     "nom": "Philippe",
-     "auteur": "Maxime Davaine",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Edouard_Philippe_en_2025.png",
-     "date": "2025-11-22",
-     "focus_y": 0.25
-    }
-   ],
-   "id": 437,
-   "section": "presidentielle",
-   "reviewed_at": "2026-12-28T15:35:47+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 3.66,
-   "sources": [
-    {
-     "id": "004f5e312abc",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Présidentielle 2027 : de la retraite à 60 ans au Smic à 1 700 euros, que propose Jean-Luc Mélenchon dans son programme ?",
-     "url": "https://www.ladepeche.fr/2026/11/06/presidentielle-2027-de-la-retraite-a-60-ans-au-smic-a-1-700-euros-que-propose-jean-luc-melenchon-dans-son-programme-13639985.php",
-     "published_at": "2026-11-06T16:08:52+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "123ec22955f8",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Présidentielle 2027 : quelles sont les 5 principales différences entre Edouard Philippe et Gabriel Attal ?",
-     "url": "https://www.cnews.fr/france/2026-12-24/presidentielle-2027-quelles-sont-les-5-principales-differences-entre-edouard",
-     "published_at": "2026-12-24T05:03:00+00:00",
-     "snippet": "A moins de quatre mois du premier tour de l'élection présidentielle, le bloc central accuse le coup dans les sondages. Pour autant, Edouard Philippe et Gabriel Attal sont encore dans la course et pourraient se livrer bataille jusqu'au bout. Voici cinq éléments majeurs sur lesquels leur programme diffère. Si près si loin. Si sur de nombreux points, Edouard Philippe et Gabriel Attal, les deux candidats principaux du bloc central, se rejoignent, ils proposent cependant des mesures bien différentes sur nombre de sujets essentiels. Retraites, temps de travail, institutions... Voici les principaux s"
-    },
-    {
-     "id": "5c7a2050e583",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "Présidentielle 2027 : la conversion de Marine Le Pen à la retraite par capitalisation laisse toujours des questions en suspens",
-     "url": "https://www.lemonde.fr/election-presidentielle-2027/article/2026/12/28/presidentielle-2027-la-conversion-de-marine-le-pen-a-la-retraite-par-capitalisation-laisse-toujours-des-questions-en-suspens_6825988_6205049.html",
-     "published_at": "2026-12-28T04:00:03+00:00",
-     "snippet": "Le projet porté par le Rassemblement national pour compléter le régime par répartition inquiète les professionnels du logement et de la formation professionnelle, dont les fonds seront mis à contribution."
-    },
-    {
-     "id": "5e47c6d52340",
-     "name": "Mediapart",
-     "kind": "media",
-     "title": "Présidentielle: le très net clivage gauche-droite sur les retraites",
-     "url": "https://www.mediapart.fr/journal/economie-et-social/231226/presidentielle-le-tres-net-clivage-gauche-droite-sur-les-retraites",
-     "published_at": "2026-12-23T11:24:17+00:00",
-     "snippet": "Capitalisation, abandon de la réforme Borne, allongement de la durée de cotisation, hausse ou baisse de l’âge légal… Les candidat·es à la présidentielle se positionnent sur les retraites avec une division flagrante entre la gauche d’un côté et la droite et l’extrême droite de l’autre."
-    },
-    {
-     "id": "80eaa15672e7",
-     "name": "franceinfo",
-     "kind": "media",
-     "title": "Age de départ, part de capitalisation, possible référendum… Que propose le Rassemblement national pour réformer les retraites ?",
-     "url": "https://www.franceinfo.fr/economie/retraite/reforme-des-retraites/age-de-depart-part-de-capitalisation-referendum-que-propose-le-rassemblement-national-pour-reformer-les-retraites_8286419.html#xtor=RSS-3-%5Bpolitique%5D",
-     "published_at": "2026-11-17T13:03:56+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "90436683e688",
-     "name": "France Inter",
-     "kind": "media",
-     "title": "Présidentielle 2027 : comment le RN compte-t-il financer sa réforme des retraites et le départ entre 60 et 62 ans ?",
-     "url": "https://www.radiofrance.fr/franceinter/podcasts/l-info-de-france-inter/reforme-des-retraites-comment-le-rn-veut-il-financer-son-projet-7489386",
-     "published_at": "2026-11-17T12:01:00+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "a0a2ca06fd6d",
-     "name": "Capital",
-     "kind": "media",
-     "title": "43 ans et demi de cotisation, départ à 65 ans : la «dernière réforme» des retraites que prévoit David Lisnard",
-     "url": "https://www.capital.fr/votre-retraite/43-ans-et-demi-de-cotisation-depart-a-65-ans-la-derniere-reforme-des-retraites-que-prevoit-david-lisnard-1532918",
-     "published_at": "2026-12-27T19:58:14+00:00",
-     "snippet": "Dans une vidéo relayée sur X, ce dimanche 27 décembre, David Lisnard a annoncé vouloir mettre en place l’âge de départ à la retraite à 65 ans avec 43 années et demie de cotisations. Cela permettra de transitionner vers un nouveau système qui donnera droit à partir quand on veut, selon les dires du candidat Nouvelle Energie."
-    }
-   ]
-  },
-  {
-   "headline": "Emmanuel Macron présentera ses derniers vœux de président jeudi 31 décembre à 20 heures",
-   "chapo": "Il quittera l'Élysée dans moins de cinq mois, après deux mandats. Le contenu de son allocution n'est pas connu, mais plusieurs thèmes sont attendus : son bilan, ses derniers chantiers et la campagne présidentielle.",
-   "points": [
-    {
-     "text": "L'allocution sera diffusée sur TF1, France 2, M6, les chaînes d'info et à la radio. L'Élysée l'aurait annoncée « courte » et « sobre », selon CNews.",
-     "sources": [
-      "11b931d062ae",
-      "edbf95811be4"
-     ]
-    },
-    {
-     "text": "La Constitution interdit plus de deux mandats de suite : il ne peut pas se présenter en 2027. Il partira le 14 mai, à 49 ans. Il sera le plus jeune ancien président de la Ve République.",
-     "sources": [
-      "11b931d062ae",
-      "8b7f85b7418f"
-     ]
-    },
-    {
-     "text": "Il devrait défendre son bilan. Aucun candidat ne se réclame de lui, pas même ses anciens Premiers ministres. En novembre, il disait avoir fait de son mieux, en reconnaissant « parfois des erreurs ».",
-     "sources": [
-      "8b7f85b7418f",
-      "9d950f263111"
-     ]
-    },
-    {
-     "text": "Il pourrait rappeler ses derniers chantiers. Il veut interdire les réseaux sociaux aux moins de 15 ans à partir du 1er avril. Il souhaite aussi conclure en janvier la négociation sur le prochain budget européen, ce que Marine Le Pen conteste.",
-     "sources": [
-      "8b7f85b7418f",
-      "9d950f263111"
-     ]
-    },
-    {
-     "text": "Parlera-t-il de la campagne ? Selon Le JDD, cité par CNews, il pourrait évoquer un duel entre le RN et La France insoumise. Il se présente comme le « garant » du bon déroulement de l'élection.",
-     "sources": [
-      "edbf95811be4",
-      "d59e5a01c7c5"
-     ]
-    },
-    {
-     "text": "L'an dernier, il avait promis d'être au travail « jusqu'à la dernière seconde ». Il avait aussi promis de protéger l'élection des ingérences étrangères.",
-     "sources": [
-      "8b7f85b7418f"
-     ]
-    },
-    {
-     "text": "Un retour en 2032 ? Interrogé par Politico début décembre, il avait répondu qu'il était « trop tôt pour savoir ».",
-     "sources": [
-      "edbf95811be4"
-     ]
-    },
-    {
-     "text": "C'est le général de Gaulle qui a lancé cette tradition en 1960. En 1974, Valéry Giscard d'Estaing avait parlé au coin du feu. En 1988, François Mitterrand avait présenté ses vœux depuis Strasbourg.",
-     "sources": [
-      "11b931d062ae"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 4,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg/1280px-Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
-    "source": "Wyslijp16 (CC BY 4.0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
-    "focus_y": 0.35,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg/1280px-Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
-     "nom": "",
-     "auteur": "Wyslijp16",
-     "licence": "CC BY 4.0",
-     "page": "https://commons.wikimedia.org/wiki/File:Entr%C3%A9e_de_Robert_Badinter_au_Panth%C3%A9on_%E2%80%94_456.jpg",
-     "date": "2025-10-09",
-     "focus_y": 0.35
-    }
-   ],
-   "id": 436,
-   "section": "institutions",
-   "reviewed_at": "2026-12-28T15:39:21+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.09,
-   "sources": [
-    {
-     "id": "11b931d062ae",
-     "name": "Le Parisien",
-     "kind": "media",
-     "title": "Emmanuel Macron prononcera ses derniers vœux jeudi à 20 heures",
-     "url": "https://www.leparisien.fr/politique/emmanuel-macron-prononcera-ses-derniers-voeux-jeudi-a-20-heures-28-12-2026-UPEWMVPQSJF77MI56ILAW5FC2U.php",
-     "published_at": "2026-12-28T13:31:39+00:00",
-     "snippet": ""
-    },
-    {
-     "id": "8b7f85b7418f",
-     "name": "Le Progrès",
-     "kind": "media",
-     "title": "Politique. Derniers vœux aux Français : que va annoncer Emmanuel Macron pour son ultime 31 décembre à l'Élysée ?",
-     "url": "https://www.leprogres.fr/politique/2026/12/28/derniers-voeux-aux-francais-que-va-annoncer-emmanuel-macron-pour-son-ultime-31-decembre-a-l-elysee",
-     "published_at": "2026-12-28T10:55:00+00:00",
-     "snippet": "Le président prononcera jeudi sa dernière allocution du Nouvel An, entre défense de son action et volonté de rester engagé jusqu'à la fin de son mandat."
-    },
-    {
-     "id": "9d950f263111",
-     "name": "La Dépêche du Midi",
-     "kind": "media",
-     "title": "Derniers vœux du 31 décembre d’Emmanuel Macron : défense de son bilan, présidentielle 2027, dernières annonces... Que va dire le chef de l'État ?",
-     "url": "https://www.ladepeche.fr/2026/12/28/derniers-voeux-du-31-decembre-demmanuel-macron-defense-de-son-bilan-presidentielle-2027-dernieres-annonces-que-va-dire-le-chef-de-letat-13722369.php",
-     "published_at": "2026-12-28T07:51:02+00:00",
-     "snippet": "Jeudi 31 décembre à 20 heures, Emmanuel Macron prononcera sa dernière allocution du Nouvel An à moins de cinq mois de quitter l'Élysée. À l'occasion de cette traditionnelle prise de parole, le chef de l'État pourrait..."
-    },
-    {
-     "id": "d59e5a01c7c5",
-     "name": "Midi Libre",
-     "kind": "media",
-     "title": "Vœux d’Emmanuel Macron : les sujets que le Président devrait aborder lors de ses ultimes vœux à la Nation, ce 31 décembre",
-     "url": "https://www.midilibre.fr/2026/12/28/voeux-demmanuel-macron-les-sujets-que-le-president-devrait-aborder-lors-de-ses-ultimes-voeux-a-la-nation-ce-31-decembre-13722375.php",
-     "published_at": "2026-12-28T09:02:02+00:00",
-     "snippet": "Emmanuel Macron adressera jeudi 31 décembre à 20 h ses derniers vœux aux Français, à moins de cinq mois de son départ de l’Elysée. Bilan de son décennat, derniers chantiers, mise en garde sur la présidentielle… à quoi..."
-    },
-    {
-     "id": "edbf95811be4",
-     "name": "CNews",
-     "kind": "media",
-     "title": "Vœux présidentiels : duel RN-LFI, bilan de ses mandats, avenir politique… Que pourrait dire Emmanuel Macron pour sa dernière allocution de Nouvel An ?",
-     "url": "https://www.cnews.fr/france/2026-12-27/voeux-presidentiels-duel-rn-lfi-bilan-de-ses-mandats-avenir-politique-que",
-     "published_at": "2026-12-27T14:42:14+00:00",
-     "snippet": "À quelques jours de la nouvelle année, Emmanuel Macron s'apprête à prononcer ses derniers vœux aux Français avant la fin de son second quinquennat. Une allocution particulièrement attendue qui suscite déjà des interrogations quant aux sujets que le chef de l'État choisira d'aborder. Un dernier rendez-vous avec les Français. Le 31 décembre, Emmanuel Macron prendra la parole à l'occasion de la traditionnelle allocution du Nouvel An. Celle-ci aurait été annoncée comme «courte» et «sobre» par l'Élysée. Pour ces derniers vœux avant son départ de l'Élysée en 2027, plusieurs thèmes pourraient être ab"
-    }
-   ]
-  },
-  {
-   "headline": "Émeutes : une nouvelle garantie entre dans les assurances le 1er janvier, les tarifs pourraient monter",
-   "chapo": "Le décret est paru mercredi 23 décembre au Journal officiel. Cette garantie doit mieux indemniser les commerçants, les particuliers et les communes. Dimanche, une ministre a reconnu que les assurés allaient « payer plus ».",
-   "points": [
-    {
-     "text": "La « garantie émeutes » s'ajoutera aux contrats qui couvrent les dommages aux biens. Elle couvrira les conséquences des émeutes à partir du 1er janvier 2027.",
-     "sources": [
-      "1b87a6ed6e9d"
-     ]
-    },
-    {
-     "text": "Une commission dira s'il y a eu émeute. Il faudra que plus de 150 personnes aient participé aux violences et que les dégâts dépassent un certain montant. Elle aura un mois pour répondre. L'assurance habitation des particuliers est concernée, comme celle des entreprises.",
-     "sources": [
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "Les assureurs alimenteront un fonds commun. L'argent viendra d'une contribution prise sur les cotisations d'assurance de dommages. Elle ne pourra pas dépasser 1,5 % de ces cotisations.",
-     "sources": [
-      "df4cb73870b9"
-     ]
-    },
-    {
-     "text": "La ministre déléguée Éléonore Caroit prévoit une hausse des tarifs, mais pas d'« explosion ». Le patron de la Macif avait prévenu en novembre que le coût serait répercuté sur les clients.",
-     "sources": [
-      "1b87a6ed6e9d",
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "L'idée vient des émeutes de 2023, après la mort de Nahel Merzouk, tué par un policier, et de celles de 2024 en Nouvelle-Calédonie. Les pillages du 17 octobre 2026, en marge d'une mobilisation lancée par les lycéens, l'ont rendue plus attendue.",
-     "sources": [
-      "1d9cc262e8a8"
-     ]
-    },
-    {
-     "text": "Une commission d'enquête de l'Assemblée travaille sur ces violences d'octobre. Selon L'Opinion, elle avance peu et des participants doutent de son utilité. Ses conclusions sont espérées en février.",
-     "sources": [
-      "ac8a52a5a09e"
-     ]
-    },
-    {
-     "text": "Ce qu'on ne sait pas encore : de combien les contrats vont augmenter. Selon la ministre, cela dépendra du type de contrat.",
-     "sources": [
-      "1b87a6ed6e9d"
-     ]
-    }
-   ],
-   "coverage": {
-    "articles": 4,
-    "outlets": 4
-   },
-   "image": {
-    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "source": "Benoît Prieur (CC0)",
-    "article_url": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-    "focus_y": 0.4,
-    "focus_x": 0.5
-   },
-   "libre": [
-    {
-     "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG/1280px-Magasin_Cash_Express_%28Grande_rue_de_la_Croix-Rousse%29_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-     "nom": "",
-     "auteur": "Benoît Prieur",
-     "licence": "CC0",
-     "page": "https://commons.wikimedia.org/wiki/File:Magasin_Cash_Express_(Grande_rue_de_la_Croix-Rousse)_%C3%A0_Lyon_vandalis%C3%A9_d%C3%A9but_juillet_2023.JPG",
-     "date": "2023-07-02",
-     "focus_y": 0.4
-    }
-   ],
-   "id": 438,
-   "section": "institutions",
-   "reviewed_at": "2026-12-28T15:35:34+00:00",
-   "ai_generated": true,
-   "human_reviewed": true,
-   "photo": null,
-   "score": 2.09,
-   "sources": [
-    {
-     "id": "1b87a6ed6e9d",
-     "name": "Capital",
-     "kind": "media",
-     "title": "Emeutes : pas d’«explosion des primes d’assurance», promet la ministre Eléonore Caroit, sans exclure une hausse",
-     "url": "https://www.capital.fr/economie-politique/emeutes-pas-dexplosion-des-primes-dassurance-promet-la-ministre-eleonore-caroit-sans-exclure-une-hausse-1532915",
-     "published_at": "2026-12-27T17:23:37+00:00",
-     "snippet": "Alors qu’une garantie émeutes sera incorporée aux contrats d’assurance couvrant les dommages aux biens, les assureurs pourraient augmenter leurs tarifs. Une conséquence confirmée, ce dimanche 27 décembre sur CNews et Europe 1 , par la ministre déléguée aux Affaires étrangères Eléonore Caroit, même si elle estime que ce sera contrôlé."
-    },
-    {
-     "id": "1d9cc262e8a8",
-     "name": "LCP",
-     "kind": "media",
-     "title": "Pillages et dégradations du 17 octobre: la garantie émeutes entrera en vigueur le 1er janvier",
-     "url": "https://lcp.fr/actualites/pillages-et-degradations-du-17-octobre-la-garantie-emeutes-entrera-en-vigueur-le-1er",
-     "published_at": "2026-12-23T19:39:20+00:00",
-     "snippet": "Par Soizic BONVARLET , le Mercredi 23 décembre 2026 à 16:52 La \"garantie émeutes\", prévue pour encadrer l'indemnisation des collectivités et des commerçants touchés par des dégradations lors de manifestations, sera effective au 1er janvier 2027, selon un décret d'application publié ce mercredi. Une entrée en vigueur particulièrement attendue par les commerçants qui avaient été touchés par les dégradations et pillages en marge des manifestations du 17 octobre dernier. Le régime assurantiel au secours de l’État. C'est ce que concrétise la mise en place de la \"garantie émeutes\", dont le fonds doi"
-    },
-    {
-     "id": "ac8a52a5a09e",
-     "name": "L'Opinion",
-     "kind": "media",
-     "title": "« On est arrivés à la limite de l'exercice » : la commission d'enquête sur le 17 octobre, ultime miroir des fractures de l'Assemblée",
-     "url": "https://www.lopinion.fr/politique/on-est-arrives-a-la-limite-de-lexercice-la-commission-denquete-sur-le-17-octobre-ultime-miroir-des-fractures-de-lassemblee",
-     "published_at": "2026-12-27T15:30:00+00:00",
-     "snippet": "Censée faire la lumière sur les violences du mois d'octobre, elle accumule surtout les tensions, les suspicions de partialité et les règlements de comptes. Au point que ses participants doutent de sa capacité à produire des conclusions utiles"
-    },
-    {
-     "id": "df4cb73870b9",
-     "name": "Le Monde",
-     "kind": "media",
-     "title": "La garantie « émeutes », un nouveau dispositif d’indemnisation abondé par les assureurs, entrera en vigueur le 1ᵉʳ janvier 2027",
-     "url": "https://www.lemonde.fr/economie/article/2026/12/23/la-garantie-emeutes-un-nouveau-dispositif-d-indemnisation-abonde-par-les-assureurs-entrera-en-vigueur-le-1-janvier-2027_6824883_3234.html",
-     "published_at": "2026-12-23T14:51:27+00:00",
-     "snippet": "Le décret d’application, attendu depuis l’adoption du PLF 2026, en février, a été publié mercredi au « Journal officiel ». Il définit les règles de saisine de la commission qui décidera de ces indemnisations, financées par une contribution pouvant atteindre 1,5 % des cotisations d’assurances de dommages."
     }
    ]
   }
